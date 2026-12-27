@@ -10,7 +10,7 @@ from build_text_candidate import append_par,H
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--game',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args();assert not a.out.resolve().is_relative_to(a.game.resolve())
- previous=json.loads((Path(__file__).parent/'manifest-v1.0.json').read_text(encoding='utf8'));effect=a.game/'data/effect.par';b=effect.read_bytes();assert H(b)==next(t['translated'] for t in previous['targets'] if t['path']=='data/effect.par')
+ previous=json.loads((Path(__file__).parent/'manifest-before.json').read_text(encoding='utf8'));effect=a.game/'data/effect.par';b=effect.read_bytes();assert H(b)==next(t['translated'] for t in previous['targets'] if t['path']=='data/effect.par')
  g=a.out/'Graphics';g.mkdir(parents=True,exist_ok=True);members={e.name:e for e in paris(b) if e.name.startswith('./introduction_en/') and e.name.endswith('.dds')};assert len(members)==5
  for n,e in members.items():
   d=e.decoded(b);Image.open(io.BytesIO(d)).convert('RGBA').save(g/(Path(n).stem+'.png'))
