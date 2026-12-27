@@ -1,0 +1,29 @@
+{
+  "previous_manifest_sha256": "3e561c806ecf7d8467ee853ebc8a28f2e962a35b3f6185fcf5cfd92c436dbcf7",
+  "runtime": "NOT TESTED",
+  "resources": {
+    "data/effect.par": {
+      "before": "ff4889ec8ce553280ec09a8404802c3649046170ebe737fd4324bbc8e5573aa3",
+      "after": "e3a1b91bfd34a6c0296f0f31d90dc84937237352e40dbee4379f7559f15e7dc2",
+      "size": 29327360
+    },
+    "data/auth/subtitle.par": {
+      "before": "b430238f22aab9e2d159e13d2f6602384b74eabd7c1b5d8ff758e5ec48260971",
+      "after": "c7d6135fa426aa5c3a8cc0c993ee2496cef8f2d3930897c2de59187ba9ff22df",
+      "size": 1613824
+    }
+  },
+  "title_members": {
+    "./introduction_en/ifc_jimaku_hamasaki.dds": "576d53840a83dd412559c55043aeedf3e64d0fe6590bd93214ff5f637ab372cb",
+    "./introduction_en/ifc_jimaku_kanda.dds": "2ed7244d2c7e85b213736194185174df013b39a98ad170bf698263efa1903cf7",
+    "./introduction_en/ifc_jimaku_kashiwagi.dds": "c39ef745934d966347320ecd7e33abe12b5822ac7eb86afdece3e9bb8d2babc7",
+    "./introduction_en/ifc_jimaku_majima.dds": "a1a9be8680e38050b0090af3443ea851f87770dcdb33eb7620babc3798c6cc0b",
+    "./introduction_en/ifc_jimaku_mine.dds": "9f7b758f1b2090ae80655e4e60c046f7750092c2aa3643946d389f33586632c6"
+  },
+  "subtitle": {
+    "file": "./C05_0060.csv",
+    "timing": "4723-4974",
+    "changed_lines": 1
+  },
+  "unchanged_targets": 19
+}

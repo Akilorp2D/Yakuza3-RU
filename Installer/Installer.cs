@@ -72,7 +72,7 @@ public static class Setup {
     const string RootUninstallerName="Uninstall-Russian.exe";
     static string BackupUninstaller(string b){return In(b,"Yakuza3_RU_Uninstall.exe");}
     static string ExistingBackupUninstaller(string b){var p=BackupUninstaller(b);return File.Exists(p)?p:In(b,"Yakuza3_Yui_Uninstall.exe");}
-    static bool MatchesBackupManifest(string p){return File.Exists(p)&&(File.ReadAllBytes(p).SequenceEqual(ManifestBytes)||Eq(Hash(p),"e9ab5162b0556bcfcd9edee9e20aace7a94576e87274922d9deaf4d1f6732cb4")||Eq(Hash(p),"c655888a1d9b7b191ba9955d257be8be7024e8eebc1533a0e1dcf9122b2b5861")||Eq(Hash(p),"30af34869135c060446024c96fef4d1dc772e57cc11257ef89870c818482e817"));}
+    static bool MatchesBackupManifest(string p){return File.Exists(p)&&(File.ReadAllBytes(p).SequenceEqual(ManifestBytes)||Eq(Hash(p),"e9ab5162b0556bcfcd9edee9e20aace7a94576e87274922d9deaf4d1f6732cb4")||Eq(Hash(p),"c655888a1d9b7b191ba9955d257be8be7024e8eebc1533a0e1dcf9122b2b5861")||Eq(Hash(p),"30af34869135c060446024c96fef4d1dc772e57cc11257ef89870c818482e817")||Eq(Hash(p),"3e561c806ecf7d8467ee853ebc8a28f2e962a35b3f6185fcf5cfd92c436dbcf7"));}
     static void ValidateBackup(string g,string b){
         b=Root(b);NoLinks(b);
         Require(IsBackupForGame(g,b),"Резервная папка не относится к игре.");

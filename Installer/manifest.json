@@ -35,8 +35,8 @@
     {
       "path": "data/auth/subtitle.par",
       "stock": "91effad57f2c6558b55b7172976d8925c77ce2ba0c0476d426eae9f185382dee",
-      "translated": "b430238f22aab9e2d159e13d2f6602384b74eabd7c1b5d8ff758e5ec48260971",
-      "size": 1605632
+      "translated": "c7d6135fa426aa5c3a8cc0c993ee2496cef8f2d3930897c2de59187ba9ff22df",
+      "size": 1613824
     },
     {
       "path": "data/bootpar/boot_en.par",
@@ -65,8 +65,8 @@
     {
       "path": "data/effect.par",
       "stock": "1b3fa120034f731962769632609cbb8a86b962a0be003afc0599902212f7a764",
-      "translated": "ff4889ec8ce553280ec09a8404802c3649046170ebe737fd4324bbc8e5573aa3",
-      "size": 28006400
+      "translated": "e3a1b91bfd34a6c0296f0f31d90dc84937237352e40dbee4379f7559f15e7dc2",
+      "size": 29327360
     },
     {
       "path": "data/fontpar/font_hd_en.par",
