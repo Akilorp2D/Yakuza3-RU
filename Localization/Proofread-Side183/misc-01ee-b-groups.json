@@ -1,0 +1,1858 @@
+[
+  {
+    "i": 0,
+    "ja": "いらっしゃいませ。\r\nご案内いたします。",
+    "ru": "Добро пожаловать! Я провожу вас к столику.",
+    "en": "Welcome. Let me show you to your seats.",
+    "ids": [
+      "01ee00fd:580",
+      "01ee00fd:928",
+      "01ee00fd:1276",
+      "01ee00fd:1624",
+      "01ee00fd:1972",
+      "01ee00fd:2320",
+      "01ee00fd:2668",
+      "01ee00fd:3100",
+      "01ee00fd:3412",
+      "01ee00fd:3772",
+      "01ee00fd:4660",
+      "01ee00fd:6028",
+      "01ee00fd:7300",
+      "01ee00fd:7888"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "ではこちらへどうぞ。",
+    "ru": "Прошу сюда.",
+    "en": "Right this way.",
+    "ids": [
+      "01ee00fd:592",
+      "01ee00fd:940",
+      "01ee00fd:1288",
+      "01ee00fd:1636",
+      "01ee00fd:1984",
+      "01ee00fd:2332",
+      "01ee00fd:2680",
+      "01ee00fd:3112",
+      "01ee00fd:3532",
+      "01ee00fd:3868",
+      "01ee00fd:4756",
+      "01ee00fd:6076",
+      "01ee00fd:7480",
+      "01ee00fd:8020"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "へいらっしゃい！\r\n何握りやしょう！！",
+    "ru": "Добро пожаловать! Какие суши приготовить?",
+    "en": "Welcome, welcome! Come on in! What can I make for you today?",
+    "ids": [
+      "01ee00fd:688",
+      "01ee00fd:1036",
+      "01ee00fd:1384",
+      "01ee00fd:1732",
+      "01ee00fd:2080",
+      "01ee00fd:2428",
+      "01ee00fd:2776",
+      "01ee00fd:4816",
+      "01ee00fd:6136",
+      "01ee00fd:7540",
+      "01ee00fd:8080"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "（俺がまとめて注文するか…）",
+    "ru": "(Может, заказать на двоих?)",
+    "en": "(Maybe I should order for the both of us.)",
+    "ids": [
+      "01ee00fd:700",
+      "01ee00fd:1048",
+      "01ee00fd:1396",
+      "01ee00fd:1744",
+      "01ee00fd:2092",
+      "01ee00fd:2440",
+      "01ee00fd:2788",
+      "01ee00fd:8092"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "え？　アタシに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "А? Хочешь, чтобы я выбирала? Кирю-сан,\r\nвыбери сам!",
+    "en": "What? You're gonna make me decide? You should choose, Kiryu-san!",
+    "ids": [
+      "01ee00fd:760"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "ああ…",
+    "ru": "Ладно...",
+    "en": "All right...",
+    "ids": [
+      "01ee00fd:772",
+      "01ee00fd:1120",
+      "01ee00fd:1468",
+      "01ee00fd:1816",
+      "01ee00fd:2164",
+      "01ee00fd:2512",
+      "01ee00fd:2860"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "（ふう、食ったな……）",
+    "ru": "(Уф, наелся)",
+    "en": "(Oof. I'm full.)",
+    "ids": [
+      "01ee00fd:796",
+      "01ee00fd:1144",
+      "01ee00fd:1492",
+      "01ee00fd:1840",
+      "01ee00fd:2188",
+      "01ee00fd:2536",
+      "01ee00fd:2884",
+      "01ee00fd:4408",
+      "01ee00fd:5776",
+      "01ee00fd:7564",
+      "01ee00fd:8116"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "オヤジ、勘定だ。",
+    "ru": "Счёт, пожалуйста.",
+    "en": "Check, please.",
+    "ids": [
+      "01ee00fd:808",
+      "01ee00fd:1156",
+      "01ee00fd:1504",
+      "01ee00fd:1852",
+      "01ee00fd:2200",
+      "01ee00fd:2548",
+      "01ee00fd:2896",
+      "01ee00fd:4420",
+      "01ee00fd:5788",
+      "01ee00fd:6280",
+      "01ee00fd:6532",
+      "01ee00fd:7576",
+      "01ee00fd:8128"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "へい！　まいど！",
+    "ru": "Спасибо!",
+    "en": "Yes, sir! Thank you!",
+    "ids": [
+      "01ee00fd:820",
+      "01ee00fd:1168",
+      "01ee00fd:1516",
+      "01ee00fd:1864",
+      "01ee00fd:2212",
+      "01ee00fd:2560",
+      "01ee00fd:2908",
+      "01ee00fd:4432",
+      "01ee00fd:5800",
+      "01ee00fd:6292",
+      "01ee00fd:6544",
+      "01ee00fd:7588",
+      "01ee00fd:8140"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "お代はこちらになります。",
+    "ru": "Ваш счёт.",
+    "en": "Here is your bill, sir.",
+    "ids": [
+      "01ee00fd:880",
+      "01ee00fd:1228",
+      "01ee00fd:1576",
+      "01ee00fd:1924",
+      "01ee00fd:2272",
+      "01ee00fd:2620",
+      "01ee00fd:2968"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "ありがとうございました。\r\nまたよろしくお願いします。",
+    "ru": "Спасибо! Приходите ещё.",
+    "en": "Thank you, sir. Please come again soon.",
+    "ids": [
+      "01ee00fd:904",
+      "01ee00fd:1252",
+      "01ee00fd:1600",
+      "01ee00fd:1948",
+      "01ee00fd:2296",
+      "01ee00fd:2644",
+      "01ee00fd:2992",
+      "01ee00fd:3388",
+      "01ee00fd:3748",
+      "01ee00fd:4576",
+      "01ee00fd:4636",
+      "01ee00fd:5944",
+      "01ee00fd:6004",
+      "01ee00fd:7276",
+      "01ee00fd:7804",
+      "01ee00fd:7864",
+      "01ee00fd:8284",
+      "01ee00fd:8344"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "え？　アタシに選ばせるん？\r\nちゃんと桐生さん選んでや！",
+    "ru": "Что? Хочешь, чтобы я выбрала? Не-а, Кирю-сан! Выбирай ты!",
+    "en": "What? You want me to pick? No way, Kiryu-san! You choose!",
+    "ids": [
+      "01ee00fd:1108"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "えっ？　私に選ばせるんですか？\r\nちゃんと桐生さんが選んでください。",
+    "ru": "Что, мне выбирать? Кирю-сан,\r\nвыберите сами, пожалуйста.",
+    "en": "Oh... I don't really know what I want. Maybe you should order. Surprise me, Kiryu-san!",
+    "ids": [
+      "01ee00fd:1456"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "え？　あたしに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "Что, мне выбирать? Ну нет,\r\nКирю-сан, выбирай сам!",
+    "en": "Wait, you're gonna, like, make me choose? Don't you know you're supposed to choose for me, Kiryu-san?",
+    "ids": [
+      "01ee00fd:1804"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "え？　わたしに選ばせるの？\r\nちゃんと桐生さん選んでください。",
+    "ru": "А? Мне выбирать? Кирю-сан,\r\nвыберите сами.",
+    "en": "Wait, you want me to choose? Kiryu-san, you should decide.",
+    "ids": [
+      "01ee00fd:2152"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "え？　わたしに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "А? Мне выбирать? Кирю-сан, давай ты!",
+    "en": "Huh? You're gonna make me pick? Can't you decide for us, Kiryu-san?",
+    "ids": [
+      "01ee00fd:2500"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "えー？　あたしに選ばせるわけ？\r\n桐生さんが選んでよねー！",
+    "ru": "Э-э? Мне выбирать? Кирю-сан, ну выбери сам!",
+    "en": "What? Oh, come on, you're not gonna make me choose, are you? I want you to pick for me!",
+    "ids": [
+      "01ee00fd:2848"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "いらっしゃい！\r\n今日はいいマグロが入ってますよダンナ！\r\nお勧めですよ。",
+    "ru": "Добро пожаловать! Сегодня отличный тунец.\r\nРекомендую!",
+    "en": "Welcome! We've got some great maguro in today! You should definitely try some!",
+    "ids": [
+      "01ee00fd:3028"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "いや、今日は料理を食べに来たんじゃない。\r\nここに古牧のじいさんの弟子がいると\r\n聞いてきたんだが。",
+    "ru": "Сегодня я не поесть. Слышал, здесь один из учеников старика Комаки.",
+    "en": "I didn't come to eat today. I heard that one of old man Komaki's pupils was here.",
+    "ids": [
+      "01ee00fd:3040"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "ああ、あなたが桐生さんですか。\r\n師匠から話は聞いています。\r\nお待ちしておりました。",
+    "ru": "Вы Кадзума Кирю? Учитель рассказывал о вас. Я ждал, когда вы появитесь.",
+    "en": "You're Kazuma Kiryu? The master told me about you. I've been waiting for you to show up.",
+    "ids": [
+      "01ee00fd:3052"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "店の中じゃあれですので外へ。",
+    "ru": "Может, выйдем?",
+    "en": "Why don't we step outside?",
+    "ids": [
+      "01ee00fd:3064"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "わかった。",
+    "ru": "Хорошо.",
+    "en": "Okay. I'll be there in a minute.",
+    "ids": [
+      "01ee00fd:3076"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "あ!!　この前はどうもどうも!!\r\nメール見てくれました？\r\nマグロ、いい感じですよ！　ホントに!!",
+    "ru": "О, спасибо за тот раз! Письмо моё видели?\r\nУ нас с тунцом всё отлично! Правда!",
+    "en": "Hello, hello! Thanks for your investment! Did you see my email? The tuna are coming along great! Just great!",
+    "ids": [
+      "01ee00fd:3172"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "……大丈夫なんだろうな？",
+    "ru": "Точно всё в порядке?",
+    "en": "Are you sure everything's all right?",
+    "ids": [
+      "01ee00fd:3184"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "大丈夫、大丈夫!!\r\n１年もすれば、ドーンと配当金が出ますよ。\r\nしかも！　出資者はマグロ食べ放題!!",
+    "ru": "Ещё как! Уже через год получим огромные дивиденды! А инвесторам тунца сколько угодно!",
+    "en": "Oh, totally! We'll be getting amazing dividends in only a year! And as an investor, you get all the tuna you can eat!",
+    "ids": [
+      "01ee00fd:3196"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "寿司屋、困っちゃうよね！\r\nマグロ食べ放題になっちゃうと。\r\nね!!　大将!!　そう思うでしょ？",
+    "ru": "Суши-барам несладко, если инвесторы\r\nбудут есть тунца сколько влезет. Да, шеф?",
+    "en": "That'll put you in a pinch, eh, chef? All-you-can-eat tuna! Hahaha! That'd be quite the problem for you, am I right?",
+    "ids": [
+      "01ee00fd:3208"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "ははははは……\r\nそうですね。",
+    "ru": "Ха-ха… Да уж.",
+    "en": "Hahaha... Yeah, right.",
+    "ids": [
+      "01ee00fd:3220"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "それじゃ、出資者の方々と会合があるから、\r\nこれで失礼しますね。\r\nいやぁ、忙しい！　忙しい!!",
+    "ru": "Ну, у меня встреча инвесторов, так что прошу простить… Сейчас столько дел!",
+    "en": "Well, I have an investors' meeting to attend, so if you'll excuse me... I'm just so busy these days!",
+    "ids": [
+      "01ee00fd:3232"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "…フフフ。",
+    "ru": "Хе-хе-хе.",
+    "en": "Hehehe.",
+    "ids": [
+      "01ee00fd:3244"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "大将……邪魔したな。",
+    "ru": "Извините, что помешал.",
+    "en": "Sorry, chef. I've gotta go.",
+    "ids": [
+      "01ee00fd:3304",
+      "01ee00fd:3664"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "そうですかい。\r\n今度は食ってって下さいよ。",
+    "ru": "Вот как? В следующий раз\r\nзаходите поесть.",
+    "en": "Oh, is that so? Well, be sure to come back again, all right?",
+    "ids": [
+      "01ee00fd:3316",
+      "01ee00fd:3676",
+      "01ee00fd:4480",
+      "01ee00fd:5848",
+      "01ee00fd:6604",
+      "01ee00fd:7708",
+      "01ee00fd:8188"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "（手持ちが無いな……）",
+    "ru": "(У меня нет денег...)",
+    "en": "(I don't have the cash...)",
+    "ids": [
+      "01ee00fd:3460",
+      "01ee00fd:3796",
+      "01ee00fd:4684",
+      "01ee00fd:7408",
+      "01ee00fd:7936"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "（今は食う必要はないな……）",
+    "ru": "(Сейчас я есть не хочу...)",
+    "en": "(I'm not hungry right now...)",
+    "ids": [
+      "01ee00fd:3484",
+      "01ee00fd:3820",
+      "01ee00fd:4708",
+      "01ee00fd:7432",
+      "01ee00fd:7960"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "すまない、急用を思い出した。",
+    "ru": "Извините, срочное дело…",
+    "en": "Sorry. There's somewhere else I've gotta be.",
+    "ids": [
+      "01ee00fd:3496",
+      "01ee00fd:3832",
+      "01ee00fd:4720",
+      "01ee00fd:7444",
+      "01ee00fd:7972"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "そうですか。\r\nまたのご来店をお待ちしています。",
+    "ru": "Хорошо. Приходите ещё.",
+    "en": "All right. Please come again.",
+    "ids": [
+      "01ee00fd:3508"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "ヘイ、ラッシャイ!!\r\nなに握りましょ。",
+    "ru": "Добро пожаловать! Какие суши приготовить?",
+    "en": "Welcome, welcome! What can I make for you today?",
+    "ids": [
+      "01ee00fd:3592"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "マグロの養殖がどうとか言っていた男、\r\n来ていないか？",
+    "ru": "Тот человек с тунцовой фермы\nв последнее время заходил?",
+    "en": "Has that tuna farmer been around at all recently?",
+    "ids": [
+      "01ee00fd:3604"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "あぁ、沢田さんですか？\r\nさぁ……最近、見ないですね。",
+    "ru": "Вы про Саваду-сана? Давно его не видел.",
+    "en": "You mean Sawada-san? Can't say I've seen him lately.",
+    "ids": [
+      "01ee00fd:3616"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "そう言えば、沢田さんの事務所、\r\nミレニアムタワーの近くにあるって、\r\n言ってましたよ。",
+    "ru": "Савада говорил, что у него офис\r\nрядом с Башней Тысячелетия.",
+    "en": "I remember he said his office wasn't far from the Millennium Tower.",
+    "ids": [
+      "01ee00fd:3628"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "グリーンルームス不動産のあるビルの\r\n６階を借りたとか……",
+    "ru": "Вроде он снимал шестой этаж здания, где агентство недвижимости «Грин Румс».",
+    "en": "I think I heard he'd rented out the sixth floor of the building Green Rooms Realty is in.",
+    "ids": [
+      "01ee00fd:3640"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "ミレニアムタワーの近くの\r\nグリーンルームス不動産のあるビルだな。\r\n……わかった。",
+    "ru": "Здание с агентством «Грин Румс»\r\nрядом с Башней Тысячелетия. Понял.",
+    "en": "The building Green Rooms Realty is in, somewhere around Millennium Tower... Got it. Thanks.",
+    "ids": [
+      "01ee00fd:3652"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "そうですか。\r\nまたのご来店をお待ちしています。",
+    "ru": "А, хорошо. Приходите ещё.",
+    "en": "Oh, all right. Please come again.",
+    "ids": [
+      "01ee00fd:3844",
+      "01ee00fd:4732",
+      "01ee00fd:7456",
+      "01ee00fd:7996"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "お!!　待ってましたよ!!\r\nで、どうします？\r\n「ツナ・ファンド」に出資します？",
+    "ru": "А вот и вы! Я вас ждал! Ну что, вложитесь в «Тунцовый фонд»?",
+    "en": "There you are! I've been waiting for you! Well, what do you say? Are you going to invest in the Tuna Fund?",
+    "ids": [
+      "01ee00fd:3928"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "興味はない。\r\nほかの人間をあたれ。",
+    "ru": "Не интересует. Поищите кого-нибудь другого.",
+    "en": "I'm not interested. Go find somebody else.",
+    "ids": [
+      "01ee00fd:3940"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "……そうですか。\r\nここで待ってますから。\r\n「ツナ・ファンド」に興味が出たらまた来てよね！",
+    "ru": "Вот как… Я буду здесь, так что,\r\nесли заинтересует «Тунцовый фонд»,\r\nзаглядывайте ещё!",
+    "en": "...Oh, okay. Well, you know what? I'm confident you'll change your mind! I'll be waiting here when you decide to invest in the Tuna Fund!",
+    "ids": [
+      "01ee00fd:3952"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "そうだな……\r\nマグロは好きだし、出資してやるか。",
+    "ru": "Хм… Ну, тунца я люблю. Ладно, вложусь.",
+    "en": "Hmm... Well, I do like tuna. All right, I'll invest.",
+    "ids": [
+      "01ee00fd:3988"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "１口１万円から、受け付けてますんで。\r\nで……何口、出資します？",
+    "ru": "Одна доля стоит 10 000 иен.\r\nСколько долей возьмёте?",
+    "en": "I'm selling shares at 10,000 yen apiece. How many shares would you like?",
+    "ids": [
+      "01ee00fd:4000"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "じゃあ……１口、出資しよう。",
+    "ru": "Одну долю.",
+    "en": "Hmm... Just one share.",
+    "ids": [
+      "01ee00fd:4012",
+      "01ee00fd:5380"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "ありがとうございます！\r\nでは、こちらの申込書に記入をお願いしますねー。",
+    "ru": "Спасибо! Нужно только\nзаполнить вот это заявление...",
+    "en": "Thank you, sir! I just need you to fill out this application here...",
+    "ids": [
+      "01ee00fd:4036",
+      "01ee00fd:5404"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "01ee00fd:4048",
+      "01ee00fd:4156",
+      "01ee00fd:4264",
+      "01ee00fd:4900",
+      "01ee00fd:5416",
+      "01ee00fd:5524",
+      "01ee00fd:5632"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "はい、おつかれさんです。\r\nそれじゃ、お金は預かっていきますんで。",
+    "ru": "Отлично, спасибо. Тогда деньги я забираю.",
+    "en": "Perfect. Now that that's settled, I just need your payment.",
+    "ids": [
+      "01ee00fd:4060",
+      "01ee00fd:4168",
+      "01ee00fd:4276",
+      "01ee00fd:5428",
+      "01ee00fd:5536",
+      "01ee00fd:5644"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "養殖場の状況は、メールで送りますので。\r\n楽しみにしててくださいね。\r\nうっへっへっへっへっ！",
+    "ru": "О том, как идут дела на ферме,\r\nбуду писать вам на почту.\r\nЖдите вестей! Хе-хе-хе!",
+    "en": "I'll send out status updates on my tuna farm via email. That'll be something to look forward to, eh? Hehehe!",
+    "ids": [
+      "01ee00fd:4072",
+      "01ee00fd:4180",
+      "01ee00fd:4288",
+      "01ee00fd:5440",
+      "01ee00fd:5548",
+      "01ee00fd:5656"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "じゃ、ほかにも出資者を集めなきゃいけないので、\r\nこれで失礼しますねーっ!!",
+    "ru": "Пойду поищу ещё инвесторов.\nСпасибо ещё раз, до встречи!",
+    "en": "I'm off to find some more investors. Thanks again, and I'll see you around!",
+    "ids": [
+      "01ee00fd:4084",
+      "01ee00fd:4192",
+      "01ee00fd:4300",
+      "01ee00fd:5452",
+      "01ee00fd:5560",
+      "01ee00fd:5668"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "じゃあ……１０口、出資しよう。",
+    "ru": "Тогда возьму десять долей.",
+    "en": "Hmm... I think I'll buy 10 shares.",
+    "ids": [
+      "01ee00fd:4120",
+      "01ee00fd:5488"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "お!!　ありがとうございます！\r\nでは、こちらの申込書に記入をお願いしますねー。",
+    "ru": "Прекрасно! Большое спасибо! Теперь заполните вот это заявление...",
+    "en": "Great! Thank you very much! Now, if you'll just fill out this application here...",
+    "ids": [
+      "01ee00fd:4144",
+      "01ee00fd:5512"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "じゃあ……１００口、出資しよう。",
+    "ru": "Тогда сто долей.",
+    "en": "Hmm... Let's go with 100 shares.",
+    "ids": [
+      "01ee00fd:4228",
+      "01ee00fd:5596"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "ひゃ……１００口も!?\r\nこれは、ありがとうございます！\r\nでは、こちらの申込書に記入をお願いしますねー。",
+    "ru": "С-сто долей?! Спасибо!\r\nВот, заполните заявление, пожалуйста…",
+    "en": "My goodness! A hundred shares!? Thank you very much indeed! Now, if you'll just fill out this application here...",
+    "ids": [
+      "01ee00fd:4252",
+      "01ee00fd:5620"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "おっと……すまない。\r\n手持ちが足りなかったようだ。",
+    "ru": "Чёрт... Похоже, не хватает денег. Извините.",
+    "en": "Damn... Looks like I'm short. Sorry about that.",
+    "ids": [
+      "01ee00fd:4336",
+      "01ee00fd:5704"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "え!?　そ、それは困った……\r\nじゃあ、この店で待ってますから、\r\nお金を用意して、もう一度来てくださいな。",
+    "ru": "Что? Ну так не пойдёт... Знаете что?\nЯ останусь и буду ждать, когда\nвы вернётесь с деньгами, ладно?",
+    "en": "What? But that will never do... Tell you what. I'll just stay here and wait for you to come back with the money, okay?",
+    "ids": [
+      "01ee00fd:4348",
+      "01ee00fd:5716"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "あぁ！　ここの支払いは、私がしときますから!!\r\n早く戻ってきてくださいね～！",
+    "ru": "И за свой счёт не беспокойтесь. Я оплачу. Скорее возвращайтесь!",
+    "en": "And don't worry about your bill. I'll take care of it. Hurry back now!",
+    "ids": [
+      "01ee00fd:4360",
+      "01ee00fd:5728"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "オヤジ、すまない、急用が出来た。\r\n失礼する。",
+    "ru": "Извините, шеф, возникло срочное дело.\r\nМне пора.",
+    "en": "Sorry, but something's come up. I'll have to step out for a while.",
+    "ids": [
+      "01ee00fd:4468",
+      "01ee00fd:5836",
+      "01ee00fd:6340",
+      "01ee00fd:6592",
+      "01ee00fd:7696",
+      "01ee00fd:8176"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "ありがとうございます。",
+    "ru": "Спасибо.",
+    "en": "Thank you.",
+    "ids": [
+      "01ee00fd:4552",
+      "01ee00fd:5920",
+      "01ee00fd:7780",
+      "01ee00fd:8260"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "今日は、マグロのいいところが入ってますよ。\r\n赤身、トロ、カマトロのあぶり。\r\nマグロでいっときますか？",
+    "ru": "Сегодня у нас отличный тунец: нежирное мясо, брюшко, обжаренное каматоро. Будете тунца?",
+    "en": "We have some beautiful tuna⑬red meat, fatty belly, seared cheek, you name it! How about it? Care to try our tuna today?",
+    "ids": [
+      "01ee00fd:4828"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "いや……\r\nほかの握りにしよう。",
+    "ru": "Нет, спасибо. Возьму что-нибудь другое.",
+    "en": "No, thanks. I'll get something else.",
+    "ids": [
+      "01ee00fd:4840"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "あいよ!!\r\nじゃ、なに握りましょ？",
+    "ru": "Конечно! Чего вам хочется?",
+    "en": "You got it! What are you in the mood for?",
+    "ids": [
+      "01ee00fd:4852"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "うまそうだな。\r\nマグロ、握ってくれ。",
+    "ru": "Звучит аппетитно. Давайте тунца.",
+    "en": "That does sound delicious. Sure, then. The tuna.",
+    "ids": [
+      "01ee00fd:4876"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "あいよ!!\r\nじゃ、マグロづくしで行きますね!!",
+    "ru": "Будет сделано! Тунцовое ассорти уже готовим!",
+    "en": "You got it! One \"tuna medley,\" comin' right up!",
+    "ids": [
+      "01ee00fd:4888"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "今日のマグロは本当にいいマグロだよ。\r\nいや、私が仕入れてきたんだけどさ。",
+    "ru": "Тунец у них сегодня и правда отличный.\r\nЯ сам его для них закупил.",
+    "en": "The tuna they got here today is just so damn good. 'Course, they got their stock from me, but even so.",
+    "ids": [
+      "01ee00fd:4912"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "ああ、横から失礼……\r\n私、沢田といいます。",
+    "ru": "Ой, простите, что влез. Савада.",
+    "en": "Oh, sorry to butt in like that. The name's Sawada.",
+    "ids": [
+      "01ee00fd:4924"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "まぁ……マグロのプロっていうか、\r\n水産会社を経営をしてるんです。",
+    "ru": "Я вроде как специалист по тунцу:\r\nу меня рыбная компания.",
+    "en": "I guess you could call me a tuna professional. I run a fishery.",
+    "ids": [
+      "01ee00fd:4936"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "マグロを好きそうな人をみると\r\n黙ってられなくなっちゃいましてね。\r\nスイマセンね、いきなり話に入っちゃって。",
+    "ru": "Как вижу, что человек любит тунца,\r\nмолчать не могу. Вы уж простите,\r\nчто так в разговор влез.",
+    "en": "When I see someone who loves good tuna, well, I just have to speak up! I hope I'm not bothering you.",
+    "ids": [
+      "01ee00fd:4948"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "構わない。　気にしないでくれ。",
+    "ru": "Нет, нисколько.",
+    "en": "No, not at all.",
+    "ids": [
+      "01ee00fd:4960"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "いやぁ～しかし、あんたマグロ好きそうだよね。\r\n言わなくても私にはわかりますさ！",
+    "ru": "Вы, видать, любите тунца. По вам сразу видно!",
+    "en": "But you⑬you're a big tuna fan, am I right? Heck, I can tell just by looking at you!",
+    "ids": [
+      "01ee00fd:4972"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "マグロが好き、特に赤身やスナズリが好きって人は、\r\n硬派な面構えって、決まってるからね！",
+    "ru": "Любителей тунца сразу видно: вид у них суровый, особенно если берут аками или сунодзури.",
+    "en": "The real tuna connoisseurs are the ones who always go after the nicely marbled meat⑬they always look tough!",
+    "ids": [
+      "01ee00fd:4984"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "そういうもんなのか。",
+    "ru": "Интересный подход.",
+    "en": "Interesting take.",
+    "ids": [
+      "01ee00fd:4996"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "でもね……\r\nマグロが食べられるのも今の内かもしれないんです。",
+    "ru": "Только знаете что… Ешьте тунца сейчас, пока не стало поздно.",
+    "en": "But you know... You'd better get your tuna eating in now before it's too late.",
+    "ids": [
+      "01ee00fd:5008"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "どういうことだ？",
+    "ru": "Ты о чём?",
+    "en": "What do you mean?",
+    "ids": [
+      "01ee00fd:5020"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "海からマグロがいなくなっちゃうの。",
+    "ru": "Он исчезает из океанов!",
+    "en": "They're disappearing from our oceans!",
+    "ids": [
+      "01ee00fd:5032"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "エライ学者さんが言うには、\r\n今の調子でマグロを獲り過ぎてると、\r\n近い将来、マグロがいなくなるって言うんですよ。",
+    "ru": "Слышал, один важный учёный говорил: если и дальше вылавливать тунца такими темпами, скоро он вымрет.",
+    "en": "I heard this big shot scholar guy say that if we keep fishing tuna like we have been, they'll be extinct in the near future.",
+    "ids": [
+      "01ee00fd:5044"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "そう言えば……\r\nニュースでそんなことを言ってたな。",
+    "ru": "Теперь, когда вы сказали, припоминаю что-то такое в новостях…",
+    "en": "Now that you mention it, I think I remember hearing something like that in the news...",
+    "ids": [
+      "01ee00fd:5056"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "マグロは食べたい。\r\nだけど、マグロは獲っちゃダメ。\r\nどうすればいいんだよって話でしょ？",
+    "ru": "Тунца есть хочется, а ловить нельзя.\r\nИ как тут быть, а?",
+    "en": "So now we've got a problem where you wanna enjoy your tuna, but you can't, in good conscience, fish for 'em. Real killer dilemma, right?",
+    "ids": [
+      "01ee00fd:5068"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "確かにそうだな。",
+    "ru": "Непростая ситуация.",
+    "en": "It's a tough situation.",
+    "ids": [
+      "01ee00fd:5080"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "そこに救世主の登場だ！\r\nマグロの養殖。\r\n聞いたことあるでしょ？　ニュースとかで？",
+    "ru": "Но ещё не всё потеряно! Есть же разведение тунца. Слышали? Может, в новостях?",
+    "en": "But all hope is not lost! That's where tuna farming comes in. Ever heard of that? Maybe on the news or something?",
+    "ids": [
+      "01ee00fd:5092"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "いや、知らないな。",
+    "ru": "Нет, впервые слышу.",
+    "en": "No, that's a new one.",
+    "ids": [
+      "01ee00fd:5104"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "ちゃんとニュース見ないとダメだよ。\r\nマグロって海の宝石って言われてるんだからさ。\r\nね、大将!!　そうだよね？",
+    "ru": "За новостями надо следить!\r\nТунца ведь зовут самоцветом моря.\r\nПравда, шеф?",
+    "en": "C'mon, you've gotta pay attention to the news! Why, tuna is a jewel of the sea! Isn't that right, chef?",
+    "ids": [
+      "01ee00fd:5116"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "寿司屋も、マグロが切れたら\r\nノレン下ろさなきゃならないですから。\r\nマグロが宝石ってのも分かりますね。",
+    "ru": "Если у нас кончается тунец,\r\nможно закрываться. Так что понимаю,\r\nпочему его зовут самоцветом.",
+    "en": "If a sushi chef runs out of tuna, he may as well close up shop for the day. Tuna's a jewel all right. The backbone of our sushi economy.",
+    "ids": [
+      "01ee00fd:5128"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "ね！　ね!!　そうなのよ!!\r\nこれからはマグロの養殖！\r\n養殖マグロが日本を救うのよ。",
+    "ru": "Вот! О чём я и говорю! Будущее за разведением тунца! Тунец с ферм спасёт Японию!",
+    "en": "See? That's exactly what I mean! So tuna farming is the way of the future! Farmed tuna will save Japan!",
+    "ids": [
+      "01ee00fd:5140"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "それでね、私が経営してる水産会社も、\r\nマグロの養殖に本格的にチャレンジしようって\r\n思ってるわけ！",
+    "ru": "Я и хочу взяться за разведение\nтунца в своём хозяйстве!",
+    "en": "And I'm thinking of using my fishery to face the challenge of tuna farming head-on!",
+    "ids": [
+      "01ee00fd:5152"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "ウチの会社が特許を取った特別なエサがあってさ。\r\nそのエサを食べれば、たった半年で\r\nグーンとマグロが大きくなるって代物。",
+    "ru": "Мы запатентовали специальный корм.\r\nНа нём тунец всего за полгода\r\nвырастает куда крупнее.",
+    "en": "We have this special food for tuna, too. It's guaranteed to fatten 'em up bigger than you've ever seen in only half a year!",
+    "ids": [
+      "01ee00fd:5164"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "１口１万円から、出資者を募ってるの。\r\n愛称「ツナ・ファンド」。\r\nマグロって英語でツナって言うの。　知ってた？",
+    "ru": "По 10 000 иен за долю в «Тунцовом фонде».\r\nПо-английски тунец ⑬ «туна». Слыхали?",
+    "en": "I'm looking for investors at 10,000 yen a pop for what I call the \"Tuna Fund.\" Catchy name, don'cha think?",
+    "ids": [
+      "01ee00fd:5176"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "たくさんの人に出資してもらって、\r\nマグロの養殖場を拡大させて……\r\n儲かったら、みんなで山分けするって算段。",
+    "ru": "Наберём вкладчиков, расширим ферму,\r\nа если будет прибыль, поделим на всех.",
+    "en": "With enough investors, I can expand the tuna farm. Once we start bringing in the big money, we'll all take a share.",
+    "ids": [
+      "01ee00fd:5188"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "どう？\r\n「ツナ・ファンド」に出資しない？\r\nこんなおいしい話、そうはないと思うよ。",
+    "ru": "Ну что, вложитесь в «Тунцовый фонд»?\r\nТакой выгодный случай редко подворачивается.",
+    "en": "So? Want to invest in the Tuna Fund? Get your wallet fatter than one of my fish? You'll never find a juicier opportunity, I can tell you that much!",
+    "ids": [
+      "01ee00fd:5200"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "いい加減にしろ。\r\n話し相手が欲しいなら、劇場前にでも行くんだな。",
+    "ru": "Хватит. Хотите кому-нибудь уши прожужжать, идите к театру.",
+    "en": "Knock it off. If you want to talk somebody's ear off, try doing it out by the theater.",
+    "ids": [
+      "01ee00fd:5212"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "え、でも……マグロだよ。\r\n「ツナ・ファンド」で儲けちゃおうよ。",
+    "ru": "Но ведь это тунец!\r\nНа «Тунцовом фонде» заработаем!",
+    "en": "Huh? But... it's tuna we're talking about here! We'll be drowning in cash in no time!",
+    "ids": [
+      "01ee00fd:5224"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "大将、会計してくれ。\r\nこううるさくちゃ、寿司が楽しめねぇ。",
+    "ru": "Счёт, пожалуйста. Из-за этого шума суши нормально не поесть.",
+    "en": "Check, please. I can't enjoy my sushi with all this noise.",
+    "ids": [
+      "01ee00fd:5236"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "あい、すみません……\r\n今日はお代は結構ですんで。",
+    "ru": "Прошу прощения. Сегодня за мой счёт.",
+    "en": "I'm sorry, sir. It's on me today.",
+    "ids": [
+      "01ee00fd:5248"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "すまん、じゃましたな。",
+    "ru": "Извини, что помешал.",
+    "en": "Thanks. See you.",
+    "ids": [
+      "01ee00fd:5260"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "ここで待ってるから。\r\n「ツナ・ファンド」に興味が出たらまた来てよね！",
+    "ru": "Буду здесь. Если «Тунцовый фонд»\r\nзаинтересует, возвращайтесь!",
+    "en": "I'll be waiting here... Come on back when you wanna reap the bounty of the sea!",
+    "ids": [
+      "01ee00fd:5272"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "まあ、少しの出資でいいなら、\r\n乗れないこともないな。",
+    "ru": "Думаю, от небольшой суммы беды не будет.",
+    "en": "I suppose it won't hurt to invest a little.",
+    "ids": [
+      "01ee00fd:5308"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "なに肝の小さいこと言っちゃってんの！\r\n男はここぞって時、バーンって張らなきゃ!!",
+    "ru": "Не мелочитесь! В такие моменты\r\nмужчина ставит по-крупному!",
+    "en": "Aw, c'mon. Don't be shy! A real man should dive in head first!",
+    "ids": [
+      "01ee00fd:5320"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "中国でも刺身を食べるようになって、\r\nマグロの買い付けが進んでるの。",
+    "ru": "В Китае тоже стали есть сасими.\r\nТунца теперь скупают куда активнее.",
+    "en": "They're even starting to eat sashimi in China, don't you know? Tuna sales are going through the roof!",
+    "ids": [
+      "01ee00fd:5332"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "漁獲量は減るけど、食べる人は増える。\r\nマグロの値段はドンドン上がる。",
+    "ru": "Тунца ловят всё меньше, а едят всё больше. Цена вот-вот взлетит.",
+    "en": "Tuna hauls are shrinking, but more and more people are eating it. The price is gonna soar any day now.",
+    "ids": [
+      "01ee00fd:5344"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "そこで、ウチの会社の養殖マグロの出番!!\r\nドンドン育てて、ドンドン売れば、\r\n儲かることまちがいなし!!",
+    "ru": "Вот тут и пригодится тунец с моей\nфермы! Вырастим здоровенных рыбин,\nпродадим и быстро разбогатеем!",
+    "en": "That's where my company's farmed tuna comes in! If we raise 'em up nice and big and then sell 'em off, we'll be rich in no time!",
+    "ids": [
+      "01ee00fd:5356"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "１口１万円から、受け付けるよ。\r\nで……何口、出資する？",
+    "ru": "Одна доля стоит 10 000 иен.\r\nСколько долей возьмёте?",
+    "en": "I'm selling shares at 10,000 yen apiece. How many shares would you like?",
+    "ids": [
+      "01ee00fd:5368"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "おじさん！\r\n「<Color:8>玉子<Color:Default>」食べたいな！",
+    "ru": "Дядя Кадзу, <Color:8>тамаго<Color:Default>!",
+    "en": "Uncle Kaz! I want some <Color:8>Tamago<Color:Default>!",
+    "ids": [
+      "01ee00fd:6160"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "（遥が「<Color:8>玉子<Color:Default>」を\r\n　食べたがっているな……）",
+    "ru": "(Харука хочет <Color:8>тамаго<Color:Default>...)",
+    "en": "(Haruka wants to eat <Color:8>Tamago<Color:Default>...)",
+    "ids": [
+      "01ee00fd:6172"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "ありがとう、おじさん！\r\nいただきまーす！",
+    "ru": "Спасибо, дядя Кадзу! Попробую!",
+    "en": "Thanks, Uncle Kaz! Now, let's eat!",
+    "ids": [
+      "01ee00fd:6196",
+      "01ee00fd:6448"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "ん～⑮　おいしかったあ～！\r\nごちそうさまでした！",
+    "ru": "М-м. ⑮ Вкусно было! Спасибо за угощение!",
+    "en": "Mmm. ⑮ That was good! Thanks for the meal!",
+    "ids": [
+      "01ee00fd:6256",
+      "01ee00fd:6508"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "（遥は喜んでいるな……）",
+    "ru": "(Харука, похоже, довольна...)",
+    "en": "(Haruka seems happy...)",
+    "ids": [
+      "01ee00fd:6268",
+      "01ee00fd:6520"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "そうですかい。\r\n今度は食ってって下さいよ。",
+    "ru": "Вот как? В следующий раз\r\nзаходите поесть.",
+    "en": "Oh, is that so? Well, be sure to come back\r\nagain, all right?",
+    "ids": [
+      "01ee00fd:6352"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "「<Color:8>玉子<Color:Default>」食べたかったな……",
+    "ru": "Но я хотела <Color:8>тамаго<Color:Default>...",
+    "en": "But I wanted <Color:8>Tamago<Color:Default>...",
+    "ids": [
+      "01ee00fd:6364"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "おじさん！\r\n「<Color:8>甘えび<Color:Default>」食べたいな！",
+    "ru": "Дядя Кадзу, <Color:8>ама-эби<Color:Default>!",
+    "en": "Uncle Kaz! I want some <Color:8>Ama-Ebi<Color:Default>!",
+    "ids": [
+      "01ee00fd:6412"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "（遥が「<Color:8>甘えび<Color:Default>」を\r\n　食べたがっているな……）",
+    "ru": "(Харука хочет <Color:8>ама-эби<Color:Default>...)",
+    "en": "(Haruka wants to eat <Color:8>Ama-Ebi<Color:Default>...)",
+    "ids": [
+      "01ee00fd:6424"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "「<Color:8>甘えび<Color:Default>」食べたかったな……",
+    "ru": "Но я хотела <Color:8>ама-эби<Color:Default>...",
+    "en": "But I wanted <Color:8>Ama-Ebi<Color:Default>...",
+    "ids": [
+      "01ee00fd:6616"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "ありがとうございます。\r\nお会計、%sになります。",
+    "ru": "Спасибо. С вас %s.",
+    "en": "Thank you. Your bill comes to %s.",
+    "ids": [
+      "01ee00fd:6700"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "またよろしくお願いします。",
+    "ru": "Приходите к нам ещё.",
+    "en": "Please come again soon.",
+    "ids": [
+      "01ee00fd:6712"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "ありがとうおじさん！\r\nお礼に、これあげる！",
+    "ru": "Спасибо, дядя Кадзу! Вот тебе подарок!",
+    "en": "Thanks a ton, Uncle Kaz! I have a present for you!",
+    "ids": [
+      "01ee00fd:6760",
+      "01ee00fd:6868",
+      "01ee00fd:6928",
+      "01ee00fd:6988",
+      "01ee00fd:7048",
+      "01ee00fd:7108",
+      "01ee00fd:7168"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "「<Color:8>遥のネックレス<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>ожерелье Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Necklace<Color:Default>.",
+    "ids": [
+      "01ee00fd:6772"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "ありがとうおじさん！\r\n今度丁半やる時は私も連れて行ってね！",
+    "ru": "Спасибо, дядя Кадзу! В следующий раз\r\nвозьми меня с собой на чёт-нечёт!",
+    "en": "Thanks a ton, Uncle Kaz! I wanna come with you to play\r\ncho-han with you next time, okay?",
+    "ids": [
+      "01ee00fd:6820"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "丁半博打でまれに遥が\r\n予想をしてくれるようになりました。",
+    "ru": "Харука иногда будет предсказывать\r\nисход игры «Чёт-нечёт».",
+    "en": "Haruka will now occasionally predict the outcome of a round\r\nwhen you are playing cho-han.",
+    "ids": [
+      "01ee00fd:6832"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "「<Color:8>遥のお弁当<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>бэнто Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Bento<Color:Default>.",
+    "ids": [
+      "01ee00fd:6880"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "「<Color:8>遥の救急箱<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>аптечка Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's First-Aid Kit<Color:Default>.",
+    "ids": [
+      "01ee00fd:6940"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "「<Color:8>赤い宝石<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>красный самоцвет<Color:Default>.",
+    "en": "You got a <Color:8>Red Jewel<Color:Default>.",
+    "ids": [
+      "01ee00fd:7000"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "「<Color:8>遥の御守り<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>амулет Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Amulet<Color:Default>.",
+    "ids": [
+      "01ee00fd:7060"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "「<Color:8>遥のチョコレート<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>шоколад Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Chocolate<Color:Default>.",
+    "ids": [
+      "01ee00fd:7120"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "「<Color:8>遥の飴玉<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>конфета Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Candy<Color:Default>.",
+    "ids": [
+      "01ee00fd:7180"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "いつも、ありがとうございます。\r\nあ、そうだ。\r\n先月、俳優の下坂ノボルが来てくれてよ。",
+    "ru": "Спасибо, что заглянули! А, кстати. В прошлом месяце к нам заходил актёр Нобору Кударидзака.",
+    "en": "Thank you for your business! Oh, right. Last month, that actor Noboru Kudarizaka came by.",
+    "ids": [
+      "01ee00fd:7648"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "お忍びっての？\r\n女の人連れて来ててさ……\r\nけっこういい感じだったんでぇ。",
+    "ru": "Пришёл инкогнито, с женщиной.\r\nКажется, они отлично ладили.",
+    "en": "The ninja one? He was with a woman. She was pretty fine.",
+    "ids": [
+      "01ee00fd:7660"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "コハダとか、ヒカリものばっかり食べててよ。\r\nやっぱりスターってのは\r\n光るものが好きなんだろうね。",
+    "ru": "Брали кохаду и другую серебристую рыбу.\r\nЗвёзды, видать, любят всё блестящее.",
+    "en": "All they ate was sliced fish with the skin left on. I guess movie stars really do care about their skin, huh?",
+    "ids": [
+      "01ee00fd:7672"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "（寿司吟に俳優が来ていたのか……\r\n　キャバクラで話したら、ウケるかもな）",
+    "ru": "(Актёр заглядывал в «Суси Гин»…\r\nВ хостес-клубе, может, оценят)",
+    "en": "(A movie star went to Sushi Gin... I should bring this up at the hostess club.)",
+    "ids": [
+      "01ee00fd:7684"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "え～！\r\n帰っちゃうの～？",
+    "ru": "А?! Вы уже уходите?",
+    "en": "Huh!? You're gonna go?",
+    "ids": [
+      "01ee00fd:7984"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "出資する",
+    "ru": "Вложиться",
+    "en": "Invest",
+    "ids": [
+      "01ee00fd:8368"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "無視する",
+    "ru": "Не связываться",
+    "en": "Ignore him",
+    "ids": [
+      "01ee00fd:8380"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "１口",
+    "ru": "1 доля",
+    "en": "1 Share",
+    "ids": [
+      "01ee00fd:8392",
+      "01ee00fd:8476"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "１０口",
+    "ru": "10 долей",
+    "en": "10 Shares",
+    "ids": [
+      "01ee00fd:8404",
+      "01ee00fd:8488"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "１００口",
+    "ru": "100 долей",
+    "en": "100 Shares",
+    "ids": [
+      "01ee00fd:8416",
+      "01ee00fd:8500"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "マグロを頼む",
+    "ru": "Заказать тунца",
+    "en": "Order Tuna",
+    "ids": [
+      "01ee00fd:8428"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "ほかの握りにする",
+    "ru": "Заказать другие суши",
+    "en": "Order Something Else",
+    "ids": [
+      "01ee00fd:8440"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "胡散臭い話だが　あえて話にのるか",
+    "ru": "Звучит подозрительно… Но ладно",
+    "en": "Sounds sketchy... but all right.",
+    "ids": [
+      "01ee00fd:8452"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "下らん　放っておこう",
+    "ru": "Отказаться",
+    "en": "Nah, I don't think so.",
+    "ids": [
+      "01ee00fd:8464"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "（雑誌が並んでいる。\r\n　何か見てみるか……）",
+    "ru": "(Тут журналы. Может, полистать?)",
+    "en": "(Lots of magazines here. Wonder if there's anything interesting...)",
+    "ids": [
+      "01ee0107:216",
+      "01ee0108:216"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "（やめておくか……）",
+    "ru": "(Может, позже...)",
+    "en": "(Maybe later...)",
+    "ids": [
+      "01ee0107:228",
+      "01ee0108:228"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "（週刊の漫画雑誌だ。\r\n　続きが気になるな……）",
+    "ru": "(Еженедельник с мангой.\r\nИнтересно, что будет дальше...)",
+    "en": "(This weekly manga magazine gets kids hooked so bad they can barely wait for the next issue.)",
+    "ids": [
+      "01ee0107:252",
+      "01ee0108:252"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "（週刊の写真週刊誌だ。\r\n　スクープ記事に定評がある。）",
+    "ru": "(Еженедельник с фотографиями.\r\nСлавится сенсационными материалами)",
+    "en": "(This one's a weekly photo magazine. It's got a reputation for publishing news scoops.)",
+    "ids": [
+      "01ee0107:288",
+      "01ee0108:288"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "（隔週刊の情報誌だ。\r\n　街の流行情報が満載だ。）",
+    "ru": "(Журнал выходит раз в две недели.\r\nПолно сведений о городской моде)",
+    "en": "(I've heard of this biweekly magazine. It's packed with information on urban trends.)",
+    "ids": [
+      "01ee0107:324",
+      "01ee0108:324"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "（月刊の情報誌だ。\r\n　大人の役に立つ情報が満載だ。）",
+    "ru": "(Ежемесячный журнал, полный полезной информации для взрослых)",
+    "en": "(This one's a monthly magazine loaded with useful information for adults.)",
+    "ids": [
+      "01ee0107:360",
+      "01ee0108:360"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "（月刊のファッション誌だ。\r\n　ＯＬや女子大生がターゲットだ。）",
+    "ru": "(Ежемесячный журнал мод для офисных\r\nработниц и студенток)",
+    "en": "(A monthly fashion magazine... Looks like it's for college girls and female office workers.)",
+    "ids": [
+      "01ee0107:396",
+      "01ee0108:396"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "（月刊の女性誌だ。\r\n　豊かなライフスタイルの提案がテーマだ。）",
+    "ru": "(Женский ежемесячник о красивой жизни)",
+    "en": "(Looks like a monthly lifestyle magazine targeting women.)",
+    "ids": [
+      "01ee0107:432",
+      "01ee0108:432"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "（月刊のニュース誌だ。\r\n　世界が日本をどう見ているかを伝えてくれる。）",
+    "ru": "(Ежемесячный новостной журнал.\r\nРассказывает, как мир видит Японию)",
+    "en": "(This monthly news magazine covers Japan from a global perspective.)",
+    "ids": [
+      "01ee0107:468",
+      "01ee0108:468"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "（週刊のコミック誌だ。\r\n　幅広い年齢層に支持されているそうだ。）",
+    "ru": "(Еженедельник с мангой.\r\nГоворят, его любят читатели всех возрастов)",
+    "en": "(This one's a weekly comic magazine. Looks like it targets a broad range of age groups.)",
+    "ids": [
+      "01ee0107:504",
+      "01ee0108:504"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "モーニング",
+    "ru": "Журнал «Morning»",
+    "en": "Morning",
+    "ids": [
+      "01ee0107:528",
+      "01ee0108:528"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "ヤングマガジン",
+    "ru": "Журнал «Young Magazine»",
+    "en": "Young Magazine",
+    "ids": [
+      "01ee0107:540",
+      "01ee0108:540"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "ＦＲＩＤＡＹ",
+    "ru": "Журнал «FRIDAY»",
+    "en": "FRIDAY",
+    "ids": [
+      "01ee0107:552",
+      "01ee0108:552"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "東京１週間",
+    "ru": "«Токио Исюкан»",
+    "en": "Tokyo Ishukan",
+    "ids": [
+      "01ee0107:564",
+      "01ee0108:564"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "おとなの週末",
+    "ru": "Журнал «Otona no Shumatsu»",
+    "en": "Otona no Shumatsu",
+    "ids": [
+      "01ee0107:576",
+      "01ee0108:576"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "クーリエ・ジャポン",
+    "ru": "Журнал «COURRiER Japon»",
+    "en": "COURRiER Japon",
+    "ids": [
+      "01ee0107:588",
+      "01ee0108:588"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "ｗｉｔｈ",
+    "ru": "Журнал «with»",
+    "en": "with",
+    "ids": [
+      "01ee0107:600",
+      "01ee0108:600"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "ＶｉＶｉ",
+    "ru": "Журнал «ViVi»",
+    "en": "ViVi",
+    "ids": [
+      "01ee0107:612",
+      "01ee0108:612"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "やめる",
+    "ru": "Назад",
+    "en": "Don't Buy Anything",
+    "ids": [
+      "01ee0107:624"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "やめる",
+    "ru": "Назад",
+    "en": "Don't Play",
+    "ids": [
+      "01ee0108:624"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "（今はそれどころではないな……）",
+    "ru": "(Сейчас на это нет времени...)",
+    "en": "(No time for this right now...)",
+    "ids": [
+      "01ee0109:256"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "おじさん、遅いよー。\r\n待ちくたびれちゃった。",
+    "ru": "Ну и долго же ты, дядя Кадзу!\nЯ уже ждать устала...",
+    "en": "What took you so long, Uncle Kaz? I was getting tired of waiting...",
+    "ids": [
+      "01ee0109:292"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "兄貴……　遅いッスよぉ。\r\n早く行きましょう。",
+    "ru": "Чего так долго, аники? Пошли уже.",
+    "en": "The hell took so long, Aniki? Let's get movin'.",
+    "ids": [
+      "01ee0109:304"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "お、戻ってきたか。\r\n先を急ごう。",
+    "ru": "О, вернулся. Поспешим.",
+    "en": "You got that out of your system? Good. Let's get back on\r\nthe case.",
+    "ids": [
+      "01ee0109:316"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "おじさん、このお店に入るの？",
+    "ru": "Ты... туда пойдёшь, дядя Кадзу?",
+    "en": "Are you... going in there, Uncle Kaz?",
+    "ids": [
+      "01ee0109:352"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "（遥が一緒だが、どうする…！？）",
+    "ru": "(Харука со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Haruka was with me! What now!?)",
+    "ids": [
+      "01ee0109:364"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "あぁ。\r\nすまないがここで待っていてくれ。",
+    "ru": "Да. Извини, подожди здесь.",
+    "en": "Yeah. Sorry, but I need you to wait out here.",
+    "ids": [
+      "01ee0109:376"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "…分かった。　私、ここで待ってるね。\r\nいってらっしゃい。",
+    "ru": "Ладно. Подожду тебя здесь, дядя Кадзу.",
+    "en": "...Okay. Have fun, Uncle Kaz.",
+    "ids": [
+      "01ee0109:388"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "いや、やめておくよ。",
+    "ru": "Нет, не буду.",
+    "en": "Nah, it can wait.",
+    "ids": [
+      "01ee0109:400"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "いいの？　私の事だったら\r\n気にしないでいいよ？",
+    "ru": "Не думай обо мне.",
+    "en": "Really? I don't mind.",
+    "ids": [
+      "01ee0109:412"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "兄貴、ココ入るんっすか？",
+    "ru": "Аники, туда пойдём?",
+    "en": "We, uh... goin' in, Aniki?",
+    "ids": [
+      "01ee0109:424"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "（力也が一緒だが、どうする…！？）",
+    "ru": "(Рикия со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Rikiya was with me! What now!?)",
+    "ids": [
+      "01ee0109:436"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "あぁ。\r\nお前もくるか？",
+    "ru": "Да. Пойдёшь со мной?",
+    "en": "Yeah. You want to come with?",
+    "ids": [
+      "01ee0109:448"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "いや～……　今は気分じゃないんでいいッス。\r\n俺、ここで待ってますんで。",
+    "ru": "Нет, сейчас не хочется.\r\nЯ подожду здесь.",
+    "en": "Nah, I'm not really in the mood. I'll be chillin' out here\r\nwhen you're done, though. Later, Aniki.",
+    "ids": [
+      "01ee0109:460"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "いや、やめておくよ。",
+    "ru": "Нет, не буду.",
+    "en": "No, I'm okay.",
+    "ids": [
+      "01ee0109:472"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "あれ？　行かないんッスか？",
+    "ru": "А? Передумал?",
+    "en": "Huh? Changed your mind?",
+    "ids": [
+      "01ee0109:484"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "おい、桐生、まさかこの店に入るのか？",
+    "ru": "Погоди, Кирю. Ты же не собираешься туда?",
+    "en": "Hold on, Kiryu. You're not going in there, are you?",
+    "ids": [
+      "01ee0109:496"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "（伊達さんが一緒だが、どうする…！？）",
+    "ru": "(Датэ со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Date-san was with me! What now!?)",
+    "ids": [
+      "01ee0109:508"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "あぁ。\r\n伊達さんも、一緒に来るか？",
+    "ru": "Да. Датэ-сан, пойдёшь со мной?",
+    "en": "Of course I am. Want to join me, Date-san?",
+    "ids": [
+      "01ee0109:520"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "…いや、俺は遠慮しておくよ。\r\n気にしないで行ってきてくれ。",
+    "ru": "Нет, я воздержусь.\r\nА ты иди, не обращай на меня внимания.",
+    "en": "...Nah, I'm good. But you go ahead. Who am I to get in the\r\nway of a man and his pleasure?",
+    "ids": [
+      "01ee0109:532"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "いや、やめておく。",
+    "ru": "Нет, не буду.",
+    "en": "Nah, it can wait.",
+    "ids": [
+      "01ee0109:544"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "いいのか？\r\n行ってきていいんだぞ？",
+    "ru": "Уверен? Я не против, если зайдёшь.",
+    "en": "You sure? I'm cool with you going in.",
+    "ids": [
+      "01ee0109:556"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "入店する",
+    "ru": "Всё равно войти",
+    "en": "Go In Anyway",
+    "ids": [
+      "01ee0109:604",
+      "01ee0109:628",
+      "01ee0109:652"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "あきらめる",
+    "ru": "Отказаться",
+    "en": "Forget It",
+    "ids": [
+      "01ee0109:616",
+      "01ee0109:640",
+      "01ee0109:664"
+    ]
+  }
+]

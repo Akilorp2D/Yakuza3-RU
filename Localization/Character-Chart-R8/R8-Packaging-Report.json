@@ -1,0 +1,31 @@
+{
+  "changed": {
+    "data/pausepar/pause_en.par": "5447f97ea3e6dda5803a5c40234073570c04c08e3d7925b454a6b36b9534f85b"
+  },
+  "unchanged": {
+    "data/2d/cse_en.par": "407cd9bc8dce78260cebe390248ce00cab2f59803c1951347892b264511b2758",
+    "data/2d/first_load_picture_en.par": "9cedeadb9de25737a361a769ea9bdf1313f1d6e84c26a613d3e5518b6f4a2023",
+    "data/2d/picture_en.par": "f60697f1b7209fa00d2d25159e91aef7a499ff6f3bd74f2f0625386460305765",
+    "data/2d/sprite_en.par": "f3f4c05e045bf5ea5087ba04fa49081930fbab8b074428b549e71186e4c1f2d0",
+    "data/2d/tex_common_en.par": "fc05775e0d5bf66eea0405b8d84ba3b302ddfec0757752371d3f3d1f54e682fa",
+    "data/auth/subtitle.par": "9d7364946256250deca55cdd13c67c6b8543bc3cb8468c2540f787bc651c626c",
+    "data/bootpar/boot_en.par": "3d3af20a6055d097a729aaf4e93e0381b0813c9087fb127ab8f53cfa577df474",
+    "data/db.ogre3/en/middle_file_reactive_obj_name.bin": "957bda85d1a481da699aa612ef0e39d65b5e6b775f911c97b4bc9c358774f6a7",
+    "data/db.ogre3/en/msg.bin": "01e464bcdf412164100c0f2de9e4ed2b9345cf8cff54eebe2c84e27a0a877057",
+    "data/db.ogre3/en/msg_replacer.bin": "1e28af3fce60e47bdcca14746cab8c040a816122262bcca89fabcedeb47eef05",
+    "data/effect.par": "31a1edbd1d5877317e4201432593d24d6b97b3fc500932c6a1567598bbdca0ea",
+    "data/fontpar/font_hd_en.par": "e510f6a6375feabb1d72afffce0e7886924541d81d5a1b3800f1f010682d1efc",
+    "data/minigame/karaoke_en.par": "735b5582ae2dc8af137b20f76b959f4a386a4b750fffb118c2e01c0dd0ec48f6",
+    "data/minigame/karaoke_en_e.par": "b09ba25edd6115762c5bbb89970c2b4cbd1b0d108c888630f9f0d4ad5cab1c16",
+    "data/scenario_en/mail.bin": "b2f1e6cf94ce70e64f48efd40bd3f24494633c67ee4309219bef75e80a122476",
+    "data/staffrollpar/staffroll_en.par": "757dd1c0347af19d79c983523ed058722fc87d78d06d71f2137e25ded941d9f6",
+    "data/wdr_par_en/common.par": "b582e539ffa4bd1f7490b3eeda164a82d9848fe74521d5122aa315ec3bcbee44",
+    "data/wdr_par_en/wdr.par": "e01fc3cfcb30f6cd3a7d702e7ef165d90eab304a827f9462f77855575f866597"
+  },
+  "runtime": "NOT TESTED",
+  "operator_R7_Chart_R2": "PASS 1792/1792; 1704 indexed rows; exact pause SHA 5447f97ea3e6dda5803a5c40234073570c04c08e3d7925b454a6b36b9534f85b",
+  "sha256": "3b9bf9cc094e60a0ff05f059a15284606a004dbfd626e1d7cd85602344093529",
+  "size": 298647297,
+  "status": "PASS",
+  "files": 19
+}

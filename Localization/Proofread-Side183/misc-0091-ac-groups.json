@@ -1,0 +1,2814 @@
+[
+  {
+    "i": 0,
+    "ja": "おいおい、桐生くん。\r\nＩＦ７は２Ｐ対戦には対応してないぞ。",
+    "ru": "Погоди, Кирю. IF7 ⑬ не игра на двоих.",
+    "en": "Just a minute, Kiryu-kun. IF7 isn't a two-player game, you know.",
+    "ids": [
+      "009100ac:912"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "今度、一人のときに来てくれ。\r\n待ってるぞ。",
+    "ru": "Приходи, когда будешь один. Буду ждать.",
+    "en": "You're gonna have to come back when you're alone. I'll be waiting right here.",
+    "ids": [
+      "009100ac:924"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "ふむ……\r\nキミなら大丈夫そうだな……",
+    "ru": "Хм... Да, ты подойдёшь.",
+    "en": "Hmm... Yes, you'll do.",
+    "ids": [
+      "009100ac:936"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "今度、一人のときに来てくれ。\r\n待っとるぞ。",
+    "ru": "Приходи, когда будешь один. Буду ждать.",
+    "en": "You're gonna have to come back when you're alone. I'll be waiting right here.",
+    "ids": [
+      "009100ac:948"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "生きて帰ってきたぜ。",
+    "ru": "Я живой.",
+    "en": "I'm back.",
+    "ids": [
+      "009100ac:960"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "!!\r\nおお！　倒したのか!?\r\n……亜門は死んだのか？",
+    "ru": "Невероятно! Ты его победил?!\nЗначит, Амон... мёртв?",
+    "en": "Great Scott! You beat him!? So is Amon... dead?",
+    "ids": [
+      "009100ac:972"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "いや、生きている。",
+    "ru": "Нет, он жив.",
+    "en": "No, he's still alive.",
+    "ids": [
+      "009100ac:984"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "あんな男、生かしておいて大丈夫か？\r\nまた狙われるかもしれないぞ。",
+    "ru": "Не опасно оставлять его в живых?\r\nОн ведь снова за тобой придёт.",
+    "en": "What!? Kiryu-san! You let him live? He'll just come after you again!",
+    "ids": [
+      "009100ac:996"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "まあ、そうかもしれない。\r\nだが、人殺しになる気はないからな。\r\nそれに……",
+    "ru": "Может быть. Но становиться убийцей я не хочу.\r\nДа и потом...",
+    "en": "Maybe. But I don't plan to let him turn me into a murderer. Besides...",
+    "ids": [
+      "009100ac:1008"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "……なんだ？",
+    "ru": "Потом?",
+    "en": "Besides?",
+    "ids": [
+      "009100ac:1020"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "……まあ、また来たとしても勝てるさ。",
+    "ru": "Если опять придёт, я снова его одолею.",
+    "en": "If he does come back, I can just beat him again.",
+    "ids": [
+      "009100ac:1032"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "……キミはすごいな。\r\nさすがは経験の怪物だ。",
+    "ru": "Ты поразительный человек.\r\nНастоящий «монстр опыта».",
+    "en": "You're an amazing man, Kazuma Kiryu. You really are some kind of... what did he say? \"Experience beast.\"",
+    "ids": [
+      "009100ac:1044"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "何だ？\r\n人を化け物みたいに言うな。",
+    "ru": "Что? Не делай из меня чудовище.",
+    "en": "...Watch who you're calling a beast.",
+    "ids": [
+      "009100ac:1056"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "いや、気を悪くせんでくれ。\r\n以前、亜門が言っていた言葉だ。",
+    "ru": "Не обижайся. Это Амон так говорил.",
+    "en": "Oh, no, it wasn't me. That's what Amon called you.",
+    "ids": [
+      "009100ac:1068"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "亜門が？",
+    "ru": "Амон?",
+    "en": "What did he mean by that?",
+    "ids": [
+      "009100ac:1080"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "ああ、奴の分析によると桐生一馬という男の強さは\r\nあらゆる経験が強さに変わる事だそうだ。\r\nその現象は亜門には怪物の所業に見える物らしい。",
+    "ru": "По его мнению, сила Кадзумы Кирю в том,\r\nчто любой жизненный опыт делает тебя сильнее.\r\nАмону это кажется чем-то сверхъестественным.",
+    "en": "He said that your greatest strength is your ability to build off your experiences to make yourself stronger at an almost preternatural rate.",
+    "ids": [
+      "009100ac:1092"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "まあ、私にはよく分からんが、\r\nＩＦ７でのパワーアップぶりからすると、\r\n亜門の言う事も何となく分かるよ。",
+    "ru": "Я не вполне понимаю, как это работает.\r\nНо, видя твои успехи в IF7,\r\nначинаю понимать, о чём говорил Амон.",
+    "en": "I supposed that made you a beast in Amon's eyes. After watching you fight in IF7, I'm starting to understand what he was talking about.",
+    "ids": [
+      "009100ac:1104"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "何はともあれ、よかった。\r\nこの様子だと数年は亜門も大人しくしていそうだ。\r\n私も安心して動けるよ。",
+    "ru": "В любом случае я рад.\r\nНа пару лет Амон, похоже, затихнет.\r\nТеперь и я смогу спокойно заняться делами.",
+    "en": "In any case, I'm glad everything worked out. I doubt Amon will be back any time soon, and maybe now, my life can get back to normal, too.",
+    "ids": [
+      "009100ac:1116"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "あんた、これからどうするんだ？",
+    "ru": "Что теперь собираетесь делать?",
+    "en": "What do you plan to do now?",
+    "ids": [
+      "009100ac:1128"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "まあ、私がやりたい、やるべき事は分かったしな。\r\n以前からゲーム制作をやってる会社から誘われてた\r\nからそこに行こうと思う。",
+    "ru": "Зовут в игровую студию.\r\nЯ знаю, чем хочу заняться.",
+    "en": "The president of a game company has been chasing me for some time trying to get me to sign up with them.",
+    "ids": [
+      "009100ac:1140"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "小さいスタジオなんだが、社長が熱心でな。\r\nまあ、再出発するにはいい環境だと思う。",
+    "ru": "Студия небольшая, директор полон энтузиазма.\r\nХорошее место, чтобы начать сначала.",
+    "en": "I'm finally in a position where I can take him up on it. It's a small company, but I'm ready for a fresh start.",
+    "ids": [
+      "009100ac:1152"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "そうか。",
+    "ru": "Понятно.",
+    "en": "I see.",
+    "ids": [
+      "009100ac:1164"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "まぁ、しばらくはここにいるつもりだ。\r\n気が向いたら、また来てくれ。",
+    "ru": "А пока ещё побуду здесь.\r\nЗахочешь, заглядывай.",
+    "en": "But until then, I'll be here. At least for a little while longer. Stop by anytime.",
+    "ids": [
+      "009100ac:1176"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "キミをもう少し見ていたいというのが本音だがね。\r\nクックックッ……",
+    "ru": "Признаться, хочу ещё немного\r\nза тобой понаблюдать. Хе-хе-хе...",
+    "en": "I wouldn't mind watching one of your performances again, either. Hehehe.",
+    "ids": [
+      "009100ac:1188"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "ああ、わかった。",
+    "ru": "Ладно, понял.",
+    "en": "All right. I just might do that.",
+    "ids": [
+      "009100ac:1200"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "桐生君か……\r\nプレイしに来たのかい？",
+    "ru": "О, Кирю. Поиграть пришёл?",
+    "en": "Ah, Kiryu-kun. Good to see you. Have you come to play?",
+    "ids": [
+      "009100ac:1248"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "ああ、頼むぜ。",
+    "ru": "Верно.",
+    "en": "That's right.",
+    "ids": [
+      "009100ac:1260"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "009100ac:1272",
+      "009100ac:2244",
+      "009100ac:6492",
+      "009100ac:7608",
+      "009100ac:7668"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "どうしたんだ？",
+    "ru": "Что случилось?",
+    "en": "What's going on?",
+    "ids": [
+      "009100ac:1284"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "ずっと言おうとしていた事があるのだが、\r\n今の今までキミに伝えられない事があった。",
+    "ru": "Давно хотел тебе сказать, да всё не решался.",
+    "en": "I'm sorry, Kiryu-san, but there's something I've been hiding from you.",
+    "ids": [
+      "009100ac:1296"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "……何だ？",
+    "ru": "Что?",
+    "en": "What's that?",
+    "ids": [
+      "009100ac:1308"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "実は、私はとある男からも逃げている。\r\n借金取りではなく、もっと恐ろしい男から。",
+    "ru": "Я скрываюсь ещё от одного человека.\r\nНе от кредитора, а от куда более страшного.",
+    "en": "The truth is that I'm on the run. Not from a loan shark or anything, no, no, no. The man pursuing me is much worse.",
+    "ids": [
+      "009100ac:1320"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "そして、伝えたい事はもう１つ。\r\n私はここに来た時から桐生君……\r\nキミの事は知っていたんだよ。",
+    "ru": "И ещё кое-что. Я уже знал о тебе, Кирю,\r\nкогда приехал сюда.",
+    "en": "And... I knew about you before you ever came to try my invention.",
+    "ids": [
+      "009100ac:1332"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "なぜだ？",
+    "ru": "Откуда?",
+    "en": "How?",
+    "ids": [
+      "009100ac:1344"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "私が逃げている恐ろしい男、\r\nつまりはこのマシンの作成を依頼した男が\r\n教えてくれたからだよ。",
+    "ru": "Мне рассказал тот, от кого я скрываюсь.\r\nОн же заказал эту машину.",
+    "en": "The man pursuing me. He told me about you. And he's the one who commissioned the creation of this machine.",
+    "ids": [
+      "009100ac:1356"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "……亜門　……だな？",
+    "ru": "Вы про Амона, да?",
+    "en": "You're talking about Amon, aren't you?",
+    "ids": [
+      "009100ac:1368"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "何だ、知っていたのか。\r\n知っていながら協力してくれるなんて、\r\n大胆というか、何というか……　クックックッ……",
+    "ru": "Знал и всё равно помогал?\r\nНу и смелый же ты... Хе-хе...",
+    "en": "You knew? The whole time!? And you still played along? That's incredible...",
+    "ids": [
+      "009100ac:1380"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "で、亜門がこのマシン作成を依頼することと\r\n俺に何の関係があるんだ？",
+    "ru": "Как связан со мной аппарат,\r\nкоторый заказал Амон?",
+    "en": "What does Amon commissioning this machine have to do with me?",
+    "ids": [
+      "009100ac:1392"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "このＩＦ７はな、打倒　桐生一馬の為に\r\n作られたマシンなんだよ。",
+    "ru": "IF7 создали с одной целью:\r\nпобедить Кадзуму Кирю. Тебя!",
+    "en": "This machine was created with a single purpose in mind: defeat Kazuma Kiryu. You!",
+    "ids": [
+      "009100ac:1404"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "１年ほど前のある日、亜門はいくつかの\r\nアタッシュケースに溢れんばかりのキャッシュを\r\n詰めてマシン作成の依頼に来た。",
+    "ru": "Примерно год назад Амон пришёл с заказом.\r\nПринёс несколько дипломатов,\r\nдо краёв набитых деньгами.",
+    "en": "Amon visited my office approximately one year ago, requesting that I build a special machine for him. He brought with him a number of attaché cases filled with cash.",
+    "ids": [
+      "009100ac:1416"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "最初は断ったんだよ。\r\n当時はＹＦ６の儲けで金は腐るほどあったからな。\r\nカネじゃあ仕事はしない、とね。",
+    "ru": "Поначалу я отказал. YF6 принесла столько денег,\r\nчто я сказал: ради денег работать не стану.",
+    "en": "I refused at first. Our newly released YF6 was a smash hit, and as a result, I had more cash than I could possibly spend.",
+    "ids": [
+      "009100ac:1428"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "ところが、ヤツの持っていた「設計図」に\r\n私はどうにも心が奪われた。",
+    "ru": "Но чертежи, которые он принёс,\r\nзавладели моим вниманием.",
+    "en": "But then... he showed me his blueprints. They were astounding...",
+    "ids": [
+      "009100ac:1440"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "何の設計図だ？",
+    "ru": "Чертежи чего?",
+    "en": "Blueprints for what?",
+    "ids": [
+      "009100ac:1452"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "人間の脳内で実戦と同等かそれ以上の\r\n実戦経験が積めるシステムの基幹設計図だ。\r\n説明を受けた時は私も半信半疑だったがね。",
+    "ru": "Схема системы, позволяющей в мозгу человека\r\nполучать опыт не хуже настоящего боя.\r\nПоначалу я сомневался, что это возможно.",
+    "en": "A truly incredible machine. It uses a person's experiences to enact battles within their mind with authenticity that rivals reality itself! I could scarely believe it!",
+    "ids": [
+      "009100ac:1464"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "ただ、半信半疑でも開発費が付いていて、\r\nそのシステムを使ってゲームが作れるか試せる、\r\nというのにどうにも心惹かれてな。",
+    "ru": "Он платил за разработку, а я мог проверить,\r\nсмогу ли создать на этой основе игру.",
+    "en": "It was a dream come true: build a revolutionary machine and get paid to do it.",
+    "ids": [
+      "009100ac:1476"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "亜門の全身に刻まれた無数の傷はもちろん、\r\n何より亜門が放つ異様な雰囲気が気になり\r\nかなり悩んだが、三日三晩考え抜いて承諾したよ。",
+    "ru": "Амона покрывали шрамы, да и исходило от него\r\nнечто жуткое. Я долго сомневался, три дня\r\nи три ночи думал, прежде чем согласиться.",
+    "en": "I'm not one for mysticism, but Amon had what can only be described as a forboding aura about him. The scars all over his body didn't help, either. Naturally, I couldn't refuse.",
+    "ids": [
+      "009100ac:1488"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "しかし、私が想像している以上に\r\n亜門という男は恐ろしい男だった。",
+    "ru": "Но Амон оказался куда страшнее,\r\nчем я мог себе представить.",
+    "en": "Still, I deliberated for three sleepless nights until I finally agreed. But that Amon... he's an even more formidable man than I had ever imagined...",
+    "ids": [
+      "009100ac:1500"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "何がだ？",
+    "ru": "Чем?",
+    "en": "In what way?",
+    "ids": [
+      "009100ac:1512"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "最初の試作品ができた時に\r\n亜門のプレイを見たんだが、あの男の闘いぶりは、\r\nこの世の者とは到底思えなかった。",
+    "ru": "Он испытал первый прототип.\r\nКогда я увидел его в бою,\r\nпоказалось, что он не из нашего мира.",
+    "en": "Amon played the first prototype I produced. I have never seen anyone fight like that. It was incredible.",
+    "ids": [
+      "009100ac:1524"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "亜門のプレイには世界中至る場所が登場し、\r\n相手キャラも人種・性別問わず出てきた。\r\nどの相手も虐殺と呼ぶに相応しい最期だったよ。",
+    "ru": "В игре были места со всего света.\nПротивники были разных рас, пола и возраста.\nОн жестоко расправлялся с каждым.",
+    "en": "As I watched Amon play, the game generated locations from all over the world, and his myriad opponents were of all ages, races, and creeds. He slaughtered each of them.",
+    "ids": [
+      "009100ac:1536"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "いったいどんな生き方をすれば、あのような\r\n多岐に渡った闘いになるのか、殺し方になるのか、\r\n想像しただけで背筋が凍った。",
+    "ru": "Как надо жить, чтобы столько драться и убивать?\r\nОт одной мысли мороз по коже.",
+    "en": "Think about what kind of life he must have led to meet and kill all those people... It's chilling.",
+    "ids": [
+      "009100ac:1548"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "なあ、それだけの機能なら、\r\nイメージトレーニングするだけの機械なんじゃ\r\nないのか？",
+    "ru": "Если это всё, разве не простой тренажёр\r\nмысленных боёв?",
+    "en": "That's all the machine did? It's just a training tool, then, isn't it?",
+    "ids": [
+      "009100ac:1560"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "ああ、私も最初はトレーニング用に\r\n開発を依頼したと思い込んでいたんだがな。\r\nそんな生易しいものではなかった。",
+    "ru": "Я и сам думал, что он заказал тренажёр.\r\nНо всё было далеко не так просто.",
+    "en": "I thought so at first, too. When he commissioned me, I assumed he just wanted to use it to train himself.",
+    "ids": [
+      "009100ac:1572"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "追加システムの設計図を渡された時に\r\nこのマシン作成の真の狙いを理解したよ。",
+    "ru": "Когда он передал чертёж дополнительной системы,\r\nя понял истинную цель аппарата.",
+    "en": "It wasn't until he gave me the plans for the additional feature that its true purpose became clear.",
+    "ids": [
+      "009100ac:1584"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "何だ？",
+    "ru": "Какой?",
+    "en": "What?",
+    "ids": [
+      "009100ac:1596"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "フィードバックシステムだ。",
+    "ru": "Система обратной связи.",
+    "en": "It contains a kind of feedback system.",
+    "ids": [
+      "009100ac:1608"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "それは何だ？",
+    "ru": "Что?",
+    "en": "What's that?",
+    "ids": [
+      "009100ac:1620"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "もうキミも体験しているだろう。\r\n過去の対戦相手の技を学び、\r\n現実の自分のものにする機能だ。",
+    "ru": "Ты уже испытал её.\r\nОна учит приёмам прежних противников\r\nдля настоящего боя.",
+    "en": "You've already experienced it. It analyzes the techniques of your opponents and helps you integrate them into your own mind.",
+    "ids": [
+      "009100ac:1632"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "過去に闘った桐生一馬の技を習得し、\r\nさらなる強さを手にしようとしていたんだ。",
+    "ru": "Амон хотел стать сильнее, освоив приёмы Кирю,\r\nс кем уже дрался.",
+    "en": "Amon wanted to use it to learn the techniques of one particular opponent: you!",
+    "ids": [
+      "009100ac:1644"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "あれは俺が閃いた技ではないのか？",
+    "ru": "Значит, эти приёмы не мои озарения?",
+    "en": "So those abilities I learned... They didn't just come to me through inspiration...?",
+    "ids": [
+      "009100ac:1656"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "違うな……　おそらく。",
+    "ru": "Вроде нет.",
+    "en": "Not quite.",
+    "ids": [
+      "009100ac:1668"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "おそらく？",
+    "ru": "Наверное?",
+    "en": "What do you mean, \"not quite\"?",
+    "ids": [
+      "009100ac:1680"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "ああ。その設計仕様によれば、\r\nインスピレーションを得るように技を習得するのだが\r\nその辺りは狙い通りだ。",
+    "ru": "Приёмы усваиваются, будто игрока осенило.\r\nВ этом машина сработала как и задумано.",
+    "en": "According to the blueprints, the player should only be able to learn techniques used by their opponents.",
+    "ids": [
+      "009100ac:1692"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "しかし桐生君、キミの場合は現実の相手が使っていた\r\n技とは異なる技を覚えていた。\r\nそれを見たとき、不可解極まりなかった。",
+    "ru": "Но ты освоил приёмы, которых не было\r\nу твоих реальных противников.\r\nНе могу объяснить.",
+    "en": "But you have learned techniques seemingly independent of the opponents you've faced. It's baffling.",
+    "ids": [
+      "009100ac:1704"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "同時にマシンの想定をも超える桐生君、\r\nいや人類全般なのかもしれないが、\r\nとてつもない希望と可能性を感じたよ。",
+    "ru": "Ты превзошёл возможности машины.\r\nИ я увидел в тебе, а может, во всём\r\nчеловечестве, огромный потенциал и надежду.",
+    "en": "You have somehow pushed the machine beyond its programming. You defy explanation, Kazuma Kiryu. The human race is full of wonders.",
+    "ids": [
+      "009100ac:1716"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "……で、なぜ亜門から逃げたんだ？",
+    "ru": "Почему вы решили сбежать от Амона?",
+    "en": "Why did you decide to run from Amon?",
+    "ids": [
+      "009100ac:1728"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "亜門が仕事を依頼した男を消す\r\nという状況の闘いを見てな、\r\nいずれ私も殺されると勘付いたんだよ。",
+    "ru": "В одной симуляции он убил человека,\r\nкоторому сам поручил работу.\r\nЯ понял, что однажды он так же убьёт и меня.",
+    "en": "One of the virtual opponents Amon had fought was a man he had hired to do a job for him and who he murdered once the job was done. I realized he'd eventually kill me, too.",
+    "ids": [
+      "009100ac:1740"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "それから、私はエンターテインメントマシンを\r\n作るのが仕事だ。亜門の望む物は、\r\n決して現実世界が明るくなるようなものではない。",
+    "ru": "К тому же моя работа ⑬ создавать\r\nразвлечения. А то, что задумал\nАмон, явно не сделает мир лучше.",
+    "en": "Besides, my passion is creating entertainment. The machine Amon commissioned me to build was only going to bring more suffering into the world.",
+    "ids": [
+      "009100ac:1752"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "亜門などという悪党に加担する\r\n重大な過ちに気づいたのさ。",
+    "ru": "Я понял, какую страшную ошибку совершил,\r\nсогласившись помогать такому злодею.",
+    "en": "I realized I had made a terrible mistake when I agreed to help him. He's a monster in human skin.",
+    "ids": [
+      "009100ac:1764"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "それから、亜門が珍しく苦戦していた相手が\r\n２人いてな。１人は老人だった。\r\nそしてもう１人が桐生君、キミだ。",
+    "ru": "Лишь двое противников доставили Амону\r\nтрудности. Один старик, второй ⑬ ты, Кирю.",
+    "en": "Among the opponents Amon had fought, two had given him trouble. One was an old man. The other was you.",
+    "ids": [
+      "009100ac:1776"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "苦戦を見て相手は誰かと尋ねた時に、\r\n後にも先にもその時にしか見なかった\r\n苦々しい顔で「桐生一馬」とだけ答えたよ。",
+    "ru": "Когда я спросил, кто этот противник,\r\nон назвал имя «Кадзума Кирю».\r\nТаким озлобленным я его больше не видел.",
+    "en": "When I inquired as to who you were, he just grimaced and said, \"Kazuma Kiryu.\" You were one of the only ones who could stand up to Amon.",
+    "ids": [
+      "009100ac:1788"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "亜門が倒すべきターゲットにして、\r\n亜門ほどの男が苦戦していた男、桐生一馬。\r\n興味が沸かないはずがないだろう？",
+    "ru": "Амону было трудно с Кирю.\r\nКак было не заинтересоваться тобой?",
+    "en": "You were the one he built the machine to defeat. If I could somehow find you...",
+    "ids": [
+      "009100ac:1800"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "取立て屋と亜門から逃げる先として、\r\nＩＦ７で亜門とキミが対戦していた場所が\r\n埠頭と神室町なのは分かっていたからな。",
+    "ru": "Я знал из IF7, что вы сражались\r\nна причале и в Камурочо.",
+    "en": "I knew from the simulations that Amon had fought you twice in Kamurocho.",
+    "ids": [
+      "009100ac:1812"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "人が多い神室町なら桐生君に会えるかもしれない\r\nと考えてここに来たんだ。",
+    "ru": "И решил скрыться здесь от кредиторов и Амона.\r\nВ таком людном месте, как Камурочо,\r\nу меня был шанс встретить тебя.",
+    "en": "Kamurocho is packed with people. I thought I might be able to escape both Amon and my creditors there, and I'd have a chance at meeting you, as well.",
+    "ids": [
+      "009100ac:1824"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "キミの顔を見たとき、正直嬉しかったよ。\r\n伝説のヒーローに会えた気分と言っても\r\n過言ではない。",
+    "ru": "Как же я обрадовался, когда увидел твоё лицо.\r\nБудто встретил легендарного героя.",
+    "en": "I recognized you the moment I laid eyes on you. It was exhilarating meeting you in the flesh. You're a legend, Kazuma Kiryu.",
+    "ids": [
+      "009100ac:1836"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "……なあ、もうこの場所は\r\n亜門に気づかれているんじゃないのか？",
+    "ru": "Не думаете, что Амон уже знает об этом месте?",
+    "en": "Don't you think that Amon knows about this place by now?",
+    "ids": [
+      "009100ac:1848"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "いや、まだ亜門は私が神室町にいる事は\r\n知らないはずだ……",
+    "ru": "Нет, Амон ещё не должен знать,\r\nчто я в Камурочо...",
+    "en": "No, I'm certain he doesn't know I'm here. He must not find out I'm in Kamurocho.",
+    "ids": [
+      "009100ac:1860"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "ンククククク……\r\n時は満ちた……",
+    "ru": "Хе-хе-хе... Время пришло...",
+    "en": "Hehehe. The time has come at last!",
+    "ids": [
+      "009100ac:1932"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "亜門！",
+    "ru": "Амон!",
+    "en": "Amon!",
+    "ids": [
+      "009100ac:1944"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "何!?",
+    "ru": "Что?!",
+    "en": "What!?",
+    "ids": [
+      "009100ac:1956"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "時は満ちたぞ、桐生一馬よ。\r\nンククククククッ……",
+    "ru": "Время пришло, Кадзума Кирю.\r\nХе-хе-хе...",
+    "en": "Your time has come, Kazuma Kiryu! Mwahahaha!",
+    "ids": [
+      "009100ac:1968"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "久しぶりだな……　亜門。\r\nなぜ俺を付け狙う？",
+    "ru": "Давно не виделись, Амон.\nЧто тебе от меня нужно?",
+    "en": "It's been a long time, Amon. What do you want with me?",
+    "ids": [
+      "009100ac:1980"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "亜門一族に敗北は許されない。\r\n敗北すなわち存在の死、そのものだ。",
+    "ru": "Клан Амонов не прощает поражения. Поражение ⑬ это смерть. Проигравший лишается права жить.",
+    "en": "The Amon Clan does not look kindly on defeat. Defeat is death. Those who are defeated forfeit their right to live.",
+    "ids": [
+      "009100ac:1992"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "敗北者に一族は容赦せぬ。\r\n死の粛清を凌ぎ、致命の傷の痛みに耐えた……",
+    "ru": "Клан не щадит проигравших.\r\nЯ пережил казнь и тяжкие раны...",
+    "en": "But I have survived the unsurvivable. I have been cleansed by death.",
+    "ids": [
+      "009100ac:2004"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "まだ生きている。\r\n桐生一馬よ……　まだ生きているぞ。",
+    "ru": "И я ещё жив, Кадзума Кирю. Я всё ещё жив!",
+    "en": "And I am still alive, Kazuma Kiryu. I am still alive!",
+    "ids": [
+      "009100ac:2016"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "お前には積年の恨みという言葉では\r\n生ぬるい憎悪を感じている。 ンククククク……",
+    "ru": "Моя ненависть к тебе такова,\r\nчто «давняя обида» звучит слишком мягко.\r\nХе-хе...",
+    "en": "The words \"hate\" and \"loathing\" do not begin to describe my contempt for you...",
+    "ids": [
+      "009100ac:2028"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "お前のモバイルフォンの番号だけではない。\r\n愛する者、護るべき者の居場所は調べ上げた。",
+    "ru": "Я узнал не только номер твоего телефона.\r\nЗнаю, где найти тех, кто тебе дорог.",
+    "en": "The first step to victory is to know thy enemy... And I know everything about you. Your phone number. Your friends.",
+    "ids": [
+      "009100ac:2040"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "ごく簡単な話だったがね。\r\nンククククク……",
+    "ru": "Добыть эти сведения было проще простого.\r\nХе-хе-хе...",
+    "en": "The people you'd die to protect. And getting that information was a trivial matter. Hehehe.",
+    "ids": [
+      "009100ac:2052"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "お前……！",
+    "ru": "Что?!",
+    "en": "What!?",
+    "ids": [
+      "009100ac:2064"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "それから裏切り者の南田よ。\r\n桐生一馬のデータ採取ご苦労だった。クックッ……",
+    "ru": "Предатель Минамида, спасибо за сведения о Кирю.\r\nХе-хе...",
+    "en": "Thank you for your help in collecting data on Kiryu, Doctor Minamida.",
+    "ids": [
+      "009100ac:2076"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "データなど採取はしていないぞ！",
+    "ru": "Я никаких данных не брал!",
+    "en": "But I did no such thing!",
+    "ids": [
+      "009100ac:2088"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "お前は知るまい。\r\nンクックックックックックッ……",
+    "ru": "Не знал? Хе-хе...",
+    "en": "Ah, but you did.",
+    "ids": [
+      "009100ac:2100"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "お前がそこで高イビキをかいている時に\r\nマシンのログデータを抜いていたのだよ。",
+    "ru": "Пока ты крепко спал,\r\nя скопировал журнал аппарата.",
+    "en": "While you were snoring like a drunken sow, I extracted the machine's log data.",
+    "ids": [
+      "009100ac:2112"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "寝ている者に気づかれずに動くのは\r\n我らにとっては朝飯前だ。",
+    "ru": "Не разбудить спящего для нас проще простого.",
+    "en": "I'm an assassin, Doctor. I know how to avoid waking the soon-dead.",
+    "ids": [
+      "009100ac:2124"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "クックックックッ……　何を言っている。\r\nデータがあったところで、マシンが無ければ\r\nフィードバックは不可能だ！",
+    "ru": "Хе-хе-хе... Что ты несёшь?\r\nДаже с данными, без машины\r\nобратная связь невозможна!",
+    "en": "Hah! The log data? That won't do you any good without my invention. You can't use the feedback system without it!",
+    "ids": [
+      "009100ac:2136"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "笑止……　笑止だ、南田よ。",
+    "ru": "Не смеши меня, Минамида.",
+    "en": "Don't be a fool, Minamida.",
+    "ids": [
+      "009100ac:2148"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "設計図を持っている我らが機械を作れないとでも？\r\n機械は我らの手元にもある。",
+    "ru": "Думал, что мы с чертежами\r\nне сумеем собрать такую машину?\r\nУ нас уже есть своя.",
+    "en": "Who gave you the plans for the machine in the first place? It's not your invention; it's mine. And of course, I've already built one.",
+    "ids": [
+      "009100ac:2160"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "……!!\r\nなぜ私に作らせたんだ!?",
+    "ru": "Что?! Тогда зачем было заказывать его мне?!",
+    "en": "What!? Then why did you bother having me make one!?",
+    "ids": [
+      "009100ac:2172"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "簡単な話さ、南田よ。\r\n……実験だ。",
+    "ru": "Всё просто. Это была проверка.",
+    "en": "Simple. It was a test.",
+    "ids": [
+      "009100ac:2184"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "非凡な我らの技術を凡人が利せるかの実験だ。\r\n思ったより優秀な男だったぞ、南田よ。",
+    "ru": "Проверял, под силу ли наша технология простым\r\nлюдям. Ты способнее, чем я думал.",
+    "en": "I had to see if the technology would work on ordinary people. But you surprised me, Minamida.",
+    "ids": [
+      "009100ac:2196"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "チッ！",
+    "ru": "Гх...",
+    "en": "Nrgh...",
+    "ids": [
+      "009100ac:2208"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "いずれ殺される、と気づいて逃げたタイミングも、\r\n生き残る才能を感じた。",
+    "ru": "Ты вовремя почуял опасность и сбежал.\r\nУмеешь выживать.",
+    "en": "And you're surprisingly skilled at hiding as well.",
+    "ids": [
+      "009100ac:2220"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "何しろ、逃げた日は正に\r\nオマエを抹殺する予定だったのだからな。",
+    "ru": "Ты ушёл именно в тот день, когда я собирался тебя убить.",
+    "en": "The day you left was the day I had planned to kill you off.",
+    "ids": [
+      "009100ac:2232"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "さて、桐生一馬よ。",
+    "ru": "А теперь слушай, Кадзума Кирю.",
+    "en": "Now listen to me, Kazuma Kiryu.",
+    "ids": [
+      "009100ac:2256"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "私が桐生一馬の大事な存在の命運を握っている\r\nということは理解したかね？",
+    "ru": "Понял? Жизнь дорогих тебе людей в моих руках.",
+    "en": "I hold your fate in my hands. Do you understand what that means?",
+    "ids": [
+      "009100ac:2268"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "愛する者が目の前で潰れて消えるのは\r\n見たくないだろう？",
+    "ru": "Ты ведь не хочешь видеть, как погибают\r\nтвои близкие?",
+    "en": "I have the information and the ability to make everyone you care about die before your eyes.",
+    "ids": [
+      "009100ac:2280"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "クックックックックッ……",
+    "ru": "Муа-ха-ха.",
+    "en": "Mwahahaha.",
+    "ids": [
+      "009100ac:2292"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "亜門！\r\n要求は何だ？",
+    "ru": "Амон! Чего ты хочешь?",
+    "en": "Amon! What do you want?",
+    "ids": [
+      "009100ac:2304"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "答えは単純にして明快。お前の命だ。",
+    "ru": "Ответ прост и ясен. Мне нужна твоя жизнь.",
+    "en": "It's simple. I want your life. But put any ideas of merely surrendering to me out of your mind.",
+    "ids": [
+      "009100ac:2316"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "ただ、無抵抗に死んでもらっては困る。\r\n死力を尽くしながら我が暗殺術で死んでもらおう。",
+    "ru": "Только не вздумай погибнуть без сопротивления.\r\nДерись изо всех сил, пока я не убью тебя.",
+    "en": "I want to watch you struggle, Kazuma Kiryu. To fight tooth and nail up until the very moment I crush you.",
+    "ids": [
+      "009100ac:2328"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "オマエの持っている技はもちろん、数多の達人の技\r\n殺人術を持つ私に勝てるかは大層疑問だがね……",
+    "ru": "Я знаю твои приёмы и приёмы многих мастеров.\r\nСомневаюсь, что ты сумеешь меня победить.",
+    "en": "I know all of your skills as well as those of countless other hardened killers. You could never hope to defeat me.",
+    "ids": [
+      "009100ac:2340"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "ンククククク……",
+    "ru": "Муа-ха-ха.",
+    "en": "Mwahahaha.",
+    "ids": [
+      "009100ac:2352"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "余計な邪魔が入らない\r\n山奥の闘技場にてオマエを待つ。",
+    "ru": "Буду ждать тебя в горной арене,\r\nгде никто нам не помешает.",
+    "en": "I will wait for you at the Mountainside Coliseum where we will not be disturbed.",
+    "ids": [
+      "009100ac:2364"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "地図は携帯電話に送っておいた。",
+    "ru": "Я отправил карту на твой телефон.",
+    "en": "I've sent a map to your cell phone.",
+    "ids": [
+      "009100ac:2376"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "夜ともなれば、ひと気は完全になくなる。\r\n<Color:7>夜を待って山奥の闘技場へ来い。<Color:Default>",
+    "ru": "Ночью там пусто. Приходи на арену в горах.",
+    "en": "The area is completely deserted at night. Wait for nightfall, and then come.",
+    "ids": [
+      "009100ac:2388"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "亜門……",
+    "ru": "Амон...",
+    "en": "Amon...",
+    "ids": [
+      "009100ac:2400"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "別に返事は聞かない。\r\n桐生一馬よ。",
+    "ru": "Ответ мне не нужен, Кадзума Кирю.\r\nНе придёшь ⑬ каждый месяц будет гибнуть\r\nодин из твоих близких.",
+    "en": "I don't need you to answer, Kiryu. Listen well. If you fail to come, one person you love will die every month.",
+    "ids": [
+      "009100ac:2412"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "来なければ１ヶ月に１人ずつ愛する者を殺していく。\r\nその哀しみと恐怖に怯えて生きるがいい。",
+    "ru": "Вот и живи в горе и страхе.",
+    "en": "If you would rather live with that guilt, sadness, and fear, you're welcome to.",
+    "ids": [
+      "009100ac:2424"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "愛するものが誰もいなくなった時、\r\n今度は桐生一馬が知る者を殺していこう。",
+    "ru": "Когда близких не останется, примусь за тех,\r\nкого ты знаешь.",
+    "en": "But know that once everyone you love is gone, I'll come after every person who has ever known you.",
+    "ids": [
+      "009100ac:2436"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "オマエが死ぬその日まで。\r\nンククククク……",
+    "ru": "И так до самого дня твоей смерти. Хе-хе...",
+    "en": "I will snuff out the life of one person every month until your flame too finally gutters out. Hehehe...",
+    "ids": [
+      "009100ac:2448"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "……すまん。\r\n知らなかったとはいえ、スパイみたいなことを……",
+    "ru": "Прости... Сыграл роль шпиона,\r\nхоть и сам об этом не знал.",
+    "en": "I'm sorry for helping him, Kiryu-san. I had no idea what he was planning...",
+    "ids": [
+      "009100ac:2508"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "……相手が相手だ。\r\n仕方ないだろう。",
+    "ru": "С ним иначе и не вышло бы.",
+    "en": "It's not your fault. This is who Amon is.",
+    "ids": [
+      "009100ac:2520"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "しかし、これからどうするんだ？\r\nあんな化け物みたいな男とやりあうのか？",
+    "ru": "Но что ты теперь будешь делать?\r\nВступишь в бой с этим чудовищем?",
+    "en": "But what are you going to do? How can you fight that monster? He knows everything you do!",
+    "ids": [
+      "009100ac:2532"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "あの男の話を聞いていただろう？\r\nそれも仕方がないことだ。",
+    "ru": "Вы слышали, что он сказал. Выбора у меня нет.",
+    "en": "You heard what he said. I have no choice.",
+    "ids": [
+      "009100ac:2544"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "……健闘を祈る。",
+    "ru": "...Желаю удачи.",
+    "en": "Well... I wish you godspeed, Kiryu-san.",
+    "ids": [
+      "009100ac:2556"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "ＩＦ７と違って、負けたら終りだ。\r\n準備を怠るんじゃないぞ。\r\nまあ、釈迦に説法だろうがな。",
+    "ru": "Это не IF7: проиграешь ⑬ всё кончено.\r\nХорошо подготовься.\r\nХотя не мне тебя учить.",
+    "en": "And remember, this isn't a game. If you lose, it's over. You'd better go prepared... Not that I should have to tell you that.",
+    "ids": [
+      "009100ac:2568"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "……ああ。",
+    "ru": "Знаю.",
+    "en": "I know.",
+    "ids": [
+      "009100ac:2580"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "良い知らせを待ってるよ。",
+    "ru": "Буду ждать хороших новостей.",
+    "en": "I'll wait for you, Kiryu-san. Bring me good news.",
+    "ids": [
+      "009100ac:2592"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "……ああ。",
+    "ru": "...Ага.",
+    "en": "I will.",
+    "ids": [
+      "009100ac:2604"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "（タクシーで亜門の待つところへ行くか……\r\n　送られてきた地図を見れば運転手もわかるだろう）",
+    "ru": "(Поеду к Амону на такси...\r\nПокажу водителю карту, которую он прислал)",
+    "en": "(I'd better take a taxi to where Amon is... I can just show the driver the map he sent me.)",
+    "ids": [
+      "009100ac:2616"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "おい！　……おい！　……大丈夫か!?",
+    "ru": "Эй... Эй! Вы в порядке?!",
+    "en": "Hey... Hey! Are you all right!?",
+    "ids": [
+      "009100ac:2652",
+      "009100ac:3096",
+      "009100ac:3540",
+      "009100ac:3984",
+      "009100ac:4428",
+      "009100ac:4872"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "……\r\n…………\r\n………………",
+    "ru": "... ...... .........",
+    "en": "...\r\n......\r\n.........",
+    "ids": [
+      "009100ac:2664",
+      "009100ac:3108",
+      "009100ac:3552",
+      "009100ac:3996",
+      "009100ac:4440",
+      "009100ac:4884"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "……目が醒めたようだな。よかった。\r\n目を開けないんじゃないかと心配したぞ。\r\n善戦むなしく負けたのは残念だ。",
+    "ru": "Очнулся? Хорошо. Я уж испугался,\r\nчто глаза больше не откроешь.\r\nСлавно дрался, жаль, что проиграл.",
+    "en": "Good, good, you're coming around. I was worried I might've lost you... Unfortunately, you appear to have lost your match.",
+    "ids": [
+      "009100ac:2676",
+      "009100ac:3120",
+      "009100ac:3564",
+      "009100ac:4008",
+      "009100ac:4452",
+      "009100ac:4896"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "これに懲りず、また挑戦しに来てくれ。\r\nイメージトレーニングをしっかりしてからな。\r\nクックックックックックッ……",
+    "ru": "Не унывай, потренируйся и приходи ещё!\r\nХе-хе-хе...",
+    "en": "But don't let that discourage you. You're more than welcome to try as many times as you like.",
+    "ids": [
+      "009100ac:2688",
+      "009100ac:3132",
+      "009100ac:3576",
+      "009100ac:4020",
+      "009100ac:4464",
+      "009100ac:4908"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "おお…　勝利したようだな。\r\nモニターから見ていたぞ。",
+    "ru": "О, ты победил! Я всё видел на мониторе.",
+    "en": "You won. Well done. I saw everything on the monitor.",
+    "ids": [
+      "009100ac:2748",
+      "009100ac:3192",
+      "009100ac:3636",
+      "009100ac:4080",
+      "009100ac:4524",
+      "009100ac:4968"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "何かキミの収穫になったのか？",
+    "ru": "Что-нибудь вынес из этого боя?",
+    "en": "Did you get anything out of the experience?",
+    "ids": [
+      "009100ac:2760",
+      "009100ac:2916",
+      "009100ac:3204",
+      "009100ac:3360",
+      "009100ac:3648",
+      "009100ac:3804",
+      "009100ac:4092",
+      "009100ac:4248",
+      "009100ac:4536",
+      "009100ac:4692",
+      "009100ac:4980",
+      "009100ac:5136"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "ああ……\r\n何か脳裏に焼きついたような感じがある。\r\n相手の技がヒントになったぜ。",
+    "ru": "Да... Будто что-то отпечаталось в памяти.\r\nПриёмы противника подсказали мне новую мысль.",
+    "en": "Yeah... It felt like something was being burned into my brain. Like I got some kind of inspiration from the moves my opponent was using.",
+    "ids": [
+      "009100ac:2772",
+      "009100ac:3216",
+      "009100ac:3660",
+      "009100ac:4104",
+      "009100ac:4548",
+      "009100ac:4992"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "「修羅の気位」を習得した！",
+    "ru": "Освоен «Дух асуры»!",
+    "en": "You learned Asura Spirit!",
+    "ids": [
+      "009100ac:2784"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "内なる自分との戦いに勝利し得た最終能力。\r\nヒート状態と引き換えに体力を少量回復。\r\n\r\n【発動方法】\r\n<Color:255,255,150,255>体力赤点滅<Color:Default>時に<Action:Button_L3@Combat><Color:109,193,240,255>と<Color:Default><Action:Button_R3@Combat><Color:109,193,240,255>を同時押し<Color:Default>",
+    "ru": "Последний приём за победу над собой. Выход из режима пыла восстанавливает немного здоровья. Нажмите <Action:Button_L3@Combat> и <Action:Button_R3@Combat> <Color:109,193,240,255>одновременно в режиме пыла<Color:Default>, <Color:255,255,150,255>когда полоска здоровья мигает красным<Color:Default>.",
+    "en": "This is the final ability, gained by defeating your inner self.\r\nCancels Heat Mode in exchange for some health.\r\n\r\nActivation Method\r\nPress <Action:Button_L3@Combat> and <Action:Button_R3@Combat> <Color:109,193,240,255>together in Heat Mode<Color:Default> <Color:255,255,150,255>if health is flashing<Color:Default>.",
+    "ids": [
+      "009100ac:2796"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "クックックックックッ……\r\n何か新しいケンカ技を思いついたようだな。\r\n実に興味深い現象だ。",
+    "ru": "Хе-хе-хе... Похоже, придумал новый приём.\r\nКак интересно!",
+    "en": "You appear to have learned a new fighting move. What a fascinating phenomenon.",
+    "ids": [
+      "009100ac:2808",
+      "009100ac:3252",
+      "009100ac:3696",
+      "009100ac:4140",
+      "009100ac:4584",
+      "009100ac:5028"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "まだまだ覚えられる技があるかもしれないぞ。\r\nまたきてくれよ。",
+    "ru": "Возможно, удастся освоить и другие приёмы.\r\nПриходи ещё!",
+    "en": "There may be more techniques you can learn. Come back anytime and try again.",
+    "ids": [
+      "009100ac:2820",
+      "009100ac:3264",
+      "009100ac:3708",
+      "009100ac:4152",
+      "009100ac:4596",
+      "009100ac:5040"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "経験値　２０００　を手に入れた。",
+    "ru": "Получено 2 000 очков опыта.",
+    "en": "You got 2,000 EXP.",
+    "ids": [
+      "009100ac:2844",
+      "009100ac:3288",
+      "009100ac:3732",
+      "009100ac:4176",
+      "009100ac:4620",
+      "009100ac:5064",
+      "009100ac:6168"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "おお……　勝利したようだな。\r\nモニターから見ていたぞ。",
+    "ru": "О, ты победил! Я всё видел на мониторе.",
+    "en": "You won. Well done. I saw everything on the monitor.",
+    "ids": [
+      "009100ac:2904",
+      "009100ac:3348",
+      "009100ac:3792",
+      "009100ac:4236",
+      "009100ac:4680",
+      "009100ac:5124"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "いや、特には無かったみたいだ。",
+    "ru": "Не особо.",
+    "en": "Not really.",
+    "ids": [
+      "009100ac:2928",
+      "009100ac:3372",
+      "009100ac:3816",
+      "009100ac:4260",
+      "009100ac:4704",
+      "009100ac:5148"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "クックックックックッ……\r\nまあ、そういう事もあるだろう。\r\n勝った事の無い相手と勝負してみたらどうだ？",
+    "ru": "Хе-хе... Бывает.\r\nПопробуй сразиться с тем, кого ещё не побеждал.",
+    "en": "Well, that's not too unusual given the circumstances. Why don't you try facing an opponent you've never beaten before?",
+    "ids": [
+      "009100ac:2940",
+      "009100ac:3384",
+      "009100ac:3828",
+      "009100ac:4272",
+      "009100ac:4716",
+      "009100ac:5160"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "いなければ、現実世界で新たな闘いを経験する\r\nしかないだろうな。\r\nまあ、そんなに焦る事は無い。",
+    "ru": "Если таких нет, придётся провести новые бои\r\nв реальном мире.\r\nНо спешить некуда.",
+    "en": "If you've beaten all the available opponents, you may have to experience new fights in the real world before more become available in the game.",
+    "ids": [
+      "009100ac:2952",
+      "009100ac:3396",
+      "009100ac:3840",
+      "009100ac:4284",
+      "009100ac:4728",
+      "009100ac:5172"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "私からちょっとしたものをプレゼントしよう。\r\n役に立つか分からないがな。\r\nクックックックックッ……",
+    "ru": "Вот тебе небольшой подарок от меня.\r\nНе знаю, пригодится ли. Хе-хе...",
+    "en": "But that's not to say you should throw yourself into danger for the sake of a game, no, no, no! Here, take this for your trouble. Maybe it'll come in handy.",
+    "ids": [
+      "009100ac:2964",
+      "009100ac:3408",
+      "009100ac:3852",
+      "009100ac:4296",
+      "009100ac:4740",
+      "009100ac:5184"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "「<Color:8>重力変換装置？<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>преобразователь гравитации?<Color:Default>.",
+    "en": "You got a <Color:8>Gravity Converter?<Color:Default>.",
+    "ids": [
+      "009100ac:2976"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "経験値　５００　を手に入れた。",
+    "ru": "Получено 500 очков опыта.",
+    "en": "You got 500 EXP.",
+    "ids": [
+      "009100ac:3012",
+      "009100ac:3456",
+      "009100ac:3900",
+      "009100ac:4344",
+      "009100ac:4788",
+      "009100ac:5232"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "「神龍の護り」を習得した！",
+    "ru": "Защита бога драконов освоена!",
+    "en": "You learned Dragon God Defense!",
+    "ids": [
+      "009100ac:3228"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "敵の刃物攻撃を素手でガードできる神秘の技。\r\nIF7での風間 譲二との戦いで習得。\r\n\r\n【発動方法】\r\n<Color:109,193,240,255>ヒート状態中に<Color:Default><Action:Battle_Guard@Combat>",
+    "ru": "Позволяет голыми руками блокировать удары клинком. Осваивается в бою с Дзёдзи Кадзамой в IF7. Нажмите <Action:Battle_Guard@Combat> <Color:109,193,240,255>в режиме пыла<Color:Default>.",
+    "en": "Enables you to defend against enemies armed with blades using nothing but your bare hands! Learned by fighting Joji Kazama in IF7.\r\n\r\n\r\nActivation Method\r\n<Action:Battle_Guard@Combat> <Color:109,193,240,255>when in Heat Mode<Color:Default>.",
+    "ids": [
+      "009100ac:3240"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "「<Color:8>サイレンスシューズ<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>бесшумные туфли<Color:Default>.",
+    "en": "You got a <Color:8>Silent Shoes<Color:Default>.",
+    "ids": [
+      "009100ac:3420"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "「真・蓮家閃気掌」を習得した！",
+    "ru": "Освоен «Истинный пламенный кулак»!",
+    "en": "You learned True Lotus Flare Fist!",
+    "ids": [
+      "009100ac:3672"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "蓮家に伝わる秘拳の構えに気を高める力を付加。\r\nＩＦ７での劉家龍との闘いから体得した。\r\n\r\n【発動方法】\r\n蓮家閃気掌の<Action:Battle_Heavy_Attack@Combat>長押し中にヒートが溜まる",
+    "ru": "Копит пыл в стойке «Пламенный кулак лотоса».\r\nОсваивается в бою с Лау Ка Луном в IF7.\r\nУдерживайте <Action:Battle_Heavy_Attack@Combat> во время приёма.",
+    "en": "Adds a recharging effect to Lotus Flare Fist. Learned by fighting Lau Ka Long in IF7.\r\n\r\n\r\nActivation Method\r\nHeat charges up while holding down <Action:Battle_Heavy_Attack@Combat> when using Lotus Flare Fist.",
+    "ids": [
+      "009100ac:3684"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "「<Color:8>超合金スプリング<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>пружина из сверхпрочного сплава<Color:Default>.",
+    "en": "You got a <Color:8>Super Alloy Spring<Color:Default>.",
+    "ids": [
+      "009100ac:3864"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "「余裕の紫煙」を習得した！",
+    "ru": "Освоен «Перекур»!",
+    "en": "You learned Smoke Break!",
+    "ids": [
+      "009100ac:4116"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "余裕の一服を敵の目前で行う。\r\nＩＦ７での真島の笑いからヒントを得た。\r\n\r\n【発動方法】\r\n素手状態で<Action:Battle_Hide_Weapon@Combat>を押す",
+    "ru": "Позволяет закурить прямо перед противником.\r\nОзарение пришло от смеха Мадзимы в IF7.\r\nБез оружия нажмите <Action:Battle_Hide_Weapon@Combat>.",
+    "en": "Take a moment for a leisurely smoke right in front of your opponent. Learned by watching Majima laugh in IF7.\r\n\r\n\r\nActivation Method\r\nPress the <Action:Battle_Hide_Weapon@Combat> while unarmed.",
+    "ids": [
+      "009100ac:4128"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "「<Color:8>新型電池の試作品<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>экспериментальная батарея<Color:Default>.",
+    "en": "You got a <Color:8>Prototype Battery<Color:Default>.",
+    "ids": [
+      "009100ac:4308"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "「剛力の極み」を習得した！",
+    "ru": "Приём грубой силы освоен!",
+    "en": "You learned Essence of Might!",
+    "ids": [
+      "009100ac:4560"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "力任せに叩きつける大技。\r\nIF7での神田の豪腕ぶりからヒントを得た。\r\n\r\n【発動方法】\r\n<Color:255,100,100,255>敵を掴んで<Action:Battle_Heavy_Attack@Combat>",
+    "ru": "Мощный бросок с размаху.\r\nОзарение пришло в бою с Кандой в IF7.\r\n<Color:255,100,100,255>Схватите противника<Color:Default> и нажмите <Action:Battle_Heavy_Attack@Combat>.",
+    "en": "A big move unleashed with incredible strength! Learned by watching Kanda's powerful way of fighting in IF7.\r\n\r\n\r\nActivation Method\r\n<Color:255,100,100,255>Grab enemy<Color:Default> and press <Action:Battle_Heavy_Attack@Combat>.",
+    "ids": [
+      "009100ac:4572"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "「<Color:8>小型モーター<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>маленький мотор<Color:Default>.",
+    "en": "You got a <Color:8>Small Motor<Color:Default>.",
+    "ids": [
+      "009100ac:4752"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "「拳武器技」を習得した！",
+    "ru": "Освоено «Кулачное оружие»!",
+    "en": "You learned Fist Weapons!",
+    "ids": [
+      "009100ac:5004",
+      "009100ac:6132"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "メリケンサックなど拳にはめて使う武器。\r\nIF7での玉城との闘いからヒントを得た。\r\n\r\n【発動方法】\r\n<Action:Battle_Drop_Weapon@Combat><Action:Battle_Heavy_Attack@Combat><Action:Battle_Normal_Attack@Combat><Action:Battle_Dodge@Combat>など",
+    "ru": "Оружие, надеваемое на кулаки, например кастеты.\r\nОсваивается в бою с Тамасиро в IF7.\r\n<Action:Battle_Drop_Weapon@Combat><Action:Battle_Heavy_Attack@Combat><Action:Battle_Normal_Attack@Combat><Action:Battle_Dodge@Combat> и т. д.",
+    "en": "Use weapons attached to your hands such as Brass Knuckles. Learned by fighting Tamashiro in IF7.\r\n\r\n\r\nActivation Method\r\n<Action:Battle_Drop_Weapon@Combat><Action:Battle_Heavy_Attack@Combat><Action:Battle_Normal_Attack@Combat><Action:Battle_Dodge@Combat> etc.",
+    "ids": [
+      "009100ac:5016"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "「<Color:8>鉄板胸当て<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>железная кираса<Color:Default>.",
+    "en": "You got an <Color:8>Iron Breastplate<Color:Default>.",
+    "ids": [
+      "009100ac:5196"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "桐生君か……　プレイしに来たのかい？\r\n１プレイ１万円だぞ、クックックッ……",
+    "ru": "О, Кирю! Поиграть пришёл?\r\nОдна попытка стоит 10 000 иен.",
+    "en": "Well, well, if it isn't Kiryu-kun. Did you come to play? Each play is 10,000 yen.",
+    "ids": [
+      "009100ac:5292"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "そうか……\r\nでは、また来てくれたまえ。\r\nクックックックッ……",
+    "ru": "Понятно... Приходи ещё. Хе-хе-хе...",
+    "en": "I see... Well, come back again sometime, will you?",
+    "ids": [
+      "009100ac:5304"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "ふむ。ルールか。\r\n基本は「表示されている秒数以内に相手を倒す」\r\nということに尽きる。",
+    "ru": "Правила просты: одолей противника\r\nза отведённое время. Вот и всё.",
+    "en": "You want to know the rules, do you? Simply defeat the opponent within the time limit. That's all you need to know.",
+    "ids": [
+      "009100ac:5364"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "敵を倒す前に自分の体力がゼロになった、\r\nあるいは時間がゼロになったら負けだ。\r\n敵の体力をゼロにすることだけが勝利条件だ。",
+    "ru": "Если твоё здоровье или время кончатся раньше,\r\nчем победишь врага, ты проиграл.\r\nЕдинственное условие победы ⑬ здоровье врага 0.",
+    "en": "If your health is reduced to zero or the timer expires before you defeat the enemy, that's your loss. The only way to win is to reduce your opponent's health to zero.",
+    "ids": [
+      "009100ac:5376"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "体力はキミの精神力が反映される仕組みらしい。\r\n……実はよく分かっていない部分なのだがな。\r\n心を鍛えれば、ゲームでの体力アップが図れるぞ。",
+    "ru": "Здоровье здесь зависит от силы духа.\r\nЯ сам ещё не всё понимаю, но чем выше «Дух»,\r\nтем больше здоровья в игре.",
+    "en": "Now, your health in the game is a reflection of your Soul's level. I don't fully understand what that means myself, but those with higher Soul levels have more health in the game.",
+    "ids": [
+      "009100ac:5388"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "それから、<Color:7>「心」<Color:Default>が弱いと\r\n相手の体力がわからないようだ。",
+    "ru": "Если «Дух» слаб, даже\nздоровье врага не увидишь.",
+    "en": "However, if your Soul's level is too low, you won't even be able to tell how much health your opponent has.",
+    "ids": [
+      "009100ac:5400"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "相手の体力を見抜くためにも、<Color:7>「心」<Color:Default>を鍛える必要がある。",
+    "ru": "Чтобы видеть здоровье врага, развивай «Дух».",
+    "en": "If you needed another reason to keep training, there it is.",
+    "ids": [
+      "009100ac:5412"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "なんにせよ、<Color:7>「心」<Color:Default>の鍛錬を怠らないようにな。\r\nクックックッ……",
+    "ru": "Не забывай развивать «Дух». Хе-хе...",
+    "en": "Just keep raising your Soul's level, and you'll be just fine.",
+    "ids": [
+      "009100ac:5424"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "ん？\r\n手持ちが足りないようだな。",
+    "ru": "Хм? Похоже, у тебя не хватает денег.",
+    "en": "Hm? Kiryu-kun, you don't seem to have enough money.",
+    "ids": [
+      "009100ac:5448"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "１プレイ１万円だ。\r\n金を用意したらまた来てくれ。",
+    "ru": "Одна попытка стоит 10 000 иен.\r\nПриходи, когда наберёшь достаточно.",
+    "en": "I'm sorry, but I'm afraid I can't let you play for free. It's 10,000 yen a play. Come back when you have enough.",
+    "ids": [
+      "009100ac:5460"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "脳波を解析したら、こんな相手が出てきたぞ。\r\nタイトルは私のセンスで付けておいた。\r\nどのキャラとの対戦を望むんだ？",
+    "ru": "Анализ мозговых волн выявил этих противников.\r\nКаждому я придумал прозвище.\r\nС кем хочешь сразиться?",
+    "en": "An analysis of your brainwaves has revealed the following opponents. I've given each of them appropriate titles. Which of these characters do you wish to fight?",
+    "ids": [
+      "009100ac:5592"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "どのキャラとの対戦を望むんだ？",
+    "ru": "С кем из них хочешь сразиться?",
+    "en": "Which of these characters do you wish to fight?",
+    "ids": [
+      "009100ac:5604"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "「凶器の戦士」か……\r\n武器を使う強者と闘った記憶がベースだな。\r\nただ、現実の敵とは一味違う戦法を使いそうだ。",
+    "ru": "«Смертоносный воин»... В основе воспоминания\r\nо схватке с умелым вооружённым противником.\r\nНо в бою он может вести себя иначе.",
+    "en": "The Lethal Warrior? This character appears to be based on your memory of fighting someone skilled with weapons. He might not be precisely the same as you remember, though.",
+    "ids": [
+      "009100ac:5616"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "「凶器の戦士」とのファイトでいいかね？",
+    "ru": "Хочешь сразиться со Смертоносным воином?",
+    "en": "Do you want to fight the Lethal Warrior?",
+    "ids": [
+      "009100ac:5628"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "そうかそうか、ならば１万円もらおうか。",
+    "ru": "Хорошо. С тебя 10 000 иен.",
+    "en": "All right, then. I'll just need 10,000 yen.",
+    "ids": [
+      "009100ac:5640",
+      "009100ac:5724",
+      "009100ac:5808",
+      "009100ac:5892",
+      "009100ac:5976",
+      "009100ac:6060"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "「<Color:8>１万円<Color:Default>」支払った",
+    "ru": "Уплачено <Color:8>10 000 иен<Color:Default>.",
+    "en": "You paid <Color:8>10,000 yen<Color:Default>.",
+    "ids": [
+      "009100ac:5652",
+      "009100ac:5736",
+      "009100ac:5820",
+      "009100ac:5904",
+      "009100ac:5988",
+      "009100ac:6072"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "さあ、この世紀のマシン「ＩＦ７」で\r\n「内なる敵」と戦って来るがいい！",
+    "ru": "Итак, сразись с внутренним врагом\r\nна моём чуде техники IF7!",
+    "en": "Now then, you're about to fight your inner demons using my revolutionary invention, the IF7!",
+    "ids": [
+      "009100ac:5664",
+      "009100ac:5748",
+      "009100ac:5832",
+      "009100ac:5916",
+      "009100ac:6000",
+      "009100ac:6084"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "大事なのは精神力だ！　わかっているな!?\r\nレッツ・ブレインバトル！\r\nクックックックックッ……",
+    "ru": "Главное ⑬ сила духа. Помнишь?\r\nНачнём бой в мыслях!",
+    "en": "Remember. The most important thing in this game is your mental strength. Now, let's get underway!",
+    "ids": [
+      "009100ac:5676",
+      "009100ac:5760",
+      "009100ac:5844",
+      "009100ac:5928",
+      "009100ac:6012",
+      "009100ac:6096"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "「欲望の巨人」か……\r\n大きな力を秘めた相手だったようだな。\r\n見た目が大きいとは限らんがな。　クックック……",
+    "ru": "«Алчный великан»... Этот противник таит\r\nогромную силу. Хотя на вид он необязательно\r\nвеликан. Хе-хе-хе...",
+    "en": "The Greedy Giant? This one appears to be based on an opponent with great physical strength... although he doesn't seem to be a literal giant.",
+    "ids": [
+      "009100ac:5700"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "「欲望の巨人」とのファイトでいいかね？",
+    "ru": "Хочешь сразиться с Алчным великаном?",
+    "en": "Do you want to fight the Greedy Giant?",
+    "ids": [
+      "009100ac:5712"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "「隻眼の魔王」か……\r\n完全に敵対していない相手との闘いだったようだな。\r\nこういう相手だと脳波の乱れが発生するぞ。",
+    "ru": "«Одноглазый демон»... Похоже, ты сражался\r\nс тем, кто не был тебе врагом.\r\nОтсюда искажение мозговых волн.",
+    "en": "The One-Eyed Demon? This one appears to have been an opponent you were... perhaps allied with at one time. His relationship with you has muddled the data a bit.",
+    "ids": [
+      "009100ac:5784"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "脳波の乱れがどういう形で出てくるかは分からん。\r\nいいサンプルバトルになりそうだ。\r\n「隻眼の魔王」とのファイトでいいかね？",
+    "ru": "Не знаю, как искажение повлияет на бой.\r\nИнтересно посмотреть.\r\nСразишься с Одноглазым демоном?",
+    "en": "I'm not sure how that will affect the simulation, but it should prove to be interesting nonetheless. Do you want to fight the One-Eyed Demon?",
+    "ids": [
+      "009100ac:5796"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "「復讐の阿修羅」か……\r\nかなりの恨みを持った相手と闘ったようだな。\r\nその殺気や猛攻の記憶が脳波に出ていたぞ。",
+    "ru": "«Мстительный берсерк»... Похоже, ты дрался\r\nс тем, кто затаил на тебя сильную обиду.\r\nВоспоминания полны ярости и яростных атак.",
+    "en": "The Avenging Berserker? This character is based on an opponent who seemed to have hated you immensely. This hatred seems to have affected the simulation unpredictably.",
+    "ids": [
+      "009100ac:5868"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "ここまで殺気立った相手との闘いの記憶が、\r\nこのゲームにどういう影響を与えるのか楽しみだ。\r\n「復讐の阿修羅」とのファイトでいいかね？",
+    "ru": "Интересно, как это изменит игру.\r\nСразишься с Мстительным берсерком?",
+    "en": "I'm rather curious to see just what effect that will have. Do you want to fight the Avenging Berserker?",
+    "ids": [
+      "009100ac:5880"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "「空蝉（うつせみ）の拳神」か……\r\nキミはその闘いに疑問を持っていたようだな。\r\nかなり脳波サンプルが乱れているぞ。",
+    "ru": "«Призрачный бог боя»... Похоже, ты сомневался\r\nв том бою.\r\nОбраз сильно искажён мозговыми волнами.",
+    "en": "The Ephemeral Fighting God? It seems that you had some doubts going into this fight. The brain wave readings are exhibiting some serious distortion.",
+    "ids": [
+      "009100ac:5952"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "かつてない変則的な闘いになるかもしれないぞ。\r\nクックックッ……　私としては実に興味深い。\r\n「空蝉の拳神」とのファイトでいいかね？",
+    "ru": "Бой может оказаться совсем необычным.\r\nХе-хе... Мне интересно.\r\nСразишься с Призрачным богом боя?",
+    "en": "This fight may be unlike any you've had before. I'm excited to see what happens. Do you want to fight the Ephemeral Fighting God?",
+    "ids": [
+      "009100ac:5964"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "「龍の魔人王」か……\r\n最も強大で、最も恐ろしい相手との闘いの記憶が\r\nベースとなっているようだ。",
+    "ru": "«Король драконов»... В основе воспоминания\r\nо схватке с самым сильным\r\nи страшным противником.",
+    "en": "The Dragon King, eh? This character is based on your fight with your greatest, most fearsome opponent.",
+    "ids": [
+      "009100ac:6036"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "勝つためには、テクニックを尽くし、\r\nかなりの気合いが必要だと思うぞ。\r\n「龍の魔人王」とのファイトでいいかね？",
+    "ru": "Победа потребует мастерства и большой\r\nрешимости. Хочешь сразиться с Королём драконов?",
+    "en": "You'll need to utterly perfect your fighting techniques and mental discipline to have any hope of defeating him. Do you want to fight the Dragon King?",
+    "ids": [
+      "009100ac:6048"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "メリケンサックなど拳にはめて使う武器。\r\nIF7での玉城との闘いからヒントを得た。",
+    "ru": "Оружие, надеваемое на кулаки, например кастеты.\r\nОзарение пришло в бою с Тамасиро в IF7.",
+    "en": "Use weapons attached to your hands, such as Brass Knuckles. Learned by fighting Tamashiro in IF7.",
+    "ids": [
+      "009100ac:6144"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "……どうだった？\r\nなかなかの体験だったろう？",
+    "ru": "Ну как? Невероятный опыт, правда?",
+    "en": "How was it? Truly an incredible experience, wasn't it?",
+    "ids": [
+      "009100ac:6180"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "……ああ。\r\nこの前戦ったヤツが出てきた。",
+    "ru": "Да. Появился тот, с кем я уже дрался.",
+    "en": "Yeah. I faced a man I've fought before.",
+    "ids": [
+      "009100ac:6192"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "クックックックックックッ……\r\nお気に召したかな？",
+    "ru": "Хе-хе-хе. Понравилось?",
+    "en": "Hehehe. Did you enjoy yourself?",
+    "ids": [
+      "009100ac:6276"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "ああ。\r\nこのゲームの中から新しい技が思いつきそうだ。\r\nこれからも利用させてもらうぜ。",
+    "ru": "Да. Кажется, здесь можно придумывать новые\r\nприёмы. Буду и дальше пользоваться аппаратом.",
+    "en": "Yeah. Actually, I think I learned some new moves. I'd like to keep using your machine in the future, if you don't mind.",
+    "ids": [
+      "009100ac:6288"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "クックックックックックッ……\r\nそうかそうか。",
+    "ru": "Хе-хе-хе... Вот как.",
+    "en": "Oh, by all means, by all means.",
+    "ids": [
+      "009100ac:6300"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "それならば、次回からは１プレイ１万円に\r\n負けてやろう。\r\nどんどん来てプレイしてくれ。",
+    "ru": "Тогда впредь попытка будет стоить 10 000 иен.\r\nПриходи почаще!",
+    "en": "The next time you want to play, I'll only charge you 10,000 yen. I'm looking forward to seeing you again.",
+    "ids": [
+      "009100ac:6312"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "１０万円が１万円に？\r\nずいぶん気前がいいんだな。\r\nどういう風の吹き回しだ？",
+    "ru": "Со 100 000 до 10 000? Щедро. Почему?",
+    "en": "From 100,000 yen to 10,000? That's a pretty big discount.",
+    "ids": [
+      "009100ac:6324"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "なに、理由は簡単だ。\r\nキミが今まででまともにプレイできた\r\n唯一のプレイヤーだからな。",
+    "ru": "Всё просто: ты пока единственный,\r\nкто смог нормально играть.",
+    "en": "Simply put, you're the only one I've found who can handle playing the game.",
+    "ids": [
+      "009100ac:6336"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "安くしておけば、ちょくちょく来れるだろ？\r\n最高のモニターを逃がすのは惜しいからな。",
+    "ru": "С такой ценой будешь заходить почаще.\r\nЖаль терять лучшего испытателя.",
+    "en": "If I make it cheaper, you'll want to play again, right? I can't pass up this chance to finally test my invention!",
+    "ids": [
+      "009100ac:6348"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "なるほど、利害が一致したわけか。\r\nじゃあ、また近いうちに来るぜ。",
+    "ru": "Понятно, наши интересы совпали.\r\nСкоро зайду снова.",
+    "en": "I see. I guess our interests overlap, then. I'll definitely be back.",
+    "ids": [
+      "009100ac:6360"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "ああ。\r\n待ってるぞ。",
+    "ru": "Прекрасно! Буду ждать.",
+    "en": "Wonderful! I'll be waiting.",
+    "ids": [
+      "009100ac:6372"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "おっと、待った！\r\n桐生君、メールアドレスを教えておいてくれ。\r\n何かあった時には連絡するよ。",
+    "ru": "Погоди, Кирю! Дай адрес электронной почты.\r\nЕсли что, свяжусь с тобой.",
+    "en": "Oh, just a moment. Tell me your email address, won't you? I'll contact you if there are any new developments.",
+    "ids": [
+      "009100ac:6384"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "分かった。",
+    "ru": "Ладно.",
+    "en": "Sure.",
+    "ids": [
+      "009100ac:6396"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "あんた、一体何者だ？\r\nこんなことをしてタダじゃすまねぇぞ？",
+    "ru": "Ты вообще кто такой?\r\nТебе это с рук не сойдёт!",
+    "en": "Hey! You can't do that to us! You have any idea what kind of trouble you just got yourself into?",
+    "ids": [
+      "009100ac:6456"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "それはどうだろうな？\r\n自分の所属している組のことを知らねぇヤツの方が\r\nよっぽど非道い目に遭うと思うぜ。",
+    "ru": "Не уверен. Скорее пострадают те,\r\nкто даже собственной семьи не знает.",
+    "en": "That's a question I should be asking you. I don't have any patience for idiots who don't even know their own organization.",
+    "ids": [
+      "009100ac:6468"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "……アンタ、東城会本部の幹部なのか？",
+    "ru": "Э-э... Ты что, кто-то\nиз руководства клана Тодзё?..",
+    "en": "Uh... What are you, an executive of the Tojo Clan or something...?",
+    "ids": [
+      "009100ac:6480"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "いや、何でもない！\r\n何も答えなくていい……　です。　はい。\r\nもうここから消えるから勘弁してくれ！",
+    "ru": "Нет-нет, забудь! Не надо отвечать...\r\nпожалуйста. Мы сейчас уйдём, отпусти нас!",
+    "en": "Um, never mind! No need to answer that, we'll just disappear! It'll be like we were never here! Just let us go, please!",
+    "ids": [
+      "009100ac:6504"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "ああ、そうしたほうがいいだろう。",
+    "ru": "Проваливайте.",
+    "en": "Get moving.",
+    "ids": [
+      "009100ac:6516"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "礼を言うべきかね？",
+    "ru": "Думаю, я должен тебя поблагодарить.",
+    "en": "I suppose I should thank you.",
+    "ids": [
+      "009100ac:6588"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "いや、それには及ばない。\r\nさっきも言ったが、ああいう事は日常茶飯事だ。\r\nそれよりも、早く「体験」とやらをさせてくれ。",
+    "ru": "Не стоит. Я же говорил: такое каждый день.\r\nЛучше покажите мне уже этот «опыт».",
+    "en": "No need. That kind of thing happens to me a lot, actually. Now, what's this \"experience\" you were talking about?",
+    "ids": [
+      "009100ac:6600"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "そうか。\r\nでは、改めて自己紹介をしておこう。",
+    "ru": "Точно. Тогда ещё раз представлюсь.",
+    "en": "Ah, yes. As I said, my name is Minamida.",
+    "ids": [
+      "009100ac:6612"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "私の名は南田という。「ドクター南田」といえば、\r\nゲーム業界関係では少しは知れた名だ。\r\nこの街では無意味だったがな。",
+    "ru": "Я Минамида. В игровой индустрии\r\n«доктора Минамиду» кое-кто знает.\r\nНо здесь моё имя ничего не значит.",
+    "en": "In the world of video games, the name \"Doctor Minamida\" is reasonably famous. I guess it doesn't mean anything in this city, though.",
+    "ids": [
+      "009100ac:6624"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "先月までは小さな開発スタジオを経営していた。\r\nかつてＹＦ６などを開発して売り上げが伸びて\r\n急成長の会社だったんだがな……",
+    "ru": "До прошлого месяца я руководил студией.\r\nМы выпустили YF6, продажи росли,\r\nи студия быстро развивалась...",
+    "en": "Until last month, I was running a small game development company. We developed the smash hit YF6, and the success was helping us grow.",
+    "ids": [
+      "009100ac:6636"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "ＹＦ６はやったことがあるな。\r\nそれで、この機械は何なんだ？",
+    "ru": "YF6? Я играл... Так что это за аппарат?",
+    "en": "YF6? I've played that game... So what's this machine?",
+    "ids": [
+      "009100ac:6648"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "このマシンはな、世紀のアーケードマシン\r\n「インナーファイター７」というものだ。\r\n試作品ゆえに１台しか存在しないがな。",
+    "ru": "Автомат нового века, «Inner Fighter 7».\r\nПока только прототип, он один такой.",
+    "en": "My latest invention! Inner Fighter 7, the ultimate arcade machine. It's a prototype⑬the only one in existence.",
+    "ids": [
+      "009100ac:6660"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "アーケードマシン？",
+    "ru": "Игровой автомат?",
+    "en": "An arcade machine?",
+    "ids": [
+      "009100ac:6672"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "簡単に言えば、ゲームセンターのゲーム機だよ。",
+    "ru": "Да. Как те, что стоят в игровых залах.",
+    "en": "Indeed. A game machine such as you might find in an arcade.",
+    "ids": [
+      "009100ac:6684"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "ようするに、体感ゲームというやつか？",
+    "ru": "То есть игра с погружением?",
+    "en": "So this \"experience\" is a video game?",
+    "ids": [
+      "009100ac:6696"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "まあ、そうだな。\r\nただし、そこらの体感ゲームとはワケが違う。\r\nクックックックックッ……",
+    "ru": "Вроде того. Но не как другие подобные игры.\r\nХе-хе-хе...",
+    "en": "In so many words, yes. But this game is utterly unlike any game you've ever played.",
+    "ids": [
+      "009100ac:6708"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "何が違うんだ？",
+    "ru": "Чем отличается?",
+    "en": "What's different about it?",
+    "ids": [
+      "009100ac:6720"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "このマシンはな、\r\nプレイヤーの脳内でゲームを行うんだ。",
+    "ru": "Аппарат позволяет играть прямо у себя в голове!",
+    "en": "This machine allows players to play the game inside their very brains!",
+    "ids": [
+      "009100ac:6732"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "脳内で自分自身が敵と戦う超最新鋭ゲームだ。\r\nこのシートから発せられる特殊な波が脳に\r\n深く作用して、敵とのバトルが展開されるんだ。",
+    "ru": "Это новейшая игра: сражаешься у себя в голове.\r\nОсобые волны от сиденья воздействуют на мозг,\r\nи там возникает бой.",
+    "en": "It uses bleeding-edge technology and special electromagnetic waves to make you feel like you're actually in the game fighting the enemies.",
+    "ids": [
+      "009100ac:6744"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "本当にそんなことができるのか？\r\n仮にそうだとしたら、世紀のゲーム機以前に、\r\n世紀の大発明じゃないか。",
+    "ru": "Это возможно?\r\nТогда это не просто автомат века,\r\nа величайшее изобретение!",
+    "en": "What? If that were possible, it would be the invention of the century. And not just for the gaming world, either...",
+    "ids": [
+      "009100ac:6756"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "キミ、結構頭が良いんだな。\r\nクックックックックッ……\r\n……たしかに大発明だが、大問題もあってな。",
+    "ru": "А ты неглуп, хе-хе...\r\nДа, изобретение великое, но есть и проблемы.",
+    "en": "Perceptive, perceptive. You're quite right about that. It is indeed a great invention, but it's not without its problems...",
+    "ids": [
+      "009100ac:6768"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "何の問題だ？",
+    "ru": "Каких?",
+    "en": "What problems?",
+    "ids": [
+      "009100ac:6780"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "命を懸けた肉弾戦を経験した者にしか、\r\n手ごろな対戦相手が出てこないらしいんだ。",
+    "ru": "Достойные соперники появляются лишь у тех,\r\nкто уже бился не на жизнь, а на смерть.",
+    "en": "It seems that only people who have actually experienced physically fighting for their lives are able to conjure up suitable opponents.",
+    "ids": [
+      "009100ac:6792"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "以前、ゲーム好きの高校生にやらせてみたら、\r\n２０メートルぐらいのドラゴンと戦うハメに\r\nなったらしくてな。泣き叫びながら帰って行った。",
+    "ru": "Однажды играл школьник, любитель игр.\r\nЕму попался двадцатиметровый дракон.\r\nПарень с воплями и слезами убежал домой.",
+    "en": "I tried testing it on a high school student, but he ended up facing a 20-meter, fire-breathing dragon. The poor boy ran home crying.",
+    "ids": [
+      "009100ac:6804"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "それから、私の催眠術だと言い張るやつもいた。\r\n何しろ周囲の誰一人として、このマシンの\r\nスゴさを認めてくれなくてな……",
+    "ru": "Другие уверяли, будто это мой гипноз.\r\nНикто вокруг так и не оценил,\r\nнасколько удивительна эта машина...",
+    "en": "And there was someone else who accused me of using hypnosis to trick him. Like I would use such quackery. But regardless, I can't get anyone to recognize how amazing this is.",
+    "ids": [
+      "009100ac:6816"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "それで売り出せずに倒産したのか？",
+    "ru": "И вы не смогли его продать и обанкротились?",
+    "en": "So you couldn't sell it and went bankrupt?",
+    "ids": [
+      "009100ac:6828"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "まあ、それもあるが……\r\n最大の理由は別の所にある。",
+    "ru": "Отчасти. Но главная причина в другом...",
+    "en": "Well, that was part of why we went bankrupt, but there was another reason as well...",
+    "ids": [
+      "009100ac:6840"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "？",
+    "ru": "Хм?",
+    "en": "Hmm?",
+    "ids": [
+      "009100ac:6852"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "まあ、いいじゃないか。\r\n身の上話はこのぐらいにして、\r\n早速チャレンジしてみるか？",
+    "ru": "Ладно, хватит о моей судьбе.\r\nНу что, попробуешь?",
+    "en": "But that's enough about me. I'm sure you're eager to give my invention a try, am I right?",
+    "ids": [
+      "009100ac:6864"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "……ああ、やってみる。",
+    "ru": "Ладно, попробую.",
+    "en": "Okay, I'll try it.",
+    "ids": [
+      "009100ac:6876"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "何しろケンカが日常という男だからな。\r\nキミなら、丁度いい対戦相手が出て来そうだ。\r\n期待できるな…　クックックッ……",
+    "ru": "Ты ведь дерёшься каждый день.\r\nДумаю, тебе попадётся достойный соперник.\r\nИнтересно, что будет! Хе-хе...",
+    "en": "You fight on a daily basis, don't you? I'm sure you'll be able to generate a suitable opponent. I can't wait to see what happens!",
+    "ids": [
+      "009100ac:6888"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "じゃあ、早速座ってみてくれ。",
+    "ru": "Ну что, садись.",
+    "en": "Now, then. Please sit down.",
+    "ids": [
+      "009100ac:6900"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "さて、始めるぞ。",
+    "ru": "Начинаем.",
+    "en": "Here we go.",
+    "ids": [
+      "009100ac:6972"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "ああ。",
+    "ru": "Ладно.",
+    "en": "All right.",
+    "ids": [
+      "009100ac:6984"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "まだ色々説明したいことがあるんだが、\r\nとりあえず見てもらうのが一番だろう。",
+    "ru": "Ещё многое надо объяснить,\r\nно лучше сам всё увидишь.",
+    "en": "There's still a lot I need to explain, but for now, why don't you just have a look for yourself?",
+    "ids": [
+      "009100ac:6996"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "エントリーには名前を打ち込まなくてはならない。\r\nえーと、名前はなんだったかな？",
+    "ru": "Надо ввести твоё имя. Напомни, как тебя зовут?",
+    "en": "We have to enter your name on the entry screen. What was it you said your name was again?",
+    "ids": [
+      "009100ac:7008"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "桐生だ。",
+    "ru": "Кирю.",
+    "en": "Kiryu.",
+    "ids": [
+      "009100ac:7020",
+      "009100ac:7368"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "Ｋ・Ｉ・Ｒ・Ｙ・Ｕだな。\r\n分かった。",
+    "ru": "К-И-Р-Ю... Понял.",
+    "en": "That's K-I-R-Y-U, correct? Got it.",
+    "ids": [
+      "009100ac:7032"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "このＩＦ７では、\r\n<Color:7>「心」の強さがプレイヤーの体力になるらしい。<Color:Default>",
+    "ru": "В IF7 здоровье игрока зависит от уровня «Духа».",
+    "en": "From what I can tell, a player's health in IF7 depends on what level their \"Soul\" is. Whatever that means.",
+    "ids": [
+      "009100ac:7044"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "<Color:7>「心」を一定以上鍛えていないと\r\n相手の体力がわからない<Color:Default>ようだ。\r\n<Color:7>「心」<Color:Default>の鍛錬を怠るなよ。",
+    "ru": "Если «Дух» недостаточно развит,\r\nне увидишь здоровье соперника.\r\nНе забывай его развивать.",
+    "en": "If your Soul's level isn't high enough, you won't be able to tell how much health your opponent has, so you must ensure that you keep training your Soul.",
+    "ids": [
+      "009100ac:7056"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "<Color:7>「心」を一定以上鍛えていないと\r\n相手の体力がわからない<Color:Default>が……\r\nキミなら大丈夫そうだな。",
+    "ru": "Если «Дух» слаб, не увидишь здоровье соперника.\r\nНо думаю, ты справишься.",
+    "en": "If your Soul's level isn't high enough, you won't be able to tell how much health your opponent has... But I think you'll be just fine.",
+    "ids": [
+      "009100ac:7068"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "ではいくぞ。\r\nレッツ・ブレインバトル！",
+    "ru": "Ну что, бой в мыслях!",
+    "en": "Now, let us get this experiment underway!",
+    "ids": [
+      "009100ac:7080"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "ふむ、キミなら大丈夫そうだな。\r\n１０万円でいいよ。　さっさとよこしな。",
+    "ru": "Хм, ты, похоже, справишься.\r\nДавай 100 000 иен.",
+    "en": "Aaah, you look like a promising subject. Come on, then! I'll take your 100,000 yen now.",
+    "ids": [
+      "009100ac:7116"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "理由もなく金を払える訳は無いだろ。\r\n……１０万円で何を売ってくれるんだ？",
+    "ru": "Просто так денег не отдам.\r\nЧто я получу за 100 000 иен?",
+    "en": "I'm not giving you money for no reason. What exactly am I paying 100,000 yen for?",
+    "ids": [
+      "009100ac:7128"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "……まあ、夢のような「体験」だな。\r\n普通なら、おそらく一生味わえない体験だ。\r\nキミなら、体験できる可能性が高い。",
+    "ru": "Сказочный опыт, какого обычно не испытаешь\r\nза всю жизнь. Думаю, ты справишься.",
+    "en": "An experience, my friend. An experience you could go your entire life without having otherwise... You look the type who could handle it.",
+    "ids": [
+      "009100ac:7140"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "ただ、精神力が無いと到底勝てない戦いだ。\r\n自信があるならさっさと１０万払うがいい。\r\nクックックックックックッ…",
+    "ru": "Без силы духа тебе не победить.\r\nУверен в себе? Тогда давай 100 000 иен.\r\nХе-хе-хе...",
+    "en": "But it's a battle you'll never be able to win without sufficient mental toughness. If you're confident in your strength, I'll take your 100,000 yen now.",
+    "ids": [
+      "009100ac:7152"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "１０万持って来たか？\r\n持ってるならさっさと払うがいい。",
+    "ru": "Принёс 100 000 иен?\r\nЕсли да, тогда давай сюда.",
+    "en": "Did you bring 100,000 yen? If you have it, I must insist you hand it over before we begin.",
+    "ids": [
+      "009100ac:7164"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "金を払ってみるか？",
+    "ru": "(Заплатить ему?..)",
+    "en": "(Should I pay him...?)",
+    "ids": [
+      "009100ac:7176"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "そうか、残念だ。\r\nその気になったら、また来てくれ。",
+    "ru": "Понятно. Жаль... Если передумаешь, возвращайся.",
+    "en": "I see. That's a shame... Come back if you change your mind.",
+    "ids": [
+      "009100ac:7188"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "どうやら手持ちが足りないようだな。\r\nクックックックッ……",
+    "ru": "Похоже, у тебя не хватает денег...",
+    "en": "You don't seem to have enough money...",
+    "ids": [
+      "009100ac:7260"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "金が用意できたら\r\nまた来てくれ。",
+    "ru": "Приходи, когда накопишь.",
+    "en": "Come back when you get enough.",
+    "ids": [
+      "009100ac:7272"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "「<Color:8>１０万円<Color:Default>」支払った",
+    "ru": "Уплачено <Color:8>100 000 иен<Color:Default>.",
+    "en": "You paid <Color:8>100,000 yen<Color:Default>.",
+    "ids": [
+      "009100ac:7344"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "ここに来て初めてのお客さんだ。クックックックッ。\r\nキミ、名前は？",
+    "ru": "Ты мой первый клиент с тех пор,\r\nкак я сюда приехал! Хе-хе...\r\nКак тебя зовут?",
+    "en": "Congratulations, you're my first customer since I arrived here! But don't think too much about that... What's your name?",
+    "ids": [
+      "009100ac:7356"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "桐生君か。私の名前は南田。\r\nちょっと前までは「ドクター南田」と言えば、\r\nちょっと有名だったんだがな。",
+    "ru": "Кирю, значит. Я Минамида.\r\nЕщё недавно «доктор Минамида» был кое-кому\r\nизвестен.",
+    "en": "Kiryu-kun, eh? My name's Minamida. It wasn't so long ago that people from all over the world knew the name \"Doctor Minamida.\"",
+    "ids": [
+      "009100ac:7380"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "……知らないな。\r\nすまん。",
+    "ru": "Никогда не слышал. Извините.",
+    "en": "Never heard of you. Sorry.",
+    "ids": [
+      "009100ac:7392"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "まあ、いいよ。\r\n早速始めようか。",
+    "ru": "Ну и ладно. Начнём?",
+    "en": "You haven't!? Well, never mind. Shall we get started?",
+    "ids": [
+      "009100ac:7404"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "おい、まさかこれが「体験」か？",
+    "ru": "Это ведь не тот «опыт», о котором вы говорили?",
+    "en": "This isn't the \"experience\" you were talking about, is it?",
+    "ids": [
+      "009100ac:7464"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "違う。\r\n全く見たこともないやつらだ。",
+    "ru": "Нет. Впервые этих людей вижу.",
+    "en": "No. I've never seen these men before.",
+    "ids": [
+      "009100ac:7476"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "おいアンタ！\r\nここで「商売」やってるらしいじゃねぇか。",
+    "ru": "Эй, старик! Слышали, ты тут чем-то торгуешь!",
+    "en": "Hey, old man! We hear you're tryin' to sell somethin' here!",
+    "ids": [
+      "009100ac:7488"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "ここが誰のシマか、わかってるんだろうな？",
+    "ru": "Знаешь, чья это территория?",
+    "en": "You know whose territory this is?",
+    "ids": [
+      "009100ac:7500"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "結構高い商品扱ってるらしいじゃないの？\r\n……いったい何をサバいてるんだ？　ええ？",
+    "ru": "Слыхали, дорогим торгуешь.\r\nЧем именно?",
+    "en": "You're sellin' something pretty expensive from what we hear. What is it, anyway?",
+    "ids": [
+      "009100ac:7512"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "んん？\r\nそれは企業秘密だ。\r\n金を払わなければ教えられんな。",
+    "ru": "Хм? Это коммерческая тайна.\r\nНе заплатите ⑬ не расскажу!",
+    "en": "I'm afraid that's a trade secret. I can't tell you unless you pay first!",
+    "ids": [
+      "009100ac:7524"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "ヘッ！　その「企業秘密」ってやつを\r\n一切合財ぶっ壊しに来たのよ。\r\nいやならショバ代払いな！",
+    "ru": "Ха! Мы пришли разнести эту твою «тайну»!\r\nНе хочешь? Плати за крышу!",
+    "en": "Yeah, right! We're here to smash that \"trade secret\" of yours to pieces! Unless you wanna start payin' us protection money, that is!",
+    "ids": [
+      "009100ac:7536"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "払うも何も、破産しててな。\r\nもう、これ以外に持っている物もないし、\r\n稼ぐのはこれからだよ。",
+    "ru": "Я банкрот. Кроме этого, ничего нет.\r\nТолько начал зарабатывать.",
+    "en": "Pay? With what? I have nothing but what you see right here.",
+    "ids": [
+      "009100ac:7548"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "儲かったら払ってやってもいいぞ。\r\n……儲かればの話だがな。",
+    "ru": "Будет прибыль ⑬ могу заплатить.\r\nЕсли будет, конечно.",
+    "en": "But I'm going to be making some money soon... well, hopefully. If things work out, I'll be more than happy to pay you.",
+    "ids": [
+      "009100ac:7560"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "何ぃ!?\r\nコシャクなことを言うじゃねぇか。",
+    "ru": "А?! Что ты, чёрт возьми, несёшь?!",
+    "en": "Huh!? What the hell are you goin' on about!?",
+    "ids": [
+      "009100ac:7572"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "そんなクチをこのシマで聞いたやつの末路は\r\n身体で教えてやるしかねぇかな？",
+    "ru": "Покажем, что бывает за такой тон\r\nна нашей земле!",
+    "en": "We'll teach you not to bring bullshit like that in our territory!",
+    "ids": [
+      "009100ac:7584"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "で、誰のシマなんだ？",
+    "ru": "Чья это территория?",
+    "en": "Whose territory is this?",
+    "ids": [
+      "009100ac:7596"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "……あんちゃん、余計な首は突っ込まない方が\r\n身のためってもんだぜ。",
+    "ru": "Парень, не суйся в чужие дела, целее будешь.",
+    "en": "If you know what's good for you, you won't be stickin' your nose where it don't belong.",
+    "ids": [
+      "009100ac:7620"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "そんな気は無い。\r\nただ、誰のシマかを聞いているだけだ。",
+    "ru": "И не собираюсь. Просто\nспрашиваю, чья территория.",
+    "en": "I don't plan to. I'm just asking whose territory it is.",
+    "ids": [
+      "009100ac:7632"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "聞いてどうするんだよ？",
+    "ru": "Тебе-то что, а?",
+    "en": "What's it to you, huh?",
+    "ids": [
+      "009100ac:7644"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "……まあ、いい。東城会系・白木組だ。\r\nこの辺で知らないヤツはモグりだぜ。",
+    "ru": "Ладно, чёрт с тобой. Это территория семьи Сираги, из клана Тодзё! Нас тут все знают!",
+    "en": "Fine. Whatever. This is the territory of the Shiragi Family, a subsidiary of the Tojo Clan! Everybody knows us around here!",
+    "ids": [
+      "009100ac:7656"
+    ]
+  },
+  {
+    "i": 278,
+    "ja": "何だ？\r\n名前聞いてビビっちまったのか？",
+    "ru": "Что, от названия струсил?",
+    "en": "What? Too scared to talk now?",
+    "ids": [
+      "009100ac:7680"
+    ]
+  },
+  {
+    "i": 279,
+    "ja": "そんなチンケな組は知らんな。",
+    "ru": "Мелкую семью не знаю.",
+    "en": "Never heard of that family.",
+    "ids": [
+      "009100ac:7692"
+    ]
+  },
+  {
+    "i": 280,
+    "ja": "おい、あんちゃん。\r\nナメんのもいい加減にしろ！",
+    "ru": "Эй, парень, хватит нас за дураков держать!",
+    "en": "You watch it, old man. We've been pretty nice up till now, but you're pushin' it!",
+    "ids": [
+      "009100ac:7704"
+    ]
+  },
+  {
+    "i": 281,
+    "ja": "カタギ相手に手荒いマネをするような\r\nチンケな組の名は知らないし、覚える気も無い。",
+    "ru": "Не знаю мелких семей, которые давят мирных.\r\nИ знать их не хочу.",
+    "en": "I don't remember the names of families that use violence to terrorize innocent people.",
+    "ids": [
+      "009100ac:7716"
+    ]
+  },
+  {
+    "i": 282,
+    "ja": "それに俺はそこのオッサンが言う「体験」とやらが\r\n早いところしたいんだ。\r\nこんな慣れた「体験」はごめんだぜ。",
+    "ru": "Хочу скорее испытать то, что обещал этот\r\nгосподин. А такой «опыт» мне давно знаком.",
+    "en": "Anyway, this man promised me an experience like I've never had before, but this isn't it.",
+    "ids": [
+      "009100ac:7728"
+    ]
+  },
+  {
+    "i": 283,
+    "ja": "さっきからゴチャゴチャと意味の分からないことを\r\n言いやがって。\r\n面倒くせぇ！　まとめてやっちまえ！",
+    "ru": "Да что вы тут несёте?\r\nНадоело! Наваляем обоим!",
+    "en": "What the hell are the two of you yappin' about!? I've had enough of this. Let's kick both their asses!",
+    "ids": [
+      "009100ac:7740"
+    ]
+  },
+  {
+    "i": 284,
+    "ja": "プレイしに来た",
+    "ru": "Пришёл поиграть",
+    "en": "I came to play.",
+    "ids": [
+      "009100ac:7764"
+    ]
+  },
+  {
+    "i": 285,
+    "ja": "ルールを教えてくれ",
+    "ru": "Объясните правила",
+    "en": "Tell me the rules.",
+    "ids": [
+      "009100ac:7776"
+    ]
+  },
+  {
+    "i": 286,
+    "ja": "今はやめておく",
+    "ru": "Не сейчас",
+    "en": "Not right now.",
+    "ids": [
+      "009100ac:7788"
+    ]
+  },
+  {
+    "i": 287,
+    "ja": "vs 凶器の戦士",
+    "ru": "Смертоносный воин",
+    "en": "Lethal Warrior",
+    "ids": [
+      "009100ac:7800",
+      "009100ac:7884"
+    ]
+  },
+  {
+    "i": 288,
+    "ja": "vs 欲望の巨人",
+    "ru": "Алчный великан",
+    "en": "Greedy Giant",
+    "ids": [
+      "009100ac:7812",
+      "009100ac:7896"
+    ]
+  },
+  {
+    "i": 289,
+    "ja": "vs 隻眼の魔王",
+    "ru": "Одноглазый демон",
+    "en": "One-Eyed Demon",
+    "ids": [
+      "009100ac:7824",
+      "009100ac:7908"
+    ]
+  },
+  {
+    "i": 290,
+    "ja": "vs 復讐の阿修羅",
+    "ru": "Мстительный берсерк",
+    "en": "Avenging Berserker",
+    "ids": [
+      "009100ac:7836",
+      "009100ac:7920"
+    ]
+  },
+  {
+    "i": 291,
+    "ja": "vs 空蝉の拳神",
+    "ru": "Призрачный бог боя",
+    "en": "Ephemeral Fighting God",
+    "ids": [
+      "009100ac:7848",
+      "009100ac:7932"
+    ]
+  },
+  {
+    "i": 292,
+    "ja": "vs 龍の魔人王",
+    "ru": "Король драконов",
+    "en": "Dragon King",
+    "ids": [
+      "009100ac:7860",
+      "009100ac:7944"
+    ]
+  },
+  {
+    "i": 293,
+    "ja": "やめておく",
+    "ru": "Не сейчас",
+    "en": "Not Now",
+    "ids": [
+      "009100ac:7872",
+      "009100ac:7956"
+    ]
+  },
+  {
+    "i": 294,
+    "ja": "はい",
+    "ru": "Да",
+    "en": "Yes",
+    "ids": [
+      "009100ac:7968",
+      "009100ac:7992",
+      "009100ac:8016",
+      "009100ac:8040",
+      "009100ac:8064",
+      "009100ac:8088"
+    ]
+  },
+  {
+    "i": 295,
+    "ja": "いいえ",
+    "ru": "Нет",
+    "en": "No",
+    "ids": [
+      "009100ac:7980",
+      "009100ac:8004",
+      "009100ac:8028",
+      "009100ac:8052",
+      "009100ac:8076",
+      "009100ac:8100"
+    ]
+  },
+  {
+    "i": 296,
+    "ja": "払う",
+    "ru": "Заплатить",
+    "en": "Pay",
+    "ids": [
+      "009100ac:8112"
+    ]
+  },
+  {
+    "i": 297,
+    "ja": "払わない",
+    "ru": "Не платить",
+    "en": "Don't Pay",
+    "ids": [
+      "009100ac:8124"
+    ]
+  }
+]

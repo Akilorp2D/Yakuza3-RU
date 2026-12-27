@@ -1,0 +1,2831 @@
+[
+  {
+    "i": 0,
+    "ja": "怖いか？\r\n殺されたくなければ金を出せ。",
+    "ru": "Страшно? Если жить хочешь, гони деньги.",
+    "en": "Aw, are you scared? If you don't wanna die, then pay up.",
+    "ids": [
+      "00910036:116"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "か、勘弁してくれ！\r\n僕が何をしたっていうんだ！",
+    "ru": "П-пощади! Я же ничего тебе не сделал!",
+    "en": "Have mercy! I didn't do anything to you!",
+    "ids": [
+      "00910036:128"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "俺の視界に入ったのが運の尽きだったな。\r\n金さえ出せば見逃してやるよ。",
+    "ru": "Не повезло тебе попасться мне на глаза.\r\nГони деньги, и я отпущу.",
+    "en": "Sorry, but your luck ran out when you crossed my path.\r\nPay up now if you want me to let you go.",
+    "ids": [
+      "00910036:140"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "（あれは、ヒットマンのコータローか。\r\n　止めに入らないとまずいことになるな）",
+    "ru": "(Похоже, это наёмник Котаро.\r\nНадо вмешаться, пока не поздно)",
+    "en": "(That must be the hitman Kotaro. I better put a stop\r\nto this before it gets out of hand.)",
+    "ids": [
+      "00910036:152"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "おい、ちょっと待て。",
+    "ru": "Эй, погоди.",
+    "en": "What's going on here?",
+    "ids": [
+      "00910036:164"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "あぁ？\r\n何か用か？",
+    "ru": "А? Тебе чего?",
+    "en": "Huh? What do you want?",
+    "ids": [
+      "00910036:176"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "混ぜて欲しいのか、オッサン。\r\nハハッ！",
+    "ru": "Тоже хочешь в долю, мужик? Ха-ха!",
+    "en": "You lookin' for trouble, old man!? Haha!",
+    "ids": [
+      "00910036:188"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "う、うわぁぁぁぁ！",
+    "ru": "А-а-а!",
+    "en": "Aaaaaaagh!",
+    "ids": [
+      "00910036:200"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "おい、テメェ！",
+    "ru": "Эй, ты!",
+    "en": "Hey! Come back here...!",
+    "ids": [
+      "00910036:212"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "チッ……\r\nまぁいい……",
+    "ru": "Чёрт… Ну и ладно.",
+    "en": "Nrgh... Son of a bitch...",
+    "ids": [
+      "00910036:224"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "邪魔したからには覚悟決まってんだろうな？\r\nオッサン。",
+    "ru": "Раз влез, готовься, мужик.",
+    "en": "Anyway, whatever. Seein' as you crashed my party, I hope\r\nyou're ready, dickhead.",
+    "ids": [
+      "00910036:236"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "何の覚悟だ？",
+    "ru": "К чему готовиться?",
+    "en": "Ready for what?",
+    "ids": [
+      "00910036:248"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "俺は殺し屋だ。\r\n裏の世界では俺を知らない奴はいねぇ。",
+    "ru": "Я наёмный убийца. В преступном мире\r\nменя каждая собака знает.",
+    "en": "I'm a professional killer. Ain't nobody in the underworld\r\nwho hasn't heard about me.",
+    "ids": [
+      "00910036:260"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "いや、知らないが……",
+    "ru": "А я вот впервые слышу…",
+    "en": "Uh, actually, I've never heard of you...",
+    "ids": [
+      "00910036:272"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "ハハッ！\r\nそりゃ、お前が堅気の世界の人間だからだよ。",
+    "ru": "Ха! Ты просто штатский.",
+    "en": "Haha! You must be a civilian, then.",
+    "ids": [
+      "00910036:284"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "お前、コックかなんかだろ？\r\nコックっぽい格好してるもんな！",
+    "ru": "Ты кто, повар? По виду точно повар!",
+    "en": "What are ya, a chef or something? Sure are dressed like one.",
+    "ids": [
+      "00910036:296"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "この服がコックに見えるのか……？",
+    "ru": "По-твоему, это поварская форма?..",
+    "en": "Does this look like a chef's uniform to you?",
+    "ids": [
+      "00910036:308"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "ハハッ！\r\nまぁいい……",
+    "ru": "Ха-ха! Да какая разница…",
+    "en": "Haha! Well, whatever.",
+    "ids": [
+      "00910036:320"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "俺は殺し屋だってのはわかっただろ？\r\nビビったか？",
+    "ru": "Главное, понял, что я убийца? Ну что, страшно?",
+    "en": "But you got the part about me being a professional\r\nkiller, right? You freaked out yet?",
+    "ids": [
+      "00910036:332"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "いや、まったくわからん……",
+    "ru": "Нет, не понял.",
+    "en": "Sorry. I don't follow.",
+    "ids": [
+      "00910036:344"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "ビビったら金出せ。\r\nそうすれば見逃してやるから。",
+    "ru": "Если страшно, гони деньги.\r\nТогда живым уйдёшь.",
+    "en": "Just gimme your money if you're that scared. That way, you\r\nat least make it out with your life intact.",
+    "ids": [
+      "00910036:356"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "俺の言うことは聞こえてないみたいだな……",
+    "ru": "Ты вообще слышишь, что я говорю?..",
+    "en": "Are you listening to a word I'm saying?",
+    "ids": [
+      "00910036:368"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "お前、復讐者のコータローだろ？\r\n何をしているんだ？",
+    "ru": "Ты Котаро из «Мстителей», верно?\r\nЧто ты здесь делаешь?",
+    "en": "You're the Reaper Kotaro, right? What are you\r\ntrying to accomplish here?",
+    "ids": [
+      "00910036:380"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "なっ！\r\nなんで、わいの名前を知っとるんね!?",
+    "ru": "Чего?! Ты откуда моё имя знаешь?!",
+    "en": "What!? How come ya know my name!?",
+    "ids": [
+      "00910036:392"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "わい、自己紹介したっけか？",
+    "ru": "Я чего, представился уже?",
+    "en": "Did I even tell ya my name!?",
+    "ids": [
+      "00910036:404"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "いや、されてはいないが……",
+    "ru": "Нет, не представился…",
+    "en": "No, you didn't...",
+    "ids": [
+      "00910036:416"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "すったら、なんでそげんこと知っとるんね!?",
+    "ru": "Так откель знаешь-то?!",
+    "en": "Then how'd ya know 'bout me!?",
+    "ids": [
+      "00910036:428"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "……口調が変わってるぞ。\r\n大丈夫か？",
+    "ru": "У тебя даже говор поменялся. Всё нормально?",
+    "en": "Why're you talking like that now? You all right?",
+    "ids": [
+      "00910036:440"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "え？",
+    "ru": "А?",
+    "en": "Huh?",
+    "ids": [
+      "00910036:452"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "00910036:464",
+      "00910036:476",
+      "0091003a:508",
+      "0091003b:132",
+      "0091003b:288",
+      "0091003f:400",
+      "00910041:364",
+      "00910044:264",
+      "00910044:360",
+      "00910044:408",
+      "00910044:468",
+      "00910047:208",
+      "00910047:340",
+      "00910047:376",
+      "00910047:400",
+      "00910048:160",
+      "00910048:220",
+      "00910048:328"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "お、俺は殺し屋だ。\r\n金出しな。",
+    "ru": "Я-я убийца. Гони деньги.",
+    "en": "I'm a killer. So cough up some money.",
+    "ids": [
+      "00910036:488"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "いい加減にしろ。\r\n俺と一緒に来てもらう。",
+    "ru": "Хватит. Пойдёшь со мной.",
+    "en": "Give it up. You're coming with me.",
+    "ids": [
+      "00910036:500"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "う、うわぁぁぁぁ!!",
+    "ru": "А-а-а!",
+    "en": "Aaaaaaagh!",
+    "ids": [
+      "00910036:512"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "おい、待て！",
+    "ru": "Стоять!",
+    "en": "Hold it!",
+    "ids": [
+      "00910036:524"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "な、バカな……",
+    "ru": "Не может быть...",
+    "en": "No way...",
+    "ids": [
+      "0091003a:76"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "大人しくついてきてもらうぜ。",
+    "ru": "Ну что, теперь пойдёшь по-хорошему?",
+    "en": "You ready to come along now?",
+    "ids": [
+      "0091003a:88"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "くっ……",
+    "ru": "Чёрт…",
+    "en": "Argh...",
+    "ids": [
+      "0091003a:100"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "こんなところに陣取って\r\nいったい誰を狙っていたんだ？",
+    "ru": "Что ты здесь устроился? Кого высматривал?",
+    "en": "So what were you doing here, anyway? Who were you after?",
+    "ids": [
+      "0091003a:112"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "別に誰も狙ってはいない。\r\nここにいると落ち着く、それだけだ。",
+    "ru": "Никого. Мне здесь просто спокойно.",
+    "en": "Nobody. I'm just here to relax.",
+    "ids": [
+      "0091003a:124"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "嘘をつくな。\r\n誰かを撃とうと思わなければ\r\nわざわざこんなところに来ないだろ。",
+    "ru": "Не ври. Пришёл сюда стрелять?",
+    "en": "Don't lie to me. Why would you come here if you weren't\r\nplanning a hit?",
+    "ids": [
+      "0091003a:136"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "嘘ではない。\r\n俺は用が無いときは必ずここにいる。",
+    "ru": "Не вру. Когда дел нет, я всегда здесь.",
+    "en": "I'm not lying. I come here whenever I get the chance.",
+    "ids": [
+      "0091003a:148"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "ターゲットを狙ってもいないのにこんなところにいて\r\nいったい何が面白いんだ？",
+    "ru": "Что интересного здесь,\r\nесли никого не высматриваешь?",
+    "en": "Why on Earth would you come to a place like this unless you\r\nhad good reason to?",
+    "ids": [
+      "0091003a:160"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "怖いのだよ。\r\n見通しのいいところにいないと。",
+    "ru": "Мне страшно там, где ничего толком не видно.",
+    "en": "I get scared... I don't like being cooped up in places\r\nthat don't have a view of my surroundings.",
+    "ids": [
+      "0091003a:172"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "怖い？",
+    "ru": "Страшно?",
+    "en": "Scared? Did something happen?",
+    "ids": [
+      "0091003a:184"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "俺は重要な任務で狙撃を失敗したことで\r\nヒットマンとしての面目を失った。",
+    "ru": "Я промахнулся на важном задании.\r\nНа моей репутации наёмника это поставило крест.",
+    "en": "I blew an important mission. Completely destroyed my hitman\r\nrep.",
+    "ids": [
+      "0091003a:196"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "建物の隙間を縫って撃とうとしたのだよ。\r\n俺ならできると確信していた。",
+    "ru": "Думал, смогу попасть в цель между зданиями.\r\nБыл уверен в себе.",
+    "en": "I was trying to shoot between buildings. I was sure I\r\ncould do it...",
+    "ids": [
+      "0091003a:208"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "結果、失敗した。\r\n絶対に決めなくてはならなかったのに……",
+    "ru": "А в итоге промахнулся. Тогда\nя не имел права на ошибку…",
+    "en": "But I botched it. And it was a shot I couldn't afford to\r\nmiss...",
+    "ids": [
+      "0091003a:220"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "それ以来、見通しが少しでも悪いと\r\n妙な不安感を覚えるようになった。",
+    "ru": "С тех пор стоит мне оказаться там, где\r\nплохой обзор, как становится не по себе.",
+    "en": "Ever since, I've had this strange, uneasy feeling whenever\r\nI'm in a place that doesn't have a wide-open view.",
+    "ids": [
+      "0091003a:232"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "スナイパーならではのトラウマか。",
+    "ru": "Травма снайпера, значит.",
+    "en": "Sniper post-traumatic stress, then?",
+    "ids": [
+      "0091003a:244"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "まぁ、そんなところだ。\r\nだが、よく考えてみるといい。",
+    "ru": "Вроде того. Но сам посуди.",
+    "en": "Yeah, something like that. Anyway, just think about it.",
+    "ids": [
+      "0091003a:256"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "確かにここは見晴らしはいい。\r\nだが、仮にここから撃ったとして\r\nターゲットに命中すると思うか？",
+    "ru": "Да, отсюда всё хорошо видно.\r\nНо думаешь, я бы отсюда в кого-нибудь попал?",
+    "en": "This place has a clear view, sure. But do you really think I\r\ncould hit a target from here?",
+    "ids": [
+      "0091003a:268"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "無理だろうな。",
+    "ru": "Вряд ли.",
+    "en": "Probably not.",
+    "ids": [
+      "0091003a:280"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "そうだ。\r\nそれが俺は誰も狙ってないという証拠だ。",
+    "ru": "Вот именно. Никого я не высматривал.",
+    "en": "Exactly. So there's no way I could be after anyone.",
+    "ids": [
+      "0091003a:292"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "最近はここにいることが多い。\r\nヒットマンらしいことはしていないな。",
+    "ru": "Я теперь часто здесь бываю.\r\nНе до заказов мне.",
+    "en": "I've been coming here a lot lately. Guess I'm not acting\r\nmuch like a hitman these days...",
+    "ids": [
+      "0091003a:304"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "なるほどな。\r\nお前が極悪人でないことはわかった。",
+    "ru": "Понятно. Не такой уж ты и злодей.",
+    "en": "I see. Guess you're not really a bad guy.",
+    "ids": [
+      "0091003a:316"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "だが、復讐者の情報を持っているのは確かだ。\r\n堅生会に来てもらうぜ。",
+    "ru": "Но ты знаешь кое-что о «Мстителях».\r\nПридётся пройти со мной в ОЧЖ.",
+    "en": "But you still have information we need, so you're going\r\nwith me to the HLA.",
+    "ids": [
+      "0091003a:328"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "こんなところで何をしているんだ？",
+    "ru": "Что ты здесь делаешь?",
+    "en": "What are you doing here?",
+    "ids": [
+      "0091003a:388"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "用が無いなら去ってくれ。\r\n今は人と関わりたくない。",
+    "ru": "Если ничего не нужно, уходи. Не хочу сейчас ни с кем говорить.",
+    "en": "What do you want? Go away. I don't feel like talking to\r\npeople right now.",
+    "ids": [
+      "0091003a:400"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "お前はシュウだな？",
+    "ru": "Ты Сю?",
+    "en": "You must be Shu.",
+    "ids": [
+      "0091003a:412"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "なぜ俺の名前を知っている？\r\nお前は誰だ？",
+    "ru": "Откуда знаешь моё имя? Ты кто?",
+    "en": "How do you know my name? Who are you?",
+    "ids": [
+      "0091003a:424"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "堅生会の者だ。",
+    "ru": "Я из ОЧЖ.",
+    "en": "I'm with the Honest Living Association.",
+    "ids": [
+      "0091003a:436"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "堅生会か……\r\n昔は世話になったこともあったな。",
+    "ru": "ОЧЖ… Когда-то они мне помогли.",
+    "en": "The HLA, huh... I went to them for help once.",
+    "ids": [
+      "0091003a:448"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "だが、今は就職活動はしていない。\r\nすまんが立ち去ってくれ。",
+    "ru": "Но работу я пока не ищу.\nИзвини, оставь меня одного.",
+    "en": "I'm not looking for work right now, though. Could you leave\r\nme alone?",
+    "ids": [
+      "0091003a:460"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "俺は仕事の紹介をしに来たんじゃない。\r\n復讐者を名乗るヒットマンを追って\r\nお前のところに来たんだ。",
+    "ru": "Я не работу пришёл предлагать. Ищу наёмника\r\nиз «Мстителей», след привёл к тебе.",
+    "en": "I'm not here to offer you work. I'm here to find a hitman\r\nwho works for the Reapers.",
+    "ids": [
+      "0091003a:472"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "なんだと？",
+    "ru": "Что?",
+    "en": "What?",
+    "ids": [
+      "0091003a:484",
+      "00910040:300"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "つまらん争いはしたくない。\r\n俺と一緒に堅生会まで出張ってくれないか？",
+    "ru": "Не хочу затевать драку без нужды.\r\nПоедешь со мной в ОЧЖ?",
+    "en": "I don't have time to play games with you. Will you come with\r\nme to the HLA's headquarters?",
+    "ids": [
+      "0091003a:496"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "そんな話に頷けると思っているのか？",
+    "ru": "Ты правда думал, что я так просто соглашусь?",
+    "en": "Did you really think it would be that easy?",
+    "ids": [
+      "0091003a:520"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "なら、力づくにでも同行してもらうぜ。",
+    "ru": "Если надо, я тебя и силой заберу.",
+    "en": "I'm prepared to use force if I have to.",
+    "ids": [
+      "0091003a:532"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "後悔しても知らんぞ。",
+    "ru": "Попробуй. Только потом не жалей.",
+    "en": "You'll regret it if you try.",
+    "ids": [
+      "0091003a:544"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "来たか……",
+    "ru": "Пришёл…",
+    "en": "There you are...",
+    "ids": [
+      "0091003b:60"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "ボスとやらに会わせてもらおうか。",
+    "ru": "Ну, познакомишь меня со своим главарём?",
+    "en": "You gonna let me see this boss of yours or what?",
+    "ids": [
+      "0091003b:72"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "まぁ、そう焦るなよ。",
+    "ru": "Не торопись.",
+    "en": "Patience, my friend, patience.",
+    "ids": [
+      "0091003b:84"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "俺はな、ずっとヒットマンとして最強の座を\r\n欲しいままにしてた。",
+    "ru": "Знаешь, я всегда был\nлучшим среди наёмных убийц.",
+    "en": "You know, as long as I've been a hitman, I've held my place at the top.",
+    "ids": [
+      "0091003b:96"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "俺の強さは天性のもんだ。\r\n努力なんてものは微塵もしてない。",
+    "ru": "Талант от природы. Мне даже\nстараться не приходилось.",
+    "en": "My skills come naturally to me, and killing is effortless.",
+    "ids": [
+      "0091003b:108"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "たくさん殺した。\r\n殺せば殺すだけ金が入って\r\n正直笑いが止まらなかった。",
+    "ru": "Людей я убил немало. За каждого платили.\r\nЧестно говоря, я и нарадоваться не мог.",
+    "en": "I've killed many people. Getting paid for every kill... Honestly, I couldn't stop smiling.",
+    "ids": [
+      "0091003b:120"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "だがな、ある日突然虚しくなった。",
+    "ru": "А потом вдруг стало пусто на душе.",
+    "en": "But then one day, I felt all empty inside.",
+    "ids": [
+      "0091003b:144"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "そこまでの強さを誇っている俺が\r\n金で利用されてる、ってことに気付いたんだ。",
+    "ru": "Я так гордился своей силой, а оказалось,\r\nчто меня просто покупали и использовали.",
+    "en": "I'd always been proud of my strength, but I realized it had just been used.",
+    "ids": [
+      "0091003b:156"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "俺を利用してきた金持ちやヤクザ達\r\n全員に腹が立った。",
+    "ru": "Возненавидел всех, кто меня использовал:\r\nи богачей, и якудза.",
+    "en": "I got upset at all the rich people and yakuza who had used me.",
+    "ids": [
+      "0091003b:168"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "俺が復讐者の一員になったのは\r\nそんなチンケな理由だ。",
+    "ru": "Вот зачем я стал Мстителем.\r\nМелочно, да?",
+    "en": "That's why I joined the Reapers. You might say it's a petty reason, but, hey...",
+    "ids": [
+      "0091003b:180"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "お前は、絶縁されたヤクザじゃないんだな。",
+    "ru": "Значит, из семьи якудза тебя не выгоняли.",
+    "en": "So you weren't one of those yakuza guys who got kicked out of his family.",
+    "ids": [
+      "0091003b:192"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "……にもかかわらず、俺がボスに付き従うのは\r\nボスが教えてくれたからなんだよ。",
+    "ru": "Но я пошёл за главарём.\r\nОн мне объяснил, зачем.",
+    "en": "That's right. But I chose to join up with our boss because of something he said to me.",
+    "ids": [
+      "0091003b:204"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "「復讐しなければならない。\r\n　復讐しなければ、失ったものは取り戻せない」",
+    "ru": "«Ты должен отомстить.\r\nНе отомстишь ⑬ не вернёшь того, что потерял».",
+    "en": "\"You must seek revenge. If you don't reap their souls yourself, you can never regain what you lost.\"",
+    "ids": [
+      "0091003b:216"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "復讐者と名乗るのはそのためか……",
+    "ru": "Так вот почему вы зовёте себя «Мстителями»…",
+    "en": "That's why you call yourselves the Reapers, then?",
+    "ids": [
+      "0091003b:228"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "所詮ヒットマンは雇われなければ\r\n食っていけない職業だ。",
+    "ru": "Наёмный убийца без заказов\nвсё равно не прокормится.",
+    "en": "After all, a hitman can't support himself unless somebody hires him.",
+    "ids": [
+      "0091003b:240"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "利用されることに耐えられなかった俺は\r\n生きる術を失った。",
+    "ru": "Когда мне надоело, что меня используют,\r\nя остался без средств к жизни.",
+    "en": "Once I couldn't bear being used anymore, I lost my only means of making a living.",
+    "ids": [
+      "0091003b:252"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "居場所も、プライドも、同胞も\r\n全てが手の間をすり抜けて消えていった。",
+    "ru": "Мой дом, гордость, товарищи…\r\nВсё утекло сквозь пальцы.",
+    "en": "I had no home, no pride, no friends... It all slipped out of my hands and disappeared.",
+    "ids": [
+      "0091003b:264"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "それを取り戻すために\r\n俺は復讐者として戦ってきたんだ。",
+    "ru": "Я стал Мстителем и дрался,\nчтобы всё это вернуть.",
+    "en": "I've been fighting as a Reaper to take it all back again.",
+    "ids": [
+      "0091003b:276"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "そして、俺はあんたに負けて\r\nまたひとつ大切なものを失った。",
+    "ru": "А когда ты меня победил,\nя потерял ещё кое-что дорогое.",
+    "en": "And when I lost to you, I lost another precious thing:",
+    "ids": [
+      "0091003b:300"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "負けない、という俺の誇りだ。",
+    "ru": "Гордость человека, который\nни разу не проигрывал.",
+    "en": "The pride of never losing to anyone.",
+    "ids": [
+      "0091003b:312"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "誇り、か……",
+    "ru": "Гордость, значит…",
+    "en": "Is your pride that important?",
+    "ids": [
+      "0091003b:324"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "誇りを取り戻すためには\r\nあんたに復讐しなくちゃならないんだよ。",
+    "ru": "Чтобы её вернуть, мне придётся тебе отомстить.",
+    "en": "Yes. I have to get revenge on you to take back that pride.",
+    "ids": [
+      "0091003b:336"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "それで、俺をここに呼び出したわけか。",
+    "ru": "Вот зачем ты меня сюда вызвал.",
+    "en": "That's the real reason you asked me to come here, isn't it?",
+    "ids": [
+      "0091003b:348"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "あんたはボスに会うことはできない。",
+    "ru": "Главаря ты не увидишь.",
+    "en": "Sorry. I guess you won't be meeting the boss after all...",
+    "ids": [
+      "0091003b:360"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "俺がここで息の根を止めるからな!!",
+    "ru": "Потому что я прикончу тебя прямо здесь!",
+    "en": "'Cause you're gonna be dead long before you get the chance!",
+    "ids": [
+      "0091003b:372"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "あ？\r\nオッサン、なんか用か？",
+    "ru": "А? <Italic>Тебе</Italic> чего, дядь?",
+    "en": "Huh? What do <Italic>you</Italic> want, ya old geezer?",
+    "ids": [
+      "0091003e:76"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "口のきき方がなってねぇようだな。\r\nお前、復讐者の紅だろ。",
+    "ru": "Вежливо разговаривать не научили?\r\nТы Курэнай из «Мстителей», верно?",
+    "en": "Didn't anybody ever teach you any manners? You're the\r\nReaper Kurenai, aren't you?",
+    "ids": [
+      "0091003e:88"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "おうよ、俺様こそ「銀の弾丸」こと紅様よ。\r\nんで、なんで俺のこと知ってんだ？",
+    "ru": "Ага! Курэнай по прозвищу Серебряная Пуля.\r\nА откуда ты меня знаешь?",
+    "en": "Damn straight! Kurenai, the Silver Bullet! But how the hell\r\ndo you know about me?",
+    "ids": [
+      "0091003e:100"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "堅生会だ。\r\n黙ってついてきてもらおうか。",
+    "ru": "Я из ОЧЖ.\r\nПойдёшь со мной, без разговоров.",
+    "en": "I'm with the Honest Living Association. I want you to come\r\nwith me.",
+    "ids": [
+      "0091003e:112"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "お？\r\nテメェ、堅生会の人間か？",
+    "ru": "О, так ты из ОЧЖ?",
+    "en": "So you're from the HLA, are ya?",
+    "ids": [
+      "0091003e:124"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "ああ、そうだ。",
+    "ru": "Да, оттуда.",
+    "en": "Yeah, that's right.",
+    "ids": [
+      "0091003e:136"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "ケケ、そうかそうか。\r\nそりゃ都合がいい。",
+    "ru": "Хе-хе. Вот оно что.\r\nКак кстати.",
+    "en": "Heh... Well, well! How convenient!",
+    "ids": [
+      "0091003e:148"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "面白いものを見せてやる。\r\nついて来いよ。",
+    "ru": "Покажу тебе кое-что интересное. За мной.",
+    "en": "It just so happens I got something interesting to show ya.\r\nFollow me.",
+    "ids": [
+      "0091003e:160"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "面白いもの？",
+    "ru": "Что ещё за «интересное»?",
+    "en": "You really think I'm gonna fall for this?",
+    "ids": [
+      "0091003e:172"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "まぁ、いいから。\r\nついて来いって。",
+    "ru": "Да пошли, говорю. Сам увидишь.",
+    "en": "C'mon, man. I swear it's really sweet. Just follow me.",
+    "ids": [
+      "0091003e:184"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "くそ……\r\nどうなってやがる！",
+    "ru": "Чёрт… Да как так?!",
+    "en": "Damn... What kind of monster are you!?",
+    "ids": [
+      "0091003f:76"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "遊びは終わりだ。\r\n観念しやがれ。",
+    "ru": "Игры кончились. Сдавайся.",
+    "en": "Game's over. Give it up.",
+    "ids": [
+      "0091003f:88"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "チッ！\r\n人質でもなんでも勝手に連れて行きやがれ！",
+    "ru": "Тьфу! Забирай своих заложников и вали!",
+    "en": "Hmph! Take your hostages and get the fuck outta here!",
+    "ids": [
+      "0091003f:100"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "寝ぼけてんじゃねぇ。\r\nお前もついて来てもらうぜ。",
+    "ru": "Не прикидывайся. Ты тоже пойдёшь со мной.",
+    "en": "Did you forget? You're coming with me, too.",
+    "ids": [
+      "0091003f:112"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "クソッ！\r\nなんでこう、いつもうまくいかないんだ！",
+    "ru": "Чёрт! Почему вечно ничего не выходит?!",
+    "en": "Son of a bitch! Why does it always fuckin' end up like this for me!?",
+    "ids": [
+      "0091003f:124"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "いつも、ってことは、極道にいたときから\r\nこういう卑劣なことばかりやってたわけか……",
+    "ru": "Вечно? Значит, ещё якудза был,\r\nа уже такие подлости творил…",
+    "en": "Does that mean you've been pulling these kinds of dirty\r\ntricks since your days in the yakuza?",
+    "ids": [
+      "0091003f:136"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "どうせ、こんなことばかりしているから\r\n組を追われるような事になったんだろ？",
+    "ru": "За такие фокусы тебя из семьи и вышвырнули, да?",
+    "en": "If that's the case, I'm not surprised they kicked you out.",
+    "ids": [
+      "0091003f:148"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "やかましい！\r\nテメェに説教される筋合いはねぇ！",
+    "ru": "Заткнись! Не тебе меня жизни учить!",
+    "en": "Shut the fuck up! I don't need no sermon from you!",
+    "ids": [
+      "0091003f:160"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "筋を通してる奴らからすれば\r\nお前みたいなやり方は気に食わないもんだ。",
+    "ru": "Тем, у кого есть принципы,\r\nс такими, как ты, не по пути.",
+    "en": "I can't blame them for not wanting to put up with antics\r\nlike these.",
+    "ids": [
+      "0091003f:172"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "つまはじきにされても\r\n文句は言えねぇよ。",
+    "ru": "Сам виноват, что тебя выгнали.",
+    "en": "I wouldn't want to have anything to do with you, either.",
+    "ids": [
+      "0091003f:184"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "チクショウ……",
+    "ru": "Сволочь…",
+    "en": "Son of a bitch...",
+    "ids": [
+      "0091003f:196",
+      "00910041:100"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "堅生会で少し頭を冷やすんだな。",
+    "ru": "Остынешь в Обществе честной жизни.",
+    "en": "You can go cool off at the HLA.",
+    "ids": [
+      "0091003f:208"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "ゼ、ゼンさん！\r\nあいつッス！",
+    "ru": "Д-Дзэн-сан! Вот он!",
+    "en": "Zen-san! That's the guy!",
+    "ids": [
+      "0091003f:316"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "お前がゼンか……\r\n人質を返してもらうぜ。",
+    "ru": "Ты Дзэн? Отпусти заложников.",
+    "en": "You Zen, then? Hand over the hostages.",
+    "ids": [
+      "0091003f:328"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "まさか乗り込んでくるとは計算外だったが……\r\nまぁいい。",
+    "ru": "Не думал, что ты вломишься\nсюда сам… Ну и ладно.",
+    "en": "I never expected anybody to come barging in here... Well, whatever.",
+    "ids": [
+      "0091003f:340"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "お前がここに来たってことは\r\nこの人質はもう意味がねぇってことだ。",
+    "ru": "Раз ты пришёл, заложники мне больше не нужны.",
+    "en": "Now that you're here, I guess there's no point in keeping these hostages here.",
+    "ids": [
+      "0091003f:352"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "どういう意味だ？",
+    "ru": "В смысле?",
+    "en": "What do you mean?",
+    "ids": [
+      "0091003f:364"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "おい、お前ら！\r\nそいつの相手をしてやれ！",
+    "ru": "Эй, парни! Займитесь им!",
+    "en": "Hey, guys! Come keep this guy company while I deal with\r\nthese hostages.",
+    "ids": [
+      "0091003f:376"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "俺はこの用の無くなった人質を処分する。",
+    "ru": "А я избавлюсь от заложников.",
+    "en": "Show him just how hospitable we are.",
+    "ids": [
+      "0091003f:388"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "大人しく言うことを聞いていれば\r\n全て丸く収まったものを……",
+    "ru": "Послушался бы меня, и всё бы обошлось.",
+    "en": "If only you'd listened to me, you could've walked away\r\nintact.",
+    "ids": [
+      "0091003f:412"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "やれるもんならやってみやがれ。",
+    "ru": "Ну давай, попробуй.",
+    "en": "It's gonna take more than this to keep me back.",
+    "ids": [
+      "0091003f:424"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "なんだと……？",
+    "ru": "Чего сказал?",
+    "en": "What was that?",
+    "ids": [
+      "0091003f:436"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "こんなザコどもで俺を止められると思ってるなら\r\n大間違いだぜ。",
+    "ru": "Если думаешь, что эти слабаки меня остановят,\r\nты сильно ошибаешься.",
+    "en": "I said, you must be crazy if you think these weaklings have\r\nwhat it takes to take me on.",
+    "ids": [
+      "0091003f:448"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "人質に手を出す前に\r\n全員まとめて片付けてやる。",
+    "ru": "Я вас всех уложу, прежде чем\r\nты тронешь заложников.",
+    "en": "I'll clear them all out before you so much as touch those\r\nhostages.",
+    "ids": [
+      "0091003f:460"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "しゃらくせぇ！\r\nなめんじゃねぇぞ、オッサン！",
+    "ru": "Тоже мне герой! Не смей\nнас недооценивать, дядь!",
+    "en": "Hey, asshole! Who're you calling weak, huh!?",
+    "ids": [
+      "0091003f:472"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "くっ……",
+    "ru": "Ух...",
+    "en": "Ugh...",
+    "ids": [
+      "00910040:132"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "お前、覆面をしているんじゃなかったのか？",
+    "ru": "Ты же носил маску?",
+    "en": "Don't you usually wear a mask?",
+    "ids": [
+      "00910040:144"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "極道に身を置いていたときはしていたがな。\r\n今はもうしていない。",
+    "ru": "Когда был якудза, носил. Больше не ношу.",
+    "en": "I used to wear one when I was with the yakuza, but I don't\r\nanymore.",
+    "ids": [
+      "00910040:156"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "なんでしないんだ？\r\n素顔を知られたくないんだろ？",
+    "ru": "Почему? Ты ведь не хотел показывать лицо.",
+    "en": "Why not? I thought you wanted to hide your identity.",
+    "ids": [
+      "00910040:168"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "覆面をつけて私の名を騙った偽者が現れたのだ。\r\nそいつに風評を下げられ、私は組を追われた。",
+    "ru": "Самозванец в маске выдавал себя за меня.\r\nОн спустил мою репутацию под откос,\r\nи семья меня выгнала.",
+    "en": "A masked imposter showed up, pretending to be me. He ruined\r\nmy reputation and got me kicked out of my family.",
+    "ids": [
+      "00910040:180"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "神室町で覆面など\r\n逆に目立つというのもあるがな。",
+    "ru": "Да и в Камурочо маска, наоборот,\r\nсразу бросается в глаза.",
+    "en": "Besides, wearing a mask around Kamurocho just makes you\r\nstick out like a sore thumb.",
+    "ids": [
+      "00910040:192"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "まぁ、それはそうだろうな。",
+    "ru": "Тут не поспоришь.",
+    "en": "I'll give you that.",
+    "ids": [
+      "00910040:204"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "今の神室町で素性を隠そうと思ったら\r\nスーツ姿が一番効果的だ。",
+    "ru": "Если хочешь затеряться в Камурочо,\r\nлучше всего надеть костюм.",
+    "en": "These days, the best way to hide your identity is to wear\r\na suit.",
+    "ids": [
+      "00910040:216"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "この街では、スーツこそ覆面だということだ。",
+    "ru": "В этом районе костюм и есть маска.",
+    "en": "In this city, a suit is a mask of its own.",
+    "ids": [
+      "00910040:228"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "それは一理あるな。",
+    "ru": "Логично.",
+    "en": "You've got a point there.",
+    "ids": [
+      "00910040:240"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "お前は堅生会の者か？",
+    "ru": "Ты из Общества честной жизни?",
+    "en": "Are you with the HLA?",
+    "ids": [
+      "00910040:252"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "ああ、そうだ。",
+    "ru": "Да.",
+    "en": "Yeah, I am.",
+    "ids": [
+      "00910040:264"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "敗れはしたが、私は口を割るつもりはないぞ。",
+    "ru": "Ты меня победил, но я ничего не скажу.",
+    "en": "I'll go with you, but I'm not talking.",
+    "ids": [
+      "00910040:276"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "確かに口は固そうだな。\r\nだが、お前は堅生会を勘違いしているようだ。",
+    "ru": "Язык за зубами держать умеешь.\r\nНо про Общество ты кое-что не понял.",
+    "en": "I know you're probably not the kind of guy to talk, but you've got the wrong idea about the HLA.",
+    "ids": [
+      "00910040:288"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "堅生会は足を洗った奴を支援する組織だ。\r\nお前達の敵じゃない。",
+    "ru": "Мы помогаем бывшим якудза вернуться к обычной\r\nжизни. Мы вам не враги.",
+    "en": "The HLA is an organization that helps ex-yakuza. They're\r\nnot your enemy.",
+    "ids": [
+      "00910040:312"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "口を割らせる、なんていう\r\n荒っぽいことはしない。",
+    "ru": "Никто не будет выбивать из тебя признание.",
+    "en": "They aren't going to force you to confess anything.",
+    "ids": [
+      "00910040:324"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "行ってみれば\r\nお前も気持ちが変わると思うぜ。",
+    "ru": "Заглянешь к нам ⑬ может, и передумаешь.",
+    "en": "Once you meet them, you just might form a different opinion\r\nof them.",
+    "ids": [
+      "00910040:336"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "マ、マジで強ぇ……",
+    "ru": "Д-да ты и правда сильный…",
+    "en": "Man, you're strong...",
+    "ids": [
+      "00910041:76"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "冷たくなるどころか、むしろ体が温まったぜ。",
+    "ru": "Не остыл, а только разогрелся.",
+    "en": "Sorry, but I won't be cold or lifeless anytime soon.",
+    "ids": [
+      "00910041:88"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "確かにあなたの言うとおり\r\n私は高見の見物をしているかもしれませんね。",
+    "ru": "Вы правы. Наверное, кажется, что я наблюдаю\r\nза всем со стороны.",
+    "en": "You're right. I have been watching from a distance.",
+    "ids": [
+      "00910041:112"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "テメェが伊吹か……",
+    "ru": "Так это ты Ибуки…",
+    "en": "You're Ibuki?",
+    "ids": [
+      "00910041:124"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "ただ、私は私のやりかたで\r\n精一杯あなた達と戦っています。",
+    "ru": "Но я борюсь с вами, как умею. Изо всех сил.",
+    "en": "But I'm doing my best to fight you guys in my own way.",
+    "ids": [
+      "00910041:136"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "そしていつか、あなた達にも\r\n私達の考えを理解してもらえると信じています。",
+    "ru": "Верю, что когда-нибудь вы нас поймёте.",
+    "en": "And I believe that someday, you'll come to understand us\r\nbetter...",
+    "ids": [
+      "00910041:148"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "まずは、少しばかり時間をいただいて\r\n私の話を聞いていただけますか？",
+    "ru": "Уделите мне немного времени.\r\nВыслушаете меня?",
+    "en": "But for now, I hope you'll give me a few minutes of your\r\ntime and listen to what I have to say.",
+    "ids": [
+      "00910041:160"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "く、くそ……",
+    "ru": "Ч-чёрт…",
+    "en": "Aw, son of a bitch...",
+    "ids": [
+      "00910041:172"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "桐生さん、ありがとうございます。\r\nあとは私にお任せください。",
+    "ru": "Спасибо, господин Кирю. Дальше я сам.",
+    "en": "Thank you, Kiryu-san. I'll take it from here.",
+    "ids": [
+      "00910041:184"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "あれは、尖鉄を名乗るヒットマンです。\r\n血の気の多い人間だと聞きます。",
+    "ru": "Наёмник, зовущий себя Сэнтэцу.\r\nГоворят, вспыльчивый.",
+    "en": "That's the hitman Sentetsu. I've heard he's a hot-blooded\r\nguy.",
+    "ids": [
+      "00910041:220"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "ちょっと行って来る。\r\n事が済むまでは出てくるなよ。",
+    "ru": "Пойду к нему. Не выходи, пока не закончится.",
+    "en": "I'll go check him out. Don't come out until it's over.",
+    "ids": [
+      "00910041:232"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "堅生会の伊吹！\r\n表へ出て来い！",
+    "ru": "Ибуки из Общества! А ну выйди!",
+    "en": "Ibuki of the HLA! Get your ass out here!",
+    "ids": [
+      "00910041:244"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "堅生会に何か用か？",
+    "ru": "Какое у тебя дело к Обществу?",
+    "en": "What do you want with the HLA?",
+    "ids": [
+      "00910041:256"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "テメェが伊吹か？",
+    "ru": "Ты Ибуки?",
+    "en": "Are you Ibuki?",
+    "ids": [
+      "00910041:268"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "俺は伊吹じゃない。\r\nだが、堅生会に用があるなら俺が聞くぞ。",
+    "ru": "Нет. Но если дело к Обществу, говори со мной.",
+    "en": "No, but if you've got business with the HLA, you can hash\r\nit out with me.",
+    "ids": [
+      "00910041:280"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "ならテメェに用はねぇ。\r\n伊吹呼んで来い。",
+    "ru": "Тогда ты мне не нужен. Зови Ибуки.",
+    "en": "This has nothing to do with you. Get Ibuki the fuck out here.",
+    "ids": [
+      "00910041:292"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "伊吹をどうするつもりだ？",
+    "ru": "Что ты хочешь сделать с Ибуки?",
+    "en": "What do you want with Ibuki?",
+    "ids": [
+      "00910041:304"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "なにやら、やたら強い奴を雇って\r\n仲間をかわいがってくれてるらしいじゃねぇか。",
+    "ru": "Слышал, он нанял крепкого бойца,\r\nи тот моих ребят гоняет.",
+    "en": "I heard he hired some tough guy who's been after our men.",
+    "ids": [
+      "00910041:316"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "高見の見物決め込んでる腰抜けを\r\nこらしめてやろうと思ってな。",
+    "ru": "Сам трус отсиживается в сторонке.\r\nВот я и решил его проучить.",
+    "en": "The cowardly little bitch, watchin' from a distance like\r\nthat! Figured I come beat his ass.",
+    "ids": [
+      "00910041:328"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "なるほどな。",
+    "ru": "Понятно.",
+    "en": "I see.",
+    "ids": [
+      "00910041:340"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "俺がその雇われた強い奴だとしたらどうする？",
+    "ru": "А если он нанял меня?",
+    "en": "What if I told you I was the guy he hired?",
+    "ids": [
+      "00910041:352"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "……そうなのか？",
+    "ru": "Серьёзно?",
+    "en": "Oh, really, now!?",
+    "ids": [
+      "00910041:376"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "ああ。",
+    "ru": "Да.",
+    "en": "Yeah, really.",
+    "ids": [
+      "00910041:388"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "むしろ好都合だ！\r\nテメェをぶっ殺せば話は終わる。",
+    "ru": "Тем лучше! Убью тебя, и дело с концом.",
+    "en": "That makes it easier, then! I'll just kill you instead.",
+    "ids": [
+      "00910041:400"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "冷たくなったテメェを伊吹って野郎に渡して\r\n二度と俺達に手出しできねぇようにしてやるぜ！",
+    "ru": "Принесу Ибуки твой остывший труп.\r\nТогда он больше к нам не полезет!",
+    "en": "As soon as I hand Ibuki your cold, lifeless body, he'll know\r\nnot to meddle in our affairs ever again!",
+    "ids": [
+      "00910041:412"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "……なかなかやるね。\r\nさすがはトージョーカイのボスだ。",
+    "ru": "А ты хорош. Сразу видно ⑬ глава клана Тодзё.",
+    "en": "You're not half bad. No wonder the Tojo Clan made you\r\none of their bosses.",
+    "ids": [
+      "00910042:92"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "今は東城会にはいない。\r\nボスという呼び方もやめてくれ。",
+    "ru": "Я больше не в клане Тодзё.\nИ не зови меня главой.",
+    "en": "I'm not with the Tojo Clan anymore, so you can stop calling me one of their bosses.",
+    "ids": [
+      "00910042:104"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "しかし……\r\n日本刀を使うとは驚いた。",
+    "ru": "А вот увидеть у тебя катану я не ожидал.",
+    "en": "Still, I'm surprised to see you wielding a katana.",
+    "ids": [
+      "00910042:116"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "日本のカタナは、「斬る」ってことに関しては\r\n世界一だよ。",
+    "ru": "У японской катаны нет равных,\r\nкогда надо что-то разрубить.",
+    "en": "When it comes to slicing and dicing, you can't do any\r\nbetter than a Japanese katana.",
+    "ids": [
+      "00910042:128"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "日本に来れば、本場のカタナが\r\nたくさん見れると思ったのに\r\nあんまり見かけないね。",
+    "ru": "Думал, в Японии увижу много настоящих катан,\r\nа их и не встретишь почти.",
+    "en": "I thought I'd see a lot of them when I came to Japan,\r\nbut there don't seem to be many around.",
+    "ids": [
+      "00910042:140"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "そりゃあ、簡単に手に入ったら困るだろ。",
+    "ru": "А если бы они всем подряд доставались,\r\nбыла бы беда.",
+    "en": "They're not all that easy to get a hold of.",
+    "ids": [
+      "00910042:152"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "うーん。\r\nせっかくトージョーカイについて聞ける\r\nチャンスだったのに。",
+    "ru": "Эх, как хотелось расспросить тебя\r\nо клане Тодзё.",
+    "en": "I guess not... Well, it looks like I blew my chance to learn\r\nabout the Tojo Clan.",
+    "ids": [
+      "00910042:164"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "もしかして、お前が復讐者にいるのは\r\n東城会の情報を得るためなのか？",
+    "ru": "Ты вступил в «Мстители»,\r\nчтобы больше узнать о Тодзё?",
+    "en": "Did you join the Reapers just so you could learn about\r\nthe Tojo Clan?",
+    "ids": [
+      "00910042:176"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "そうだよ。\r\nトージョーカイと敵対してるって聞いたからね。\r\n何かいい情報が入るかと思って。",
+    "ru": "Ага. Слышал, они враги клана Тодзё. Думал,\r\nот них можно что-нибудь интересное узнать.",
+    "en": "That's right. I heard they were fighting the Tojo Clan.\r\nThought I could learn some cool shit...",
+    "ids": [
+      "00910042:188"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "カムロチョウが一番情報入るって聞いたから\r\nやってきたんだけど……",
+    "ru": "Говорят, в Камурочо проще всего раздобыть\r\nсведения. Вот я и приехал.",
+    "en": "And they say Kamurocho is the best place to get information,\r\nso that's why I came here.",
+    "ids": [
+      "00910042:200"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "東城会の情報を得てどうするつもりだったんだ？",
+    "ru": "А зачем тебе сведения о клане Тодзё?",
+    "en": "What were you going to do with the information?",
+    "ids": [
+      "00910042:212"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "別に何か事を起こそうってワケじゃないさ。\r\nニッポンのゴクドーってのに興味があっただけさ。",
+    "ru": "Я ничего не замышлял.\r\nМне просто интересны японские якудза.",
+    "en": "I wasn't trying to start any trouble. I was just interested\r\n in the world of the Japanese underground.",
+    "ids": [
+      "00910042:224"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "そうか。\r\nひとまず堅生会ってところに行ってもらうが\r\nそこで東城会の話も少しは聞けると思うぜ。",
+    "ru": "Пойдёшь в Общество честной жизни.\r\nТам, думаю, кое-что о Тодзё тебе расскажут.",
+    "en": "I see. Well, come with me to the HLA for now. Maybe you\r\ncan learn a few things about the Tojo Clan there.",
+    "ids": [
+      "00910042:236"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "興味本位で調べてる程度なら\r\nそれで十分なんじゃないのか？",
+    "ru": "Если дело только в любопытстве,\nтебе этого хватит.",
+    "en": "If your interest in the clan is just mere curiosity,\r\nthen that's the place for you.",
+    "ids": [
+      "00910042:248"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "おぉ！　それはありがたい。\r\n恩に着るよ！",
+    "ru": "О, здорово! Спасибо, я твой должник!",
+    "en": "Hey, that sounds great. I owe you one!",
+    "ids": [
+      "00910042:260"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "ニッポンは凄いな。\r\nこんなものを作ってしまうとは……",
+    "ru": "Вот это Япония… Взять и построить такое!",
+    "en": "Nippon is awesome, man. Look at that building...",
+    "ids": [
+      "00910042:344"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "何階まであるんだ？\r\nひい、ふう、みい……",
+    "ru": "Интересно, сколько этажей? Раз, два, три…",
+    "en": "I wonder how many stories it is? Ichi, ni, san...",
+    "ids": [
+      "00910042:356"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "おい。\r\n何をしているんだ？",
+    "ru": "Эй. Что ты здесь делаешь?",
+    "en": "Hey. What are you trying to accomplish here?",
+    "ids": [
+      "00910042:368"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "カムロチョウの名物、ミレニアムタワーを\r\n見ていたんだよ。",
+    "ru": "Смотрю на Башню Тысячелетия.\r\nДостопримечательность Камурочо, как-никак.",
+    "en": "I'm looking at one of Kamurocho's famous landmarks, the\r\nMillennium Tower...",
+    "ids": [
+      "00910042:380"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "それで、何か用かい？",
+    "ru": "А у тебя ко мне дело?",
+    "en": "Uh, can I help you with something?",
+    "ids": [
+      "00910042:392"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "お前、復讐者のローレンツだな？",
+    "ru": "Ты Лоренц из «Мстителей», да?",
+    "en": "You're the Reaper Lorentz, aren't you?",
+    "ids": [
+      "00910042:404"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "ああ、そうだよ。\r\nキリュウカズマさん。",
+    "ru": "Да, это я, Кирю-сан.",
+    "en": "I sure am. And you're Kazuma Kiryu-san.",
+    "ids": [
+      "00910042:416"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "!!\r\nなぜ俺のことを知っているんだ？",
+    "ru": "Откуда ты меня знаешь?!",
+    "en": "Wait, how do you know my name?",
+    "ids": [
+      "00910042:428"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "私はトージョーカイについて調べに来たのさ。\r\n４番目のボス。",
+    "ru": "Я приехал разузнать о клане Тодзё.\r\nТы ведь его четвёртый глава?",
+    "en": "I came here to learn about the Tojo Clan. You're their\r\nFourth Boss, right?",
+    "ids": [
+      "00910042:440"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "君が来てくれてちょうどよかった。\r\n誰か詳しい人に話を聞こうと思っていたんだよ。",
+    "ru": "Хорошо, что ты пришёл. Я как раз хотел\r\nпоговорить с кем-нибудь, кто в курсе дел.",
+    "en": "You're just the guy I've been looking for. I was hoping I\r\ncould talk to somebody in the know.",
+    "ids": [
+      "00910042:452"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "何の話だ？",
+    "ru": "О чём?",
+    "en": "What about?",
+    "ids": [
+      "00910042:464"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "君しか知らないような\r\nトージョーカイの情報だよ。\r\nわかるだろ？",
+    "ru": "О Тодзё. О том, что знаешь только ты.\r\nПонимаешь?",
+    "en": "I'm looking for information on the Tojo Clan only somebody like you\r\nwould know about, if you know what I mean.",
+    "ids": [
+      "00910042:476"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "俺は今は堅気だ。\r\n裏情報が欲しいなら他をあたるんだな。",
+    "ru": "Я завязал. Нужны секреты ⑬ спроси у другого.",
+    "en": "I'm not in the business anymore. If you want inside\r\ninformation, ask somebody else.",
+    "ids": [
+      "00910042:488"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "そうはいかない。\r\nこんなチャンスはめったにない。",
+    "ru": "Не пойдёт. Такой шанс редко подворачивается.",
+    "en": "That's not gonna cut it. Chances like this don't come along\r\nevery day, you know.",
+    "ids": [
+      "00910042:500"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "話すつもりが無いなら\r\n力づくで口を割らせるまでだ！",
+    "ru": "Не хочешь говорить ⑬ силой развяжу тебе язык!",
+    "en": "If you don't wanna talk, I'll just have to make you!",
+    "ids": [
+      "00910042:512"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "なんつー強さだ……\r\n桁違いだ……",
+    "ru": "Вот это сила… Не мой уровень.",
+    "en": "What are ya, invincible or something? Christ...",
+    "ids": [
+      "00910043:108"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "飛び道具に頼りすぎだな。\r\n懐が完全にお留守だぜ。",
+    "ru": "Ты слишком полагаешься на оружие.\r\nВ ближнем бою совсем не защищаешься.",
+    "en": "You depend too much on your guns. Your close-combat skills\r\nsuffer for it.",
+    "ids": [
+      "00910043:120"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "く、くそぅ……",
+    "ru": "Чёрт...",
+    "en": "Shit...",
+    "ids": [
+      "00910043:132"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "この銃火器の量……\r\nお前が復讐者の武器調達をしているのか？",
+    "ru": "Столько стволов… Это ты их поставляешь\r\n«Мстителям»?",
+    "en": "So many guns... You buy weapons for the Reapers?",
+    "ids": [
+      "00910043:144"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "クク……　まぁな。\r\n俺はヒットマンじゃないからな。",
+    "ru": "Хе-хе. Так и есть. Я же не наёмный убийца.",
+    "en": "Heh... That's right. And I'm not a hitman, just so\r\nyou know.",
+    "ids": [
+      "00910043:156"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "ヒットマンじゃない？",
+    "ru": "Не наёмный убийца?",
+    "en": "You're not?",
+    "ids": [
+      "00910043:168"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "ああ、そうだ。\r\n復讐者のボスとは昔からの付き合いでな。",
+    "ru": "Да. Я давно знаю главаря «Мстителей».",
+    "en": "Yeah, I am. I met the Reaper boss a while back.",
+    "ids": [
+      "00910043:180"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "武器調達は俺の専門分野だからな。\r\nいい話だと思って、飛びついたのよ。",
+    "ru": "Доставать оружие ⑬ моя специальность.\r\nПредложение было выгодное, вот я и согласился.",
+    "en": "Procuring weapons is my specialty. Sounded like a sweet\r\ndeal, so I signed on.",
+    "ids": [
+      "00910043:192"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "復讐者のボスは誰なんだ？",
+    "ru": "Кто у «Мстителей» главный?",
+    "en": "Who is in charge of the Reapers?",
+    "ids": [
+      "00910043:204"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "それは言えねぇなぁ。\r\n顧客情報は大事に守らないとな。",
+    "ru": "Не скажу. Тайна клиента ⑬ дело святое.",
+    "en": "Can't tell you that, now, can I? I'm very careful about\r\nguarding my clients' privacy.",
+    "ids": [
+      "00910043:216"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "（俺が聞いても口を割りそうにないな……\r\n　あとは伊吹に任せるとするか）",
+    "ru": "(Мне он ничего не скажет…\r\nДальше пусть Ибуки с ним разбирается)",
+    "en": "(Looks like that's all I'm gonna get out of him... I'll\r\nleave the rest to Ibuki.)",
+    "ids": [
+      "00910043:228"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "お、おい！\r\nくそ……　情けない奴らだ！",
+    "ru": "Эй! Чёрт, слабаки…",
+    "en": "Hey! You guys are useless!",
+    "ids": [
+      "00910043:288"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "諦めはついたか？",
+    "ru": "Ну что, сдаёшься?",
+    "en": "Had enough yet?",
+    "ids": [
+      "00910043:300"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "お前は私を本気で怒らせたようだな……",
+    "ru": "Теперь ты меня по-настоящему разозлил…",
+    "en": "You're really startin' to piss me off now...",
+    "ids": [
+      "00910043:312"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "直々にぶっ殺してやる！\r\n死にさらせぇ！",
+    "ru": "Сам тебя прикончу! Сдохни!",
+    "en": "I'll kill you myself! Die, you bastard!",
+    "ids": [
+      "00910043:324"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "な、なんだテメェ！\r\nバケモンか！",
+    "ru": "Ты ч-что, чудовище?!",
+    "en": "What are you, some kind of freak...!?",
+    "ids": [
+      "00910043:348"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "ザコが何人いようと同じだ。\r\n諦めて大人しくしやがれ。",
+    "ru": "Сколько мелочи ни выставляй ⑬ всё одно.\r\nСдавайся и не дёргайся.",
+    "en": "Doesn't matter how many small fry you throw at me. Give up already and come with me.",
+    "ids": [
+      "00910043:360"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "く、くそぉ……",
+    "ru": "Ч-чёрт…",
+    "en": "Son of a bitch...",
+    "ids": [
+      "00910043:372"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "うーっす。\r\n鮫島さん、ただいま戻りましたぁ。",
+    "ru": "О, Самэдзима-сан! Я вернулся⑬",
+    "en": "Hey, Samejima-san. I'm back⑬",
+    "ids": [
+      "00910043:384"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "……って、なんスか!?\r\n何事ッスか？",
+    "ru": "Ой! А что тут вообще творится?!",
+    "en": "What the hell!? What's goin' on here!?",
+    "ids": [
+      "00910043:396"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "いいところに帰ってきた！\r\nこいつを血祭りに上げろ！",
+    "ru": "Как раз вовремя! Размажь этого урода!",
+    "en": "You're just in time! Mow this asshole down!",
+    "ids": [
+      "00910043:408"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "あぁ？\r\nよくわかんねぇッスけど、わかりやした。",
+    "ru": "А? Ничего не понял, но ладно!",
+    "en": "Huh? I still don't know what's goin' on, but whatever you say, boss!",
+    "ids": [
+      "00910043:420"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "はじめましてだな！\r\n挨拶代わりに鉛弾くれてやるぜ！",
+    "ru": "Приятно познакомиться! Пуля вместо приветствия!",
+    "en": "Nice to meet ya, mister! Lemme introduce you to my gun!",
+    "ids": [
+      "00910043:432"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "誰だテメェ!!\r\nなに勝手に入ってきてやがる!!",
+    "ru": "Ты кто такой?! Какого чёрта ты сюда вломился?!",
+    "en": "Who the hell are you, barging in here like this!?",
+    "ids": [
+      "00910043:468"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "お前が鮫島か？",
+    "ru": "Ты Самэдзима?",
+    "en": "Are you Samejima?",
+    "ids": [
+      "00910043:480"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "だったらどうする？",
+    "ru": "Ну я. И что?",
+    "en": "What if I am, huh!?",
+    "ids": [
+      "00910043:492"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "堅生会だ。\r\n悪いが、大人しくついて来てもらう。",
+    "ru": "Я из Общества честной жизни.\r\nПойдёшь со мной. Без фокусов.",
+    "en": "I'm with the Honest Living Association. I need you to come\r\nwith me.",
+    "ids": [
+      "00910043:504"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "ハッ、堅生会だぁ？",
+    "ru": "Ха! Из Общества?",
+    "en": "The HLA...!?",
+    "ids": [
+      "00910043:516"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "おい、お前ら！\r\n呼んでねぇ客が来たぞ、出迎えてやれ！",
+    "ru": "Эй, парни! Тут незваный гость.\r\nВстречайте!",
+    "en": "Hey, boys! Looks like we got ourselves an uninvited guest\r\nhere!",
+    "ids": [
+      "00910043:528"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "……なかなかやるね。",
+    "ru": "А ты неплох…",
+    "en": "You're not half bad.",
+    "ids": [
+      "00910044:120"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "まさか、こんなオジサンにやられるとは\r\n思ってもみなかったよ。",
+    "ru": "Не думал, что мне какой-то дядька наваляет.",
+    "en": "I never would've guessed an old geezer like you could beat me.",
+    "ids": [
+      "00910044:132"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "お前、見たところ若く見えるが\r\nなんでこんなことをしているんだ？",
+    "ru": "Ты вроде совсем молодой. Как тебя сюда занесло?",
+    "en": "You look pretty young. How'd you get into this business?",
+    "ids": [
+      "00910044:144"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "別に若いとか関係ないじゃん。",
+    "ru": "Возраст тут ни при чём.",
+    "en": "Age doesn't matter in my line of work.",
+    "ids": [
+      "00910044:156"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "僕はボスに鍛えられたんだよ。\r\n英才教育ってやつかな。",
+    "ru": "Меня сам босс учил.\r\nСчитай, программа для одарённых.",
+    "en": "The boss trained me himself. Some kind of special program for the \"gifted,\" if you will.",
+    "ids": [
+      "00910044:168"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "ボス？\r\n復讐者のトップか？",
+    "ru": "Главарь? Тот, что у «Мстителей» главный?",
+    "en": "Did he, now? He the head of the Reapers?",
+    "ids": [
+      "00910044:180"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "そうだよ。",
+    "ru": "Верно.",
+    "en": "That's right.",
+    "ids": [
+      "00910044:192"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "愛用してる銃も一人前になった証として\r\nボスがプレゼントしてくれたんだ。",
+    "ru": "Этот пистолет подарил босс,\r\nкогда решил, что я стал мастером.",
+    "en": "The gun I'm using was a coming-of-age present from him.",
+    "ids": [
+      "00910044:204"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "お前のボスってのは\r\nいったい、誰なんだ。",
+    "ru": "Кто он такой, твой главарь?",
+    "en": "Who is this guy, exactly?",
+    "ids": [
+      "00910044:216"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "さすがにそれは言えないね。",
+    "ru": "Вот этого точно не скажу.",
+    "en": "You know I can't tell you that.",
+    "ids": [
+      "00910044:228"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "正体バラしたのがボスに知れたら\r\n僕が殺されちゃうからね。",
+    "ru": "Узнает главарь, что я его сдал, и убьёт меня.",
+    "en": "If the boss found out I'd ratted on him, I'd be dead.",
+    "ids": [
+      "00910044:240"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "ちゃんとボスの期待に沿いたかったんだけどな。",
+    "ru": "А я просто хотел оправдать его ожидания.",
+    "en": "...I just wish I could've lived up to his expectations, that's all.",
+    "ids": [
+      "00910044:252"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "（復讐者のボスについての重要な情報を\r\n　持っていそうだ……）",
+    "ru": "(Он, похоже, кое-что знает о главаре\r\n«Мстителей»…)",
+    "en": "(Sounds like he knows some important information about the guy who's running the Reapers...)",
+    "ids": [
+      "00910044:276"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "（伊吹なら手荒な真似をせずに\r\n　聞き出すことができるかもしれないな……）",
+    "ru": "(Может, Ибуки сумеет\nразговорить его без драки…)",
+    "en": "(I bet Ibuki could probably get it outta him without resorting to violence...)",
+    "ids": [
+      "00910044:288"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "くそっ、覚えてやがれ！",
+    "ru": "Чёрт, ты ещё пожалеешь!",
+    "en": "Dammit! We'll remember this!",
+    "ids": [
+      "00910044:348"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "……礼は言わないよ。\r\n頼んじゃいないから。",
+    "ru": "Благодарности не жди.\nЯ тебя не просил помогать.",
+    "en": "Don't expect me to thank you. I didn't ask for your help.",
+    "ids": [
+      "00910044:372"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "それじゃ……",
+    "ru": "Ну, я пошёл.",
+    "en": "I'm out of here.",
+    "ids": [
+      "00910044:384"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "お前は、復讐者のユウトだな？",
+    "ru": "Ты ведь Юто из «Мстителей»?",
+    "en": "Are you the Reaper Yuto?",
+    "ids": [
+      "00910044:396"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "なるほどね。",
+    "ru": "Вот оно что.",
+    "en": "Now I see how it is.",
+    "ids": [
+      "00910044:420"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "僕の正体を知ってて\r\n本当にあいつらを殺すかもしれないから\r\n止めに入ったわけか。",
+    "ru": "Ты знал, кто я, и решил вмешаться,\r\nпотому что я мог их убить. Так?",
+    "en": "You thought I might kill them 'cause you knew who I was. That's why you intervened.",
+    "ids": [
+      "00910044:432"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "……ああ。",
+    "ru": "Верно.",
+    "en": "That's right.",
+    "ids": [
+      "00910044:444"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "大丈夫だよ。\r\n僕は仕事以外では人は殺さないから。",
+    "ru": "Не волнуйся. Вне работы я никого не убиваю.",
+    "en": "Well, don't worry. I don't kill people unless I'm getting paid for it.",
+    "ids": [
+      "00910044:456"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "ただ、残念なことに……",
+    "ru": "Но, к сожалению…",
+    "en": "Unfortunately for you, though...",
+    "ids": [
+      "00910044:480"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "僕の正体を知ってるあんたの口封じ\r\n……ってのは立派な仕事なんだよね。",
+    "ru": "Заткнуть того, кто знает, кто я, ⑬ тоже работа.",
+    "en": "I can get paid for shutting up people who figure out who I am.",
+    "ids": [
+      "00910044:492"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "悪いんだけど、ここで死んでいってよ。",
+    "ru": "Извини, но тебе придётся здесь умереть.",
+    "en": "Nothing personal, but I'm going to have to kill you.",
+    "ids": [
+      "00910044:504"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "ぐっ！\r\nまさか、こんなことが……",
+    "ru": "Ух! Да как же так…",
+    "en": "Ungh! How the hell did that just happen...?",
+    "ids": [
+      "00910047:88"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "よくこれだけ集めたもんだが\r\n所詮は烏合の衆だったようだな。",
+    "ru": "Столько людей собрал, а вышел просто сброд.",
+    "en": "Amazing how you rounded up so many thugs, only to have them scatter like rats.",
+    "ids": [
+      "00910047:100"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "……そう言ってくれるな。\r\n私も烏合の衆の一人として、\r\n組に見限られた人間なのだ。",
+    "ru": "Не надо так. Я и сам был одним из такого\r\nсброда. Семья поставила на мне крест.",
+    "en": "Ouch, that hurts. I've been abandoned before... The last time, I was one of the thugs in the crowd, and my family abandoned us all...",
+    "ids": [
+      "00910047:112"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "どういうことだ？",
+    "ru": "В смысле?",
+    "en": "What do you mean?",
+    "ids": [
+      "00910047:124",
+      "00910047:568",
+      "00910048:256"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "ひたすら己を鍛え上げた私は\r\n自分の力に大きな自信があった。",
+    "ru": "Я столько тренировался, что уже не сомневался\r\nв своей силе.",
+    "en": "I relentlessly trained myself until I was sure of my strength.",
+    "ids": [
+      "00910047:136"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "自分の組のために\r\nひたむきに鍛錬に励んだのだ。",
+    "ru": "Я оттачивал мастерство\nне для себя, а для семьи.",
+    "en": "I focused solely on honing myself and my skills for the sake of my family.",
+    "ids": [
+      "00910047:148"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "力をつけた私には\r\n重要な仕事が回ってくるようになった。\r\n私にとって、それが生きがいだった。",
+    "ru": "Окреп ⑬ мне доверили важные дела.\r\nЯ этим и жил.",
+    "en": "As I became stronger, they started giving me work that was even more important. It gave me purpose.",
+    "ids": [
+      "00910047:160"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "しかし、ある日\r\n敵対していた組と大きな抗争が起こった。",
+    "ru": "А однажды началась большая\nвойна с другой семьёй.",
+    "en": "One day, we got into a big showdown with a rival family.",
+    "ids": [
+      "00910047:172"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "私は要人の暗殺を指示されると思っていた。\r\n重要な役回りは私の仕事だったからだ。",
+    "ru": "Думал, мне поручат убрать\r\nкого-нибудь из их верхушки. Серьёзные\nдела ведь обычно поручали мне.",
+    "en": "I thought my role was gonna be assassinating their key players, since I'd been given those kinds of important roles before.",
+    "ids": [
+      "00910047:184"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "しかし、結論から言えば\r\n私は兵隊の一人として、捨てられたのだ。",
+    "ru": "А в итоге меня, как любого рядового,\r\nпросто бросили.",
+    "en": "But it turns out I was just another disposable pawn to them...",
+    "ids": [
+      "00910047:196"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "夜遊びをして、人に迷惑をかけて\r\nそんなことをしている連中と私は同等に扱われた。",
+    "ru": "Со мной обошлись так же, как с теми, кто ночами\r\nгулял и только доставлял неприятности.",
+    "en": "I was treated just like all the other guys in the crowd, like the ones who only caused trouble and partied all the time...",
+    "ids": [
+      "00910047:220"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "納得できないと同時に\r\n全てを捧げていた組に絶望した。",
+    "ru": "Я отдал семье всё.\r\nНе ожидал, что так в ней разочаруюсь.",
+    "en": "I couldn't take it. I gave everything to my family, but I'd lost all hope.",
+    "ids": [
+      "00910047:232"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "今までの苦労はなんだったのか。\r\n心が折れるとはまさにこのことだ。",
+    "ru": "Зачем я столько старался?\nВот тогда я и сломался.",
+    "en": "What was all that effort even for? It really got to me.",
+    "ids": [
+      "00910047:244"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "言いたいことはよくわかる。",
+    "ru": "Я понимаю, что ты хочешь сказать.",
+    "en": "I understand what you're getting at.",
+    "ids": [
+      "00910047:256"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "だがな\r\nそんなのはよくあることだ。",
+    "ru": "Только такое сплошь и рядом бывает.",
+    "en": "Sadly, that sort of thing happens all the time.",
+    "ids": [
+      "00910047:268"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "組同士が全面衝突となれば\r\n組員はもちろん、トップも命を張ることになる。",
+    "ru": "Когда семьи воюют, жизнью рискуют\r\nи рядовые, и сами главы.",
+    "en": "When it's an all-out conflict, everybody⑬even the boss⑬has his life on the line.",
+    "ids": [
+      "00910047:280"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "なりふりかまってられない場合もあるだろう。",
+    "ru": "Тогда не всегда можно выбирать средства.",
+    "en": "You can't split hairs over those situations.",
+    "ids": [
+      "00910047:292"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "しかし、それでは……!!",
+    "ru": "Но тогда же…!",
+    "en": "Still...",
+    "ids": [
+      "00910047:304"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "なんのために努力してきたのか\r\nわからねぇ、って言うんだろ？",
+    "ru": "Думаешь, что все твои старания были зря?",
+    "en": "You feel like you wasted all that hard work, is that right?",
+    "ids": [
+      "00910047:316"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "お前は、その抗争の中生き残った。\r\nそれは何よりも大きい功績じゃないのか？",
+    "ru": "Ты выжил.\r\nЭто ли не главное достижение?",
+    "en": "Well, you managed to survive the fight, didn't you? Isn't that what matters most?",
+    "ids": [
+      "00910047:328"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "組なんか無くたって\r\n自分の強さに自信を持てばいいだろ。",
+    "ru": "Даже без семьи можешь верить в свою силу.",
+    "en": "Even though you're not in the family anymore, you can still rely on that strength you worked so hard to build up.",
+    "ids": [
+      "00910047:352"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "卑屈になって、復讐に走るなんざ\r\n強いやつのすることじゃないんじゃないのか。",
+    "ru": "По-настоящему сильный человек не станет себя\r\nжалеть и рваться мстить.",
+    "en": "A man who was truly strong wouldn't obsess over some half-baked revenge.",
+    "ids": [
+      "00910047:364"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "お前にとって本当の強さってなんだ？\r\nそれを考えてみろ。",
+    "ru": "Подумай, что для тебя значит настоящая сила.",
+    "en": "What is real strength to you? Think about it.",
+    "ids": [
+      "00910047:388"
+    ]
+  },
+  {
+    "i": 278,
+    "ja": "……そうかも、しれんな。",
+    "ru": "Может, ты и прав…",
+    "en": "You might have a point...",
+    "ids": [
+      "00910047:412"
+    ]
+  },
+  {
+    "i": 279,
+    "ja": "私は、精神修行が\r\nいささか足りなかったのかもしれんな。",
+    "ru": "Пожалуй, дух я закалял не так усердно.",
+    "en": "I always trained my body, but I may have neglected my heart and mind.",
+    "ids": [
+      "00910047:424"
+    ]
+  },
+  {
+    "i": 280,
+    "ja": "堅生会の世話になって\r\n自分を見つめなおすとしよう。",
+    "ru": "Пожалуй, обращусь в Общество честной жизни.\r\nПора разобраться в себе.",
+    "en": "Maybe the HLA can help me take a good, hard look at myself again...",
+    "ids": [
+      "00910047:436"
+    ]
+  },
+  {
+    "i": 281,
+    "ja": "ああ、そうだな。",
+    "ru": "Хорошая идея.",
+    "en": "Sounds good.",
+    "ids": [
+      "00910047:448"
+    ]
+  },
+  {
+    "i": 282,
+    "ja": "お前が剛煉か？",
+    "ru": "Ты Горэн?",
+    "en": "Are you Gohren?",
+    "ids": [
+      "00910047:508"
+    ]
+  },
+  {
+    "i": 283,
+    "ja": "そうだ。\r\n貴様は？",
+    "ru": "Да. А ты кто?",
+    "en": "Yeah. That's me. Who are you?",
+    "ids": [
+      "00910047:520"
+    ]
+  },
+  {
+    "i": 284,
+    "ja": "堅生会の者だ。\r\nお前に話があって来た。",
+    "ru": "Я из Общества честной жизни. Хочу поговорить.",
+    "en": "I'm with the Honest Living Association. I'm here to talk to you.",
+    "ids": [
+      "00910047:532"
+    ]
+  },
+  {
+    "i": 285,
+    "ja": "そうか、では貴様が近頃\r\n同胞を次々と捕らえているという堅生会の男か。",
+    "ru": "Так это ты для Общества ловишь\r\nнаших одного за другим…",
+    "en": "So you're the guy who's been rounding up my buddies for the HLA, huh?",
+    "ids": [
+      "00910047:544"
+    ]
+  },
+  {
+    "i": 286,
+    "ja": "なかなか腕が立つようだが\r\n少々調子に乗りすぎたようだな。",
+    "ru": "Дерёшься неплохо, но уж очень разошёлся.",
+    "en": "I'm impressed, I gotta admit. But you've been getting a little carried away.",
+    "ids": [
+      "00910047:556"
+    ]
+  },
+  {
+    "i": 287,
+    "ja": "ボスは大変お怒りだ。\r\nなんとしてでも堅生会を潰すよう\r\n私に指示を出された。",
+    "ru": "Наш главарь взбешён.\r\nВелел мне любой ценой уничтожить Общество.",
+    "en": "My boss isn't too happy about all this. He ordered me to destroy the HLA by any means necessary.",
+    "ids": [
+      "00910047:580"
+    ]
+  },
+  {
+    "i": 288,
+    "ja": "そして、同胞を捕らえている男……\r\nつまり貴様を八つ裂きにするようにとのことだ。",
+    "ru": "И разорвать на куски того, кто ловит моих\r\nтоварищей. То есть тебя.",
+    "en": "On top of that, he told me to find the bastard who's been capturing our men and tear him limb from limb. Looks like that bastard is you.",
+    "ids": [
+      "00910047:592"
+    ]
+  },
+  {
+    "i": 289,
+    "ja": "当初の手順とは異なるが\r\nまずは貴様に眠ってもらうとしよう。",
+    "ru": "Хотел действовать в другом порядке,\r\nно начну, пожалуй, с тебя.",
+    "en": "I think I'll just carry out my second set of orders first, get you crossed off my to-do list...",
+    "ids": [
+      "00910047:628"
+    ]
+  },
+  {
+    "i": 290,
+    "ja": "ここには私と意志を共有してくれる者達が\r\n５０人集まっている。",
+    "ru": "И пятьдесят человек здесь со мной заодно.",
+    "en": "And there are fifty other guys here who all second that motion.",
+    "ids": [
+      "00910047:640"
+    ]
+  },
+  {
+    "i": 291,
+    "ja": "貴様は果たして\r\n我々の意思に抗うことができるかな？",
+    "ru": "Сможешь всем нам противостоять?",
+    "en": "Think you stand a chance against us?",
+    "ids": [
+      "00910047:652"
+    ]
+  },
+  {
+    "i": 292,
+    "ja": "最後まで聴けっつってんだろ！",
+    "ru": "Да дослушай ты до конца, говорю!",
+    "en": "Listen to the whole thing, dammit!",
+    "ids": [
+      "00910048:148"
+    ]
+  },
+  {
+    "i": 293,
+    "ja": "最後まで、歌わせろよ……",
+    "ru": "Дай мне допеть…",
+    "en": "Just let me finish...",
+    "ids": [
+      "00910048:172"
+    ]
+  },
+  {
+    "i": 294,
+    "ja": "最後まで聴けよ……",
+    "ru": "Дослушай до конца…",
+    "en": "Wait till the end...",
+    "ids": [
+      "00910048:196"
+    ]
+  },
+  {
+    "i": 295,
+    "ja": "……まったく。",
+    "ru": "Ну и ну…",
+    "en": "Oh, for crying out loud...",
+    "ids": [
+      "00910048:232"
+    ]
+  },
+  {
+    "i": 296,
+    "ja": "あんたが大暴れするから\r\n俺まで動かなくちゃいけなくなっただろ。",
+    "ru": "Раз уж ты тут устроил такой разгром,\r\nпридётся и мне вмешаться.",
+    "en": "Now that you caused all this havoc, I'm gonna have to do something about it.",
+    "ids": [
+      "00910048:244"
+    ]
+  },
+  {
+    "i": 297,
+    "ja": "探してんだろ？\r\n……「復讐者」",
+    "ru": "Ты ведь ищешь «Мстителей», да?",
+    "en": "You're looking for the Reapers, right?",
+    "ids": [
+      "00910048:268"
+    ]
+  },
+  {
+    "i": 298,
+    "ja": "お前……",
+    "ru": "А?",
+    "en": "Huh?",
+    "ids": [
+      "00910048:280"
+    ]
+  },
+  {
+    "i": 299,
+    "ja": "今の俺は情報集めが仕事なんだよ。\r\n正直、戦うのとかだるいからさ。",
+    "ru": "Теперь я собираю сведения.\r\nИ, если честно, драться лень.",
+    "en": "I'm in the information business these days. I got bored of fighting.",
+    "ids": [
+      "00910048:292"
+    ]
+  },
+  {
+    "i": 300,
+    "ja": "ここに一日中座ってると\r\n神室町で何が起こってるのかがよくわかる。\r\n絶好の観察ポイントだ。",
+    "ru": "Посиди тут день ⑬ будешь знать всё,\r\nчто творится в Камурочо.\r\nУдобное место для наблюдения.",
+    "en": "If you sit here long enough, you'll know all the things that are going on in Kamurocho. It's the perfect observation point.",
+    "ids": [
+      "00910048:304"
+    ]
+  },
+  {
+    "i": 301,
+    "ja": "ま、あんたのせいで\r\nいつまでも歌ってるわけにもいかなくなったがな。",
+    "ru": "Но из-за тебя сидеть тут и петь уже не выйдет.",
+    "en": "But thanks to you, I can't afford to be singing here anymore.",
+    "ids": [
+      "00910048:316"
+    ]
+  },
+  {
+    "i": 302,
+    "ja": "俺の路上ライブは\r\n今のがラストステージだ。",
+    "ru": "Это было моё последнее выступление на улице.",
+    "en": "That was my last street performance.",
+    "ids": [
+      "00910048:340"
+    ]
+  },
+  {
+    "i": 303,
+    "ja": "俺は、ヒットマン新崎へと戻る。",
+    "ru": "Снова стану наёмным убийцей Синдзаки.",
+    "en": "Time to turn back into the hitman Shinzaki.",
+    "ids": [
+      "00910048:352"
+    ]
+  },
+  {
+    "i": 304,
+    "ja": "お前が新崎だったのか。",
+    "ru": "Так это ты Синдзаки…",
+    "en": "So you were Shinzaki all along...",
+    "ids": [
+      "00910048:364"
+    ]
+  },
+  {
+    "i": 305,
+    "ja": "俺を捕まえに来たんだろうが\r\nそうはいかない。",
+    "ru": "Знаю, ты пришёл схватить меня, но не выйдет.",
+    "en": "I know you're here to catch me, but you don't stand a chance.",
+    "ids": [
+      "00910048:376"
+    ]
+  },
+  {
+    "i": 306,
+    "ja": "ボスにとっちゃ俺は最後の切り札だ。\r\nそれを出すってことはマジで頭に来てるってことだ。",
+    "ru": "Я последний козырь главаря. Если он\r\nпустил меня в ход, то всерьёз взбесился.",
+    "en": "I'm the boss's trump card. When he sends me out, it means he's royally pissed off.",
+    "ids": [
+      "00910048:388"
+    ]
+  },
+  {
+    "i": 307,
+    "ja": "あんたはいずれ殺す。\r\nまた出会うときまで、せいぜい余生を楽しめ。",
+    "ru": "Я ещё тебя убью.\r\nА до новой встречи наслаждайся жизнью.",
+    "en": "We'll kill you soon enough. Until then, enjoy your life while you can.",
+    "ids": [
+      "00910048:400"
+    ]
+  },
+  {
+    "i": 308,
+    "ja": "逃げるのか？",
+    "ru": "Убегаешь?",
+    "en": "You're running away?",
+    "ids": [
+      "00910048:412"
+    ]
+  },
+  {
+    "i": 309,
+    "ja": "当然だ。\r\nあんたが仲間を減らしてくれたおかげで\r\n俺は仕事が山積みだ。",
+    "ru": "Конечно. Ты проредил наши ряды,\r\nи у меня дел по горло.",
+    "en": "Naturally. Now that we're seriously short on men, thanks to you, I've got a ton of work to do.",
+    "ids": [
+      "00910048:424"
+    ]
+  },
+  {
+    "i": 310,
+    "ja": "逃がさんぞ。",
+    "ru": "Не дам тебе уйти.",
+    "en": "I'm not letting you get away.",
+    "ids": [
+      "00910048:436"
+    ]
+  },
+  {
+    "i": 311,
+    "ja": "捕まえてみろよ。\r\nついてこれるもんならな。",
+    "ru": "Ну так поймай. Если догонишь.",
+    "en": "Then try and catch me. If you think you can keep up, that is.",
+    "ids": [
+      "00910048:448"
+    ]
+  }
+]

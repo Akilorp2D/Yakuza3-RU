@@ -1,0 +1,2357 @@
+[
+  {
+    "i": 0,
+    "ja": "……おとなしくしろ！",
+    "ru": "Не двигайся!",
+    "en": "Don't move!",
+    "ids": [
+      "0020014e:124",
+      "00200152:124",
+      "00200211:124",
+      "00200212:124",
+      "00200213:124",
+      "00200214:124",
+      "00200215:124",
+      "00200216:124",
+      "00200217:124",
+      "00200218:124",
+      "00200219:124",
+      "0020021d:124",
+      "0020021e:124",
+      "0020021f:124",
+      "00200220:124",
+      "00200221:124",
+      "00200222:124",
+      "00200223:124",
+      "002003fc:124"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "くそッ……！",
+    "ru": "Чёрт...!",
+    "en": "Dammit!",
+    "ids": [
+      "0020014e:136",
+      "00200152:136",
+      "00200211:136",
+      "00200212:136",
+      "00200213:136",
+      "00200214:136",
+      "00200215:136",
+      "00200216:136",
+      "00200217:136",
+      "00200218:136",
+      "00200219:136",
+      "0020021d:136",
+      "0020021e:136",
+      "0020021f:136",
+      "00200220:136",
+      "00200221:136",
+      "00200222:136",
+      "00200223:136",
+      "002003fc:136",
+      "00200502:136"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "うむ。数秒後TGS用導入開始じゃ。",
+    "ru": "Итак, через несколько секунд начнётся вступление для TGS.",
+    "en": "Now, in just a few seconds, the TGS introduction will begin.",
+    "ids": [
+      "0020040a:60"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "クックックッ……\r\nお前さんこいつに興味があるのかい？",
+    "ru": "Хе-хе-хе...\r\nЗаинтересовался, что ли?",
+    "en": "Hehehe! Curious, aren't ya?",
+    "ids": [
+      "0020040a:96"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "こいつは一体……？",
+    "ru": "Что это такое...?",
+    "en": "What is this thing...?",
+    "ids": [
+      "0020040a:132"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "これが世紀の大発明「ＩＦ７」だ！",
+    "ru": "Это великое изобретение века ⑬ IF7!",
+    "en": "This is my revolutionary invention, the IF7!",
+    "ids": [
+      "0020040a:156"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "さあ、この世紀のマシン「ＩＦ７」に座して\r\n「内なる敵」と戦って来るがいい！\r\n大事なのは精神力だ！わかっているな！？",
+    "ru": "Садись в IF7, машину века,\r\nи сразись с внутренним врагом!\r\nГлавное ⑬ сила духа. Понял?!",
+    "en": "Now then, you're about to fight your inner demons using\r\nmy revolutionary IF7 machine! Your mental fortitude will be\r\nthe key! Got it?",
+    "ids": [
+      "0020040a:168"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "レッツ・ブレインバトル！\r\nクックックックックッ……",
+    "ru": "В бой, битва умов! Хе-хе…",
+    "en": "Let the games begin! Hehehe...",
+    "ids": [
+      "0020040a:180"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "TGS撮影用イベントシーンに移るっちゅよ。\r\nだがしかし現在コメントアウト中っちゅね。",
+    "ru": "Перейдём к сцене для съёмки ролика TGS, чю.\r\nХотя сейчас она закомментирована, чю.",
+    "en": "Eng plz.\r\nEng plz.",
+    "ids": [
+      "0020040e:76"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "僕の動きをよく見て！",
+    "ru": "Внимательно смотри, как я двигаюсь!",
+    "en": "Eng plz.",
+    "ids": [
+      "0020040e:100"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "頭ではなく体で感じるっちゅね！",
+    "ru": "Не думай головой, почувствуй всем телом, чю!",
+    "en": "Eng plz.",
+    "ids": [
+      "0020040e:112"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "こうか……！",
+    "ru": "Вот так…!",
+    "en": "Eng plz.",
+    "ids": [
+      "0020040e:148"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "TGS撮影用にSCN020を立てます。\r\n撮影用イベントシーンに移ります。",
+    "ru": "Запускаем SCN020 для съёмки ролика TGS.\r\nПереходим к сцене для записи.",
+    "en": "Eng plz.\r\nEng plz.",
+    "ids": [
+      "00200420:76"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "ふッ！",
+    "ru": "Фух!",
+    "en": "Eng plz.",
+    "ids": [
+      "00200420:112"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "はッ！",
+    "ru": "Ха!",
+    "en": "Eng plz.",
+    "ids": [
+      "00200420:124"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "その調子ね！",
+    "ru": "Так держать!",
+    "en": "Eng plz.",
+    "ids": [
+      "00200420:148"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "Oh！　桐生サンじゃないデスカ！",
+    "ru": "О! Это же Кирю-сан!",
+    "en": "What's crack-a-lacking, Kiryu-san!",
+    "ids": [
+      "00200464:76"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "マックか。　久しぶりだな。\r\nいつもメールを貰っているが\r\n最高の一枚は撮れたのか？",
+    "ru": "Мак? Давно не виделись.\r\nПисьма твои читал. Ну что,\r\nпоймал идеальный кадр?",
+    "en": "I, uh... Not much, Mack. You ever get that perfect shot you\r\nwere looking for?",
+    "ids": [
+      "00200464:88"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "No　まだサイコーノイチマイは\r\n撮れてないのデース……",
+    "ru": "Нет, пока идеальный кадр\r\nне получился...",
+    "en": "Can't say I did. I've been scouring every last corner of\r\nthis town, but all I've come up with is big fat fistfuls of nothing.",
+    "ids": [
+      "00200464:100"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "そうか。",
+    "ru": "Ясно.",
+    "en": "Sorry to hear that.",
+    "ids": [
+      "00200464:112"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "しかしそう簡単に見つかるものでもないだろう。\r\n俺にできることがあれば協力するぜ。",
+    "ru": "Ну, найти его не так-то просто.\r\nЕсли могу помочь, обращайся.",
+    "en": "I guess you can't expect opportunity to just fall into your\r\nlap, though. Let me know if I can help.",
+    "ids": [
+      "00200464:124"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "アリガトウゴザイマース。",
+    "ru": "Большое спасибо!",
+    "en": "Appreciate that to heaven and high above, Kiryu-san.",
+    "ids": [
+      "00200464:136"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "そういえば……\r\n以前会った時に「とっておきの場所」に\r\n紹介してくれると言っていたな。",
+    "ru": "Кстати, в прошлый раз ты обещал\r\nпоказать мне одно особенное место.",
+    "en": "Hey, by the way. You mentioned some place you wanted to\r\ntake me last time?",
+    "ids": [
+      "00200464:148"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "一体どんな場所なんだ？",
+    "ru": "Что это за место?",
+    "en": "Think you can elaborate?",
+    "ids": [
+      "00200464:160"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "Oh！　桐生サン！\r\nソウデシタ！\r\nトッテオキのサイコーの場所！",
+    "ru": "О, Кирю-сан! Точно!\r\nМоё самое-самое место!",
+    "en": "Oh snap, Kiryu-san! That whole thing just up and slipped my\r\nmind! You bet I'll elaborate!",
+    "ids": [
+      "00200464:172"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "以前神室町に来た時に知り合ったフレンドが\r\n働いている場所デース！",
+    "ru": "Там работает друг, с которым я познакомился\r\nв прошлый приезд в Камурочо.",
+    "en": "It's the hippest, swankiest, rough-and-tumblest joint this\r\nside of the Sea of Japan! And yours truly just so happens to have a buddy bringing home the bacon over there!",
+    "ids": [
+      "00200464:184"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "お前の友人が働いている、か。",
+    "ru": "Значит, там работает твой друг.",
+    "en": "You're... saying he works there, right?",
+    "ids": [
+      "00200464:196"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "イエース！　サイのカワラという場所デース！",
+    "ru": "Йес! Местечко зовётся Чистилищем!",
+    "en": "Dang skippy! Oh, I almost forgot to tell you what it's called... Purgatory! Kinda scary-sounding, huh?",
+    "ids": [
+      "00200464:208"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "何……\r\n賽の河原だと？",
+    "ru": "Что...\r\nЧистилище?!",
+    "en": "...Did you just say Purgatory?",
+    "ids": [
+      "00200464:220"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "イエース！\r\nあの敷地がミーのトッテオキでサイコーで\r\nファンタスティックな場所ネ！",
+    "ru": "Йес!\r\nЭто самое особенное, прекрасное\r\nи фантастическое место!",
+    "en": "Look, I know the name kinda gives you the heebie-jeebies,\r\nbut don't doubt good old Mack! I haven't breathed a sweeter\r\nsip of air than when I first stepped foot in that place!",
+    "ids": [
+      "00200464:232"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "なんだか桐生サンと話していたら\r\nサイコーノイチマイが撮れそうな気が\r\nしてきたデース！",
+    "ru": "Поговорил с вами, Кирю-сан, и поверил,\nчто сумею сделать идеальный кадр!",
+    "en": "Anyway, I get the feeling my perfect shot's just around the\r\ncorner!",
+    "ids": [
+      "00200464:244"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "桐生サンとサイのカワラ……\r\nこの二つがサイコーノイチマイに\r\n繋がっている気がするネ！",
+    "ru": "Кирю-сан и Чистилище…\r\nЧую, и то и другое связано\r\nс идеальным кадром!",
+    "en": "And by around the corner, I of course mean through some weird\r\ndoor in a bathroom stall!",
+    "ids": [
+      "00200464:256"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "桐生サン！\r\nフレンドに話してサイのカワラの準備を\r\nしておくデース！必ずキテクダサーイ！",
+    "ru": "Кирю-сан! С другом подготовим\r\nвсё в Чистилище. Приходите!",
+    "en": "Well, Kiryu-san, gotta run! I'll tell my Purgatory pal\r\nyou're coming, so stop by if you can muster up the courage!",
+    "ids": [
+      "00200464:268"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "お、おい！",
+    "ru": "Э-эй!",
+    "en": "Wait, Mack!",
+    "ids": [
+      "00200464:304"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "やれやれ。\r\nまったく不思議なヤツだ。",
+    "ru": "Вот же дела. Какой странный тип.",
+    "en": "He's... something.",
+    "ids": [
+      "00200464:316"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "賽の河原か……\r\n時間ができたら行ってみるか。",
+    "ru": "Чистилище...\r\nБудет время ⑬ зайду.",
+    "en": "I guess I could swing by Purgatory when I have the time.",
+    "ids": [
+      "00200464:328"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "よう、マック。\r\nまた走らせてもらいに来たぜ。",
+    "ru": "Привет, Мак. Я снова побегать.",
+    "en": "Hey, Mack.\r\nI'm here to run again.",
+    "ids": [
+      "00200465:440"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "Oh！　桐生サン！\r\n桐生サンの走りはパーフェクトに近づきつつあるネ！",
+    "ru": "О! Кирю-сан!\r\nВаш бег уже близок к совершенству!",
+    "en": "Kiryu-san!\r\nYou're getting very close to perfect!",
+    "ids": [
+      "00200465:452"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "ああ……　散々走ったからな。\r\n誰にも負ける気がしないぜ。",
+    "ru": "Ага... Столько бегал, что теперь\r\nне думаю, что кому-нибудь проиграю.",
+    "en": "Well, I've done quite a bit of running, after\r\nall. I don't think anyone can beat me.",
+    "ids": [
+      "00200465:464"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "グレイトデース！",
+    "ru": "Отлично!",
+    "en": "Great!",
+    "ids": [
+      "00200465:476"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "これならもう全力で走ることもないかもな。",
+    "ru": "Теперь, пожалуй, и не придётся\r\nбежать во всю силу.",
+    "en": "In fact, I may never have to run all-out again.",
+    "ids": [
+      "00200465:488"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "見つけたわ～！　ダ～リン！",
+    "ru": "Нашла тебя, ми-и-илый!",
+    "en": "There you are! I finally found you, Sugar Buns!",
+    "ids": [
+      "00200465:500"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "ん？",
+    "ru": "А?",
+    "en": "Huh?",
+    "ids": [
+      "00200465:512"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "お、お前はミチル！　なぜここに……！\r\nお前はアキラとヨリを戻したんじゃ……！？",
+    "ru": "М-Митиру! Почему ты тут...?!\r\nТы ведь снова сошлась с Акирой?!",
+    "en": "M-Michiru! What're you doing here!?\r\nI thought you and Akira got back together...!",
+    "ids": [
+      "00200465:524"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "やっぱりダーリンのこと……忘れられないかもって。\r\nそう思ったら乙女のアンテナがここを指したの……",
+    "ru": "Поняла, что никак не могу тебя забыть,\r\nмилый. Девичье чутьё привело меня сюда…",
+    "en": "I just couldn't get you out of my mind, darling.\r\nAnd I guess my women's intuition led me here.",
+    "ids": [
+      "00200465:536"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "ダ～リン最後に思い出をちょうだい、ああ～ん！！",
+    "ru": "Милый, подари мне что-нибудь\r\nна память напоследок! Ах!",
+    "en": "Please give me one more memory of the two of us!",
+    "ids": [
+      "00200465:548"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "な！　く、くるな！",
+    "ru": "Ч-что! Н-не подходи!",
+    "en": "Hey! Stay back!",
+    "ids": [
+      "00200465:560"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "くそう！　ここは逃げるしかない！",
+    "ru": "Чёрт! Остаётся только бежать!",
+    "en": "Damn! I gotta get the hell outta here!",
+    "ids": [
+      "00200465:572"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "マック！\r\nお前と走るのはまた今度だ！",
+    "ru": "Мак!\r\nПробежимся в другой раз!",
+    "en": "Mack!\r\nI'll have to take a rain check!",
+    "ids": [
+      "00200465:584"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "まって～～ん！",
+    "ru": "Подожди!",
+    "en": "Wait!",
+    "ids": [
+      "00200465:608"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "コ、コレネ！\r\n己が持つ全力を持って走る姿……！",
+    "ru": "Вот оно! Бежит изо всех сил!",
+    "en": "This is it!\r\nYou're finally pushing yourself to your limit!",
+    "ids": [
+      "00200465:632"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "これこそ「<Color:200,255,200,255>サイコーのイチマイ<Color:Default>」デース！",
+    "ru": "Это и есть идеальный кадр!",
+    "en": "This is the perfect shot I've been waiting for!",
+    "ids": [
+      "00200465:644"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "ダ～リンそんなさらに人気のない方に……\r\nもう……",
+    "ru": "Милый, ведёшь меня туда,\r\nгде совсем ни души… Ну ты и шалун!",
+    "en": "Are you trying to lead me to a deserted spot\r\nwhere we can be alone? Oh, Sugar Buns...!",
+    "ids": [
+      "00200465:656"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "く、くるな！",
+    "ru": "Н-не подходи!",
+    "en": "Get away from me!",
+    "ids": [
+      "00200465:668"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "う、うわあああああ…………！！！",
+    "ru": "А-а-а-а!",
+    "en": "Aaaaagh!",
+    "ids": [
+      "00200465:692"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "くッ……　ひどい目にあった……",
+    "ru": "Ух... Ну и досталось мне...",
+    "en": "Ugh... That was terrible...",
+    "ids": [
+      "00200465:752"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "アリガトウデース！　桐生サン！\r\nサイコーのイチマイ、見つけることができたデース！",
+    "ru": "Спасибо, Кирю-сан!\r\nНаконец-то нашёл идеальный кадр!",
+    "en": "Arigato, Kiryu-san!\r\nThanks to you, I was finally able to get it!",
+    "ids": [
+      "00200465:764"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "なに……　見つけたのか！？",
+    "ru": "Что… Нашёл?!",
+    "en": "What...? You mean⑬!?",
+    "ids": [
+      "00200465:776"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "全力で獲物を追い、獲物は全力で逃げる……\r\nアフリカの自然と同じ現象が都会の\r\n神室町でも行われている。まさに大自然のセツリ！",
+    "ru": "Хищник мчится за добычей,\r\nдобыча несётся от него. В Камурочо\r\nвсё как в Африке! Таков закон природы!",
+    "en": "A predator and her prey, both running with all\r\ntheir might. It's just like I saw on the plains\r\nof Africa, but right here in Kamurocho!",
+    "ids": [
+      "00200465:788"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "今の絵こそがサイコーのイチマイだったネ！",
+    "ru": "Вот он, тот самый идеальный кадр!",
+    "en": "That was the perfect shot I've always wanted!",
+    "ids": [
+      "00200465:800"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "……",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "00200465:812"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "でもミーの思い違いが一つあったデース。",
+    "ru": "Но я ошибся в одном.",
+    "en": "But now I realize I was wrong about one thing.",
+    "ids": [
+      "00200465:824"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "きっと今のような大自然のセツリは世界中の\r\n街で起こっているハズ！\r\nサイコーのイチマイは一つだけじゃないねキット！",
+    "ru": "Такие законы природы наверняка действуют\r\nво всех городах мира!\r\nИ идеальный кадр не один!",
+    "en": "This kind of struggle must be going on in cities\r\nall across the world. There's more than just one\r\nperfect shot out there waiting for me!",
+    "ids": [
+      "00200465:836"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "世界中のサイコーのイチマイのため\r\nミーは世界中を駆け巡り続けるデース！",
+    "ru": "Буду продолжать путешествовать по всему миру\r\nв поисках идеальных кадров!",
+    "en": "I'm going to keep traveling around the world in\r\nsearch of more shots like this!",
+    "ids": [
+      "00200465:848"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "もう、勝手にしてくれ……",
+    "ru": "Да делай что хочешь...",
+    "en": "Yeah, you do that...",
+    "ids": [
+      "00200465:860"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "負けたデース。\r\nサスガ桐生サンデース！",
+    "ru": "Я проиграл! Вот это Кирю-сан!",
+    "en": "You really burned my rubber out there, Kiryu-san. I knew if\r\nanyone was gonna run me down, it was you!",
+    "ids": [
+      "00200465:884",
+      "00200465:1064",
+      "00200465:1208",
+      "00200465:1376",
+      "00200465:1604",
+      "00200465:1688",
+      "00200465:1940",
+      "00200465:1976",
+      "00200465:2144"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "初めてのベストタイム！\r\nご褒美にこれをプレゼントするネ！",
+    "ru": "Первый рекорд! Это вам в награду!",
+    "en": "I always knew you were the top dog, Kiryu-san! Here, lemme\r\nslip you a little something as a reward.",
+    "ids": [
+      "00200465:920",
+      "00200465:1244"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "「<Color:8>マックのタリスマン<Color:Default>」を貰った！",
+    "ru": "Получено: <Color:8>Талисман Мака<Color:Default>!",
+    "en": "You got <Color:8>Mack's Talisman<Color:Default>!",
+    "ids": [
+      "00200465:956",
+      "00200465:1172"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "ナイスなベストタイムデース！\r\nご褒美にコレをプレゼントするネ！",
+    "ru": "Отличное время! Вот вам награда!",
+    "en": "Whoa, topping your own score? That's some serious dedication\r\nif I've ever seen it, Kiryu-san! Here, take one of these babies. It'll perk you right back up in no time!",
+    "ids": [
+      "00200465:980",
+      "00200465:1304",
+      "00200465:2072"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "「<Color:8>スタミナンＸＸ<Color:Default>」を貰った！",
+    "ru": "Получено: <Color:8>Стаминан Икс-Икс<Color:Default>!",
+    "en": "You got a <Color:8>Staminan XX<Color:Default>!",
+    "ids": [
+      "00200465:1028",
+      "00200465:1340",
+      "00200465:2108"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "またキテクダサーイ！",
+    "ru": "Приходите ещё!",
+    "en": "Pop on by when you wanna run again!",
+    "ids": [
+      "00200465:1040",
+      "00200465:1352",
+      "00200465:1664",
+      "00200465:2120"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "ご褒美にダッシュ時の呼吸法をオシエルデース！",
+    "ru": "В награду покажу, как дышать на рывке!",
+    "en": "You know, I got this fancy breathing technique I could teach you. Think I learned it from the monks in Tibet... or maybe it was the shamans in the Amazon? Eh, whatever.",
+    "ids": [
+      "00200465:1076"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "これでいつもより長く走れちゃうんでござる！",
+    "ru": "Так вы дольше пробежите!",
+    "en": "Anyway, all you gotta do is breathe in reeeeeal deep. Imagine you're a fleshy balloon, full of nothing but clean mountain air. And then you're done!",
+    "ids": [
+      "00200465:1088"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "「<Color:9>チェイスゲージ<Color:Default>」がアップしました。\r\nより長時間走り続けられるようになります。",
+    "ru": "Ваша <Color:9>шкала выносливости в погоне<Color:Default> увеличилась!\r\nТеперь можно бежать дольше.",
+    "en": "Your <Color:9>chase gauge<Color:Default> has increased! This will let you continue\r\nchase sequences for longer than before.",
+    "ids": [
+      "00200465:1100",
+      "00200465:1412",
+      "00200465:2180"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "更にナント！\r\nユーはベストタイムを叩き出してしまったでござる！",
+    "ru": "И ещё!\r\nТы поставил новый рекорд!",
+    "en": "But wait, there's more! You smashed the record to tiny bits,\r\ntoo!",
+    "ids": [
+      "00200465:1124",
+      "00200465:1436",
+      "00200465:2204"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "初めてのベストタイム！\r\nご褒美にこれもプレゼントするネ！",
+    "ru": "Первый рекорд! И это вам в награду!",
+    "en": "I always knew you were the top dog, Kiryu-san! Here, lemme\r\nslip you a little something as a reward.",
+    "ids": [
+      "00200465:1136",
+      "00200465:2012",
+      "00200465:2216"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "まーたキテクダサーイ！",
+    "ru": "Приходите ещё!",
+    "en": "Pop on by when you wanna run again!",
+    "ids": [
+      "00200465:1184",
+      "00200465:1496",
+      "00200465:1784",
+      "00200465:1952",
+      "00200465:2264"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "「<Color:8>真島の発注書<Color:Default>」を貰った！",
+    "ru": "Получено: <Color:8>Заказ Мадзимы<Color:Default>!",
+    "en": "You got <Color:8>Majima's Order Form<Color:Default>!",
+    "ids": [
+      "00200465:1280",
+      "00200465:1484"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "ご褒美にダッシュ時の呼吸法をオシエルデース！",
+    "ru": "В награду покажу, как дышать на рывке!",
+    "en": "Lemme hit you with another breathing technique. Think I learned this one from a guru out in the forests of India... or was it that witch doctor in Tanzania? Meh, doesn't matter.",
+    "ids": [
+      "00200465:1388"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "これでいつもより長く走れちゃうんでござる！",
+    "ru": "Так вы дольше пробежите!",
+    "en": "Anyway, all you gotta do is breathe even deeeeeper than last time. Fill those lungs 'til it feels like they're gonna pop, then you're golden!",
+    "ids": [
+      "00200465:1400"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "初めてのベストタイム！\r\nご褒美にこれもプレゼントするネ！",
+    "ru": "Первый лучший результат!\nВот тебе подарок за это!",
+    "en": "I always knew you were the top dog, Kiryu-san! Here, lemme\r\nslip you a little something as a reward.",
+    "ids": [
+      "00200465:1448"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "【チェイス５】仮テキスト\r\n負けたデース。\r\nサスガ桐生サンデース！",
+    "ru": "Погоня 5 (временный текст)\r\nЯ проиграл! Вот это Кирю-сан!",
+    "en": "Chase 5 (Temporary text)\r\nYou really burned my rubber out there, Kiryu-san. I knew if\r\nanyone was gonna run me down, it was you!",
+    "ids": [
+      "00200465:1520"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "ご褒美にコレをプレゼントするネ！",
+    "ru": "Вот тебе подарок за это!",
+    "en": "Lemme slap you with a reward!",
+    "ids": [
+      "00200465:1532",
+      "00200465:1616",
+      "00200465:1820",
+      "00200465:1904"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "【チェイス５】仮テキスト\r\n初めて負けたデース。\r\nサスガ桐生サンデース！",
+    "ru": "Погоня 5 (временный текст)\r\nЯ впервые проиграл! Вот это Кирю-сан!",
+    "en": "Chase 5 (Temporary text)\r\nNever lost to anyone out there... but I'm glad you were my\r\nfirst, Kiryu-san!",
+    "ids": [
+      "00200465:1568"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "ご褒美にとっておきのビューティフルな技を\r\nティーチングネ！",
+    "ru": "В награду покажу свой коронный приём!",
+    "en": "Got a shiny new move for you as a reward!",
+    "ids": [
+      "00200465:1580"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "「<Color:8>スタミナンＸ<Color:Default>」を貰った！",
+    "ru": "Получено: <Color:8>Стаминан Икс<Color:Default>!",
+    "en": "You got a <Color:8>Staminan X<Color:Default>!",
+    "ids": [
+      "00200465:1652"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "ご褒美にマック流タックル術のゴクイを\r\nティーチングするネ！",
+    "ru": "В награду покажу, как толкаться по-Маковски!",
+    "en": "Guess it's time I teach you my signature Mack Tackle! Some\r\npeople try to combine the two, call it the Mackle... but I don't talk to those people anymore.",
+    "ids": [
+      "00200465:1700"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "これでタックルをしたときの威力がアップデース！",
+    "ru": "Теперь у вас толчок будет сильнее!",
+    "en": "Anyways, this'll boost the oomph you can put in your tackle! You'll be dragging guys down like you were born to do it!",
+    "ids": [
+      "00200465:1712"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "「<Color:9>タックルの威力<Color:Default>」がアップしました。\r\n相手のゲージをより多く減らすことができます。",
+    "ru": "Ваша <Color:9>сила толчка<Color:Default> увеличилась! Теперь сможете\r\nотнимать у противника больше выносливости.",
+    "en": "Your <Color:9>tackle power<Color:Default> has increased! This will make your tackles\r\nhit harder when you strike an opponent.",
+    "ids": [
+      "00200465:1724"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "さらーニ！　コレもプレゼンツネ！\r\nマックフトッパラでござる！",
+    "ru": "И ещё подарок!\r\nМак сегодня не скупится!",
+    "en": "Oh, and I got a nice little present for you, too! Bow and\r\neverything!",
+    "ids": [
+      "00200465:1736"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "「<Color:8>折りたたみ大金槌<Color:Default>」を貰った！",
+    "ru": "Получено: <Color:8>Складная кувалда<Color:Default>!",
+    "en": "You got a <Color:8>Collapsible Hammer<Color:Default>!",
+    "ids": [
+      "00200465:1772"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "【チェイス３】仮テキスト\r\n負けたデース。\r\nサスガ桐生サンデース！",
+    "ru": "Погоня 3 (временный текст)\r\nЯ проиграл! Вот это Кирю-сан!",
+    "en": "Chase 3 (Temporary text)\r\nYou really burned my rubber out there, Kiryu-san. I knew if\r\nanyone was gonna run me down, it was you!",
+    "ids": [
+      "00200465:1808"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "【チェイス３】仮テキスト\r\n初めて負けたデース。\r\nサスガ桐生サンデース！",
+    "ru": "Погоня 3 (временный текст)\r\nЯ впервые проиграл! Вот это Кирю-сан!",
+    "en": "Chase 3 (Temporary text)\r\nNever lost to anyone out there... but I'm glad you were my\r\nfirst, Kiryu-san!",
+    "ids": [
+      "00200465:1856"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "ご褒美にとっておきの秘儀をプレゼンツデース。",
+    "ru": "В награду поделюсь особым секретом!",
+    "en": "Got a shiny secret for you as a reward!",
+    "ids": [
+      "00200465:1868"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "【チェイス２】仮テキスト\r\n負けたデース。\r\nサスガ桐生サンデース！",
+    "ru": "Погоня 2 (временный текст)\r\nЯ проиграл! Вот это Кирю-сан!",
+    "en": "Chase 2 (Temporary text)\r\nYou really burned my rubber out there, Kiryu-san. I knew if\r\nanyone was gonna run me down, it was you!",
+    "ids": [
+      "00200465:1892"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "「<Color:8>百光丸<Color:Default>」を貰った！",
+    "ru": "Получено: <Color:8>Меч Хяккомару<Color:Default>!",
+    "en": "You got a <Color:8>Radiant Sword<Color:Default>!",
+    "ids": [
+      "00200465:2048",
+      "00200465:2252"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "ご褒美にダッシュ時の呼吸法をオシエルデース！",
+    "ru": "В награду покажу, как дышать на рывке!",
+    "en": "One last technique for you. Got this special from an Irish Wiccan in the emerald fields... or was it that hippie in California? You could smell that peace mobile coming a mile away, lemme tell you.",
+    "ids": [
+      "00200465:2156"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "これでいつもより長く走れちゃうんでござる！",
+    "ru": "Так вы дольше пробежите!",
+    "en": "Anyway, breathe in extra deep, and keep that air on lockdown up in your lungs. Channel your inner hippie, y'know? And that's all you gotta do!",
+    "ids": [
+      "00200465:2168"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "ハハハ、ザンネンだったデース！\r\nミーの勝ちデース！",
+    "ru": "Ха-ха-ха! Не повезло!\r\nЯ победил!",
+    "en": "Too bad, so sad! Looks like Mack came out on top!",
+    "ids": [
+      "00200465:2288"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "くそ。\r\nまた挑戦するか。",
+    "ru": "Чёрт. Может, ещё раз?",
+    "en": "Dammit. I'll get you next time, Mack.",
+    "ids": [
+      "00200465:2300"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "ゴキゲンヨウ、桐生サン。\r\n今日はどうしますカー？",
+    "ru": "Здравствуйте, Кирю-сан.\r\nЧто сегодня будем делать?",
+    "en": "Howdy there, Kiryu-san. What flavor of Mack you looking for\r\ntoday?",
+    "ids": [
+      "00200465:2324"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "オーケーヨ！",
+    "ru": "Окей!",
+    "en": "Okey-dokey!",
+    "ids": [
+      "00200465:2348",
+      "00200465:2468",
+      "00200465:2612",
+      "00200465:2756",
+      "00200465:2876"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "オクダサーン！　ヨロシクネ！",
+    "ru": "Окуда-сан! Рассчитываю на тебя!",
+    "en": "We're ready to groove, Okuda-san!",
+    "ids": [
+      "00200465:2360",
+      "00200465:2480",
+      "00200465:2624",
+      "00200465:2768",
+      "00200465:2888"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "おう、まかせておけ。",
+    "ru": "Ага, положись на меня.",
+    "en": "Just a second!",
+    "ids": [
+      "00200465:2372",
+      "00200465:2492",
+      "00200465:2636",
+      "00200465:2780",
+      "00200465:2900"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "準備はイイデスカー？\r\n桐生サン。",
+    "ru": "Готовы, Кирю-сан?",
+    "en": "You pumped for this, Kiryu-san?",
+    "ids": [
+      "00200465:2432",
+      "00200465:2552",
+      "00200465:2696",
+      "00200465:2840",
+      "00200465:2960"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "ベストなタイムを出したらミーから\r\nプレゼンツがあるネ！\r\nハリキッテくだサーイ！",
+    "ru": "Поставишь лучший результат ⑬\r\nполучишь от меня подарок! Постарайся!",
+    "en": "Well you better be! I got a big honking present for you if\r\nyou can smash the record! Good luck!",
+    "ids": [
+      "00200465:2444",
+      "00200465:2564",
+      "00200465:2852",
+      "00200465:2972"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "修行３が選択された。チェイスへ。",
+    "ru": "Выбрана тренировка 3. Переход к погоне.",
+    "en": "Training 3 selected. Go to chase.",
+    "ids": [
+      "00200465:2588"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "ミーに勝てたらプレゼンツがあるネ！\r\nハリキッテくだサーイ！",
+    "ru": "Если победишь меня, будет подарок!\r\nПостарайся!",
+    "en": "Well you better be! I'll give you a be-a-utiful little\r\npresent if you can beat me out there. Good luck!",
+    "ids": [
+      "00200465:2708"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "修行５が選択された。チェイスへ。",
+    "ru": "Выбрана тренировка 5. Переход к погоне.",
+    "en": "Training 5 selected. Go to chase.",
+    "ids": [
+      "00200465:2732"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "各コースをクリアするとチェイスが有利になる技を\r\n覚えることができ、更に選択できるコースが増えます。\r\n\r\n各コースでベストタイムを更新すると\r\nマックからアイテムを貰うことができます。\r\n（フォーメーションBはタイムの記録がありませんので\r\nコースをクリアすることでアイテムが貰えます）",
+    "ru": "За каждый пройденный курс получаете\r\nприём для погонь и открываете новые курсы.\r\n\r\nЗа новый рекорд Мак даёт особый предмет.\r\nВ тренировке B нет учёта времени:\r\nтам предмет дают за прохождение.",
+    "en": "Clear Mack's trainings to earn skills that will help you\r\nin future chases. This will also unlock the next training.\r\n\r\nBeat the records to get special items!\r\n(Training B has no records, so you will\r\nget an item just for clearing the course.)",
+    "ids": [
+      "00200465:2996"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "このコースは初心者用お試しコースデース！",
+    "ru": "Этот курс для новичков!",
+    "en": "This one's easy-peasy!",
+    "ids": [
+      "00200465:3008"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "このコースはユーがひたすらミーから\r\n逃げるコースネ！\r\n逃げ切れたら勝ちデース。",
+    "ru": "Здесь ты будешь всё время убегать от меня!\r\nСможешь оторваться ⑬ победишь!",
+    "en": "We're flipping the script in this one: instead of you coming\r\nfor me, it'll be me biting at your ankles! Escape to win!",
+    "ids": [
+      "00200465:3020"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "曲がりくねったコースでユーは\r\nミーをキャッチミーOK！？\r\nちょっと難しいデース。",
+    "ru": "На этой извилистой трассе\r\nпопробуй меня поймать! Будет посложнее.",
+    "en": "This one's got curves for days, man! I'll warn you, catching\r\nme's gonna take every last drop you got in the tank!",
+    "ids": [
+      "00200465:3032"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "このコースで最高のミーをミセルネ！",
+    "ru": "На этом курсе я покажу всё, на что способен!",
+    "en": "You ready to see my final form, Kiryu-san?",
+    "ids": [
+      "00200465:3044"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "ここについて簡単に説明するデース。",
+    "ru": "Сейчас коротко объясню, как всё устроено.",
+    "en": "Hit me up here if you want the deets on how this all works.",
+    "ids": [
+      "00200465:3056"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "マックとの楽しい会話を終了するでござる。",
+    "ru": "На этом заканчиваем весёлую беседу с Маком.",
+    "en": "What, you tired of talking to little old me?",
+    "ids": [
+      "00200465:3068"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "Oh！　イツデモ待ってるでござーる！",
+    "ru": "О! Буду ждать, приходи в любое время!",
+    "en": "Smell ya later, Kiryu-san! I'll be here when you come back!",
+    "ids": [
+      "00200465:3080"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "Oh！　桐生サン！\r\n待ってたデース！",
+    "ru": "О, Кирю-сан!\r\nЖдал вас!",
+    "en": "Kiryu-san! Just the guy I wanted to see! And, conveniently\r\none of the only dudes who even knows about this place!",
+    "ids": [
+      "00200465:3092"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "ああ。　来たぜ。",
+    "ru": "Ага, вот и я.",
+    "en": "...Yeah. Here I am.",
+    "ids": [
+      "00200465:3104"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "まずはここを教えてくれた\r\nミーのトッテオキのフレンドを紹介するネ！",
+    "ru": "Сперва познакомлю вас с моим особенным другом,\r\nкоторый рассказал мне об этом месте!",
+    "en": "Well without further ado, it's time you get acquainted with\r\nthat friend I was telling you about!",
+    "ids": [
+      "00200465:3116"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "オクダサーン！",
+    "ru": "Окуда-сан!",
+    "en": "Come on out here, Okuda-san!",
+    "ids": [
+      "00200465:3128"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "おう、マック。\r\n俺に紹介したいヤツってのはコイツか？",
+    "ru": "Ага, Мак. Это тот,\r\nс кем ты хотел меня познакомить?",
+    "en": "Hey, Mack. This the guy?",
+    "ids": [
+      "00200465:3152"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "ん、その格好……\r\nここの真島組のモンか？",
+    "ru": "Судя по одежде…\r\nТы из семьи Мадзимы, да?",
+    "en": "Hold on a second. You're one of Majima's men, aren't you?",
+    "ids": [
+      "00200465:3164"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "あ、あなたは桐生さん！",
+    "ru": "А, вы же Кирю-сан!",
+    "en": "I, er... Oh, Kiryu-san!",
+    "ids": [
+      "00200465:3176"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "マックが紹介したい人ってのは\r\n桐生さんだったんですか……！",
+    "ru": "Значит, Мак хотел познакомить меня\r\nс Кирю-саном...!",
+    "en": "Mack said his new pal was a tough cookie, but I would never\r\nhave guessed it'd be you.",
+    "ids": [
+      "00200465:3188"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "自分はここの建設主任を務めさせて貰っている\r\n奥田といいます。",
+    "ru": "Меня зовут Окуда. Работаю здесь\r\nруководителем строительства.",
+    "en": "Anyway, the name's Okuda. I supervise the construction\r\naround here... though as you can see there hasn't been much of that going on of late.",
+    "ids": [
+      "00200465:3200"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "Oh！　二人はオトモダチだったデスカー？",
+    "ru": "О! Так вы уже знакомы?!",
+    "en": "Hold up, you two know each other!?",
+    "ids": [
+      "00200465:3212"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "マック、この人はな……",
+    "ru": "Мак, это он…",
+    "en": "Oh, er, Mack... This guy, he's the Dr⑬",
+    "ids": [
+      "00200465:3224"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "まあまて。言わなくていいさ。",
+    "ru": "Погоди. Не надо.",
+    "en": "You can stop right there.",
+    "ids": [
+      "00200465:3236"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "は、はい！",
+    "ru": "Д-да!",
+    "en": "Of course, sir!",
+    "ids": [
+      "00200465:3248"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "Oh！　ソデ振り合ったがサイゴの縁！\r\nミーのフレンドはサイコーの繋がりデース！",
+    "ru": "О, мир тесен!\r\nМоих друзей связывает крепкая дружба!",
+    "en": "Man, I just knew you two'd get along like peas in a pod!\r\nHeck, you're practically wearing the same threads, too!",
+    "ids": [
+      "00200465:3260"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "フ……　相変わらず訳の判らない理屈だな。\r\nで、ここには何があるんだ？",
+    "ru": "Хех... Логика у тебя всё такая же непонятная.\r\nИ что здесь есть?",
+    "en": "Heh, always the optimist. So, what are we doing here?",
+    "ids": [
+      "00200465:3272"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "とっておきの場所と言われれば確かにそうなんだが……",
+    "ru": "Особенным это место и правда можно назвать...",
+    "en": "The whole place looks kinda...",
+    "ids": [
+      "00200465:3284"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "この敷地自体には何もないようだが、何かあるのか？",
+    "ru": "Но на самой площадке вроде пусто. Что тут?",
+    "en": "Empty.",
+    "ids": [
+      "00200465:3308"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "オクダサーン！　イッチョ頼みますデース！",
+    "ru": "Окуда-сан! Давай, как договаривались!",
+    "en": "Maybe for now! Bring it out, Okuda-san!",
+    "ids": [
+      "00200465:3320"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "おう！任せときな！",
+    "ru": "Ага! Предоставь это мне!",
+    "en": "Aye aye, Mack!",
+    "ids": [
+      "00200465:3332"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "おい、野郎ども！フォーメーションAだ！",
+    "ru": "Эй, ребята! Тренировка A!",
+    "en": "Training Formation A, move out!",
+    "ids": [
+      "00200465:3344"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "押忍！！！！！",
+    "ru": "Есть!",
+    "en": "Yes, sir!",
+    "ids": [
+      "00200465:3368"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "ドウデスカー？桐生サン",
+    "ru": "Ну как, Кирю-сан?",
+    "en": "So, Kiryu-san? Is it everything you ever hoped and dreamed?",
+    "ids": [
+      "00200465:3404"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "これは……すごいな。",
+    "ru": "Вот это... впечатляет.",
+    "en": "I... don't know what to say. It's incredible.",
+    "ids": [
+      "00200465:3416"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "マックがサイコーのイチマイってのを\r\n撮るのに必要だって聞いてたんですが\r\nまさか桐生さんが来るなんて。",
+    "ru": "Мак говорил, что это нужно для идеального\nкадра. Не ожидал увидеть вас, Кирю-сан!",
+    "en": "All for Mack and his perfect shot. My boys have been working\r\ntheir routines, trying to get the set-up juuust right.",
+    "ids": [
+      "00200465:3428"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "部下にも手伝わせやした。",
+    "ru": "Даже ребят своих подключил.",
+    "en": "I had no idea you'd be lending a hand with this, too, Kiryu-san.",
+    "ids": [
+      "00200465:3440"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "前に桐生サンの走る姿を見てピンときたデース。",
+    "ru": "Когда раньше увидел, как\nбежит Кирю-сан, меня осенило.",
+    "en": "It hit me like a flash of lightning to the skull when I saw the way you run, Kiryu-san.",
+    "ids": [
+      "00200465:3452"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "もしかしたら桐生サンがサイコーのイチマイに\r\n繋がっている。　そう感じたデース！",
+    "ru": "Может быть, именно Кирю-сан связан\r\nс идеальным кадром. Вот что я почувствовал!",
+    "en": "It was like... I dunno why, but it felt like you were gonna\r\nbe my one-way ticket to that perfect shot I've been after.",
+    "ids": [
+      "00200465:3464"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "桐生サン！　ここで走ってサイコーのイチマイを\r\n見つけるため協力してくれないデスカー……？",
+    "ru": "Кирю-сан! Пробежитесь здесь,\r\nпоможете мне найти идеальный кадр?",
+    "en": "Sooo you mind running some more? Y'know, get the camera\r\njuices flowing.",
+    "ids": [
+      "00200465:3476"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "まあこれから何があるか分からないことだし\r\n走りを鍛えておくのも悪くはないな……",
+    "ru": "Неизвестно, что будет дальше.\r\nТренировать бег не помешает...",
+    "en": "I guess it couldn't hurt. In this town you never know when\r\nyou might need to chase someone down.",
+    "ids": [
+      "00200465:3488"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "走るのは構わないが相手はいるのか？",
+    "ru": "Бежать-то я не против, но с кем соревноваться?",
+    "en": "Am I just gonna be running by myself, though?",
+    "ids": [
+      "00200465:3500"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "Oh！　それなら心配アリマセーン！",
+    "ru": "О! Об этом не беспокойтесь!",
+    "en": "There's the ten billion yen question!",
+    "ids": [
+      "00200465:3512"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "ミーが全力で走るので捕まえてみてクダサーイ！",
+    "ru": "Я побегу изо всех сил,\nа вы попробуйте меня поймать!",
+    "en": "The thick and thin of it is, Kiryu-san, I'm gonna be run run running away, and I want you to catch catch catch me!",
+    "ids": [
+      "00200465:3548"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "お前が……\r\nフッ、俺が全力で走っても大丈夫なのか？",
+    "ru": "Ты будешь... Хех, точно справишься, если я побегу во всю силу?",
+    "en": "You sure? I'm pretty fast, you know.",
+    "ids": [
+      "00200465:3560"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "ノープロッブレーム！\r\nこうみえてもミーはアフリカの大地で\r\n向かうところ敵無しだったネ！",
+    "ru": "Ноу проблем!\r\nНа просторах Африки\r\nмне не было равных!",
+    "en": "Pfft, no problem at all! I used to live out among a herd of\r\ngazelle on the African plains... and my being here is proof\r\nenough that I outran every lion I ever came across!",
+    "ids": [
+      "00200465:3572"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "アフリカか……\r\n本当に世界中を回っているんだな。",
+    "ru": "Африка... Ты правда\nпо всему миру путешествуешь.",
+    "en": "That's... an interesting way to train.",
+    "ids": [
+      "00200465:3584"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "分かった。　最高の一枚のために協力してやるよ。\r\n走りたくなったらどうすればいいんだ？",
+    "ru": "Хорошо, помогу тебе сделать идеальный кадр. Что делать, если захочу побегать?",
+    "en": "Anyway, sure. I'll help you get this perfect shot.",
+    "ids": [
+      "00200465:3596"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "Oh！　桐生サン！　マイフレンド、アリガトウデース。\r\n走りたくなった時はミーに言ってくれればいいデース。",
+    "ru": "О! Кирю-сан, май френд, спасибо!\r\nЗахочешь побегать ⑬ обращайся ко мне.",
+    "en": "You will!? Thank you! Oh, thank you, Kiryu-san! Just gimme\r\na holler when you wanna run!",
+    "ids": [
+      "00200465:3608"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "もしミーが負けたら世界中を回って見聞きした中から\r\n桐生サンの役に立てそうな技を教えてアゲルデース！",
+    "ru": "Победите меня ⑬ научу полезному приёму,\r\nкоторый подсмотрел в путешествиях!",
+    "en": "If you beat me, I'll teach you some of the most esoteric\r\nsecrets I learned in my world travels!",
+    "ids": [
+      "00200465:3620"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "ああ、分かったよ。\r\nじゃあまたくるぜ。",
+    "ru": "Ага, понял. Ещё приду, Мак.",
+    "en": "Heh, I can't think of a better reward. Looking forward to\r\nit, Mack.",
+    "ids": [
+      "00200465:3632"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "フォーメーションA",
+    "ru": "Тренировка A",
+    "en": "Training A",
+    "ids": [
+      "00200465:3668"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "フォーメーションB",
+    "ru": "Тренировка B",
+    "en": "Training B",
+    "ids": [
+      "00200465:3680"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "フォーメーションC",
+    "ru": "Тренировка C",
+    "en": "Training C",
+    "ids": [
+      "00200465:3692"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "ファイナルフォーメーション",
+    "ru": "Финальная тренировка",
+    "en": "Ultimate Training",
+    "ids": [
+      "00200465:3704"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "マックの修行について",
+    "ru": "О тренировках Мака",
+    "en": "View the Rules",
+    "ids": [
+      "00200465:3716"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "特に用はない",
+    "ru": "Отмена",
+    "en": "Cancel",
+    "ids": [
+      "00200465:3728"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "くそっ！　負けてしまったか……\r\n（仮会話）",
+    "ru": "Чёрт! Я проиграл... (Временный текст)",
+    "en": "Dammit! I lost...\r\n(Temporary text)",
+    "ids": [
+      "0020046c:116"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "おとなしくしろ！",
+    "ru": "Стой!",
+    "en": "Stop right there!",
+    "ids": [
+      "00200502:124"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "ハァ……ハァ……",
+    "ru": "Ха-ах… Ха-ах…",
+    "en": "Phew...",
+    "ids": [
+      "00200610:112"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "お前、俺を本気で怒らせたいようだな……",
+    "ru": "Похоже, ты хочешь меня\nпо-настоящему разозлить...",
+    "en": "Finally done running, huh? Guess it's time to make you tell me the truth.",
+    "ids": [
+      "00200610:124"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "ヒィッ！　ワ、分カッタ。\r\n言ウ、本当ニ言ウ！",
+    "ru": "А-а! П-понял.\r\nРасскажу, всё расскажу!",
+    "en": "Eep, wait! Wait! I tell you everything!",
+    "ids": [
+      "00200610:136"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "ソ、総統ハ、\r\nナ、<Color:7>中道通リ裏、神室町ビルディングノ、屋上<Color:Default>ニイル。\r\nオ、男モ一緒。",
+    "ru": "Б-босс на крыше «Камурочо Билдинг»,\r\n<Color:7>в переулке Накамити<Color:Default>. И тот мужчина с ним!",
+    "en": "Boss is on roof of building <Color:7>on Nakamichi Alley<Color:Default>. Your friend\r\nthere with him!",
+    "ids": [
+      "00200610:148"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "（<Color:7>中道通り裏<Color:Default>か……\r\n　急がなくては！）",
+    "ru": "(Накамити… Поспешу!)",
+    "en": "(Dammit... I need to get over there!)",
+    "ids": [
+      "00200610:160"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "くそっ！\r\n負けてしまったか……",
+    "ru": "Чёрт!\r\nПроиграл...",
+    "en": "Damn, I lost...",
+    "ids": [
+      "002006fc:116"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "フッ……　俺はまだまだいけるが\r\nお前はもう限界のようだな。\r\n俺の勝ちだ。",
+    "ru": "Хех... Я ещё могу бежать,\r\nа у тебя уже сил нет.\r\nЯ победил.",
+    "en": "Heh, looks like you're done. I win.",
+    "ids": [
+      "002006fd:92"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "くっ！\r\n捕まったか……",
+    "ru": "Чёрт!\r\nПоймали...",
+    "en": "Damn it, end of the line...",
+    "ids": [
+      "002006fd:116"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "くそっ！\r\n負けてしまったか……",
+    "ru": "Чёрт!\r\nПроиграл...",
+    "en": "Damn it, I lost...",
+    "ids": [
+      "002006fe:116"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "ハァハァ……",
+    "ru": "Ха-ах… Ха-ах…",
+    "en": "*pant* *pant*",
+    "ids": [
+      "002006ff:108",
+      "002006ff:144"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "足が……　もう走れん……",
+    "ru": "Ноги... Больше не могу бежать...",
+    "en": "I can't... keep running...",
+    "ids": [
+      "002006ff:120"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "もう走れないデース……\r\nミーの負けネ……",
+    "ru": "Больше не могу бежать...\r\nЯ проиграл...",
+    "en": "I'm all outta juice... Looks like my goose is cooked.",
+    "ids": [
+      "002006ff:156"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "ミーの勝ちデース！",
+    "ru": "Я победил!",
+    "en": "The Mack Attack is back in action!",
+    "ids": [
+      "002006ff:228"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "くそッ！！\r\n負けてしまった……",
+    "ru": "Чёрт!\r\nПроиграл...",
+    "en": "Damn, I lost...",
+    "ids": [
+      "002006ff:240"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "おい、やめろ。",
+    "ru": "Эй, прекратите.",
+    "en": "Hey, cut it out.",
+    "ids": [
+      "002009bd:60"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "あ？　なんだおっさん。\r\n俺らに何か用でもあんのか？",
+    "ru": "А? Чего тебе, старик?\r\nЧто-то от нас нужно?",
+    "en": "Huh? Whaddaya want, old man? You got somethin' to say to us?",
+    "ids": [
+      "002009bd:72"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "た、たすけてくれ……",
+    "ru": "П-помогите...",
+    "en": "Please, help me...",
+    "ids": [
+      "002009bd:84"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "おまえら、こんなことをして何になるんだ。\r\nくだらないことはやめて\r\n社会貢献のひとつでもしたらどうだ？",
+    "ru": "И чего вы этим добьётесь?\r\nЛучше делом займитесь, пользу городу принесите.",
+    "en": "What do you think you're doing here? Stop wasting your time and start making meaningful contributions to society.",
+    "ids": [
+      "002009bd:96"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "へっ！　こいつ臭えんだよ！",
+    "ru": "Ха! От него воняет!",
+    "en": "Oh, but we are! Have you smelled this guy? Reeks to the top of the Millennium Tower!",
+    "ids": [
+      "002009bd:108"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "こんなゴミみたいなヤツ……\r\nこの街から掃除したほうが社会貢献にも\r\nなるってもんだ！　ヒャハハハ！",
+    "ru": "Он же просто мусор! Вот вычистим такой мусор\r\nс улиц и принесём городу пользу! Ха-ха!",
+    "en": "Guys like him are worse than garbage... And takin' out the trash will contribute way more to society than this guy ever would! Hehehe!",
+    "ids": [
+      "002009bd:120"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "ゴミ掃除か…… 分かった。",
+    "ru": "Уборка мусора... Понятно.",
+    "en": "Taking out the trash, huh? All right.",
+    "ids": [
+      "002009bd:132"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "お、分かってくれたかオッサン。\r\nじゃあとっとと消えな！",
+    "ru": "О, старик, понял нас?\r\nТогда вали отсюда!",
+    "en": "So you get where we're coming from, huh? Then why don't you piss off, old man!",
+    "ids": [
+      "002009bd:144"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "まあ待ちな。\r\nそのゴミ掃除ってのを俺にも手伝わせろよ。",
+    "ru": "Погоди. Дай-ка и мне помочь мусор убрать.",
+    "en": "Well, hold on just a second. I think I want to help out society by taking out the trash, too.",
+    "ids": [
+      "002009bd:156"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "何？",
+    "ru": "Что?",
+    "en": "Huh? What're you yammerin' about?",
+    "ids": [
+      "002009bd:168"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "お前らみたいなゴミは掃除した方が\r\nこの街のためなんだろ？\r\nゴミ掃除の仕方を俺が教えてやろう。",
+    "ru": "Городу же будет лучше без такого мусора,\r\nкак вы, верно? Сейчас научу вас,\r\nкак правильно его убирать.",
+    "en": "Getting rid of garbage human beings like you will be a great benefit to the city, don't you think? Why don't I give you a few pointers on the right way to take out trash?",
+    "ids": [
+      "002009bd:180"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "なんだとこの野郎！ やっちまえ！",
+    "ru": "Что сказал, урод?! Мочите его!",
+    "en": "Now you're askin' for it, old man! Get 'im!",
+    "ids": [
+      "002009bd:192"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "ここでバトルに入ります。",
+    "ru": "Начинается бой.",
+    "en": "Now entering battle.",
+    "ids": [
+      "002009bd:204"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "おお、桐生さん。\r\n龍宮城まで送らせてもらいますよ。\r\n乗りますかい？",
+    "ru": "О, Кирю-сан. Могу отвезти тебя во Дворец дракона. Поедешь?",
+    "en": "Oh, hey, Kiryu-san. I can take ya over to the Dragon Palace. Do you want a ride?",
+    "ids": [
+      "002009c2:240"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "ではレッツエンジョイ！",
+    "ru": "Ну, с ветерком!",
+    "en": "All right, enjoy the ride!",
+    "ids": [
+      "002009c2:252"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "いつでもここにいますじゃ。\r\n気が向いたら声をかけてくだされ。",
+    "ru": "Я всегда здесь. Если передумаешь, обращайся.",
+    "en": "No worries! I'm usually hanging out around here. Come see me if you feel up to heading over there.",
+    "ids": [
+      "002009c2:264"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "ここですじゃ。",
+    "ru": "Вот и приехали.",
+    "en": "This is it.",
+    "ids": [
+      "002009c2:276"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "ここは……",
+    "ru": "Погоди-ка...",
+    "en": "Wait a minute...",
+    "ids": [
+      "002009c2:288"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "おや？　ご存知で？",
+    "ru": "О, уже знаешь это место?",
+    "en": "Oh, you already know the place?",
+    "ids": [
+      "002009c2:300"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "ああ、以前来た事がある。",
+    "ru": "Ага, раньше бывал здесь.",
+    "en": "Yeah, I've been here before.",
+    "ids": [
+      "002009c2:312"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "なら話は早いですじゃ。\r\n今ここは賭場や道場……、神室の裏を知る者なら\r\n一度は訪れてみたい場所。",
+    "ru": "Тогда проще. Тут игорный зал, додзё…\r\nКто знает изнанку Камурочо, тот захочет\r\nхоть раз сюда заглянуть.",
+    "en": "That'll make my job easier, then. Everyone who knows of the Kamurocho underground should visit this place at least once, to see its gambling halls and dojo...",
+    "ids": [
+      "002009c2:324"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "「龍宮城」ですじゃ！",
+    "ru": "«Дворец дракона»!",
+    "en": "The Dragon Palace!",
+    "ids": [
+      "002009c2:336"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "龍宮城……か。　以前から神室町で賭場を\r\nやっているのは知っていたが\r\n道場ってのはなんなんだ？",
+    "ru": "Дворец дракона… Про игорный зал я уже знал.\r\nА что за додзё?",
+    "en": "I knew they ran a gambling hall in the Dragon Palace, but this is the first I'm hearing about a dojo.",
+    "ids": [
+      "002009c2:348"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "道場は一年くらい前にできた施設で\r\n龍宮城じゃまだ新しいトコロですじゃ。",
+    "ru": "Додзё появилось около года назад.\r\nДля Дворца дракона это ещё новое место.",
+    "en": "Well! The dojo's still pretty new to the Palace. It was only set up about a year ago.",
+    "ids": [
+      "002009c2:360"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "古牧っていう武術家のじいさんが気まぐれで色々な\r\n技を教えてくれるもんでな。",
+    "ru": "Там старик Комаки, мастер боевых искусств,\r\nучит приёмам, когда есть настроение.",
+    "en": "Some old martial artist named Komaki teaches people new moves there. At least, when he feels like it.",
+    "ids": [
+      "002009c2:372"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "腕を磨いたい腕自慢が賭場に目もくれず\r\n来てたりするんですじゃ。",
+    "ru": "Силачи приходят сюда отточить приёмы,\r\nна игорный зал даже не смотрят.",
+    "en": "We get all sorts of strong-lookin' guys going straight past the gambling hall and beelining for the dojo. Probably hoping to learn something new.",
+    "ids": [
+      "002009c2:384"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "古牧……\r\nまさかな。",
+    "ru": "Комаки... Неужели тот самый?",
+    "en": "You said his name's Komaki? Wonder if it's the same Komaki I know...",
+    "ids": [
+      "002009c2:396"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "ここはワシらのようなあぶれモンが\r\n認めた者しか入れんのですじゃ。",
+    "ru": "Войти сюда могут лишь те,\r\nкого признают такие изгои, как мы.",
+    "en": "The only people allowed in are the ones we regulars let in.",
+    "ids": [
+      "002009c2:408"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "賭場や将棋、さまざまな遊びがここには揃っておる。\r\n複雑な地形だけに警察も手はだせん",
+    "ru": "Здесь полно развлечений ⑬ игорный зал, сёги и прочее. Да и полиция из-за запутанной планировки не может нам помешать.",
+    "en": "We got lotsa games here, from shogi to your usual gambling fare. Best thing is, cops can't lay a finger on us, on account of our complicated layout.",
+    "ids": [
+      "002009c2:420"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "それじゃ楽しんでくだされ！\r\nレッツエンジョイ！",
+    "ru": "Ну что, отдыхай! Развлекайся!",
+    "en": "Well, go on! Get out there and start havin' fun!",
+    "ids": [
+      "002009c2:432"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "おお、桐生さん。\r\n乗りますかい？",
+    "ru": "О, Кирю-сан.\r\nПрокатишься?",
+    "en": "Hey, Kiryu-san! Want a ride?",
+    "ids": [
+      "002009c2:492"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "では出発じゃ！",
+    "ru": "Тогда поехали!",
+    "en": "Off we go!",
+    "ids": [
+      "002009c2:504",
+      "002009c2:756"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "そうか……\r\nお礼をしたかったのに残念じゃの。",
+    "ru": "Вот как... Хотел отблагодарить тебя, жаль.",
+    "en": "All right... I was hopin' to repay you, but I guess now's not the time.",
+    "ids": [
+      "002009c2:516",
+      "002009c2:792"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "気が変わったらいつでも来ておくれ。",
+    "ru": "Передумаешь ⑬ приходи в любое время.",
+    "en": "Come back later if you change your mind, all right?",
+    "ids": [
+      "002009c2:528",
+      "002009c2:804"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "つ、つええ……",
+    "ru": "С-сильный...",
+    "en": "Damn, you're tough...",
+    "ids": [
+      "002009c2:540"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "まだゴミ掃除が必要か？\r\nいくらでもやってやるぞ。",
+    "ru": "Ну что, ещё мусор убрать?\nЯ могу хоть весь день.",
+    "en": "Any more trash I need to clean up? I could do this all day.",
+    "ids": [
+      "002009c2:552"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "く、くそ！\r\n覚えてやがれ！",
+    "ru": "Ч-чёрт!\r\nТы ещё поплатишься!",
+    "en": "Dammit! You ain't seen the last of us, old man!",
+    "ids": [
+      "002009c2:564"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "た、たすかったわい。\r\n礼を言わせておくれ。",
+    "ru": "В-выручил ты меня.\r\nПозволь поблагодарить.",
+    "en": "You saved my shell! Thank you so much!",
+    "ids": [
+      "002009c2:576"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "ワシは亀吉というモンですじゃ。\r\n兄さんの名前を\r\n聞かせてもらえんじゃろうか……？",
+    "ru": "Меня Камэкити зовут.\r\nА твоё имя можно узнать?",
+    "en": "My name's Kamekichi. Mind if I ask your name?",
+    "ids": [
+      "002009c2:588"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "桐生だ。",
+    "ru": "Кирю.",
+    "en": "It's Kiryu.",
+    "ids": [
+      "002009c2:600"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "桐生さんですかぁ……",
+    "ru": "Кирю-сан, значит...",
+    "en": "Kiryu-san... Won't be forgettin' that name anytime soon.",
+    "ids": [
+      "002009c2:612"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "ワシみたいなモンを助けてくれた桐生さんに\r\nぜひお礼をしたい。ちょっとこっちまで\r\n来てくだされ。",
+    "ru": "Хочу отблагодарить тебя, Кирю-сан.\r\nНе каждый спас бы такого, как я.\r\nПодойди-ка сюда.",
+    "en": "Well, I gotta repay you for saving a wretch like me. Come with me for a hot minute, I'll show you somethin' interesting.",
+    "ids": [
+      "002009c2:624"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "こいつに乗ってくだされ。",
+    "ru": "Садись.",
+    "en": "Here, get in.",
+    "ids": [
+      "002009c2:684"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "どこに連れて行こうっていうんだ。\r\nいや、そんなことより……",
+    "ru": "Куда собираешься меня везти?\r\nИ вообще...",
+    "en": "Where are you going to take me?",
+    "ids": [
+      "002009c2:696"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "この車ずいぶんとボロいが……\r\n大丈夫なのか？",
+    "ru": "Машина-то совсем развалина...\r\nТочно безопасно?",
+    "en": "Hold on, you're taking me there in this? You sure it's not going to explode the second you take it out of park?",
+    "ids": [
+      "002009c2:708"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "なあに！\r\nこのハイパータートル号！\r\n時速30キロまでは可能ですじゃ！",
+    "ru": "Не переживай!\r\nЭто «Гиперчерепаха»!\r\nРазгоняется аж до 30 километров в час!",
+    "en": "Of course not! This here's the Hyper Turtle! It can go from zero to thirty kilometers an hour in under a minute!",
+    "ids": [
+      "002009c2:720"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "（なんだか以前にもこんなことが\r\n　あった気がするな……）",
+    "ru": "(Будто со мной такое уже было…)",
+    "en": "(I'm getting some serious déjà vu here...)",
+    "ids": [
+      "002009c2:732"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "乗りますかい？",
+    "ru": "Поедешь?",
+    "en": "Well? You gonna come along for a ride?",
+    "ids": [
+      "002009c2:744"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "はい",
+    "ru": "Да",
+    "en": "Yes",
+    "ids": [
+      "002009c2:816",
+      "002009c2:840",
+      "002009c2:864"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "いいえ",
+    "ru": "Нет",
+    "en": "No",
+    "ids": [
+      "002009c2:828",
+      "002009c2:852",
+      "002009c2:876"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "……！！\r\nすみません！",
+    "ru": "...! Извините!",
+    "en": "...Hey! You! Excuse me!",
+    "ids": [
+      "002009c7:60"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "ん？",
+    "ru": "А?",
+    "en": "Huh? You talking to me?",
+    "ids": [
+      "002009c7:72"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "失礼ですが桐生さんですか？",
+    "ru": "Простите, но вы Кирю?",
+    "en": "Sorry to bother you, but are you Kazuma Kiryu?",
+    "ids": [
+      "002009c7:96"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "ああ、そうだが……　誰だ？",
+    "ru": "Да, это я... Кто ты?",
+    "en": "Yeah, that's me... and you are?",
+    "ids": [
+      "002009c7:108"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "やっぱりそうでしたか！\r\n私は古牧道場で教えを受けている者です！",
+    "ru": "Так и думал!\r\nЯ ученик додзё Комаки!",
+    "en": "I knew it! I'm a student at the Komaki Dojo.",
+    "ids": [
+      "002009c7:120"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "古牧道場…………？",
+    "ru": "Додзё Комаки?..",
+    "en": "Komaki Dojo...",
+    "ids": [
+      "002009c7:132"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "ああ、古牧のじいさんか。",
+    "ru": "А, старик Комаки.",
+    "en": "Oh, you mean old man Komaki? Haven't seen him in forever.",
+    "ids": [
+      "002009c7:144"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "あれから会っていないが道場を開いているのか。\r\nどうやら元気でやっているみたいだな。",
+    "ru": "Мы с тех пор не встречались, а он додзё открыл.\r\nПохоже, у него всё хорошо.",
+    "en": "He started his own dojo, huh? Sounds like he's doing pretty well.",
+    "ids": [
+      "002009c7:156"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "はい。\r\n実は師匠から手紙を預かっておりまして。",
+    "ru": "Да.\r\nУчитель передал через меня письмо.",
+    "en": "Yes, sir, he is! I actually have a letter for you from him!",
+    "ids": [
+      "002009c7:168"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "もし街で桐生さんを見つけたら\r\n渡してほしいと頼まれていたんです。",
+    "ru": "Попросил вручить его вам,\r\nесли встречу в городе.",
+    "en": "He told me to give it to you if I ever spotted you in the city.",
+    "ids": [
+      "002009c7:180"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "「<Color:8>古牧からの手紙<Color:Default>」を貰った！",
+    "ru": "Получено: <Color:8>Письмо от Комаки<Color:Default>.",
+    "en": "You got a <Color:8>Letter from Komaki<Color:Default>.",
+    "ids": [
+      "002009c7:216"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "古牧が俺に手紙？\r\n一体なんだ？",
+    "ru": "Письмо от Комаки?\r\nЧто ему нужно?",
+    "en": "A letter from Komaki? Wonder what he wants...",
+    "ids": [
+      "002009c7:228"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "桐生殿\r\n愛弟子よ。　元気にしておるか？\r\n神室の街に再び戻ってきたと聞きこの手紙を書いた。",
+    "ru": "Кирю-доно, дорогой ученик, как поживаешь?\r\nУслышал, ты вернулся в Камурочо,\r\nвот и решил написать.",
+    "en": "How are you doing, my prized pupil? When I heard you'd returned to Kamurocho, I knew I must pen a letter to you at once.",
+    "ids": [
+      "002009c7:240"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "わしは今、龍宮城で道場を営んでおるのじゃが、\r\nとある事情で探し物の旅に出て不在じゃった。",
+    "ru": "Я держу додзё во Дворце дракона.\r\nПравда, недавно ненадолго уезжал\r\nна поиски одной вещи.",
+    "en": "I am currently running a dojo at the Dragon Palace. I believe you're quite familiar with the location.",
+    "ids": [
+      "002009c7:252"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "その不在の間、龍宮城に狼藉者が現れたんじゃ。\r\nお主がそやつらを撃退してくれたようじゃな。\r\nわしも感謝の言葉を述べるぞ。",
+    "ru": "Пока меня не было, во Дворце дракона\r\nзавелись смутьяны. Слышал, ты их прогнал.\r\nИ от меня прими благодарность.",
+    "en": "I understand that while I was away on a short trip, you fought off some hooligans that were making trouble at the Dragon Palace. I wanted to extend my thanks to you for that.",
+    "ids": [
+      "002009c7:264"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "闘いぶりを聞く限り腕は錆び付いていないようじゃ。\r\n……ただ、察するに……お主のことであろう、\r\n再び平穏な日々が失われつつあるのではないか？",
+    "ru": "Судя по рассказам о поединке, сноровку\r\nты не растерял. Но я тебя знаю: уж не\r\nкончаются ли снова мирные деньки?",
+    "en": "From the rumors I've heard, your life of peace and tranquility has not dulled your fighting edge. Knowing you, however, I suspect that way of life may not last much longer.",
+    "ids": [
+      "002009c7:276"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "おのれに限界を感じたなら遠慮なく龍宮城に参れ。\r\nまた鍛え直してやろうぞ。\r\nわしは龍宮城でいつでも待っておるぞ。",
+    "ru": "Если почувствуешь, что достиг предела,\r\nприходи во Дворец дракона. Я снова возьмусь\r\nза твою подготовку. Буду ждать.",
+    "en": "If you ever feel the need to train again, please stop by my dojo at the Dragon Palace. I'd be happy to help you get back into shape.",
+    "ids": [
+      "002009c7:288"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "ただ、その時にはワシにも協力して欲しい事がある。\r\n詳しくは再会できたあかつきに話す。\r\n古牧流当主　古牧 宗太郎",
+    "ru": "Мне тоже понадобится твоя помощь в одном деле.\r\nПодробности расскажу при встрече.\r\nСотаро Комаки, глава школы Комаки",
+    "en": "However, there is one matter that may require your help.\r\nI'll tell you more when we meet in person.\r\n　　　　　　　　　　Sotaro Komaki, Komaki Dojo",
+    "ids": [
+      "002009c7:300"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "ふ……　相変わらず元気なじいさんだ。",
+    "ru": "Хех... Старик всё так же бодр.",
+    "en": "Heh. I swear, that old man never changes.",
+    "ids": [
+      "002009c7:312"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "久しぶりだしな。\r\n顔を見に行ってやってもいいか。",
+    "ru": "Давно не виделись.\r\nНадо бы к нему заглянуть.",
+    "en": "It has been a while since we last saw one another. Maybe I should go and pay old man Komaki a visit.",
+    "ids": [
+      "002009c7:324"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "おい。\r\nもう、じいさんは道場に戻っているんだな？",
+    "ru": "Эй, старик уже вернулся в додзё?",
+    "en": "Hey. Is the old man back at the dojo now?",
+    "ids": [
+      "002009c7:336"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "はい。　もう戻っておられます。\r\n道場のフロアまでエレベーターでお越しください。\r\n自分は先に行って師匠に伝えてきますね！",
+    "ru": "Да, вернулся. Поднимайтесь на лифте\r\nна этаж додзё. А я вперёд, предупрежу учителя!",
+    "en": "Yes, Master Komaki has returned. Please take the elevator to the dojo floor. I'll go on ahead and let him know you're here!",
+    "ids": [
+      "002009c7:348"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "龍宮城の道場か……。\r\n時間ができたら行ってみるか",
+    "ru": "Додзё во Дворце дракона...\nЗагляну, когда будет время.",
+    "en": "The dojo at the Dragon Palace, huh... I should stop by when I have a minute.",
+    "ids": [
+      "002009c7:384"
+    ]
+  }
+]

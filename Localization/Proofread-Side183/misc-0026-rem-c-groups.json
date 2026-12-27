@@ -1,0 +1,2996 @@
+[
+  {
+    "i": 0,
+    "ja": "あ、桐生さん……\r\n来てくれたんですね……",
+    "ru": "Кирю-сан... Вы пришли...",
+    "en": "Kiryu-san... You came...",
+    "ids": [
+      "0026020e:280"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "まだ、いたのか？",
+    "ru": "Ты всё ещё здесь?",
+    "en": "You're still here?",
+    "ids": [
+      "0026020e:292"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "桐生さんに、こんなこと頼むのは\r\n筋ちがいなんですけど……\r\nお願いです、見捨てないでくださいぃぃぃぃ……",
+    "ru": "Кирю-сан, я не вправе вас просить…\r\nНо только не бросайте меня, умоляю!",
+    "en": "Kiryu-san, I know I have no right to ask you this, but please, don't abandon me!",
+    "ids": [
+      "0026020e:304"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "まったく……\r\nしょうがないな。",
+    "ru": "Ладно… Куда деваться.",
+    "en": "Man... You really are in a fix, aren't you?",
+    "ids": [
+      "0026020e:316"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "まぁ、がんばれ。",
+    "ru": "Ну, удачи.",
+    "en": "Well, good luck.",
+    "ids": [
+      "0026020e:328",
+      "0026020e:820"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "や……やっぱり、それだけですか？\r\nもうすこし、なにかあるんじゃないですか？",
+    "ru": "И всё? Больше ничего мне не посоветуете?",
+    "en": "So that's it? You don't have any more advice for me?",
+    "ids": [
+      "0026020e:340"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "借金したのはお前だろ。\r\n自分の借金は自分でなんとかしろ。",
+    "ru": "Сам занял ⑬ сам с долгами и разбирайся.",
+    "en": "You're the one who took out those loans. You're just gonna have to figure it out for yourself.",
+    "ids": [
+      "0026020e:352"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "うぅ……\r\n桐生さんにまで見捨てられて……\r\nもう、どうしたらいいか……",
+    "ru": "Ох… Даже вы меня бросили… Что же делать?",
+    "en": "Oh... Now you've given up on me, too... What do I do now?",
+    "ids": [
+      "0026020e:364",
+      "0026020e:856"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "こうなったら仕方ない！\r\nお前が借金している闇金に案内しな。\r\nもしかしたら、何かの力にはなれるかもしれない。",
+    "ru": "Ну ладно. Веди к ростовщику,\r\nу которого занял. Может, чем помогу.",
+    "en": "All right, fine. Just take me to the loan shark you borrowed from. I might be able to work something out for you.",
+    "ids": [
+      "0026020e:424",
+      "0026020e:916"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "ほ……本当ですか!!",
+    "ru": "Правда?!",
+    "en": "Really!?",
+    "ids": [
+      "0026020e:436",
+      "0026020e:928"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "ここまで関わっちまったからな……\r\n見捨てるのも気分が悪い。",
+    "ru": "Я и так уже ввязался.\nНе могу тебя теперь бросить.",
+    "en": "I'm already too involved. I can't just abandon you now.",
+    "ids": [
+      "0026020e:448",
+      "0026020e:940"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "ありがとうございます!!\r\nよろしくお願いいたしますっ!!",
+    "ru": "Огромное спасибо!",
+    "en": "Thank you so much!",
+    "ids": [
+      "0026020e:460"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "ボクと友だちが借りた闇金はこっちです。\r\nついてきてください。",
+    "ru": "Наш с другом ростовщик вон там.\r\nИдёмте за мной.",
+    "en": "The loan shark we borrowed from is just this way. Follow me.",
+    "ids": [
+      "0026020e:472",
+      "0026020e:964"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "それじゃ……\r\nちょっと話をつけにいくか。",
+    "ru": "Ну что ж… Пойдём поговорим.",
+    "en": "All right. Let's see if we can hash something out.",
+    "ids": [
+      "0026020e:484",
+      "0026020e:976"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "……また、お前か。\r\n本当になにやってんだ？",
+    "ru": "Опять ты? Да что с тобой такое?",
+    "en": "You're back again? Really, what is it with you?",
+    "ids": [
+      "0026020e:568"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "あ、桐生さん……\r\n借金取りまとめ、やっぱり詐欺でした。\r\nもう少しでひっかかるところでした。",
+    "ru": "Кирю-сан… Вы были правы: обещали объединить\r\nмои долги, а сами чуть меня не обманули.",
+    "en": "Kiryu-san, the loan consolidation thing turned out to be a scam, just like you said. They almost got me.",
+    "ids": [
+      "0026020e:592"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "そうか……\r\nだまされなくてよかったな。",
+    "ru": "Вот как… Хорошо, что не попался.",
+    "en": "Is that so? Good on you for seeing through it.",
+    "ids": [
+      "0026020e:604"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "もう、桐生さんには、\r\nなんてお礼をしたらいいか……",
+    "ru": "Не знаю, как вас отблагодарить, Кирю-сан.",
+    "en": "I don't know how I can thank you, Kiryu-san.",
+    "ids": [
+      "0026020e:616"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "だったら、どうして……",
+    "ru": "Тогда почему ты снова здесь?",
+    "en": "If you escaped that scam, what are you doing back here?",
+    "ids": [
+      "0026020e:628"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "あ、桐生さん……\r\n借金取りまとめ、やっぱり詐欺でしたぁ……",
+    "ru": "Кирю-сан… С этим объединением долгов\r\nи правда обманули…",
+    "en": "Kiryu-san, the loan consolidation thing turned out to be a scam, just like you said...",
+    "ids": [
+      "0026020e:652"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "だまされたのか？",
+    "ru": "И ты попался?",
+    "en": "And you fell for it?",
+    "ids": [
+      "0026020e:664"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "はい……\r\nまた、借金が増えてしまって……",
+    "ru": "Да... Теперь я ещё глубже в долгах...",
+    "en": "Yes... And now I'm even deeper in debt...",
+    "ids": [
+      "0026020e:676"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "それで、また\r\n川に飛び込んで死のうとしてるのか？",
+    "ru": "Вот и решил опять броситься в реку?",
+    "en": "So you came to the decision that you needed to throw yourself in the river... again?",
+    "ids": [
+      "0026020e:688"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "いえ、それとはちがうんです……\r\n確かに、自分の借金も大変なんですが……",
+    "ru": "Нет, дело не в этом… Хотя с моим долгом\r\nтоже всё плохо.",
+    "en": "That's not the whole reason... I mean, my debts are bad, but there's something else, now.",
+    "ids": [
+      "0026020e:700"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "実は……\r\n借金で困っている友だちのために、\r\n１万円だけ、代わりに払ってあげたんです。",
+    "ru": "У друга были проблемы с долгами.\r\nЯ заплатил за него всего 10 000 иен…",
+    "en": "A friend of mine's also having debt troubles. He asked if he could borrow just 10,000 yen to help pay them off. I gave it to him, as a good friend should...",
+    "ids": [
+      "0026020e:712"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "そしたら、その友だち……\r\n夜逃げしちゃって……",
+    "ru": "А он после этого сбежал ночью…",
+    "en": "...But right after, this friend of mine skipped town.",
+    "ids": [
+      "0026020e:724"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "闇金の会社からは、１万円払うことで\r\n友だちの保証人になることを追認したんだから、\r\n友だちの借金も全額払えって催促が来て……",
+    "ru": "Ростовщики говорят: заплатив 10 000 иен,\r\nя стал поручителем. Теперь требуют весь долг…",
+    "en": "And since I paid 10,000 yen on his loan, that loan company is holding me responsible as the guarantor for my friend's loan.",
+    "ids": [
+      "0026020e:736"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "ボク、保証人になんてなる気なかったのに……\r\nどうしたらいいかわかんなくなって……",
+    "ru": "А я и не собирался за него поручаться…\r\nТеперь не знаю, что делать.",
+    "en": "I never even wanted to be his guarantor...\r\nBut now they're demanding that I pay off the rest of his loan...",
+    "ids": [
+      "0026020e:748"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "お前……なにをやってるんだ。\r\n自分の借金だけで、死ぬのどうの言ってるのに、\r\n他人の面倒なんて見る余裕ないだろ。",
+    "ru": "О чём ты думал? Из-за своего долга ты уже\r\nсмерть искал. Куда тебе с чужими возиться?",
+    "en": "What the hell were you thinking? You were about to kill yourself over your own debt. Why would you think you could help your friend with his?",
+    "ids": [
+      "0026020e:760"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "アイツ、すごく困ってたし……\r\n借金の苦しさは身に染みて知ってるから、\r\nすこしでも力になれたらと思って……",
+    "ru": "Ему было плохо… Я знаю, каково быть в долгах.\r\nХотел хоть чем-то помочь.",
+    "en": "Well, he was in a lot of trouble, and I, of all people, would know how stressful that kind of debt can be. I felt really bad for him.",
+    "ids": [
+      "0026020e:772"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "まったく……\r\nどうしようもないお人好しだな、お前は。",
+    "ru": "Ну и добряк же ты…",
+    "en": "What am I going to do with you?",
+    "ids": [
+      "0026020e:784"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "へへへへ……すみません。",
+    "ru": "Хех. Извините.",
+    "en": "Heh. Sorry.",
+    "ids": [
+      "0026020e:796"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "しょうがないな……",
+    "ru": "Ох, ну и ну...",
+    "en": "Oh, boy...",
+    "ids": [
+      "0026020e:808"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "あの……それだけですか？\r\nもうすこし、なにかあるんじゃないですか？",
+    "ru": "И всё? Больше ничего мне не посоветуете?",
+    "en": "So that's it? You don't have any more advice for me?",
+    "ids": [
+      "0026020e:832"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "借金したのはお前だろ。\r\n自分の借金なんだ、自分でなんとかしろ。",
+    "ru": "Сам занял ⑬ сам с долгами и разбирайся.",
+    "en": "You're the one who took out those loans. You're just gonna have to figure it out for yourself.",
+    "ids": [
+      "0026020e:844"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "ありがとうございます!!\r\nよろしくお願いいたしますっ!!",
+    "ru": "Спасибо!",
+    "en": "Thank you!",
+    "ids": [
+      "0026020e:952"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "このままではまずいし、助けるしかないか",
+    "ru": "(Придётся ему помочь)",
+    "en": "(I can't just abandon him here.)",
+    "ids": [
+      "0026020e:1000",
+      "0026020e:1024"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "適当に励まして、見捨てるか……",
+    "ru": "(Немного подбодрю его и уйду)",
+    "en": "(I'll cheer him up a bit, then leave.)",
+    "ids": [
+      "0026020e:1012",
+      "0026020e:1036"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "はひぃぃぃぃ……\r\nな……なんなんや、アンタ……\r\n借金、踏み倒しに来たんか!?",
+    "ru": "А-а… Ты кто вообще? Пришёл сделать так,\r\nчтоб он мне не заплатил?!",
+    "en": "Aaagh! What's yer deal, anyway...? Did ya come here to get Kishimoto outta his loan?",
+    "ids": [
+      "0026020f:60"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "いや、俺はこいつの借金を\r\n踏み倒すために来たんじゃない。",
+    "ru": "Нет, я не собираюсь освобождать его от выплат.",
+    "en": "No, I'm not trying to get him off the hook.",
+    "ids": [
+      "0026020f:72"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "働いて返せる程度の利率にしてやって\r\nもらいたいだけだ。",
+    "ru": "Я лишь хочу, чтобы проценты были такими,\r\nчтобы он мог отработать долг.",
+    "en": "I just want you to give him an interest rate he can actually pay back.",
+    "ids": [
+      "0026020f:84"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "え……？",
+    "ru": "Что?..",
+    "en": "What...?",
+    "ids": [
+      "0026020f:96"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "借りたものは返す。\r\nそんなの、当たり前のことだ。",
+    "ru": "Занял деньги ⑬ верни. Так это работает.",
+    "en": "If you borrow money, you pay it back. That's how it works.",
+    "ids": [
+      "0026020f:108"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "それに……死なれたり、自己破産されて\r\n貸した金が回収できなくなるより、\r\nきちんと回収できたほうがお互いのためだろう？",
+    "ru": "Вам обоим лучше, если он вернёт долг,\r\nа не умрёт или объявит себя банкротом.\r\nИначе денег и не увидишь.",
+    "en": "So, wouldn't it be better for both of you if Kishimoto actually paid you back, instead of trying to commit suicide or file for bankruptcy?",
+    "ids": [
+      "0026020f:120"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "な……なるほど。\r\n確かにその通りや……",
+    "ru": "Ну да. Пожалуй, ты прав.",
+    "en": "Well, yeah. I guess you're right.",
+    "ids": [
+      "0026020f:132"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "それと……こいつの友だちの借金。\r\nこいつを保証人にするのはカンベンしてやってくれ。",
+    "ru": "И ещё… Долг его друга. Не заставляй его\r\nбыть поручителем.",
+    "en": "Also, his friend's loan has nothing to do with him. Let him out of being the guarantor for that loan.",
+    "ids": [
+      "0026020f:144"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "まぁ……\r\nこいつが「保証人の追認をしない」って言えば、\r\n済むことでもあるけどな。",
+    "ru": "Хотя хватит и того, чтобы он сам отказался\r\nподтверждать поручительство.",
+    "en": "After all, he didn't sign anything. It's not like he's legally bound.",
+    "ids": [
+      "0026020f:156"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "そ、そんなことまで知ってるとは……\r\nあの……もしかして、アナタ……\r\n名のある金融屋さんか、なにかでっしゃろか？",
+    "ru": "Откуда ты всё это знаешь? Сам, что ли,\r\nиз известных ростовщиков?",
+    "en": "How do you know so much about these things? What are ya, some kind of hot-shot loan shark yerself?",
+    "ids": [
+      "0026020f:168"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "昔……よく似たことをしていただけだ。\r\nそれじゃ、よろしく頼んだぜ。",
+    "ru": "Я раньше похожим занимался. Ну, тогда\r\nрассчитываю на тебя.",
+    "en": "I used to work in a similar line of business. Now then, I'll be keeping an eye on you.",
+    "ids": [
+      "0026020f:180"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "桐生さん……\r\n本当にありがとうございました。",
+    "ru": "Кирю-сан... Спасибо вам. Правда.",
+    "en": "Kiryu-san... Thank you, truly.",
+    "ids": [
+      "00260210:60"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "桐生さんに会っていなかったら、\r\nボク、どうなっていたか……",
+    "ru": "Не знаю, что бы со мной стало,\r\nне встреть я вас…",
+    "en": "I don't know what would've happened to me if I hadn't met you...",
+    "ids": [
+      "00260210:72"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "借金がなくなったわけじゃない。\r\nこれから真面目に働いて返していくんだな。",
+    "ru": "Долг ведь никуда не делся. Теперь работай\r\nи потихоньку выплачивай.",
+    "en": "Your loans haven't gone away, you know. You'll still need to work hard to pay them back.",
+    "ids": [
+      "00260210:84"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "はい！　がんばります!!\r\nがんばって、借金全額、返済していきます。",
+    "ru": "Да! Буду стараться, пока не верну\r\nвсё до последней иены.",
+    "en": "I know! I will! I won't rest until I've paid off every last yen of my debt.",
+    "ids": [
+      "00260210:96"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "ボク、こんなものしか持ってないんですが、\r\nどうしても、桐生さんにお礼がしたくて……\r\nコレ……受け取ってください！",
+    "ru": "У меня только это. Хочу отблагодарить вас.\r\nВозьмите!",
+    "en": "I'd like to give you something to show my gratitude, but this is all I have, I'm afraid.",
+    "ids": [
+      "00260210:108"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "「<Color:8>スタミナンスパーク<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>Стаминан Спарк<Color:Default>.",
+    "en": "You got a <Color:8>Staminan Spark<Color:Default>.",
+    "ids": [
+      "00260210:120",
+      "00260224:204"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "いろいろとお世話になりました。\r\n桐生さんに会えて、本当によかったです。\r\nそれじゃ、ありがとうございました！",
+    "ru": "Вы столько для меня сделали. Я очень рад,\r\nчто встретил вас. Ещё раз спасибо!",
+    "en": "You've done so much for me. I'm so glad our fates were intertwined. Thank you, again!",
+    "ids": [
+      "00260210:144"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "経験値　５０００　を手に入れた。",
+    "ru": "Получено 5 000 очков опыта.",
+    "en": "You got 5,000 EXP.",
+    "ids": [
+      "00260210:168"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "お！　覚悟はできたのか!?\r\nこのオレとボウリングで戦う覚悟はよぉッ!!",
+    "ru": "О! Ну что, готов сыграть со мной в боулинг?",
+    "en": "Hey! You finally get up the nerve to play a few frames against the mighty Death Bowler?",
+    "ids": [
+      "0026021e:132"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "0026021e:144",
+      "00260220:108",
+      "00260221:72",
+      "00260235:372",
+      "0026023c:84"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "おい!!\r\n無視するんじゃネェェェェェェッ！",
+    "ru": "Эй! Не смей меня игнорировать!",
+    "en": "Hey! Don't you dare ignore me!",
+    "ids": [
+      "0026021e:156"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "……俺にかまうな。",
+    "ru": "Отстань.",
+    "en": "Leave me alone.",
+    "ids": [
+      "0026021e:168"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "お前は必ずオレの挑戦を受ける!!\r\n必ずなっ!!",
+    "ru": "Ты ещё примешь мой вызов! Вот увидишь!",
+    "en": "Gah! I'll have you play against me if it's the last thing I do! Mark my words!",
+    "ids": [
+      "0026021e:180"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "ここで待っててやる!!\r\n絶対に挑戦しに来いよぉぉぉぉっ！",
+    "ru": "Я жду здесь! Смотри, обязательно приходи\r\nи брось мне вызов!",
+    "en": "I'll be waiting right here, got it? Come back and take me on... or else!",
+    "ids": [
+      "0026021e:192"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "いいだろう。\r\n相手をしてやるよ。",
+    "ru": "Ладно. Я согласен.",
+    "en": "Fine. I'm game.",
+    "ids": [
+      "0026021e:252"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "よく言った!!\r\nケチョンケチョンにしてやるぜっ!!",
+    "ru": "Отлично! Сейчас я размажу тебя в пух и прах!",
+    "en": "Excellent! Now for me to strike the ever-loving snot outta you!",
+    "ids": [
+      "0026021e:264"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "勝負をする",
+    "ru": "Принять вызов",
+    "en": "Go for It",
+    "ids": [
+      "0026021e:288"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "無視する",
+    "ru": "Проигнорировать",
+    "en": "Ignore Him",
+    "ids": [
+      "0026021e:300"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "くっ……\r\nこ、このオレが負ける……とは……",
+    "ru": "Чёрт… Чтобы я проиграл…",
+    "en": "Argh... How could I choke like that?",
+    "ids": [
+      "00260220:60"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "で……どうするんだ。",
+    "ru": "И... что теперь?",
+    "en": "So now what?",
+    "ids": [
+      "00260220:72"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "しかたねぇ……\r\nデスボウラーの称号は、アンタのものだ。",
+    "ru": "Ничего не поделаешь… Теперь ты\r\nБоулер смерти.",
+    "en": "I guess the title of Death Bowler belongs to you now.",
+    "ids": [
+      "00260220:84"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "デスボウラーの象徴……\r\nこのアフロをあんたに譲るよ。",
+    "ru": "Афро ⑬ символ Боулера смерти.\r\nТеперь твоё.",
+    "en": "With it comes honor, and the right to wear the very symbol of \"Death Bowler\"⑬this afro.",
+    "ids": [
+      "00260220:96"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "え……いらない？",
+    "ru": "Что? Не хочешь?",
+    "en": "What? Don't you want it?",
+    "ids": [
+      "00260220:120"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "じゃ……じゃあ、\r\nこれを譲るよ。",
+    "ru": "Тогда, э-э... может, возьмёшь это?",
+    "en": "Then, uh... how about this instead?",
+    "ids": [
+      "00260220:132"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "「<Color:8>とんかつ弁当<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>бэнто со свининой<Color:Default>.",
+    "en": "You got a <Color:8>Bento Lunch Set (Pork)<Color:Default>.",
+    "ids": [
+      "00260220:144"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "オレはこれから……\r\nカスボウラーとして、生きていくよ……",
+    "ru": "Теперь буду жить жалким рядовым боулером…",
+    "en": "Now I'll resign myself to the life of a lowly rank-and-file bowler...",
+    "ids": [
+      "00260220:168"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "敗者はただ、去りゆくのみ……\r\nアンタとはもう二度と会うこともないだろう。\r\nあばよ……デスボウラー。",
+    "ru": "Проигравшему остаётся уйти… Вряд ли мы ещё\r\nувидимся. Прощай… Боулер смерти.",
+    "en": "That's the way it is with losers. We just fade away. I doubt I'll ever see you again. Adios... Death Bowler.",
+    "ids": [
+      "00260220:180"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "（何だったんだ……あの男は……）",
+    "ru": "(Да что с ним вообще было?)",
+    "en": "(What was up with him, anyway?)",
+    "ids": [
+      "00260220:240"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "経験値　３０００　を手に入れた。",
+    "ru": "Получено 3 000 очков опыта.",
+    "en": "You got 3,000 EXP.",
+    "ids": [
+      "00260220:264",
+      "00260221:204",
+      "00260224:252",
+      "00260225:156",
+      "00260226:168",
+      "00260238:696",
+      "0026023c:192"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "うっしゃっしゃっしゃっ!!\r\nデスボウラーを名乗りたかったら、\r\nもっと腕を磨いてから、オレに挑戦するんだな！",
+    "ru": "Хья-ха-ха! Хочешь стать Боулером смерти?\r\nСначала отточи мастерство, а потом вызывай!",
+    "en": "Hyahahaha! You'll have to hone your skills and do a lot better than that if you ever want to earn the coveted Death Bowler title!",
+    "ids": [
+      "00260221:60"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "あれ？\r\nデスボウラーを名乗りたくないの？",
+    "ru": "А? Не хочешь быть Боулером смерти?",
+    "en": "What? Don't you want the coveted Death Bowler title? No?",
+    "ids": [
+      "00260221:84"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "まぁ……\r\nそれはそれとして……",
+    "ru": "Ну да ладно…",
+    "en": "Well, now it would appear there's no one left in this town who",
+    "ids": [
+      "00260221:96"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "この街で、オレに戦いを挑めるヤツは、\r\nいなくなっちまったようだ。",
+    "ru": "Мне в городе нет равных.",
+    "en": "will challenge me to a duel.",
+    "ids": [
+      "00260221:108"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "それじゃ、オレは……\r\nデスボウラーの恐怖神話を広めるため旅に出る。\r\n……アバヨ!!",
+    "ru": "Отправлюсь в путь: пусть весь мир содрогнётся\r\nот легенды о Боулере смерти! Прощай!",
+    "en": "Now I'm off on a journey to spread the fearsome mythos of the mighty Death Bowler far and wide! Adios!",
+    "ids": [
+      "00260221:120"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "（……なんだったんだ、アイツは）",
+    "ru": "(Да что с ним вообще было?)",
+    "en": "(What was his deal, anyway?)",
+    "ids": [
+      "00260221:180",
+      "0026023c:168"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "いやーっ!!\r\n桐生さんはお強い！\r\n完敗ですよ、完敗っ！",
+    "ru": "А вы крепкий соперник, Кирю-сан! Обыграли меня.",
+    "en": "You're a tough one, Kiryu-san! You got me beat.",
+    "ids": [
+      "00260224:60"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "プロ相手にでも勝てると思ってましたが……\r\n私なんて、まだまだですな。",
+    "ru": "Думал, даже профессионала обыграю…\r\nНет, мне ещё расти и расти.",
+    "en": "I thought I could take on a pro, but it looks like I've still got a ways to go.",
+    "ids": [
+      "00260224:72"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "田村くん!!\r\n桐生さんに、アレ……渡して。",
+    "ru": "Тамура-кун! Отдай Кирю-сану то, что нужно.",
+    "en": "Tamura-kun, have you prepared what I told\r\nyou for Kiryu-san?",
+    "ids": [
+      "00260224:84",
+      "00260225:84"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "あ、はいはい。\r\n桐生さん……こちら謝礼になります。\r\nどうぞ、お受け取りください。",
+    "ru": "Да, конечно. Кирю-сан, примите это\r\nв знак благодарности.",
+    "en": "Yes, of course. Kiryu-san, please accept this token of our gratitude.",
+    "ids": [
+      "00260224:108",
+      "00260225:108",
+      "00260226:120"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "「<Color:8>１０万円<Color:Default>」を受け取った",
+    "ru": "Получено <Color:8>100 000 иен<Color:Default>.",
+    "en": "You got <Color:8>100,000 yen<Color:Default>.",
+    "ids": [
+      "00260224:120"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "（本当にありがとうございました。\r\n　これでちょっとは、\r\n　うちの社長も聞きわけが良くなると思います）",
+    "ru": "(Большое спасибо. Теперь наш директор,\r\nнадеюсь, немного поумнеет)",
+    "en": "(Really, thank you. The president will be much easier to deal with from now on, thanks to you.)",
+    "ids": [
+      "00260224:180"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "（それとこれ……私からです。\r\n　気持ちですけど……どうぞ、もらってください）",
+    "ru": "(А это от меня. Пустяки, но всё же возьмите)",
+    "en": "(This is from me. It's not much, but please accept it.)",
+    "ids": [
+      "00260224:192"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "それじゃ、また機会があったら、\r\nよろしくお願いしますよ。\r\n今度は、負けませんからな!!",
+    "ru": "Надеюсь, ещё сыграем. В другой раз\r\nя не проиграю!",
+    "en": "I hope we see you again. Next time I won't lose!",
+    "ids": [
+      "00260224:228"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "はっはっはっはっはっはっ!!\r\n桐生さん、なかなかやりますな。",
+    "ru": "Ха-ха-ха! Очень даже неплохо, Кирю-сан!",
+    "en": "Har har har. Not half bad, Kiryu-san!",
+    "ids": [
+      "00260225:60"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "今日はちょっと\r\n右ひざの調子が悪かったみたいで。",
+    "ru": "Наверное, правое колено сегодня чуть подвело.",
+    "en": "I must have had a little trouble with my right knee today.",
+    "ids": [
+      "00260225:72"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "「<Color:8>５万円<Color:Default>」を受け取った",
+    "ru": "Получено <Color:8>50 000 иен<Color:Default>.",
+    "en": "You got <Color:8>50,000 yen<Color:Default>.",
+    "ids": [
+      "00260225:120"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "それじゃ、また機会があったら、\r\nよろしくお願いしますね。",
+    "ru": "Надеюсь, ещё увидимся.",
+    "en": "I hope we see you again.",
+    "ids": [
+      "00260225:132",
+      "00260226:144"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "はっはっはっはっはっはっ!!\r\nいやいや、桐生さんもなかなかでしたよ。",
+    "ru": "Ха-ха-ха! Неплохо, Кирю-сан.",
+    "en": "Har har har. Not bad, Kiryu-san.",
+    "ids": [
+      "00260226:60"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "ゴルフってのはメンタルなスポーツだから、\r\n勝負を決めるのはね、平常心。\r\n平常心が大事なんだね。",
+    "ru": "В гольфе всё решает выдержка. Главное ⑬\r\nне терять спокойствия.",
+    "en": "Just remember, golf is a mental sport. If you want to win, your mind must be at peace.  Keep a cool head and you'll go far.",
+    "ids": [
+      "00260226:72"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "やっぱり、プロゴルファーが相手じゃないと、\r\n張り合いがないですな。\r\nはっはっはっはっはっはっはっはっ!!",
+    "ru": "Эх, без соперника-профессионала мне\r\nвсё-таки скучно. Ха-ха-ха!",
+    "en": "Looks like I really did need a pro golfer to get me into the spirit of competition. Har har har har.",
+    "ids": [
+      "00260226:84"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "田村くん!!\r\n桐生さんに、アレ……渡してあげて。",
+    "ru": "Тамура-кун! Передай Кирю-сану то, что нужно.",
+    "en": "Tamura-kun, have you prepared what I told you for Kiryu-san?",
+    "ids": [
+      "00260226:96"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "「<Color:8>３万円<Color:Default>」を受け取った",
+    "ru": "Получено <Color:8>30 000 иен<Color:Default>.",
+    "en": "You got <Color:8>30,000 yen<Color:Default>.",
+    "ids": [
+      "00260226:132"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "あ……桐生さん。\r\nまた来てくださったんですね。",
+    "ru": "О, Кирю-сан. Вы вернулись.",
+    "en": "Oh, Kiryu-san. You're back.",
+    "ids": [
+      "00260227:164"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "コース代はうちで持ちますから、\r\n社長とゴルフをしてもらえませんか？",
+    "ru": "Сыграете с директором в гольф?\r\nМы оплатим игру.",
+    "en": "So, will you play golf with the president? We'll pay for the round, of course.",
+    "ids": [
+      "00260227:176"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "悪いな……\r\nほかのヤツに頼んでくれ。",
+    "ru": "Извините... Придётся найти кого-нибудь другого.",
+    "en": "Sorry... You'll have to find somebody else.",
+    "ids": [
+      "00260227:188"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "そ、そうですかぁ……\r\nまあ、しょうがないですよね。",
+    "ru": "Ах... Хорошо. Прошу прощения за беспокойство.",
+    "en": "Oh... All right. I'm sorry for bothering you.",
+    "ids": [
+      "00260227:200",
+      "00260227:620"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "社長、言い出したら聞かないから……\r\n気が向いたら、お願いしますね。",
+    "ru": "Директор, если что вбил себе в голову,\r\nне отступит… Если передумаете, приходите.",
+    "en": "Once the president requests something, I must do as he says. If you change your mind, come talk to me.",
+    "ids": [
+      "00260227:212",
+      "00260227:632"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "まぁ、いいだろう。\r\nたまには、勝負するのもおもしろいしな。",
+    "ru": "Ну, ладно. Иногда интересно сыграть на победу.",
+    "en": "Well, okay. It might be fun to play against someone for a change.",
+    "ids": [
+      "00260227:224",
+      "00260227:692"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "ありがとうございます!!\r\n本当に助かります！",
+    "ru": "Спасибо! Я ваш должник!",
+    "en": "Thank you! I'm in your debt!",
+    "ids": [
+      "00260227:236",
+      "00260227:704"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "こちら、桐生さんです。\r\n本日、社長と一緒にゴルフをしてくださいます。",
+    "ru": "Это Кирю-сан. Он сыграет с вами\r\nв гольф, господин директор.",
+    "en": "This is Kiryu-san. He will be playing with you today, sir.",
+    "ids": [
+      "00260227:308",
+      "00260227:776"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "やー！　どうもどうも、黒沢と申します。\r\n今日はお手柔らかにお願いしますよ。\r\nはっはっはっはっはっはっ!!",
+    "ru": "Приветствую! Я Куросава. Уж не будьте\r\nслишком строги. Ха-ха-ха!",
+    "en": "Excellent! Please, call me Kurosawa. Go easy on me, okay?\r\nHar har har.",
+    "ids": [
+      "00260227:320"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "（桐生さん……\r\n　ぜひ、社長に勝ってください！\r\n　一度負けた方が、いいお灸になると思うんです）",
+    "ru": "(Кирю-сан, обыграйте директора, пожалуйста.\r\nЕму полезно разок проиграть)",
+    "en": "(Kiryu-san, please beat the president for me. It'll be a good lesson for him if he loses.)",
+    "ids": [
+      "00260227:380",
+      "00260227:848"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "（お願いしますね。\r\n　社長をコテンパンにしてくれたら\r\n　お礼ははずみますので！）",
+    "ru": "(Разгромите директора, прошу.\r\nЗа это я щедро вас отблагодарю!)",
+    "en": "(I'll be sure to give you a reward if you can knock his tee down a few holes, if you know what I mean. Heheh.)",
+    "ids": [
+      "00260227:392",
+      "00260227:860"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "キミとまわっても、つまらないんだよねぇ。\r\nもっとゴルフのうまい人とプレイしたいんだよ。",
+    "ru": "С тобой скучно. Хочу сыграть с кем-нибудь,\r\nкто и правда умеет играть в гольф.",
+    "en": "I'm tired of playing with you. I want to play someone who's actually good at golf.",
+    "ids": [
+      "00260227:416"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "まことに仰るとおりで、申し訳ありませんです！\r\nでは別の相手を……",
+    "ru": "Вы правы, очень извиняюсь! Сейчас найду\r\nдругого соперника…",
+    "en": "As you wish, sir. I sincerely apologize. I will find you a more suitable opponent.",
+    "ids": [
+      "00260227:428"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "すぐに相手なんてみつかるの？\r\n今日はゴルフの日って決めてるんだからさ。\r\nなんとかしてくれないと困るよ。",
+    "ru": "Думаешь, сразу найдёшь? Сегодня у меня день\r\nгольфа. Уж придумай что-нибудь.",
+    "en": "Can you find one soon? Today's my golf day. It would be a shame if you weren't able to find someone in time.",
+    "ids": [
+      "00260227:440"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "誰かいないのかねぇ……\r\nプロを呼んで来いとは言わないけど、\r\nそれなりに上手な人とまわりたいものだよね。",
+    "ru": "Неужели никого нет? Профессионал не нужен,\r\nно хочется сыграть с кем-то, кто хорошо играет.",
+    "en": "I hope there's somebody around. I'm not asking you to find a professional golfer, but I'd like to play with someone of that caliber.",
+    "ids": [
+      "00260227:452"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "まことに仰るとおりです。\r\n誰か……",
+    "ru": "Как пожелаете. Так, кого бы найти?..",
+    "en": "As you wish, sir. Now, who can I find...?",
+    "ids": [
+      "00260227:464"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "あの……つかぬことをお聞きしますが、\r\nゴルフをプレイしに来られたんですか？",
+    "ru": "Извините… Вы пришли поиграть в гольф?",
+    "en": "Excuse me. I'm sorry to bother you, sir, but are you here to play golf today?",
+    "ids": [
+      "00260227:524"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "……あぁ。",
+    "ru": "Да...",
+    "en": "Yeah...",
+    "ids": [
+      "00260227:536"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "ご挨拶が遅れました。\r\n私、沖縄の水産加工会社の田村と申します。",
+    "ru": "Прошу прощения, я Тамура. Работаю\r\nна рыбоперерабатывающем предприятии\r\nна Окинаве.",
+    "en": "I apologize for not introducing myself. My name\r\nis Tamura. I work for a fish processing company.",
+    "ids": [
+      "00260227:548"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "……桐生だ。",
+    "ru": "Я Кирю.",
+    "en": "I'm Kiryu.",
+    "ids": [
+      "00260227:560"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "突然のお願いでビックリなさるかもしれませんが、\r\nうちの社長とコースをまわってもらえませんか？",
+    "ru": "Простите за внезапную просьбу. Не сыграете\r\nв гольф с нашим директором?",
+    "en": "I don't mean to put you on the spot, but would you be willing to play a round of golf with our president?",
+    "ids": [
+      "00260227:572"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "（ここだけの話なんですけど……\r\n　私みたいな素人とじゃおもしろくないから、\r\n　プロを呼んで来いってうるさいんですよ）",
+    "ru": "(Между нами, со мной ему скучно: я любитель.\r\nВот и твердит, чтобы я звал профессионала)",
+    "en": "(To be honest, he is tired of playing golf with a novice like me. He asked me to find him somebody with the skill level of a pro.)",
+    "ids": [
+      "00260227:584"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "（謝礼は出しますので、\r\n　うちの社長とプレイしてもらえませんか？）",
+    "ru": "(Я вас отблагодарю. Сыграете с директором?)",
+    "en": "(So, will you play with our president? I'll be sure to make it worth your while.)",
+    "ids": [
+      "00260227:596"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "悪いな……\r\nほかのヤツに頼んでくれ。",
+    "ru": "Извините. Попросите кого-нибудь другого.",
+    "en": "Sorry. You'll have to ask somebody else.",
+    "ids": [
+      "00260227:608"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "やー！　どうもどうも、黒沢と申します。\r\n今日はお手柔らかにお願いしますよ。\r\nはっはっはっはっはっはっ!!",
+    "ru": "Приветствую! Я Куросава. Уж не будьте\r\nслишком строги. Ха-ха-ха!",
+    "en": "Excellent! Please, call me Kurosawa. Go easy on me, okay?\r\n Har har har.",
+    "ids": [
+      "00260227:788"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "社長とゴルフをする",
+    "ru": "Сыграть с директором",
+    "en": "Play Golf with the President",
+    "ids": [
+      "00260227:884",
+      "00260227:908"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "また今度にする",
+    "ru": "Вернуться позже",
+    "en": "Come Back Later",
+    "ids": [
+      "00260227:896",
+      "00260227:920"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "婆ちゃん、紹介するよ。\r\nコイツが、俺の部下の……",
+    "ru": "Бабуль, познакомься. Это мой сотрудник…",
+    "en": "I'd like to introduce you to somebody, Granny. This here is my employee, Mr...",
+    "ids": [
+      "0026022c:180"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "桐生一馬です。\r\n社長の下で働かせてもらってます。",
+    "ru": "Кадзума Кирю. Работаю на директора.",
+    "en": "Kazuma Kiryu. I work for the president.",
+    "ids": [
+      "0026022c:192"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "マサヒコがいつもお世話になってますねぇ～。",
+    "ru": "Ох, спасибо, что присматриваете за Масахико!",
+    "en": "My, Masahiko must certainly keep you busy!",
+    "ids": [
+      "0026022c:204"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "マサヒコ？",
+    "ru": "Масахико?",
+    "en": "Masahiko?",
+    "ids": [
+      "0026022c:216"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "な、何、言ってるんだ、桐生くん！\r\nわ、私の名前じゃないか！！　アハハハハ。",
+    "ru": "Кирю-кун, ты чего? Это же моё имя!\r\nХа-ха-ха!",
+    "en": "Hey, what's wrong with you, Kiryu-kun? Forgot my first name, eh? Hahaha!",
+    "ids": [
+      "0026022c:228"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "（そういう事は先に言っておけ）",
+    "ru": "(Мог бы заранее сказать…)",
+    "en": "(You could have told me...)",
+    "ids": [
+      "0026022c:240"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "マサヒコの祖母のシズです。\r\n今日は神室町を案内してくれるそうで……\r\nホンにおおきになぁ。",
+    "ru": "Я Сидзу, бабушка Масахико. Спасибо, что\r\nпокажете мне сегодня Камурочо.",
+    "en": "I'm Masahiko's grandmother, Shizu. You'll be giving me a tour of Kamurocho today, hmm? How exciting!",
+    "ids": [
+      "0026022c:252"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "それにしても……\r\n最近の会社員ってのは、\r\nネクタイをしないもんなのかねぇ。",
+    "ru": "Странно… Нынче служащие галстуков не носят?",
+    "en": "But, my goodness... don't businessmen wear ties these days?",
+    "ids": [
+      "0026022c:264"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "こ、これは……",
+    "ru": "Вообще-то...",
+    "en": "Actually...",
+    "ids": [
+      "0026022c:276"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "クールビズですから。",
+    "ru": "У нас «Кул Биз». Экономим на кондиционерах.",
+    "en": "We try not to use our air conditioner.",
+    "ids": [
+      "0026022c:288"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "はぁ……クールビズねぇ。\r\nでも、今は冬だし寒いんでないかい？",
+    "ru": "А, «Кул Биз»… Но сейчас же зима.\r\nВам не холодно без галстука, милок?",
+    "en": "Ah, yes, to conserve energy in summer. That's a popular idea nowadays. But in winter? Aren't you cold, dear?",
+    "ids": [
+      "0026022c:300"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "いやいや、社長はエコにも気を使ってるんですよ。",
+    "ru": "Нет, нет, директор заботится об экологии.",
+    "en": "Yes, even in winter. Our president is very ecologically-minded.",
+    "ids": [
+      "0026022c:312"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "そう言えば、最近は総理大臣も\r\nネクタイしてなかったりするからねぇ。",
+    "ru": "Кстати, даже премьер-министр порой\r\nбез галстука ходит…",
+    "en": "Come to think of it, even the prime minister goes without a tie now and again...",
+    "ids": [
+      "0026022c:324"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "社長の趣味でして……",
+    "ru": "Такой уж вкус у нашего директора…",
+    "en": "Our president hates ties, so...",
+    "ids": [
+      "0026022c:336"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "あぁ、小さいころから、\r\nチンピラみたいな服が好きだったからねぇ。\r\n桐生さんも大変だねぇ。",
+    "ru": "Он с детства любил одеваться как хулиган.\r\nОх, нелегко вам, Кирю-сан.",
+    "en": "Oh, yes! He's preferred street-punk clothing styles since he was little. It must be very trying for you.",
+    "ids": [
+      "0026022c:348"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "急に頼まれたんで、\r\n着替えてるヒマがなくて……",
+    "ru": "Меня внезапно позвали…\r\nПереодеться не успел.",
+    "en": "Well, he asked me kind of out of the blue... I had no time to change.",
+    "ids": [
+      "0026022c:360"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "頼まれた……？\r\n着替える？",
+    "ru": "Попросил вас?.. А зачем вам переодеваться?",
+    "en": "Asked you...? Why would you change your clothes?",
+    "ids": [
+      "0026022c:372"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "あれだ！\r\nき……桐生くん、本当は有給休暇だったんだけど、\r\n社長命令で来てもらったから!!",
+    "ru": "Вот! Кирю-кун вообще-то в оплачиваемом отпуске.\r\nДиректор велел ему прийти!",
+    "en": "Ahem! That's... that's because Kiryu-kun here is actually on vacation! He came here because the company president asked him to!",
+    "ids": [
+      "0026022c:384"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "はぁ……\r\nすみませんねぇ、ワガママな孫で。",
+    "ru": "Простите, что у меня такой капризный внук.",
+    "en": "Oh, dear, I'm sorry my grandson is so demanding of you.",
+    "ids": [
+      "0026022c:396"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "それにしても……\r\nこのデッカイビルの中に、\r\nこの子の会社があるとはねぇ……",
+    "ru": "Подумать только… В этом огромном здании\r\nи правда его компания?",
+    "en": "It's so hard for me to imagine this boy running a company headquartered in such a big, impressive building!",
+    "ids": [
+      "0026022c:408"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "へへへ……\r\n東京でがんばってきたからな。",
+    "ru": "Хе-хе-хе. Я тут, в Токио,\nмного работаю, бабуль!",
+    "en": "Hehehe. I've been working hard here in Tokyo, Granny!",
+    "ids": [
+      "0026022c:420"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "じゃ、会社に案内してもらえるかね？\r\n社員のみなさんに挨拶しとかんと。",
+    "ru": "Ну, покажешь контору? Надо поздороваться\r\nс твоими сотрудниками.",
+    "en": "How about you show me around the office, then? I'd love to meet all of your employees.",
+    "ids": [
+      "0026022c:432"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "そ、それはアレだ……\r\nな！　桐生くん!!",
+    "ru": "Ну, тут такое дело… Эм… Кирю-кун?",
+    "en": "Well, about that... Um... Kiryu-kun?",
+    "ids": [
+      "0026022c:444"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "今日は全員、休みですから……",
+    "ru": "Сегодня у них выходной.",
+    "en": "They have the day off today.",
+    "ids": [
+      "0026022c:456"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "え……そうなのかい？\r\nそらまたのんびりした会社だねぇ。",
+    "ru": "Вот как? Да у тебя в компании никто\r\nне перерабатывает, Масахико!",
+    "en": "Oh, is that so? What a laid-back company you have there, Masahiko!",
+    "ids": [
+      "0026022c:468"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "事故があって、立ち入り禁止なんです。",
+    "ru": "Там произошла авария, вход закрыт.",
+    "en": "There was an accident, and now it's off limits.",
+    "ids": [
+      "0026022c:480"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "あぁ、そういえばテレビでやってたね。\r\n東京ってのは、物騒なとこなんだねぇ……",
+    "ru": "Ах да, по телевизору говорили.\r\nОпасное место этот Токио…",
+    "en": "You see that kind of thing on the TV sometimes. Tokyo can be such a dangerous place...",
+    "ids": [
+      "0026022c:492"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "このビルは、\r\n関係者以外、立ち入り禁止なので……",
+    "ru": "Боюсь, посторонним сюда вход запрещён.",
+    "en": "I'm afraid the building is open to authorized personnel only.",
+    "ids": [
+      "0026022c:504"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "関係者って……\r\nこの子の会社があるんじゃないのかい？",
+    "ru": "Посторонним? Так разве не здесь его фирма?",
+    "en": "Authorized personnel? But isn't Masahiko's company in there? He's authorized enough!",
+    "ids": [
+      "0026022c:516"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "ば……婆ちゃんが入れないんだよ!!\r\n最近、爆発事故があって、\r\n身内でもダメになったんだ！",
+    "ru": "Б-бабуль, это тебя не пустят! Недавно тут\r\nбыл взрыв, теперь и родным нельзя!",
+    "en": "But you couldn't go in, Granny! There've been bomb threats and explosions. Even our closest relatives aren't allowed in!",
+    "ids": [
+      "0026022c:528"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "はぁ……そりゃ難儀やねぇ。\r\n爆発事故って……\r\n東京ってのは、物騒なとこなんだねぇ。",
+    "ru": "Ну и дела… Взрыв… Токио и вправду\r\nопасное место.",
+    "en": "What a bother! Bomb threats and such... Tokyo really is a terribly dangerous place.",
+    "ids": [
+      "0026022c:540"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "ほら！\r\n婆ちゃん、腹減っただろ。\r\n俺の行きつけの焼肉屋に行こう!!",
+    "ru": "Проголодалась, бабуль? Пойдём в мой\r\nлюбимый ресторан якинику!",
+    "en": "Say, Granny, you must be hungry! Why don't we go to my favorite yakiniku place?",
+    "ids": [
+      "0026022c:552"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "あ、あぁ……そうだね。\r\nじゃあ、連れてってもらおうかね。",
+    "ru": "Да… Да, почему бы нет? Веди, родной.",
+    "en": "Yes... yes, why not? Go ahead and show me the way, sweetie.",
+    "ids": [
+      "0026022c:564"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "クールビズですから",
+    "ru": "У нас «Кул Биз», без галстуков",
+    "en": "We try not to use A/C.",
+    "ids": [
+      "0026022c:588"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "社長の趣味で",
+    "ru": "Директор так одевается",
+    "en": "Our president hates ties.",
+    "ids": [
+      "0026022c:600"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "着替えてるヒマがなくて……",
+    "ru": "Я не успел переодеться",
+    "en": "I had no time to change.",
+    "ids": [
+      "0026022c:612"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "今日は全員、休みですから……",
+    "ru": "Сегодня у них выходной",
+    "en": "They have the day off today.",
+    "ids": [
+      "0026022c:624"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "事故があって、立ち入り禁止です",
+    "ru": "Вход закрыт из-за аварии",
+    "en": "It's off-limits due to an accident.",
+    "ids": [
+      "0026022c:636"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "関係者以外、立ち入り禁止なので",
+    "ru": "Посторонним вход запрещён",
+    "en": "Authorized personnel only.",
+    "ids": [
+      "0026022c:648"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "ここが俺がひいきにしている焼肉屋。\r\n美味いんだぜ。",
+    "ru": "Мой любимый ресторан якинику. Тут вкусно.",
+    "en": "I come here all the time. Their food's out of this world.",
+    "ids": [
+      "0026022e:120"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "おう、いいところで会ったな。\r\nあの１０万は、用意できたのか？",
+    "ru": "О, как удачно! Ну что, сотню тысяч принёс?",
+    "en": "Ha! Imagine runnin' into you in a place like this! You got that hundred grand ready?",
+    "ids": [
+      "0026022e:132"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "あ……いや……",
+    "ru": "Ой, э… Ну…",
+    "en": "Oh, uh... er...",
+    "ids": [
+      "0026022e:144"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "（どういうことだ……）",
+    "ru": "(Что происходит?)",
+    "en": "(What's going on?)",
+    "ids": [
+      "0026022e:156"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "（この前、競馬でスっちまって……\r\n　闇金に８万円借りたんですよ）",
+    "ru": "(Продулся на скачках, вот и занял\r\nу ростовщика 80 000 иен)",
+    "en": "(I borrowed eighty thou from this loan shark when I lost money on the horses the other day.)",
+    "ids": [
+      "0026022e:168"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "（頼ンます！\r\n　なんとか誤魔化してください!!）",
+    "ru": "(Прошу, придумай что-нибудь, чтобы он отстал!)",
+    "en": "(Can't you just make something up so he'll leave us alone? Please?)",
+    "ids": [
+      "0026022e:180"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "おい、利息合わせて１０万だよ。\r\n早く返さねえと、ドンドン利息が増えてくぞ。",
+    "ru": "С процентами 100 000. Не вернёшь поскорее,\r\nнабегут новые проценты.",
+    "en": "C'mon, 100,000, including interest! Pay up now or it'll just keep growin', pal.",
+    "ids": [
+      "0026022e:192"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "（今、とりこんでいるんだ。\r\n　ほら、持っていけ）",
+    "ru": "(Мы тут заняты. Возьми и оставь нас в покое)",
+    "en": "(We're in the middle of something here. Take this and leave us alone.)",
+    "ids": [
+      "0026022e:216"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "「<Color:8>１０万円<Color:Default>」を渡した",
+    "ru": "Передано <Color:8>100 000 иен<Color:Default>.",
+    "en": "You handed over <Color:8>100,000 yen<Color:Default>.",
+    "ids": [
+      "0026022e:228"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "ひのふのみの……確かに、１０万円。\r\nはい、まいどありー！",
+    "ru": "Так… Ровно 100 000 иен. Благодарю!",
+    "en": "Let's see here... Yep, that makes 100,000 yen, all right! Thank you kindly!",
+    "ids": [
+      "0026022e:240",
+      "0026022e:312",
+      "0026022e:456"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "なんだい、借金してたのかい？\r\nよくないよ、借金はね。",
+    "ru": "Вы в долг брали? Ох, до добра это не доведёт.",
+    "en": "What's this? Are you borrowing money? You know that'll bring you nothing but trouble.",
+    "ids": [
+      "0026022e:252"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "いやぁ、社長にも\r\nいつも注意されてるんですけどね。ハハハ。",
+    "ru": "Знаю, директор меня тоже вечно за это\r\nругает. Ха-ха-ха.",
+    "en": "I know, I know. Your grandson is always scolding me about it, too. Hahaha.",
+    "ids": [
+      "0026022e:264"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "（今、とりこんでるんだ。\r\n　必ず払うから、またあとで来てくれ）",
+    "ru": "(Мы заняты. Я точно заплачу. Зайди попозже)",
+    "en": "(We're kind of in the middle of something right now. I'll pay you, I promise. Just come back later.)",
+    "ids": [
+      "0026022e:276"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "逃げるヤツらは、そう言うんだよネェ。",
+    "ru": "Так все беглецы говорят.",
+    "en": "Sure, pal. That's what they all say.",
+    "ids": [
+      "0026022e:288"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "しょうがないネェ……\r\nアタシが代わりに払っといてあげるよ。\r\nほら……１０万円。",
+    "ru": "Ладно, я за него заплачу.\r\nВот вам 100 000 иен.",
+    "en": "Oh, all right. I guess I'll have to pay this time. Here's your 100,000 yen.",
+    "ids": [
+      "0026022e:300",
+      "0026022e:444"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "あとでマサヒコに返してもらうよって。\r\n桐生さんも、借金はほどほどにしとくんだよ。",
+    "ru": "Я потом с Масахико возьму. А вы, Кирю-сан,\r\nс займами поосторожнее.",
+    "en": "You can pay me back through Masahiko. And stop borrowing so much, okay?",
+    "ids": [
+      "0026022e:324"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "はい、わかってます。\r\nお約束の１０万セットですね。\r\n必ず、社長に届けさせますので。",
+    "ru": "Да, помню, набор за 100 000 иен.\r\nДиректор непременно вам его доставит.",
+    "en": "Absolutely! The 100,000 yen set you ordered, right? I'll make sure our president sends it to you right away.",
+    "ids": [
+      "0026022e:336"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "あぁ？\r\nワケわかんねぇこと言ってんじゃネェぞ。",
+    "ru": "Да? Что-то я тебя не понимаю, приятель.",
+    "en": "Yeah? You're not makin' any sense, pal.",
+    "ids": [
+      "0026022e:348"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "必ず、社長に届けさせますので。\r\n今日のところは、お引取りを。",
+    "ru": "Директор непременно вам его доставит.\r\nА сегодня прошу вас уйти.",
+    "en": "I'll make sure our president sends it to you right away. Please understand. That's all we can do today.",
+    "ids": [
+      "0026022e:360"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "ま、コッチとしちゃ利息も\r\nきっちり払ってくれりゃそれでいいんだけどよ……\r\nしっかりと頼むぜ。",
+    "ru": "Мне главное, чтоб и проценты заплатили…\r\nТолько не подведи.",
+    "en": "Well, as long as you pay the interest, too... I guess I got no complaints. No slackin' off, though, you hear me?",
+    "ids": [
+      "0026022e:372"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "なんだ、仕事の話かい。\r\nこんなところでも仕事なんて、忙しいんだねぇ。",
+    "ru": "А, это вы о работе! Даже здесь о делах.\r\nВидать, вы и правда заняты.",
+    "en": "Oh, a work conversation! You must be awfully busy to be talking shop even on your breaks.",
+    "ids": [
+      "0026022e:384"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "借金か……",
+    "ru": "Долги, значит?..",
+    "en": "Loans, huh...?",
+    "ids": [
+      "0026022e:396"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "手に負えなくなる前に、払っておけ。",
+    "ru": "Лучше выплати, пока они не выросли.",
+    "en": "You better pay them before they get too big.",
+    "ids": [
+      "0026022e:408"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "マサヒコ、借金してたのかい。\r\nあれほど、無駄遣いはダメだって言ったのに。",
+    "ru": "Масахико, так ты в долгах? Сколько раз\r\nговорила тебе не транжирить!",
+    "en": "I didn't know you were in debt, Masahiko. Didn't I tell you to watch your expenses?",
+    "ids": [
+      "0026022e:420"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "あ……い、いや……\r\nちょっと競馬でスっちゃって……",
+    "ru": "Да нет… Я просто продул на скачках…",
+    "en": "Er, well... it's just... I got a little carried away at the racetrack, that's all.",
+    "ids": [
+      "0026022e:432"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "マサヒコ、あげたわけじゃナイからね。\r\nあとで婆ちゃんに返すんだよ。",
+    "ru": "Масахико, это не подарок. Вернёшь бабушке.",
+    "en": "Now, Masahiko, I didn't give you that money, you know. You've got to pay me back.",
+    "ids": [
+      "0026022e:468"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "それじゃ……焼肉食べようか。\r\n婆ちゃん、\r\nしっかり食べて、体力つけてくれよ。",
+    "ru": "Ну, поедим якинику? Бабуль, ешь как следует,\r\nнабирайся сил.",
+    "en": "Is everybody ready for some yakiniku? Eat up, Granny. It'll make you strong.",
+    "ids": [
+      "0026022e:480"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "代わりに１０万払う",
+    "ru": "Заплатить 100 000 иен",
+    "en": "Pay the 100,000 Yen",
+    "ids": [
+      "0026022e:504"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "とりあえず、誤魔化す",
+    "ru": "Что-нибудь придумать",
+    "en": "Make Something Up",
+    "ids": [
+      "0026022e:516"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "チンピラに払わせる",
+    "ru": "Пусть сам платит",
+    "en": "Make the Punk Pay",
+    "ids": [
+      "0026022e:528"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "マサヒコに、御馳走してもらうなんて……\r\n本当に生きてて良かったよ。",
+    "ru": "Дожила! Мой Масахико угостил меня обедом.\r\nКак же я рада!",
+    "en": "I never thought I'd live to see the day my Masahiko treated me to a meal!",
+    "ids": [
+      "00260231:76",
+      "00260231:472"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "なんだよ、婆ちゃん。\r\nこれから、いくらでもおごってやるよ。",
+    "ru": "Да что ты, бабушка! Я тебя ещё много раз\r\nугощу, только скажи.",
+    "en": "What are you talking about, Granny? This won't be the last time the grub'll be on me!",
+    "ids": [
+      "00260231:88",
+      "00260231:484"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "会計してくるからさ、\r\n二人とも、ちょっと待っててくれよ。",
+    "ru": "Я оплачу счёт. Вы пока подождите здесь.",
+    "en": "I'll go pay. You two wait here.",
+    "ids": [
+      "00260231:100"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "今日はありがとさんね。\r\nマサヒコのウソにつきあってもろうて……",
+    "ru": "Спасибо вам за сегодня. Подыграли Масахико,\r\nхоть он всё это и выдумал…",
+    "en": "Thanks so much for today. It was so nice of you to play along with Masahiko's little white lie.",
+    "ids": [
+      "00260231:160"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "え……",
+    "ru": "А?..",
+    "en": "Huh...?",
+    "ids": [
+      "00260231:172"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "わかっとったよ。\r\nあの子がウソついてるなんてことは。",
+    "ru": "Ох, да. Я знаю, что он мне соврал.",
+    "en": "Oh, I know, all right. I know he was lying to me.",
+    "ids": [
+      "00260231:184"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "でも……あの子が一所懸命に\r\nアタシを喜ばそうとしてくれてるのが、\r\nホントに嬉しくてねぇ……",
+    "ru": "Но он старался меня порадовать изо всех сил.\r\nИ мне от этого так хорошо…",
+    "en": "But he's trying so darn hard to please me, it's hard for me to be mad at him.",
+    "ids": [
+      "00260231:196"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "そうだったのか……",
+    "ru": "Так вы знали…",
+    "en": "Sorry. Guess I blew it.",
+    "ids": [
+      "00260231:208"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "これ……気持ち。\r\n田舎の土産だけど……もらっとくれ。",
+    "ru": "Вот, гостинец из дома. Возьмите на память.",
+    "en": "Here, take this souvenir from my hometown. It's a small gesture of thanks from an old woman.",
+    "ids": [
+      "00260231:220"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "「<Color:8>寿司詰め<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>набор суши<Color:Default>.",
+    "en": "You got a <Color:8>Sushi Set<Color:Default>.",
+    "ids": [
+      "00260231:232",
+      "00260231:616"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "それと……これ。\r\nマサヒコの借金、立て替えてくれてたんだろ。\r\nホントにありがと。　ちょっと足しといたから。",
+    "ru": "Это за то, что вы за Масахико заплатили.\r\nСпасибо. Я чуть сверху добавила.",
+    "en": "This is yours, too. You covered Masahiko's debt, didn't you? Thank you for that. I've added a little⑬for your trouble.",
+    "ids": [
+      "00260231:268",
+      "00260231:652"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "「<Color:8>１１万円<Color:Default>」を受け取った",
+    "ru": "Получено <Color:8>110 000 иен<Color:Default>.",
+    "en": "You got <Color:8>110,000 yen<Color:Default>.",
+    "ids": [
+      "00260231:280",
+      "00260231:664"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "会計も済んだし……\r\nそろそろ次のところに行こうか。",
+    "ru": "Ну, счёт оплачен. Пойдём дальше?",
+    "en": "Well, the bill's all paid. Shall we move on to our next destination?",
+    "ids": [
+      "00260231:304"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "社長……私は用事があるので。\r\nここからは、お婆さんと二人でお願いします。",
+    "ru": "Господин директор, мне надо идти по делу.\r\nДальше вы с бабушкой вдвоём.",
+    "en": "Sir, I have some work to attend to. You and your grandmother will have to go on without me.",
+    "ids": [
+      "00260231:316"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "え……\r\nで、でも……",
+    "ru": "А?.. Но…",
+    "en": "Huh...? But...",
+    "ids": [
+      "00260231:328"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "（精一杯、婆ちゃん孝行するんだぞ）",
+    "ru": "(Ты о бабушке позаботься)",
+    "en": "(You be the best grandson you can be. Got it?)",
+    "ids": [
+      "00260231:436"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "（は……はい）",
+    "ru": "(Да…)",
+    "en": "(Yes, sir...)",
+    "ids": [
+      "00260231:448"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "でもね……ウソはいかんよ。",
+    "ru": "Но, знаешь… Врать нехорошо.",
+    "en": "But, you know... it's not nice to lie.",
+    "ids": [
+      "00260231:496"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "え!?",
+    "ru": "А?!",
+    "en": "Huh!?",
+    "ids": [
+      "00260231:508"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "最初からわかっとったよ。\r\nアンタが社長じゃないってことぐらいね。",
+    "ru": "Я всё это время знала,\nчто никакой ты не директор.",
+    "en": "I've known all along you were no company president.",
+    "ids": [
+      "00260231:520"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "この桐生さんって人にまで迷惑かけて……\r\nどうせ、この子が泣いて頼み込んだんでしょ？\r\n昔からそうなんだよ。",
+    "ru": "Даже Кирю-сана втянул… Небось со слезами\r\nупрашивал? Он всегда так делал.",
+    "en": "And you had to go and bring this nice Kiryu-san into it, too. He probably cried until you gave in, right? He's always done that.",
+    "ids": [
+      "00260231:532"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "いや……",
+    "ru": "Нет...",
+    "en": "No...",
+    "ids": [
+      "00260231:544"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "わたしはね、マサヒコが社長になんかならんでも、\r\n真っ当に生きて……\r\n元気でいてくれたら、それでいいんよ。",
+    "ru": "Масахико, не надо тебе быть директором.\r\nЖиви честно и будь здоров.\r\nМне этого хватит.",
+    "en": "You don't have to be a big shot CEO for me, Masahiko. Just live an honest life, and a happy one. That's good enough for your old granny.",
+    "ids": [
+      "00260231:556"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "婆ちゃん……\r\n俺……",
+    "ru": "Бабуль… Я…",
+    "en": "Granny... I...",
+    "ids": [
+      "00260231:568"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "さて……\r\n俺はジャマみたいだな。",
+    "ru": "Похоже, я тут лишний.",
+    "en": "I think my job is done here.",
+    "ids": [
+      "00260231:580"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "桐生さん……\r\n今日はありがとうございました。",
+    "ru": "Кирю-сан… Спасибо, что помогли мне сегодня.",
+    "en": "Kiryu-san... Thank you for helping me today.",
+    "ids": [
+      "00260231:592"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "今日は楽しかったよ。\r\nこれ……田舎の土産だけど……\r\nもらってくれるかい？",
+    "ru": "Мне сегодня было так хорошо. Вот, гостинец\r\nиз дома. Возьмёте?",
+    "en": "I really did enjoy myself. Here. Won't you take this? It's a souvenir from my hometown.",
+    "ids": [
+      "00260231:604"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "それじゃ……\r\n精一杯、婆ちゃん孝行するんだぞ。",
+    "ru": "Ты о бабушке позаботься.",
+    "en": "You be the best grandson you can be. Got it?",
+    "ids": [
+      "00260231:676"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "まだ、いたのか……",
+    "ru": "Ты всё ещё здесь?",
+    "en": "You still here?",
+    "ids": [
+      "00260233:132"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "あれから、何人かにお願いしたんですけど……\r\nみんな話も聞いてくれなくて……",
+    "ru": "Я потом ещё нескольких попросил,\r\nно они и слушать не стали…",
+    "en": "I've asked a whole bunch of other people since I saw you last, but nobody would give me the time of day...",
+    "ids": [
+      "00260233:144"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "お願いです!!\r\n婆ちゃんのために、\r\n俺のウソに付き合ってください!!",
+    "ru": "Пожалуйста… подыграй мне! Ради бабушки!",
+    "en": "Please... back me up on this! For my granny's sake!",
+    "ids": [
+      "00260233:156"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "正直に話せ。\r\nそんなウソ、つき通せるわけないだろ。",
+    "ru": "Скажи ей правду. Такую ложь не скроешь.",
+    "en": "Just be honest with her. Those lies of yours will never hold water.",
+    "ids": [
+      "00260233:168"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "で、でも……",
+    "ru": "Но...",
+    "en": "But...",
+    "ids": [
+      "00260233:180"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "婆ちゃんが大事なら、\r\n一緒に田舎に帰って親孝行してやれ。",
+    "ru": "Дорога бабушка ⑬ поезжай домой вместе с ней\r\nи заботься о ней.",
+    "en": "If your grandmother's that important to you, go back home and take care of her.",
+    "ids": [
+      "00260233:192"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "うぅ……\r\nマジで正論ッス……",
+    "ru": "Уф… Вы совершенно правы.",
+    "en": "Okay... Thanks anyway.",
+    "ids": [
+      "00260233:204"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "よし。\r\nそれじゃお前の一世一代の芝居に乗ってやろう。\r\nお前の婆ちゃんのためだぞ。",
+    "ru": "Ладно, подыграю тебе в спектакле всей жизни.\r\nТолько ради бабушки.",
+    "en": "Okay. I suppose I'll take a supporting role in the performance of your lifetime⑬for your grandmother's sake, you understand.",
+    "ids": [
+      "00260233:264"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "ありがとうございますーっ!!\r\nマジ、助かりました!!",
+    "ru": "Огромное спасибо! Вы меня правда спасли!",
+    "en": "Oh, thank you so much! You don't know how much this'll help me!",
+    "ids": [
+      "00260233:276"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "コッチに来てください。\r\n婆ちゃん、待ってますんで。",
+    "ru": "Идёмте сюда. Бабушка ждёт.",
+    "en": "Come over this way. Granny's waiting.",
+    "ids": [
+      "00260233:288"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "チンピラの手助けをする",
+    "ru": "Помочь ему",
+    "en": "Help Him Out",
+    "ids": [
+      "00260233:312"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "ほうっておく",
+    "ru": "Оставить его в покое",
+    "en": "Leave Him Be",
+    "ids": [
+      "00260233:324"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "あ、あの……\r\nこのあたりのこと、わかりませんかね？",
+    "ru": "Простите... Вы случайно не знаете\r\nэти места?",
+    "en": "Well, uh... Maybe you heard somethin' about it bein' in this area?",
+    "ids": [
+      "00260235:132"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "いや……そんな昔のこと、\r\n聞かれても、わかんないですよ。\r\nそれに……Ｍ資金なんて、都市伝説でしょ？",
+    "ru": "Нет... Столько лет прошло, откуда мне знать?\r\nДа и фонд «М» ⑬ всего лишь городская легенда,\r\nразве нет?",
+    "en": "Nope, don't think so... Whatever ended up getting buried all those years ago is probably still in the ground. Besides, isn't the Yamashita treasure just an urban legend?",
+    "ids": [
+      "00260235:144"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "そうかい……\r\nこのあたりも大分変わったからなぁ。",
+    "ru": "Да уж... Пожалуй, эти места за столько лет сильно изменились...",
+    "en": "Yes, well... I s'pose this area has changed quite a bit over the years...",
+    "ids": [
+      "00260235:156"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "どうすりゃいいんだか……\r\n来週には栃木に戻らにゃならんし……",
+    "ru": "Хм... Вот незадача. На следующей\r\nнеделе мне в Тотиги возвращаться,\nа я понятия не имею, где ещё искать.",
+    "en": "Hrm... Now I'm in a pickle... I need to be headin' back to\r\nTochigi next week, and I've no idea where to look next.",
+    "ids": [
+      "00260235:168"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "じいさん、どうしたんだ？\r\nなにか困ってるようだが……",
+    "ru": "Что случилось, дедушка?\r\nУ вас какие-то неприятности?",
+    "en": "Something wrong, old-timer? I couldn't help but overhear you.",
+    "ids": [
+      "00260235:228"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "あぁ、実は……\r\n探し物をしておってな。",
+    "ru": "Да вот... Кое-что ищу.",
+    "en": "Oh... Well... I'm actually on a search. Treasure hunt's\r\nmore like it.",
+    "ids": [
+      "00260235:240"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "探し物？",
+    "ru": "Что ищете?",
+    "en": "A treasure hunt? Really?",
+    "ids": [
+      "00260235:252"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "この地図なんじゃけど……\r\nちょっと見てもらえるかな？",
+    "ru": "Вот карта...\r\nНе взглянешь?",
+    "en": "Why sure... Here, take a look-see. I've got me a map and\r\neverything.",
+    "ids": [
+      "00260235:264"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "なんだ……この地図？",
+    "ru": "Что за карта?",
+    "en": "How did this end up in your hands?",
+    "ids": [
+      "00260235:288"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "ワシが戦争で沖縄に来ていた時に、\r\n陸軍の仲間たちと一緒に、\r\n宝を埋めた場所の地図なんじゃ。",
+    "ru": "Она всё это время была у меня. Тут отмечен клад, который мы с товарищами зарыли, когда служили на Окинаве во время войны.",
+    "en": "I've had it this whole time. See, this is a map to the treasure my friends and I buried while we were stationed in Okinawa during the war.",
+    "ids": [
+      "00260235:300"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "宝？",
+    "ru": "Клад?",
+    "en": "Okay. And what was this treasure?",
+    "ids": [
+      "00260235:312"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "あぁ……撤退戦の最中でな……\r\n少しでも荷物を減らすために、\r\n持ちきれなかった宝を埋めておいたんじゃ。",
+    "ru": "Да... Во время отступления. Чтобы облегчить\r\nпоклажу, закопали клад, который не унести.",
+    "en": "It was... Well, we were being evacuated at the time, so we buried whatever we couldn't carry to lighten the load.",
+    "ids": [
+      "00260235:324"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "聞いたことないかい？\r\n陸軍が隠した軍資金……Ｍ資金のウワサ。",
+    "ru": "Слышал о тайных средствах японской армии?\r\nО легендарном фонде «М»?",
+    "en": "Wait, you never heard of this one? The story of the Yamashita treasure? Y'know, all that gold the army buried?",
+    "ids": [
+      "00260235:336"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "実は、この地図こそが、\r\nＭ資金を隠した地図なんじゃよ。",
+    "ru": "На этой карте отмечено место,\r\nгде спрятан фонд «М».",
+    "en": "Well, this map has the location of that very same treasure.",
+    "ids": [
+      "00260235:348"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "戦争が終わってから、\r\n皆で掘り出そうと言っておったんじゃが、\r\nそれも戦後の混乱で……な。",
+    "ru": "Хотели вместе откопать его после войны.\r\nНо потом, из-за всей этой послевоенной\r\nнеразберихи...",
+    "en": "We all said we'd come dig it up after the war, but we got so caught up in the... I guess you'd call it the aftermath, that we never made it back to what was ours.",
+    "ids": [
+      "00260235:360"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "ワシも老い先短くなって……\r\nどうしても、Ｍ資金のことが気になってなぁ。",
+    "ru": "Мне уже недолго осталось...\r\nА фонд «М» всё не даёт покоя.",
+    "en": "Now I know I ain't got much time left in this world...\r\nBut the thought of claimin' the treasure still haunts me...",
+    "ids": [
+      "00260235:384"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "お願いじゃ……\r\nこの地図に描かれているＭ資金の隠し場所を\r\n見つけ出してもらえんかのぅ。",
+    "ru": "Прошу тебя... Помоги найти место,\r\nгде спрятан фонд «М».\r\nОно отмечено на этой карте.",
+    "en": "Please... Will you help an old man find his lost fortune?\r\nIt's right here on this map... I swear it, or I'm as good as dead!",
+    "ids": [
+      "00260235:396"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "すまない……\r\nまた今度でいいか？",
+    "ru": "Извините... Как-нибудь в другой раз.",
+    "en": "Sorry... Maybe some other time.",
+    "ids": [
+      "00260235:408"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "そうじゃな……\r\nこんな話、信じられんよな。",
+    "ru": "Да... Понимаю.\r\nТрудно поверить в такую историю.",
+    "en": "Not like there'll be another time... *sigh* But why should you believe me? A crazy old coot and his cockamamie war stories...",
+    "ids": [
+      "00260235:420"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "……忘れてくれんか。\r\nなんとか、ワシだけで探してみる。",
+    "ru": "Не бери в голову. Как-нибудь сам найду.",
+    "en": "Never you mind. I'll find it myself somehow.",
+    "ids": [
+      "00260235:432",
+      "0026024f:216"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "宝探しか。夢があって面白そうだな。\r\nよし、そのＭ資金とやら、手伝ってやるよ。",
+    "ru": "Поиски клада... Звучит интересно.\r\nЛадно, помогу найти этот фонд «М».",
+    "en": "Treasure hunting does sound like a nice diversion.\r\nOkay, I'll help you find what you're looking for.",
+    "ids": [
+      "00260235:492",
+      "0026024f:276"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "助かるよ、兄さん。\r\nＭ資金が見つかったら、\r\nきちんと分け前は渡すから。",
+    "ru": "Спасибо тебе, молодой человек.\r\nЕсли найдём фонд «М», обязательно поделюсь.",
+    "en": "Many thanks, young man. Once we find this treasure, I'll\r\nmake sure you get your share.",
+    "ids": [
+      "00260235:504"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "それじゃ……\r\n兄さんには地図のコピーを預けておくよ。\r\n手分けをして探そう。",
+    "ru": "Ну тогда вот копия карты. Разделимся и\r\nпоищем.",
+    "en": "Well then, here's a copy of the map.\r\nLet's split up and search.",
+    "ids": [
+      "00260235:516",
+      "0026024f:300"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "「<Color:8>古地図のコピー<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>копия старой карты<Color:Default>.",
+    "en": "You got an <Color:8>Old Map Copy<Color:Default>.",
+    "ids": [
+      "00260235:528",
+      "0026024f:312"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "ワシの名前は田林じゃ。\r\n携帯電話の番号を教えておくから、\r\n手がかりが見つかったら電話してくれ。",
+    "ru": "Меня, кстати, Табаяси зовут. Дам тебе и номер\r\nтелефона. Позвони, если что найдёшь, ладно?",
+    "en": "Name's Tabayashi, by the way. I'll give you my cell phone\r\nnumber, too. Give me a call if you find anything, y'hear?",
+    "ids": [
+      "00260235:552"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "俺は、桐生だ。\r\n地図を頼りに探せばいいんだな。",
+    "ru": "Понял. А я Кирю. Значит, просто идти по карте?",
+    "en": "Got it. I'm Kiryu, by the way. So all I have to do is follow\r\nthis map?",
+    "ids": [
+      "00260235:564"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "見つかったら、絶対に連絡してくれよ。\r\nネコババは許さんからな。",
+    "ru": "Найдёшь ⑬ обязательно позвони.\r\nНе вздумай присвоить!",
+    "en": "Mhm. Make sure to call me when you find the treasure, too.\r\nDon't go pullin' any fast ones!",
+    "ids": [
+      "00260235:576",
+      "0026024f:360"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "Ｍ資金探しを手伝う",
+    "ru": "Искать фонд «М»",
+    "en": "I'll help you, old man.",
+    "ids": [
+      "00260235:624",
+      "0026024f:408"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "また今度にする",
+    "ru": "Как-нибудь в другой раз",
+    "en": "Maybe some other time.",
+    "ids": [
+      "00260235:636",
+      "0026024f:420"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "はい、田林です。",
+    "ru": "Алло? Табаяси слушает.",
+    "en": "Hello? This is Tabayashi speakin'.",
+    "ids": [
+      "00260238:96"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "桐生だ。\r\n地図の場所らしいところが見つかったんだが……",
+    "ru": "Это Кирю. Помните место, отмеченное на карте? Я нашёл одно, очень похожее.",
+    "en": "It's Kiryu. You know the place that's marked on the map you gave me? Well, I found somewhere just like it.",
+    "ids": [
+      "00260238:108"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "なんとな！\r\nで……どこじゃ。",
+    "ru": "Нашёл?! Где?!",
+    "en": "Y'did!? Well, where is it!?",
+    "ids": [
+      "00260238:120"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "初町にある駐車場だ。\r\nカラオケ館の近く、すぐにわかると思う。",
+    "ru": "Парковка в Хацумати, около караоке «Кан».\r\nДумаю, найдёте.",
+    "en": "It's in a parking lot in Hatsumachi near the Karaokekan. You can't miss it.",
+    "ids": [
+      "00260238:132"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "すぐに向かう。\r\nちょっと待っててくれ。",
+    "ru": "Хорошо, подожди. Сейчас буду.",
+    "en": "Okay, hold on. I'll be right there.",
+    "ids": [
+      "00260238:144"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "ここか……\r\n確かに、これが窪地川としたら……\r\n大通りがあって……うむ、位置は合っとる。",
+    "ru": "Значит, здесь? Так, если это река Куботи... А\r\nэто главная улица... Тогда да, то самое место!",
+    "en": "So... here? Yes, if this is the Kubochi River...\r\nAnd this is the big street... Then yep! This is the place!",
+    "ids": [
+      "00260238:252"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "……ちょっと待ってくれ。\r\n埋めた場所を思い出してきた。",
+    "ru": "Постой-ка... Уже вспоминаю... Да,\r\nкажется, помню, где мы это закопали.",
+    "en": "Wait a second now... It's all comin' back to me...\r\nYes, I'm starting to remember where we buried it.",
+    "ids": [
+      "00260238:264"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "ワシが埋めたのは……この駐車場の裏だ。\r\nちょっと見てくる。\r\nまだ掘り出されていないかもしれんからな。",
+    "ru": "Клад должен быть... сразу за этой парковкой!\r\nСхожу погляжу. Может, ещё никто не выкопал.",
+    "en": "The treasure oughta be... right behind this parking lot!\r\nWell, I'll go take a look-see. Maybe nobody's dug it up yet.",
+    "ids": [
+      "00260238:276"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "（Ｍ資金……\r\n　そんなもの、本当にあるのか？）",
+    "ru": "(Фонд «М»... Неужели он и правда существует?)",
+    "en": "(Could this Yamashita treasure really exist? I guess we're\r\nabout to find out...)",
+    "ids": [
+      "00260238:336"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "どうだった？\r\nなにかあったか？",
+    "ru": "Ну что? Что-нибудь нашли?",
+    "en": "Well? Did you find anything?",
+    "ids": [
+      "00260238:408"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "あぁ、あったよ。\r\nこの駐車場の裏は、空き地になっててな。\r\nそこのお地蔵さんの下に埋まってた。",
+    "ru": "Нашёл. За парковкой пустырь.\r\nБыло закопано под статуей Дзидзо.",
+    "en": "I did! There's a vacant lot behind this parking lot.\r\nAnd I found these buried under a statue out there.",
+    "ids": [
+      "00260238:420"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "手紙の……束？\r\nこれがＭ資金なのか？",
+    "ru": "Пачка писем...\r\nЭто и есть фонд «М»?",
+    "en": "These are... a bunch of letters? That's what the Yamashita\r\ntreasure is?",
+    "ids": [
+      "00260238:456"
+    ]
+  },
+  {
+    "i": 278,
+    "ja": "いや、Ｍ資金じゃない。\r\nこれは……戦争中、本土に残してきた\r\n家族へ向けて書いた手紙だよ。",
+    "ru": "Нет, это не фонд «М».\r\nЭто письма, написанные во время войны\r\nродным, оставшимся в Японии.",
+    "en": "To be honest... this ain't the Yamashita treasure at all.\r\nThey're letters from soldiers to their families that I left\r\nhere during the war.",
+    "ids": [
+      "00260238:468"
+    ]
+  },
+  {
+    "i": 279,
+    "ja": "家族への手紙……",
+    "ru": "Письма родным...",
+    "en": "What were you doing with a bunch of letters?",
+    "ids": [
+      "00260238:480"
+    ]
+  },
+  {
+    "i": 280,
+    "ja": "あぁ……そうだ。\r\n当時、少年兵で体も弱かったワシは、\r\n前線で戦うことはできず……",
+    "ru": "Да... Я тогда был юным солдатом, да ещё\r\nи слабым здоровьем. Воевать на передовой\r\nне мог.",
+    "en": "Well... Y'see... During the war, I was too young and frail to be sent out to the frontlines.",
+    "ids": [
+      "00260238:492"
+    ]
+  },
+  {
+    "i": 281,
+    "ja": "沖縄で戦ってる兵士たちの手紙を\r\n本土に届けるのが任務だった。",
+    "ru": "Моей задачей было доставлять письма\r\nсолдат с Окинавы на материк.",
+    "en": "Instead, I worked as a postman for the soldiers fighting\r\nhere in Okinawa.",
+    "ids": [
+      "00260238:504"
+    ]
+  },
+  {
+    "i": 282,
+    "ja": "家族からの手紙……家族への手紙……\r\n戦場では、そういうものが、\r\n心の支えになっていたんだ。",
+    "ru": "Письма от семьи, письма семье...\r\nНа поле боя именно они помогали\r\nдержаться духом.",
+    "en": "And the only thing what kept our spirits alive throughout all the death and dyin'... were these letters. Both to and from loving families eagerly awaiting our return.",
+    "ids": [
+      "00260238:516"
+    ]
+  },
+  {
+    "i": 283,
+    "ja": "そして、沖縄での戦いが激しくなり、\r\n撤退することになった時……",
+    "ru": "А когда бои на Окинаве усилились\r\nи нам пришлось отступать...",
+    "en": "But then the war turned too ugly for us to handle, so we\r\npulled outta Okinawa and never looked back...",
+    "ids": [
+      "00260238:528"
+    ]
+  },
+  {
+    "i": 284,
+    "ja": "ワシは戦死していった人間の家族に、\r\n手紙を渡すことが怖くなって……\r\n手紙をここに埋めて逃げ出してしまった。",
+    "ru": "Я испугался вручать письма родным\r\nтех, кто погиб.\r\nЗакопал их здесь и сбежал...",
+    "en": "...I couldn't bring myself to send these sorrowful letters, written by sons who sacrificed themselves in the war effort. Instead, I buried 'em here and left like a coward.",
+    "ids": [
+      "00260238:540"
+    ]
+  },
+  {
+    "i": 285,
+    "ja": "ワシは……\r\n彼らの最後の言葉を\r\n家族に届けられなかったんだ……",
+    "ru": "Я так и не донёс до семей\r\nих последние слова...",
+    "en": "I... I never delivered these soldiers' final words to their families. And the guilt's been hangin' over my head for a long time now...",
+    "ids": [
+      "00260238:552"
+    ]
+  },
+  {
+    "i": 286,
+    "ja": "……そうだったのか。",
+    "ru": "Так вот в чём дело...",
+    "en": "So that's what this is all about...",
+    "ids": [
+      "00260238:564"
+    ]
+  },
+  {
+    "i": 287,
+    "ja": "すまんかったな……\r\nＭ資金などとウソをついて。",
+    "ru": "Прости, что обманул тебя насчёт фонда «М».",
+    "en": "I'm sorry. The whole search for the Yamashita treasure\r\nwas a lie. Hope you can find it in your heart to forgive me.",
+    "ids": [
+      "00260238:576"
+    ]
+  },
+  {
+    "i": 288,
+    "ja": "気にしなくていい。\r\nそれで、その手紙はどうするんだ？",
+    "ru": "Не переживайте.\r\nЧто теперь будете делать с письмами?",
+    "en": "Don't worry about me. I'm just curious as to what you'll do with those letters now that you have them.",
+    "ids": [
+      "00260238:588"
+    ]
+  },
+  {
+    "i": 289,
+    "ja": "遅くなってしまったが……\r\nアイツらの家族に渡しに行こうと思う。",
+    "ru": "Хм... Знаю, прошло столько времени, но всё равно хочу отнести их семьям погибших...",
+    "en": "Hrm... I know a lot of time's gone by, but I'd still like to deliver these to the families of those deceased and gone...",
+    "ids": [
+      "00260238:600"
+    ]
+  },
+  {
+    "i": 290,
+    "ja": "この手紙をすべて配達し終わったとき……\r\nそれでようやく……\r\nワシの戦争を終わらせることができるんだ。",
+    "ru": "Доставлю все письма...\r\nИ тогда моя война закончится.",
+    "en": "Once I do that, I'll finally be able to put the war behind me.",
+    "ids": [
+      "00260238:612"
+    ]
+  },
+  {
+    "i": 291,
+    "ja": "そうか……",
+    "ru": "Понятно...",
+    "en": "I see...",
+    "ids": [
+      "00260238:624"
+    ]
+  },
+  {
+    "i": 292,
+    "ja": "手紙のほかに入っていたものはアンタにやるよ。\r\n当時の物資だが……まだ使えるはずだ。",
+    "ru": "Всё, что было вместе с письмами, забирай.\r\nЭто старые припасы, но ещё пригодятся.",
+    "en": "I'll give you what was buried with the letters. It's old,\r\nbut I bet a man like you could still use it.",
+    "ids": [
+      "00260238:636"
+    ]
+  },
+  {
+    "i": 293,
+    "ja": "「<Color:8>戦国鎖かたびら<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>старинная кольчуга<Color:Default>.",
+    "en": "You got <Color:8>Antique Chain Mail<Color:Default>.",
+    "ids": [
+      "00260238:648"
+    ]
+  },
+  {
+    "i": 294,
+    "ja": "……本当に世話になった。\r\nアンタのことは一生、忘れないよ。",
+    "ru": "Ты мне очень помог.\r\nНикогда тебя не забуду.",
+    "en": "Thank you so much, young man. I'll remember your kindness as\r\nlong as this old heart keeps thumpin' in my chest... Farewell.",
+    "ids": [
+      "00260238:672"
+    ]
+  },
+  {
+    "i": 295,
+    "ja": "引き分けってことは……\r\n俺は負けてないってことだな。",
+    "ru": "Ничья, да? Значит... я не проиграл!",
+    "en": "A tie, eh? That means... I didn't lose!",
+    "ids": [
+      "0026023c:60"
+    ]
+  },
+  {
+    "i": 296,
+    "ja": "デスボウラーが負けるわけ無いんだ！\r\nうっしゃっしゃっしゃっ!!",
+    "ru": "Боулер смерти никогда\nне проигрывает! Хья-ха-ха!",
+    "en": "Death Bowler never loses! Hyahahaha!",
+    "ids": [
+      "0026023c:72"
+    ]
+  },
+  {
+    "i": 297,
+    "ja": "さぁて……\r\nこの街で、オレに戦いを挑めるヤツは、\r\nいなくなっちまったようだな。",
+    "ru": "Ну, похоже, в этом городе уже не осталось\r\nникого, кто бросил бы мне вызов.",
+    "en": "Well, now, it would appear there's nobody left\r\nin this town who will challenge me to a duel.",
+    "ids": [
+      "0026023c:96"
+    ]
+  },
+  {
+    "i": 298,
+    "ja": "それじゃ、オレは……\r\nデスボウラーの恐怖神話を広めるため旅に出る。\r\n……アバヨ!!",
+    "ru": "Теперь я отправлюсь в путешествие и разнесу\r\nлегенду о Боулере смерти!\r\n...Бывай!",
+    "en": "Now I'm off on a journey to spread the fearsome mythos of the mighty Death Bowler far and wide! Adios!",
+    "ids": [
+      "0026023c:108"
+    ]
+  },
+  {
+    "i": 299,
+    "ja": "困った……\r\nどこがどこやら……",
+    "ru": "Чтоб его... Где же это может быть?",
+    "en": "Dang blast it... Where could it possibly be?",
+    "ids": [
+      "0026024f:132"
+    ]
+  },
+  {
+    "i": 300,
+    "ja": "まだ見つからないのか？",
+    "ru": "Так и не разобрались?",
+    "en": "Still haven't figured it out?",
+    "ids": [
+      "0026024f:144"
+    ]
+  },
+  {
+    "i": 301,
+    "ja": "あぁ、兄さんはさっきの……",
+    "ru": "О, ты вернулся...",
+    "en": "Oh, you're back...",
+    "ids": [
+      "0026024f:156"
+    ]
+  },
+  {
+    "i": 302,
+    "ja": "誰に聞いても、わからんと言うし……\r\nもう、どうしたらいいものか。",
+    "ru": "Кажется, никто не понимает, о чём я. Уже\r\nголову сломал.",
+    "en": "Nobody seems to know what I'm talking about...\r\nI'm at my wit's end trying to figure this out.",
+    "ids": [
+      "0026024f:168"
+    ]
+  },
+  {
+    "i": 303,
+    "ja": "お願いじゃ……\r\nこの地図に描かれているＭ資金の隠し場所を\r\n見つけ出してもらえんかのぅ。",
+    "ru": "Прошу... Помоги найти место,\r\nгде спрятан фонд «М». Оно отмечено на карте.",
+    "en": "Please... Will you help an old man find his lost fortune?\r\nIt's right here on this map, as I keep sayin'.",
+    "ids": [
+      "0026024f:180"
+    ]
+  },
+  {
+    "i": 304,
+    "ja": "すまない……\r\nまた今度でいいか？",
+    "ru": "Извините. Как-нибудь в другой раз.",
+    "en": "Sorry. Maybe some other time.",
+    "ids": [
+      "0026024f:192"
+    ]
+  },
+  {
+    "i": 305,
+    "ja": "そうじゃな……\r\nこんな話、信じられんよな。",
+    "ru": "Да... Понимаю.\r\nТрудно поверить в такую историю.",
+    "en": "Not like there'll be another time... *sigh* But why should yeh believe me? A crazy old coot and his cockamamie war stories...",
+    "ids": [
+      "0026024f:204"
+    ]
+  },
+  {
+    "i": 306,
+    "ja": "助かるよ、兄さん。\r\nＭ資金が見つかったら、\r\nきちんと分け前は渡すから。",
+    "ru": "Спасибо тебе, молодой человек.\r\nЕсли найдём фонд «М», обязательно поделюсь.",
+    "en": "Many thanks, young man. Once we find this treasure, I'll\r\nmake sure you get your share. I ain't the type to hog it.\r\nCan't live this long being selfish.",
+    "ids": [
+      "0026024f:288"
+    ]
+  },
+  {
+    "i": 307,
+    "ja": "ワシの名前は田林じゃ。\r\n携帯電話の番号を教えておくから、\r\n手がかりが見つかったら電話してくれ。",
+    "ru": "Меня, кстати, Табаяси зовут. Дам тебе\r\nи номер телефона. Позвони, если что найдёшь.",
+    "en": "Name's Tabayashi, by the way. I'll give you my cell phone\r\nnumber, too. Give me a call if you find anything.",
+    "ids": [
+      "0026024f:336"
+    ]
+  },
+  {
+    "i": 308,
+    "ja": "俺は、桐生だ。\r\n地図を頼りに探せばいいんだな。",
+    "ru": "Хорошо. А я Кирю. Значит, просто идти по карте?",
+    "en": "Okay. I'm Kiryu, by the way. So all I have to do is follow\r\nthis map?",
+    "ids": [
+      "0026024f:348"
+    ]
+  },
+  {
+    "i": 309,
+    "ja": "……桐生さん？",
+    "ru": "...Кирю-сан?",
+    "en": "...Kiryu-san?",
+    "ids": [
+      "002602a6:60"
+    ]
+  },
+  {
+    "i": 310,
+    "ja": "あぁ、そうだが。",
+    "ru": "Да, это я.",
+    "en": "Yeah, that's me.",
+    "ids": [
+      "002602a6:72"
+    ]
+  },
+  {
+    "i": 311,
+    "ja": "柳井さんと言う方が、\r\nあなたにこれを渡して欲しいと……",
+    "ru": "Некто Янай попросил передать вам это.",
+    "en": "Someone named Yanai wanted me to give you this.",
+    "ids": [
+      "002602a6:84"
+    ]
+  },
+  {
+    "i": 312,
+    "ja": "来週発売の写真週刊誌……\r\n柳井が言ってたものか。",
+    "ru": "Это выпуск на следующую неделю... Тот, о котором говорил Янай.",
+    "en": "It's next week's issue... the one Yanai mentioned.",
+    "ids": [
+      "002602a6:108"
+    ]
+  },
+  {
+    "i": 313,
+    "ja": "（確か、平田の親子のことを\r\n　『街を騒がす伝説の極道に不幸にされた家族』\r\n　とかいう記事にすると言ってたが……）",
+    "ru": "(Хотел написать, что якудза\r\nразрушил их семью...)",
+    "en": "(He said the article would be about how I tore their family apart...)",
+    "ids": [
+      "002602a6:120"
+    ]
+  },
+  {
+    "i": 314,
+    "ja": "（『一枚の写真が起こした奇跡の再会！』\r\n　そうか……\r\n　柳井のヤツ……）",
+    "ru": "(«Чудесная встреча благодаря фото!»\r\nВот оно что... Ну и Янай)",
+    "en": "(\"The Photo That Reunited a Family\"...? Heh. You got me, Yanai.)",
+    "ids": [
+      "002602a6:144"
+    ]
+  },
+  {
+    "i": 315,
+    "ja": "なにか面白い記事でも載ってましたか？",
+    "ru": "Ну? Что-нибудь интересное?",
+    "en": "So? Anything good in there?",
+    "ids": [
+      "002602a6:168"
+    ]
+  },
+  {
+    "i": 316,
+    "ja": "あぁ、まぁな。",
+    "ru": "Да. Стоит прочитать.",
+    "en": "Yeah. Worth reading, all right.",
+    "ids": [
+      "002602a6:180"
+    ]
+  },
+  {
+    "i": 317,
+    "ja": "この交差点の近くでは、黒いセダンに気をつけろよ。\r\n「当たられ屋」は、黒いセダンに乗ってるからな。",
+    "ru": "У этого перекрёстка остерегайся чёрных\r\nседанов. Мошенник ездит на таком.",
+    "en": "Look out for a black sedan near this intersection. That's what the guy drives, apparently.",
+    "ids": [
+      "002602aa:104",
+      "002602aa:212"
+    ]
+  },
+  {
+    "i": 318,
+    "ja": "ああ、わかってるよ。\r\nこの交差点の近くでは、\r\n黒いセダンには近づかないようにするって。",
+    "ru": "К чёрным седанам не лезу.",
+    "en": "Got it. I'll keep an eye out for black sedans.",
+    "ids": [
+      "002602aa:116"
+    ]
+  },
+  {
+    "i": 319,
+    "ja": "（琉球通りを走る「当たられ屋」か……\r\n　黒いセダンとか言ってたな。\r\n　どこに行っても、奇妙なことをするヤツはいるな）",
+    "ru": "(Автоподстава на бульваре Рюкю...\r\nЧёрный седан, значит.\r\nВезде встречаются странные люди)",
+    "en": "(A black sedan doing \"hit-and-stops\" on Ryukyu Boulevard? Guess you can make anything a scam these days...)",
+    "ids": [
+      "002602aa:128",
+      "002602aa:236"
+    ]
+  },
+  {
+    "i": 320,
+    "ja": "最近さ……「当たられ屋」ってのが\r\nこの琉球通りを走ってるらしいよ。",
+    "ru": "Слышал, на бульваре Рюкю завёлся какой-то\r\nтип, который устраивает автоподставы.",
+    "en": "I heard about a guy doing \"hit-and-stops\" on\r\nRyukyu Boulevard lately.",
+    "ids": [
+      "002602aa:140"
+    ]
+  },
+  {
+    "i": 321,
+    "ja": "走ってる車に自分からぶつかりに行って、\r\n治療費をせびるっていう「当たり屋」じゃなくて？",
+    "ru": "Не тот ли, кто бросается под машины\r\nи требует денег на лечение?",
+    "en": "What, jumping in front of cars and forcing them to pay for his \"medical expenses\"? That's nothing new.",
+    "ids": [
+      "002602aa:152"
+    ]
+  },
+  {
+    "i": 322,
+    "ja": "ちがうんだよー。\r\n「当たられ屋」ってのは、もっとタチが悪くてさ。",
+    "ru": "Нет, этот куда хуже.",
+    "en": "No, the \"hit-and-stop\" guy is way worse than that.",
+    "ids": [
+      "002602aa:164"
+    ]
+  },
+  {
+    "i": 323,
+    "ja": "わざと歩行者にぶつけるような運転をして、\r\nギリギリで急ブレーキを踏んで……",
+    "ru": "Он несётся прямо на человека, будто собирается сбить, а в последний момент бьёт по тормозам.",
+    "en": "He drives around aggressively like he's gonna hit someone, then slams on the brakes at the last moment.",
+    "ids": [
+      "002602aa:176"
+    ]
+  },
+  {
+    "i": 324,
+    "ja": "ムチウチになったとか、車にキズがついたとか言って\r\n金を巻き上げようとするんだ。",
+    "ru": "Потом говорит, что шею повредил или машину поцарапал, и вымогает деньги.",
+    "en": "Then he claims you gave him whiplash or damaged his car or something and uses that to extort you.",
+    "ids": [
+      "002602aa:188"
+    ]
+  },
+  {
+    "i": 325,
+    "ja": "へぇ……\r\nそんな悪いヤツが琉球通りを走ってるんだ？",
+    "ru": "Серьёзно? И этот псих вот так разъезжает по бульвару Рюкю?",
+    "en": "Really? And this weirdo just cruises through Ryukyu Boulevard?",
+    "ids": [
+      "002602aa:200"
+    ]
+  },
+  {
+    "i": 326,
+    "ja": "黒いセダンか……\r\nわかった。この交差点の近くでは、\r\n黒いセダンには近づかないようにするよ。",
+    "ru": "Чёрный седан... Ясно, держусь от них подальше.",
+    "en": "Okay, got it. I'll keep an eye out for any black sedans.",
+    "ids": [
+      "002602aa:224"
+    ]
+  }
+]

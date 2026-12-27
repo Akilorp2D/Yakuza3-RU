@@ -1,0 +1,7576 @@
+[
+  [
+    "encount/00_00_00000000.msg",
+    120,
+    1013,
+    "Hey, pal. I was thinking of dropping by a hostess club later, but I'm all outta cash. How 'bout you empty out your wallet for me?",
+    "俺さぁこれからキャバクラで遊びたいんだけどさぁ。\r\nちょっと手持ち足んないのよ。\r\n金貸してくれよ、な？"
+  ],
+  [
+    "encount/00_00_00000000.msg",
+    132,
+    1143,
+    "What, you don't wanna? Fine, let's see how you feel after you get my fist to your face!",
+    "ん？　貸してくんないの？　怪我したいの？"
+  ],
+  [
+    "encount/00_00_00000000.msg",
+    156,
+    1232,
+    "Okay, you win, you win!",
+    "いたたた！　参った、参った！"
+  ],
+  [
+    "encount/00_00_00000000.msg",
+    168,
+    1256,
+    "It was just a joke, man! See? I'm laughing, haha!",
+    "もうこれで勘弁してください……"
+  ],
+  [
+    "encount/00_00_00000000.msg",
+    180,
+    1306,
+    "You got a slightly battered %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000000.msg",
+    216,
+    1340,
+    "Damn, that smarts!",
+    "あ、あいたたた。"
+  ],
+  [
+    "encount/00_00_00000001.msg",
+    120,
+    981,
+    "The hell were you thinking, bumping into me!? What, that wasn't you?",
+    "さっき俺にぶつかったのお前だろ！\r\nん？　ぶつかってねえだと!?"
+  ],
+  [
+    "encount/00_00_00000001.msg",
+    132,
+    1050,
+    "Bullshit it wasn't! Now get on your knees and apologize, or I'll make you apologize!",
+    "ぜってぇお前だ！\r\nちゃんと詫びは入れてもらうぜ！"
+  ],
+  [
+    "encount/00_00_00000001.msg",
+    156,
+    1136,
+    "Eek! All right, all right, I'm sorry!",
+    "ひぇぇ、参った、参ったぁ！"
+  ],
+  [
+    "encount/00_00_00000001.msg",
+    168,
+    1174,
+    "Here, just take this and leave me alone!",
+    "これ、あげます。申し訳ありません……"
+  ],
+  [
+    "encount/00_00_00000001.msg",
+    180,
+    1215,
+    "You got a remorse-filled %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000001.msg",
+    216,
+    1246,
+    "Urgh! Please forgive me!",
+    "……ひぃ！　すんません！"
+  ],
+  [
+    "encount/00_00_00000002.msg",
+    120,
+    981,
+    "The hell do you think you're lookin' at, friend?",
+    "テメエ気に食わねえ面してやがんなぁ！\r\n……でも、まぁ勘弁してやるよ。\r\n俺ぁ今日気分がいいからよ。"
+  ],
+  [
+    "encount/00_00_00000002.msg",
+    132,
+    1030,
+    "Actually, y'know what? I'm in a good mood today. I'll let you off easy... if you hand over your wallet!",
+    "テメエが詫び金出せばの話しだけどな!!"
+  ],
+  [
+    "encount/00_00_00000002.msg",
+    156,
+    1135,
+    "I'm sorry!",
+    "す、すまねえ！"
+  ],
+  [
+    "encount/00_00_00000002.msg",
+    168,
+    1146,
+    "Gimme a break, man! You're a freakin' monster!",
+    "こ、これで勘弁してください……！"
+  ],
+  [
+    "encount/00_00_00000002.msg",
+    180,
+    1193,
+    "You got a worn out %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000002.msg",
+    216,
+    1218,
+    "Don't hurt me anymore, please!",
+    "も、もう許してくれよ……！"
+  ],
+  [
+    "encount/00_00_00000003.msg",
+    120,
+    1029,
+    "You wanna help me blow off some steam? I haven't been havin' the best day, you see.",
+    "最近さぁ～、いいことなくってさぁ～。\r\n俺、ホンっトついてないんだよねぇ～。"
+  ],
+  [
+    "encount/00_00_00000003.msg",
+    132,
+    1113,
+    "Heh, not like you have a choice. Prepare to die, bitch!",
+    "悪いけどさぁ、憂さ晴らしに\r\nつきあってくれる？\r\nっていうか、つきあえって言ってんだよ！"
+  ],
+  [
+    "encount/00_00_00000003.msg",
+    156,
+    1170,
+    "Oh, uh... Yeah, that's enough. I'm feelin' all better now.",
+    "ううっ……\r\nあ、も、もう、十分です。\r\nす、すっきりです。"
+  ],
+  [
+    "encount/00_00_00000003.msg",
+    168,
+    1229,
+    "Just take this and let me off the hook, man.",
+    "こ、これでカンベンしてくれますか？"
+  ],
+  [
+    "encount/00_00_00000003.msg",
+    180,
+    1274,
+    "You got a tattered %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000003.msg",
+    216,
+    1299,
+    "This really ain't my day...",
+    "はぁ……\r\nやっぱり、最近ついてねぇ気がする。"
+  ],
+  [
+    "encount/00_00_00000004.msg",
+    120,
+    997,
+    "I saw that look you gave me, asshole! You think I'm stupid or something!?",
+    "お前、いま、俺のことバカにしたろ？\r\nバカにした目でみたろ？　あ？"
+  ],
+  [
+    "encount/00_00_00000004.msg",
+    132,
+    1071,
+    "I don't care what you say. I know you're thinking it! Time to find out who's really the stupid one here!",
+    "何と言おうが、絶対バカにした！\r\n俺をバカにしたこと、後悔させてやるゼ！"
+  ],
+  [
+    "encount/00_00_00000004.msg",
+    156,
+    1177,
+    "I'm sorry! I'm the stupid one, I admit it! Just let me go!",
+    "ひっ、す、すす、すみませんっ！\r\nバカでも何でもいいですっ！\r\nもう、カンベンしてくださいぃぃぃ～。"
+  ],
+  [
+    "encount/00_00_00000004.msg",
+    168,
+    1236,
+    "Here, look, I'll even give you this. Just take it, man!",
+    "こ、これはお詫びです。\r\nど、ど、どうぞっ……"
+  ],
+  [
+    "encount/00_00_00000004.msg",
+    180,
+    1292,
+    "You got a tear-soaked %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000004.msg",
+    216,
+    1320,
+    "I said I'm sorry! Just don't hurt me anymore!",
+    "もう、カンベンしてくださいぃぃぃ～。"
+  ],
+  [
+    "encount/00_00_00000005.msg",
+    120,
+    1093,
+    "Your face is really pissin' me off, asshole. You got somethin' to say for yourself, huh!?",
+    "テメエの顔見てっとよぉ……\r\nイライラしてくんだよ！\r\nどうしてくれんだ？あぁ!?"
+  ],
+  [
+    "encount/00_00_00000005.msg",
+    132,
+    1183,
+    "If you ain't gonna get on the ground and apologize, I'm gonna smash that face into the ground for you!",
+    "土下座もできねえくれぇに、\r\nボコボコにしてやっからよぉ……\r\n覚悟しろや!!"
+  ],
+  [
+    "encount/00_00_00000005.msg",
+    156,
+    1287,
+    "I didn't mean it! Your face is great, man!",
+    "す、すんませんした……！"
+  ],
+  [
+    "encount/00_00_00000005.msg",
+    168,
+    1330,
+    "And hey, I'm not even mad anymore! So, uh... let me thank you for that! Here, take this.",
+    "すっかりイライラも治まったっす。\r\nそ、その……お礼と言っちゃなんですが、\r\nこれ受け取ってください。"
+  ],
+  [
+    "encount/00_00_00000005.msg",
+    180,
+    1419,
+    "You got a sweat-stained %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000005.msg",
+    216,
+    1449,
+    "Please, no more...",
+    "お、お礼足りませんでした？"
+  ],
+  [
+    "encount/00_00_00000006.msg",
+    120,
+    997,
+    "Hey bro, I'm extra bored right now. Too much time, no money, and nothin' to do.",
+    "オジサン、オレ今スゲー暇なんだよ。\r\n組の仕事もねーし、金もねーし、やることねーし、\r\n超暇！"
+  ],
+  [
+    "encount/00_00_00000006.msg",
+    132,
+    1077,
+    "How's about you and me kill some time?",
+    "だからオジサン、オレの暇つぶしに\r\n付き合ってくんない？"
+  ],
+  [
+    "encount/00_00_00000006.msg",
+    156,
+    1117,
+    "Damn, that hurts! The hell is up with you, man?",
+    "痛てぇ！\r\n何なんだコイツ……"
+  ],
+  [
+    "encount/00_00_00000006.msg",
+    168,
+    1165,
+    "Look, I'm sorry. Just lemme go, all right?",
+    "す、すんませんでした……\r\nこれで勘弁してください。"
+  ],
+  [
+    "encount/00_00_00000006.msg",
+    180,
+    1208,
+    "You got a bloody %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000006.msg",
+    216,
+    1231,
+    "I'm not bored anymore! That was more than enough!",
+    "い、今は暇してないっす！"
+  ],
+  [
+    "encount/00_00_00000007.msg",
+    120,
+    965,
+    "You look like you got some fat pockets, man. How 'bout you share the wealth?",
+    "おーコラ！\r\n金持ってそうなカッコしとるのぉ。\r\n俺にもわけてくれや！"
+  ],
+  [
+    "encount/00_00_00000007.msg",
+    132,
+    1042,
+    "...Or do I gotta beat it outta you!?",
+    "……さっさと金ださねーと、\r\n痛い目見んぞ！"
+  ],
+  [
+    "encount/00_00_00000007.msg",
+    156,
+    1080,
+    "Ow, dammit!",
+    "い、痛てぇ……"
+  ],
+  [
+    "encount/00_00_00000007.msg",
+    168,
+    1092,
+    "On second thought, I don't think I need any cash right now! Here!",
+    "きょ、今日はこれくらいで勘弁しといたらぁ！"
+  ],
+  [
+    "encount/00_00_00000007.msg",
+    180,
+    1158,
+    "You got a musky %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000007.msg",
+    216,
+    1180,
+    "Yup, all good! Keep your money!",
+    "きょ、今日はもう勘弁してやるって言ってんだろ!"
+  ],
+  [
+    "encount/00_00_00000008.msg",
+    120,
+    1013,
+    "Hey, pal. I was thinking of dropping by a hostess club later, but I'm all outta cash. How 'bout you empty out your wallet for me?",
+    "俺さぁこれからキャバクラで遊びたいんだけどさぁ。\r\nちょっと手持ち足んないのよ。\r\n金貸してくれよ、な？"
+  ],
+  [
+    "encount/00_00_00000008.msg",
+    132,
+    1143,
+    "What, you don't wanna? Fine, let's see how you feel after you get my fist to your face!",
+    "ん？　貸してくんないの？　怪我したいの？"
+  ],
+  [
+    "encount/00_00_00000008.msg",
+    156,
+    1232,
+    "Okay, you win, you win!",
+    "いたたた！　参った、参った！"
+  ],
+  [
+    "encount/00_00_00000008.msg",
+    168,
+    1256,
+    "It was just a joke, man! See? I'm laughing, haha!",
+    "もうこれで勘弁してください……"
+  ],
+  [
+    "encount/00_00_00000008.msg",
+    180,
+    1306,
+    "You got a smelly %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000008.msg",
+    216,
+    1329,
+    "Damn, that smarts!",
+    "あ、あいたたた。"
+  ],
+  [
+    "encount/00_00_00000009.msg",
+    120,
+    981,
+    "The hell were you thinking, bumping into me!? What, that wasn't you?",
+    "さっき俺にぶつかったのお前だろ！\r\nん？　ぶつかってねえだと!?"
+  ],
+  [
+    "encount/00_00_00000009.msg",
+    132,
+    1050,
+    "Bullshit it wasn't! Now get on your knees and apologize, or I'll make you apologize!",
+    "ぜってぇお前だ！\r\nちゃんと詫びは入れてもらうぜ！"
+  ],
+  [
+    "encount/00_00_00000009.msg",
+    156,
+    1136,
+    "Eek! All right, all right, I'm sorry!",
+    "ひぇぇ、参った、参ったぁ！"
+  ],
+  [
+    "encount/00_00_00000009.msg",
+    168,
+    1174,
+    "Here, just take this and leave me alone!",
+    "これ、あげます。申し訳ありません……"
+  ],
+  [
+    "encount/00_00_00000009.msg",
+    180,
+    1215,
+    "You got a dented %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000009.msg",
+    216,
+    1238,
+    "Urgh! Please forgive me!",
+    "……ひぃ！　すんません！"
+  ],
+  [
+    "encount/00_00_00000010.msg",
+    120,
+    981,
+    "The hell do you think you're lookin' at, friend?",
+    "テメエ気に食わねえ面してやがんなぁ！\r\n……でも、まぁ勘弁してやるよ。\r\n俺ぁ今日気分がいいからよ。"
+  ],
+  [
+    "encount/00_00_00000010.msg",
+    132,
+    1030,
+    "Actually, y'know what? I'm in a good mood today. I'll let you off easy... if you hand over your wallet!",
+    "テメエが詫び金出せばの話しだけどな!!"
+  ],
+  [
+    "encount/00_00_00000010.msg",
+    156,
+    1135,
+    "I'm sorry!",
+    "す、すまねえ！"
+  ],
+  [
+    "encount/00_00_00000010.msg",
+    168,
+    1146,
+    "Gimme a break, man! You're a freakin' monster!",
+    "こ、これで勘弁してください……！"
+  ],
+  [
+    "encount/00_00_00000010.msg",
+    180,
+    1193,
+    "You got an apologetic %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000010.msg",
+    216,
+    1221,
+    "Don't hurt me anymore, please!",
+    "も、もう許してくれよ……！"
+  ],
+  [
+    "encount/00_00_00000011.msg",
+    120,
+    1029,
+    "You wanna help me blow off some steam? I haven't been havin' the best day, you see.",
+    "最近さぁ～、いいことなくってさぁ～。\r\n俺、ホンっトついてないんだよねぇ～。"
+  ],
+  [
+    "encount/00_00_00000011.msg",
+    132,
+    1113,
+    "Heh, not like you have a choice. Prepare to die, bitch!",
+    "悪いけどさぁ、憂さ晴らしに\r\nつきあってくれる？\r\nっていうか、つきあえって言ってんだよ！"
+  ],
+  [
+    "encount/00_00_00000011.msg",
+    156,
+    1170,
+    "Oh, uh... Yeah, that's enough. I'm feelin' all better now.",
+    "ううっ……\r\nあ、も、もう、十分です。\r\nす、すっきりです。"
+  ],
+  [
+    "encount/00_00_00000011.msg",
+    168,
+    1229,
+    "Just take this and let me off the hook, man.",
+    "こ、これでカンベンしてくれますか？"
+  ],
+  [
+    "encount/00_00_00000011.msg",
+    180,
+    1274,
+    "You got a weirdly oblong %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000011.msg",
+    216,
+    1305,
+    "This really ain't my day...",
+    "はぁ……\r\nやっぱり、最近ついてねぇ気がする。"
+  ],
+  [
+    "encount/00_00_00000012.msg",
+    120,
+    997,
+    "I saw that look you gave me, asshole! You think I'm stupid or something!?",
+    "お前、いま、俺のことバカにしたろ？\r\nバカにした目でみたろ？　あ？"
+  ],
+  [
+    "encount/00_00_00000012.msg",
+    132,
+    1071,
+    "I don't care what you say. I know you're thinking it! Time to find out who's really the stupid one here!",
+    "何と言おうが、絶対バカにした！\r\n俺をバカにしたこと、後悔させてやるゼ！"
+  ],
+  [
+    "encount/00_00_00000012.msg",
+    156,
+    1177,
+    "I'm sorry! I'm the stupid one, I admit it! Just let me go!",
+    "ひっ、す、すす、すみませんっ！\r\nバカでも何でもいいですっ！\r\nもう、カンベンしてくださいぃぃぃ～。"
+  ],
+  [
+    "encount/00_00_00000012.msg",
+    168,
+    1236,
+    "Here, look, I'll even give you this. Just take it, man!",
+    "こ、これはお詫びです。\r\nど、ど、どうぞっ……"
+  ],
+  [
+    "encount/00_00_00000012.msg",
+    180,
+    1292,
+    "You got a damp %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000012.msg",
+    216,
+    1313,
+    "I said I'm sorry! Just don't hurt me anymore!",
+    "もう、カンベンしてくださいぃぃぃ～。"
+  ],
+  [
+    "encount/00_00_00000013.msg",
+    120,
+    1093,
+    "Your face is really pissin' me off, asshole. You got somethin' to say for yourself, huh!?",
+    "テメエの顔見てっとよぉ……\r\nイライラしてくんだよ！\r\nどうしてくれんだ？あぁ!?"
+  ],
+  [
+    "encount/00_00_00000013.msg",
+    132,
+    1183,
+    "If you ain't gonna get on the ground and apologize, I'm gonna smash that face into the ground for you!",
+    "土下座もできねえくれぇに、\r\nボコボコにしてやっからよぉ……\r\n覚悟しろや!!"
+  ],
+  [
+    "encount/00_00_00000013.msg",
+    156,
+    1287,
+    "I didn't mean it! Your face is great, man!",
+    "す、すんませんした……！"
+  ],
+  [
+    "encount/00_00_00000013.msg",
+    168,
+    1330,
+    "And hey, I'm not even mad anymore! So, uh... let me thank you for that! Here, take this.",
+    "すっかりイライラも治まったっす。\r\nそ、その……お礼と言っちゃなんですが、\r\nこれ受け取ってください。"
+  ],
+  [
+    "encount/00_00_00000013.msg",
+    180,
+    1419,
+    "You got a grotty %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000013.msg",
+    216,
+    1442,
+    "Please, no more...",
+    "お、お礼足りませんでした？"
+  ],
+  [
+    "encount/00_00_00000014.msg",
+    120,
+    997,
+    "Hey bro, I'm extra bored right now. Too much time, no money, and nothin' to do.",
+    "オジサン、オレ今スゲー暇なんだよ。\r\n組の仕事もねーし、金もねーし、やることねーし、\r\n超暇！"
+  ],
+  [
+    "encount/00_00_00000014.msg",
+    132,
+    1077,
+    "How's about you and me kill some time?",
+    "だからオジサン、オレの暇つぶしに\r\n付き合ってくんない？"
+  ],
+  [
+    "encount/00_00_00000014.msg",
+    156,
+    1117,
+    "Damn, that hurts! The hell is up with you, man?",
+    "痛てぇ！\r\n何なんだコイツ……"
+  ],
+  [
+    "encount/00_00_00000014.msg",
+    168,
+    1165,
+    "Look, I'm sorry. Just lemme go, all right?",
+    "す、すんませんでした……\r\nこれで勘弁してください。"
+  ],
+  [
+    "encount/00_00_00000014.msg",
+    180,
+    1208,
+    "You got a misshapen %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000014.msg",
+    216,
+    1234,
+    "I'm not bored anymore! That was more than enough!",
+    "い、今は暇してないっす！"
+  ],
+  [
+    "encount/00_00_00000015.msg",
+    120,
+    965,
+    "You look like you got some fat pockets, man. How 'bout you share the wealth?",
+    "おーコラ！\r\n金持ってそうなカッコしとるのぉ。\r\n俺にもわけてくれや！"
+  ],
+  [
+    "encount/00_00_00000015.msg",
+    132,
+    1042,
+    "...Or do I gotta beat it outta you!?",
+    "……さっさと金ださねーと、\r\n痛い目見んぞ！"
+  ],
+  [
+    "encount/00_00_00000015.msg",
+    156,
+    1080,
+    "Ow, dammit!",
+    "い、痛てぇ……"
+  ],
+  [
+    "encount/00_00_00000015.msg",
+    168,
+    1092,
+    "On second thought, I don't think I need any cash right now! Here!",
+    "きょ、今日はこれくらいで勘弁しといたらぁ！"
+  ],
+  [
+    "encount/00_00_00000015.msg",
+    180,
+    1158,
+    "You got a cobwebbed %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000015.msg",
+    216,
+    1184,
+    "Yup, all good! Keep your money!",
+    "きょ、今日はもう勘弁してやるって言ってんだろ!"
+  ],
+  [
+    "encount/00_00_00000016.msg",
+    120,
+    1013,
+    "Hey, pal. I was thinking of dropping by a hostess club later, but I'm all outta cash. How 'bout you empty out your wallet for me?",
+    "俺さぁこれからキャバクラで遊びたいんだけどさぁ。\r\nちょっと手持ち足んないのよ。\r\n金貸してくれよ、な？"
+  ],
+  [
+    "encount/00_00_00000016.msg",
+    132,
+    1143,
+    "What, you don't wanna? Fine, let's see how you feel after you get my fist to your face!",
+    "ん？　貸してくんないの？　怪我したいの？"
+  ],
+  [
+    "encount/00_00_00000016.msg",
+    156,
+    1232,
+    "Okay, you win, you win!",
+    "いたたた！　参った、参った！"
+  ],
+  [
+    "encount/00_00_00000016.msg",
+    168,
+    1256,
+    "It was just a joke, man! See? I'm laughing, haha!",
+    "もうこれで勘弁してください……"
+  ],
+  [
+    "encount/00_00_00000016.msg",
+    180,
+    1306,
+    "You got a moldy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000016.msg",
+    216,
+    1328,
+    "Damn, that smarts!",
+    "あ、あいたたた。"
+  ],
+  [
+    "encount/00_00_00000017.msg",
+    120,
+    981,
+    "The hell were you thinking, bumping into me!? What, that wasn't you?",
+    "さっき俺にぶつかったのお前だろ！\r\nん？　ぶつかってねえだと!?"
+  ],
+  [
+    "encount/00_00_00000017.msg",
+    132,
+    1050,
+    "Bullshit it wasn't! Now get on your knees and apologize, or I'll make you apologize!",
+    "ぜってぇお前だ！\r\nちゃんと詫びは入れてもらうぜ！"
+  ],
+  [
+    "encount/00_00_00000017.msg",
+    156,
+    1136,
+    "Eek! All right, all right, I'm sorry!",
+    "ひぇぇ、参った、参ったぁ！"
+  ],
+  [
+    "encount/00_00_00000017.msg",
+    168,
+    1174,
+    "Here, just take this and leave me alone!",
+    "これ、あげます。申し訳ありません……"
+  ],
+  [
+    "encount/00_00_00000017.msg",
+    180,
+    1215,
+    "You got a suspicious %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000017.msg",
+    216,
+    1242,
+    "Urgh! Please forgive me!",
+    "……ひぃ！　すんません！"
+  ],
+  [
+    "encount/00_00_00000018.msg",
+    120,
+    981,
+    "The hell do you think you're lookin' at, friend?",
+    "テメエ気に食わねえ面してやがんなぁ！\r\n……でも、まぁ勘弁してやるよ。\r\n俺ぁ今日気分がいいからよ。"
+  ],
+  [
+    "encount/00_00_00000018.msg",
+    132,
+    1030,
+    "Actually, y'know what? I'm in a good mood today. I'll let you off easy... if you hand over your wallet!",
+    "テメエが詫び金出せばの話しだけどな!!"
+  ],
+  [
+    "encount/00_00_00000018.msg",
+    156,
+    1135,
+    "I'm sorry!",
+    "す、すまねえ！"
+  ],
+  [
+    "encount/00_00_00000018.msg",
+    168,
+    1146,
+    "Gimme a break, man! You're a freakin' monster!",
+    "こ、これで勘弁してください……！"
+  ],
+  [
+    "encount/00_00_00000018.msg",
+    180,
+    1193,
+    "You got a filthy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000018.msg",
+    216,
+    1216,
+    "Don't hurt me anymore, please!",
+    "も、もう許してくれよ……！"
+  ],
+  [
+    "encount/00_00_00000019.msg",
+    120,
+    1029,
+    "You wanna help me blow off some steam? I haven't been havin' the best day, you see.",
+    "最近さぁ～、いいことなくってさぁ～。\r\n俺、ホンっトついてないんだよねぇ～。"
+  ],
+  [
+    "encount/00_00_00000019.msg",
+    132,
+    1113,
+    "Heh, not like you have a choice. Prepare to die, bitch!",
+    "悪いけどさぁ、憂さ晴らしに\r\nつきあってくれる？\r\nっていうか、つきあえって言ってんだよ！"
+  ],
+  [
+    "encount/00_00_00000019.msg",
+    156,
+    1170,
+    "Oh, uh... Yeah, that's enough. I'm feelin' all better now.",
+    "ううっ……\r\nあ、も、もう、十分です。\r\nす、すっきりです。"
+  ],
+  [
+    "encount/00_00_00000019.msg",
+    168,
+    1229,
+    "Just take this and let me off the hook, man.",
+    "こ、これでカンベンしてくれますか？"
+  ],
+  [
+    "encount/00_00_00000019.msg",
+    180,
+    1274,
+    "You got a dirt-covered %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000019.msg",
+    216,
+    1303,
+    "This really ain't my day...",
+    "はぁ……\r\nやっぱり、最近ついてねぇ気がする。"
+  ],
+  [
+    "encount/00_00_00000020.msg",
+    120,
+    997,
+    "I saw that look you gave me, asshole! You think I'm stupid or something!?",
+    "お前、いま、俺のことバカにしたろ？\r\nバカにした目でみたろ？　あ？"
+  ],
+  [
+    "encount/00_00_00000020.msg",
+    132,
+    1071,
+    "I don't care what you say. I know you're thinking it! Time to find out who's really the stupid one here!",
+    "何と言おうが、絶対バカにした！\r\n俺をバカにしたこと、後悔させてやるゼ！"
+  ],
+  [
+    "encount/00_00_00000020.msg",
+    156,
+    1177,
+    "I'm sorry! I'm the stupid one, I admit it! Just let me go!",
+    "ひっ、す、すす、すみませんっ！\r\nバカでも何でもいいですっ！\r\nもう、カンベンしてくださいぃぃぃ～。"
+  ],
+  [
+    "encount/00_00_00000020.msg",
+    168,
+    1236,
+    "Here, look, I'll even give you this. Just take it, man!",
+    "こ、これはお詫びです。\r\nど、ど、どうぞっ……"
+  ],
+  [
+    "encount/00_00_00000020.msg",
+    180,
+    1292,
+    "You got a smelly %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000020.msg",
+    216,
+    1315,
+    "I said I'm sorry! Just don't hurt me anymore!",
+    "もう、カンベンしてくださいぃぃぃ～。"
+  ],
+  [
+    "encount/00_00_00000021.msg",
+    120,
+    1093,
+    "Your face is really pissin' me off, asshole. You got somethin' to say for yourself, huh!?",
+    "テメエの顔見てっとよぉ……\r\nイライラしてくんだよ！\r\nどうしてくれんだ？あぁ!?"
+  ],
+  [
+    "encount/00_00_00000021.msg",
+    132,
+    1183,
+    "If you ain't gonna get on the ground and apologize, I'm gonna smash that face into the ground for you!",
+    "土下座もできねえくれぇに、\r\nボコボコにしてやっからよぉ……\r\n覚悟しろや!!"
+  ],
+  [
+    "encount/00_00_00000021.msg",
+    156,
+    1287,
+    "I didn't mean it! Your face is great, man!",
+    "す、すんませんした……！"
+  ],
+  [
+    "encount/00_00_00000021.msg",
+    168,
+    1330,
+    "And hey, I'm not even mad anymore! So, uh... let me thank you for that! Here, take this.",
+    "すっかりイライラも治まったっす。\r\nそ、その……お礼と言っちゃなんですが、\r\nこれ受け取ってください。"
+  ],
+  [
+    "encount/00_00_00000021.msg",
+    180,
+    1419,
+    "You got a lukewarm %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000021.msg",
+    216,
+    1444,
+    "Please, no more...",
+    "お、お礼足りませんでした？"
+  ],
+  [
+    "encount/00_00_00000022.msg",
+    120,
+    997,
+    "Hey bro, I'm extra bored right now. Too much time, no money, and nothin' to do.",
+    "オジサン、オレ今スゲー暇なんだよ。\r\n組の仕事もねーし、金もねーし、やることねーし、\r\n超暇！"
+  ],
+  [
+    "encount/00_00_00000022.msg",
+    132,
+    1077,
+    "How's about you and me kill some time?",
+    "だからオジサン、オレの暇つぶしに\r\n付き合ってくんない？"
+  ],
+  [
+    "encount/00_00_00000022.msg",
+    156,
+    1117,
+    "Damn, that hurts! The hell is up with you, man?",
+    "痛てぇ！\r\n何なんだコイツ……"
+  ],
+  [
+    "encount/00_00_00000022.msg",
+    168,
+    1165,
+    "Look, I'm sorry. Just lemme go, all right?",
+    "す、すんませんでした……\r\nこれで勘弁してください。"
+  ],
+  [
+    "encount/00_00_00000022.msg",
+    180,
+    1208,
+    "You got a pretty nice %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000022.msg",
+    216,
+    1236,
+    "I'm not bored anymore! That was more than enough!",
+    "い、今は暇してないっす！"
+  ],
+  [
+    "encount/00_00_00000023.msg",
+    120,
+    965,
+    "You look like you got some fat pockets, man. How 'bout you share the wealth?",
+    "おーコラ！\r\n金持ってそうなカッコしとるのぉ。\r\n俺にもわけてくれや！"
+  ],
+  [
+    "encount/00_00_00000023.msg",
+    132,
+    1042,
+    "...Or do I gotta beat it outta you!?",
+    "……さっさと金ださねーと、\r\n痛い目見んぞ！"
+  ],
+  [
+    "encount/00_00_00000023.msg",
+    156,
+    1080,
+    "Ow, dammit!",
+    "い、痛てぇ……"
+  ],
+  [
+    "encount/00_00_00000023.msg",
+    168,
+    1092,
+    "On second thought, I don't think I need any cash right now! Here!",
+    "きょ、今日はこれくらいで勘弁しといたらぁ！"
+  ],
+  [
+    "encount/00_00_00000023.msg",
+    180,
+    1158,
+    "You got a cool %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000023.msg",
+    216,
+    1179,
+    "Yup, all good! Keep your money!",
+    "きょ、今日はもう勘弁してやるって言ってんだろ!"
+  ],
+  [
+    "encount/00_00_00000024.msg",
+    120,
+    1013,
+    "Hey, pal. I was thinking of dropping by a hostess club later, but I'm all outta cash. How 'bout you empty out your wallet for me?",
+    "俺さぁこれからキャバクラで遊びたいんだけどさぁ。\r\nちょっと手持ち足んないのよ。\r\n金貸してくれよ、な？"
+  ],
+  [
+    "encount/00_00_00000024.msg",
+    132,
+    1143,
+    "What, you don't wanna? Fine, let's see how you feel after you get my fist to your face!",
+    "ん？　貸してくんないの？　怪我したいの？"
+  ],
+  [
+    "encount/00_00_00000024.msg",
+    156,
+    1232,
+    "Okay, you win, you win!",
+    "いたたた！　参った、参った！"
+  ],
+  [
+    "encount/00_00_00000024.msg",
+    168,
+    1256,
+    "It was just a joke, man! See? I'm laughing, haha!",
+    "もうこれで勘弁してください……"
+  ],
+  [
+    "encount/00_00_00000024.msg",
+    180,
+    1306,
+    "You got a second-hand %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000024.msg",
+    216,
+    1334,
+    "Damn, that smarts!",
+    "あ、あいたたた。"
+  ],
+  [
+    "encount/00_00_00000025.msg",
+    120,
+    981,
+    "The hell were you thinking, bumping into me!? What, that wasn't you?",
+    "さっき俺にぶつかったのお前だろ！\r\nん？　ぶつかってねえだと!?"
+  ],
+  [
+    "encount/00_00_00000025.msg",
+    132,
+    1050,
+    "Bullshit it wasn't! Now get on your knees and apologize, or I'll make you apologize!",
+    "ぜってぇお前だ！\r\nちゃんと詫びは入れてもらうぜ！"
+  ],
+  [
+    "encount/00_00_00000025.msg",
+    156,
+    1136,
+    "Eek! All right, all right, I'm sorry!",
+    "ひぇぇ、参った、参ったぁ！"
+  ],
+  [
+    "encount/00_00_00000025.msg",
+    168,
+    1174,
+    "Here, just take this and leave me alone!",
+    "これ、あげます。申し訳ありません……"
+  ],
+  [
+    "encount/00_00_00000025.msg",
+    180,
+    1215,
+    "You got a snot-covered %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000025.msg",
+    216,
+    1244,
+    "Urgh! Please forgive me!",
+    "……ひぃ！　すんません！"
+  ],
+  [
+    "encount/00_00_00000026.msg",
+    120,
+    981,
+    "The hell do you think you're lookin' at, friend?",
+    "テメエ気に食わねえ面してやがんなぁ！\r\n……でも、まぁ勘弁してやるよ。\r\n俺ぁ今日気分がいいからよ。"
+  ],
+  [
+    "encount/00_00_00000026.msg",
+    132,
+    1030,
+    "Actually, y'know what? I'm in a good mood today. I'll let you off easy... if you hand over your wallet!",
+    "テメエが詫び金出せばの話しだけどな!!"
+  ],
+  [
+    "encount/00_00_00000026.msg",
+    156,
+    1135,
+    "I'm sorry!",
+    "す、すまねえ！"
+  ],
+  [
+    "encount/00_00_00000026.msg",
+    168,
+    1146,
+    "Gimme a break, man! You're a freakin' monster!",
+    "こ、これで勘弁してください……！"
+  ],
+  [
+    "encount/00_00_00000026.msg",
+    180,
+    1193,
+    "You got a funny-looking %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000026.msg",
+    216,
+    1223,
+    "Don't hurt me anymore, please!",
+    "も、もう許してくれよ……！"
+  ],
+  [
+    "encount/00_00_00000027.msg",
+    120,
+    1029,
+    "You wanna help me blow off some steam? I haven't been havin' the best day, you see.",
+    "最近さぁ～、いいことなくってさぁ～。\r\n俺、ホンっトついてないんだよねぇ～。"
+  ],
+  [
+    "encount/00_00_00000027.msg",
+    132,
+    1113,
+    "Heh, not like you have a choice. Prepare to die, bitch!",
+    "悪いけどさぁ、憂さ晴らしに\r\nつきあってくれる？\r\nっていうか、つきあえって言ってんだよ！"
+  ],
+  [
+    "encount/00_00_00000027.msg",
+    156,
+    1170,
+    "Oh, uh... Yeah, that's enough. I'm feelin' all better now.",
+    "ううっ……\r\nあ、も、もう、十分です。\r\nす、すっきりです。"
+  ],
+  [
+    "encount/00_00_00000027.msg",
+    168,
+    1229,
+    "Just take this and let me off the hook, man.",
+    "こ、これでカンベンしてくれますか？"
+  ],
+  [
+    "encount/00_00_00000027.msg",
+    180,
+    1274,
+    "You got a dented %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000027.msg",
+    216,
+    1297,
+    "This really ain't my day...",
+    "はぁ……\r\nやっぱり、最近ついてねぇ気がする。"
+  ],
+  [
+    "encount/00_00_00000028.msg",
+    120,
+    997,
+    "I saw that look you gave me, asshole! You think I'm stupid or something!?",
+    "お前、いま、俺のことバカにしたろ？\r\nバカにした目でみたろ？　あ？"
+  ],
+  [
+    "encount/00_00_00000028.msg",
+    132,
+    1071,
+    "I don't care what you say. I know you're thinking it! Time to find out who's really the stupid one here!",
+    "何と言おうが、絶対バカにした！\r\n俺をバカにしたこと、後悔させてやるゼ！"
+  ],
+  [
+    "encount/00_00_00000028.msg",
+    156,
+    1177,
+    "I'm sorry! I'm the stupid one, I admit it! Just let me go!",
+    "ひっ、す、すす、すみませんっ！\r\nバカでも何でもいいですっ！\r\nもう、カンベンしてくださいぃぃぃ～。"
+  ],
+  [
+    "encount/00_00_00000028.msg",
+    168,
+    1236,
+    "Here, look, I'll even give you this. Just take it, man!",
+    "こ、これはお詫びです。\r\nど、ど、どうぞっ……"
+  ],
+  [
+    "encount/00_00_00000028.msg",
+    180,
+    1292,
+    "You got a bloody %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000028.msg",
+    216,
+    1315,
+    "I said I'm sorry! Just don't hurt me anymore!",
+    "もう、カンベンしてくださいぃぃぃ～。"
+  ],
+  [
+    "encount/00_00_00000029.msg",
+    120,
+    1093,
+    "Your face is really pissin' me off, asshole. You got somethin' to say for yourself, huh!?",
+    "テメエの顔見てっとよぉ……\r\nイライラしてくんだよ！\r\nどうしてくれんだ？あぁ!?"
+  ],
+  [
+    "encount/00_00_00000029.msg",
+    132,
+    1183,
+    "If you ain't gonna get on the ground and apologize, I'm gonna smash that face into the ground for you!",
+    "土下座もできねえくれぇに、\r\nボコボコにしてやっからよぉ……\r\n覚悟しろや!!"
+  ],
+  [
+    "encount/00_00_00000029.msg",
+    156,
+    1287,
+    "I didn't mean it! Your face is great, man!",
+    "す、すんませんした……！"
+  ],
+  [
+    "encount/00_00_00000029.msg",
+    168,
+    1330,
+    "And hey, I'm not even mad anymore! So, uh... let me thank you for that! Here, take this.",
+    "すっかりイライラも治まったっす。\r\nそ、その……お礼と言っちゃなんですが、\r\nこれ受け取ってください。"
+  ],
+  [
+    "encount/00_00_00000029.msg",
+    180,
+    1419,
+    "You got an apologetic %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000029.msg",
+    216,
+    1447,
+    "Please, no more...",
+    "お、お礼足りませんでした？"
+  ],
+  [
+    "encount/00_00_00000030.msg",
+    120,
+    997,
+    "Hey bro, I'm extra bored right now. Too much time, no money, and nothin' to do.",
+    "オジサン、オレ今スゲー暇なんだよ。\r\n組の仕事もねーし、金もねーし、やることねーし、\r\n超暇！"
+  ],
+  [
+    "encount/00_00_00000030.msg",
+    132,
+    1077,
+    "How's about you and me kill some time?",
+    "だからオジサン、オレの暇つぶしに\r\n付き合ってくんない？"
+  ],
+  [
+    "encount/00_00_00000030.msg",
+    156,
+    1117,
+    "Damn, that hurts! The hell is up with you, man?",
+    "痛てぇ！\r\n何なんだコイツ……"
+  ],
+  [
+    "encount/00_00_00000030.msg",
+    168,
+    1165,
+    "Look, I'm sorry. Just lemme go, all right?",
+    "す、すんませんでした……\r\nこれで勘弁してください。"
+  ],
+  [
+    "encount/00_00_00000030.msg",
+    180,
+    1208,
+    "You got a cool %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000030.msg",
+    216,
+    1229,
+    "I'm not bored anymore! That was more than enough!",
+    "い、今は暇してないっす！"
+  ],
+  [
+    "encount/00_00_00000031.msg",
+    120,
+    965,
+    "You look like you got some fat pockets, man. How 'bout you share the wealth?",
+    "おーコラ！\r\n金持ってそうなカッコしとるのぉ。\r\n俺にもわけてくれや！"
+  ],
+  [
+    "encount/00_00_00000031.msg",
+    132,
+    1042,
+    "...Or do I gotta beat it outta you!?",
+    "……さっさと金ださねーと、\r\n痛い目見んぞ！"
+  ],
+  [
+    "encount/00_00_00000031.msg",
+    156,
+    1080,
+    "Ow, dammit!",
+    "い、痛てぇ……"
+  ],
+  [
+    "encount/00_00_00000031.msg",
+    168,
+    1092,
+    "On second thought, I don't think I need any cash right now! Here!",
+    "きょ、今日はこれくらいで勘弁しといたらぁ！"
+  ],
+  [
+    "encount/00_00_00000031.msg",
+    180,
+    1158,
+    "You got a nice %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_00_00000031.msg",
+    216,
+    1179,
+    "Yup, all good! Keep your money!",
+    "きょ、今日はもう勘弁してやるって言ってんだろ!"
+  ],
+  [
+    "encount/00_01_00000000.msg",
+    120,
+    997,
+    "Hey buddy, my wallet's been feelin' kinda light lately. You wanna give me a loan or what?",
+    "俺お前に金貸してなかったっけ？\r\nそうそう、お前だったわ。"
+  ],
+  [
+    "encount/00_01_00000000.msg",
+    132,
+    1087,
+    "Hey! You deaf? Don't ignore me, asshole!",
+    "おい！聞いてんのか？\r\nシカトしてんじゃねぇよ！"
+  ],
+  [
+    "encount/00_01_00000000.msg",
+    156,
+    1129,
+    "Oh, uh... I thought you were someone else.",
+    "あ、あれ、記憶違いだったな…"
+  ],
+  [
+    "encount/00_01_00000000.msg",
+    168,
+    1172,
+    "Here, take this and leave me alone.",
+    "すいません、これ、お詫びです。"
+  ],
+  [
+    "encount/00_01_00000000.msg",
+    180,
+    1208,
+    "You got a gross %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_01_00000000.msg",
+    216,
+    1230,
+    "I really could've sworn you were someone else. Weird, haha!",
+    "人違いだったかなぁ……おかしぃなぁ……"
+  ],
+  [
+    "encount/00_01_00000001.msg",
+    120,
+    965,
+    "Hey, you're the guy who's been bossin' around town like you own the goddamn place!",
+    "お前か？　最近この変で\r\nやりたい放題やっとるっちゅー奴は？　あぁ？"
+  ],
+  [
+    "encount/00_01_00000001.msg",
+    132,
+    1048,
+    "Well I ain't gonna stand for it! Time for me to show you your place!",
+    "あんま派手なことされると、困んねん。\r\nシメシ、つけさしてもらうでぇ！"
+  ],
+  [
+    "encount/00_01_00000001.msg",
+    156,
+    1118,
+    "Hgh... You're too much for me, man.",
+    "ぐはっ……\r\nこら、あかんわ。"
+  ],
+  [
+    "encount/00_01_00000001.msg",
+    168,
+    1154,
+    "Sorry for gettin' in yer face like that. Here, lemme apologize.",
+    "因縁つけて悪かったな、ワビや。"
+  ],
+  [
+    "encount/00_01_00000001.msg",
+    180,
+    1218,
+    "You got a dreamy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_01_00000001.msg",
+    216,
+    1241,
+    "Fucking shit, man. You're built like a goddamn truck.",
+    "因縁つけて悪かったな。\r\n……にしてもホンマに強いな、アンタ。"
+  ],
+  [
+    "encount/00_01_00000002.msg",
+    120,
+    997,
+    "The hell are you doin' walking around in those flashy clothes, huh!?",
+    "あぁぁ～　いい年してさぁ～。\r\nサラっと派手な服着ちゃってさぁ～。"
+  ],
+  [
+    "encount/00_01_00000002.msg",
+    132,
+    1066,
+    "You stick out like a sore freakin' thumb, and I ain't gonna let that fly!",
+    "俺、アンタみたいなスカした奴\r\n大っ嫌いなんだよね！　目障りなんだよ！"
+  ],
+  [
+    "encount/00_01_00000002.msg",
+    156,
+    1141,
+    "Whoa... Look, I'm sorry for makin' fun of your clothes.",
+    "あわわわっ……\r\nご、ごめんなさいっ！\r\nも、もう、ケ、ケンカとかやめますっ！"
+  ],
+  [
+    "encount/00_01_00000002.msg",
+    168,
+    1197,
+    "Will you leave me alone if I give ya this?",
+    "こ、これで、許してもらえませんか!?"
+  ],
+  [
+    "encount/00_01_00000002.msg",
+    180,
+    1240,
+    "You got a lovely %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_01_00000002.msg",
+    216,
+    1263,
+    "Y'know, now that I get a good look at you, you actually look pretty cool. Yep, I'm all about those flashy clothes, haha!",
+    "い、いやぁ～、あらためて見てみると\r\nオジサン、かっこいいなぁ～。\r\nうん、その服、似合ってる！"
+  ],
+  [
+    "encount/00_01_00000003.msg",
+    120,
+    965,
+    "You're royally pissin' me off, man. Assholes like you who strut around like you own the place really make my blood boil.",
+    "テメェ、堂々と歩きやがって。\r\nオレは今最高にイラついてんだ。\r\nお前みたいなの見るとマジで殺意が湧くぜ。"
+  ],
+  [
+    "encount/00_01_00000003.msg",
+    132,
+    1086,
+    "I'm gonna run you outta town, old man!",
+    "二度と町歩けなくしてやるぜ！"
+  ],
+  [
+    "encount/00_01_00000003.msg",
+    156,
+    1126,
+    "Shit, who the hell are you?",
+    "く、くそ……\r\nなんて奴だ……"
+  ],
+  [
+    "encount/00_01_00000003.msg",
+    168,
+    1154,
+    "Sorry, guy. Take this. Hope you can forgive me.",
+    "悪かった。\r\nこれは詫びだ。\r\n受け取ってくれ。"
+  ],
+  [
+    "encount/00_01_00000003.msg",
+    180,
+    1202,
+    "You got a sweet %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_01_00000003.msg",
+    216,
+    1224,
+    "Sorry, pal. I won't be any more trouble, promise.",
+    "悪かったよ。\r\nもう勘弁してくれ……"
+  ],
+  [
+    "encount/00_01_00000004.msg",
+    120,
+    901,
+    "Hey, what family you with!?",
+    "おうおうおう！\r\nどこの組のモンじゃ！ワレェ！"
+  ],
+  [
+    "encount/00_01_00000004.msg",
+    132,
+    929,
+    "You hear me, old man!? Guess I gotta smack you in the head and fix your hearin'!",
+    "なんだぁ？　なに睨んどんのじゃ！\r\nドタマかち割ってその目ん玉引っこ抜いたらぁ!!"
+  ],
+  [
+    "encount/00_01_00000004.msg",
+    156,
+    1011,
+    "Sorry! I'm so sorry!",
+    "か、勘弁……！"
+  ],
+  [
+    "encount/00_01_00000004.msg",
+    168,
+    1032,
+    "Just take this and leave me alone!",
+    "す、すまんかった……！\r\nこれ詫びや……"
+  ],
+  [
+    "encount/00_01_00000004.msg",
+    180,
+    1067,
+    "You got a beaten-up %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_01_00000004.msg",
+    216,
+    1093,
+    "You're fuckin' tough...",
+    "あんたゴッツイなぁ……"
+  ],
+  [
+    "encount/00_01_00000005.msg",
+    120,
+    1029,
+    "Don't you know who I am, you piece of shit!?",
+    "ナメた態度こいてんじゃねえぞ！\r\nクソボケがぁ!!"
+  ],
+  [
+    "encount/00_01_00000005.msg",
+    132,
+    1074,
+    "Nothin' to say, big man? I'm gonna rip your heart out!",
+    "文句あんなら言えや！あぁ!?\r\n口ん中手つっこんで心臓エグリ出したるぞコラァ!!"
+  ],
+  [
+    "encount/00_01_00000005.msg",
+    156,
+    1130,
+    "Calm down, man...",
+    "か、堪忍してや……"
+  ],
+  [
+    "encount/00_01_00000005.msg",
+    168,
+    1148,
+    "I'm sorry! It was just a prank! Just a bad joke! Here, see?",
+    "ホンマすまん！\r\nほんの冗談やて！\r\n寒ぅギャグかました詫びや。　とっといて……"
+  ],
+  [
+    "encount/00_01_00000005.msg",
+    180,
+    1208,
+    "You got a fancy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_01_00000005.msg",
+    216,
+    1230,
+    "You got a mean punch, buddy... How 'bout you and me take on the world?",
+    "あんたえっらいパンチしよんなぁ……\r\nどや俺と世界目指さんか？"
+  ],
+  [
+    "encount/00_03_00000000.msg",
+    92,
+    920,
+    "Aww, man, you got mud all over my pants. You gonna pay for me to clean 'em?",
+    "あ～あ～、泥が跳ねてズボン汚れちまったよ。\r\nどうしてくれんだ？"
+  ],
+  [
+    "encount/00_03_00000000.msg",
+    104,
+    996,
+    "Hey, where you think you're goin'? You ain't gettin' away with this!",
+    "待てって、逃げんなよ。\r\nお返ししてやるから。"
+  ],
+  [
+    "encount/00_03_00000000.msg",
+    128,
+    1066,
+    "Sorry, I made up that shit about the mud.",
+    "すんません、嘘でした……"
+  ],
+  [
+    "encount/00_03_00000000.msg",
+    140,
+    1108,
+    "Take this.",
+    "これお詫びです。"
+  ],
+  [
+    "encount/00_03_00000000.msg",
+    152,
+    1119,
+    "You got a tasty %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_03_00000000.msg",
+    188,
+    1141,
+    "My pants are pristine...",
+    "ズボンはピカピカです…"
+  ],
+  [
+    "encount/00_03_00000001.msg",
+    92,
+    920,
+    "You stepped on my foot back there, you bastard. I'm willin' to look the other way for a bit of cash, though.",
+    "おめぇさっき俺の足踏んだろ。\r\nちょっと金貸してくれたら許してやっけど？"
+  ],
+  [
+    "encount/00_03_00000001.msg",
+    104,
+    1029,
+    "You think you can ignore me!? This ain't gonna end with you walkin' away!",
+    "なにシカトしてんだよ！\r\nシカトして済むと思ってんじゃねえ!!"
+  ],
+  [
+    "encount/00_03_00000001.msg",
+    128,
+    1104,
+    "Eek! Sorry for pickin' a fight with you!",
+    "ひ、ひぃっ！\r\nインネンつけてすんません。"
+  ],
+  [
+    "encount/00_03_00000001.msg",
+    140,
+    1145,
+    "Really, I didn't mean nothin'! Here, you can have this.",
+    "ホント申しわけありません！\r\nこれ取っといてください。"
+  ],
+  [
+    "encount/00_03_00000001.msg",
+    152,
+    1201,
+    "You got a swanky %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_03_00000001.msg",
+    188,
+    1224,
+    "I really didn't mean nothin' by it!",
+    "すんませんでした！"
+  ],
+  [
+    "encount/00_03_00000002.msg",
+    92,
+    1064,
+    "Hey asshole... D'you realize you just stepped on the phone I dropped?",
+    "アンタ……\r\nいま、俺が落とした携帯\r\n踏んだよな？"
+  ],
+  [
+    "encount/00_03_00000002.msg",
+    104,
+    1134,
+    "The fuck? If you think you can just walk by me, you got another thing comin'!",
+    "あぁ？　無視して通り過ぎようったって\r\nそうはさせねぇぞ！"
+  ],
+  [
+    "encount/00_03_00000002.msg",
+    128,
+    1213,
+    "I'm sorry! The truth is, I stepped on it myself. I just... needed to take my rage out on someone.",
+    "ご、ゴメンナサイぃぃ……\r\nホントは自分で踏んじゃったんです。\r\nそれで腹いせに……"
+  ],
+  [
+    "encount/00_03_00000002.msg",
+    140,
+    1311,
+    "This ain't much, but here.",
+    "これ、たいしたモンじゃないですけど\r\nもらってください……"
+  ],
+  [
+    "encount/00_03_00000002.msg",
+    152,
+    1338,
+    "You got a satisfying %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_03_00000002.msg",
+    188,
+    1365,
+    "Sheesh... Guess I still got some growin' up to do...",
+    "はぁ……\r\nもうちょっと、大人になろうと思います……"
+  ],
+  [
+    "encount/00_03_00000003.msg",
+    92,
+    1000,
+    "Hey, hold up. Y'know you gotta ask if you can go this way, right? You didn't?",
+    "待て、コラ。\r\nここ通るときは俺に挨拶が必要なんだよ。\r\nそんなことも知らなかったの？"
+  ],
+  [
+    "encount/00_03_00000003.msg",
+    104,
+    1078,
+    "You're not even gonna pretend you're sorry? Guess I gotta teach you a lesson then.",
+    "誠意見せねえなら、\r\nちゃんとケジメつけてもらうぜ！"
+  ],
+  [
+    "encount/00_03_00000003.msg",
+    128,
+    1162,
+    "Ouch, ouch! Sorry. Yeah, guess this road is for everyone, huh?",
+    "痛てぇ！　痛てぇよ～……\r\nす、すいません。\r\nこ、ここはみんなの道ですよね。"
+  ],
+  [
+    "encount/00_03_00000003.msg",
+    140,
+    1225,
+    "You're gonna let me go this time, right?",
+    "今日のところはこれで勘弁して下さい……"
+  ],
+  [
+    "encount/00_03_00000003.msg",
+    152,
+    1266,
+    "You got a shadowy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_03_00000003.msg",
+    188,
+    1290,
+    "This road is free to use, yep.",
+    "こ、ここはみんなの道ですよね。"
+  ],
+  [
+    "encount/00_03_00000004.msg",
+    92,
+    984,
+    "The hell did you come from, old man? You think you can just walk past me without even a glance? You got balls.",
+    "テメェ、どっから来たんだ？\r\nよそ者がオレに挨拶もなしに\r\n素通りとは、いい度胸だな。"
+  ],
+  [
+    "encount/00_03_00000004.msg",
+    104,
+    1095,
+    "But I'm gonna show you just what happens when you ignore me!",
+    "オレを無視ししたらどうなるか\r\n思い知らせてやるよ！"
+  ],
+  [
+    "encount/00_03_00000004.msg",
+    128,
+    1157,
+    "Haha, the road's all yours! Please, be my guest!",
+    "ひいいい！\r\n僕に挨拶なんて、け、結構です。\r\nど、どうぞ、お通りください。"
+  ],
+  [
+    "encount/00_03_00000004.msg",
+    140,
+    1206,
+    "And you can even have this as a gift. See ya!",
+    "これはお詫びです。\r\nし、失礼しました！"
+  ],
+  [
+    "encount/00_03_00000004.msg",
+    152,
+    1252,
+    "You got a moth-eaten %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_03_00000004.msg",
+    188,
+    1279,
+    "Th... The road's all yours. Be my guest.",
+    "ど、どうぞお通りください。"
+  ],
+  [
+    "encount/00_03_00000005.msg",
+    92,
+    1032,
+    "Now hold on... I got somethin' I wanna ask you. Which would you prefer?",
+    "まぁ待てよ……\r\n聞きてぇ事があるんだけどよ……\r\nおめぇどっちがいい？"
+  ],
+  [
+    "encount/00_03_00000005.msg",
+    104,
+    1104,
+    "One, you don't say a word and give me everything in your wallet, or two, I knock you on your ass and take your wallet anyway. No answer? Guess it's number two!",
+    "１、黙って俺に財布の中身渡す\r\n２、ぶん殴られて俺に財布の中身渡す\r\n１もいいが２も楽しくてオススメだぜぇ!?"
+  ],
+  [
+    "encount/00_03_00000005.msg",
+    128,
+    1265,
+    "Guess we went with option three, you beat the shit out of me and I apologize.",
+    "そ、そんな馬鹿な……！"
+  ],
+  [
+    "encount/00_03_00000005.msg",
+    140,
+    1343,
+    "I didn't even know there was a third option...",
+    "３、俺がボコボコにされて詫び金をだす……か。\r\nあんたに聞いたのが間違いだったぜ……"
+  ],
+  [
+    "encount/00_03_00000005.msg",
+    152,
+    1390,
+    "You got a timeworn %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_03_00000005.msg",
+    188,
+    1415,
+    "I'm still tryin' to wrap my head around this...",
+    "も、もう勘弁してくれよ……"
+  ],
+  [
+    "encount/00_04_00000000.msg",
+    120,
+    1029,
+    "Hey buddy, don't you know whose turf this is? My turf. Mine.",
+    "おめぇこの辺りの治安誰が守ってやってると思う？\r\n俺らだよ。お、れ、ら。"
+  ],
+  [
+    "encount/00_04_00000000.msg",
+    132,
+    1090,
+    "So you better give me a little tribute, you know? Now hurry up and gimme your money!",
+    "だからよぉ、おめぇも感謝の気持ちを形にしろよ？\r\n形だよ。　か、た、ち。\r\n……あー、さっさと金出しゃいいんだよ！"
+  ],
+  [
+    "encount/00_04_00000000.msg",
+    156,
+    1176,
+    "I give up, man! You win!",
+    "すまねえ……！\r\n勘弁してくれよぉ。"
+  ],
+  [
+    "encount/00_04_00000000.msg",
+    168,
+    1201,
+    "From now on, this is your turf, not mine! Here, let me give you tribute.",
+    "この街の治安守ってるのは、\r\n俺らじゃなくて、あなたですね！\r\nコ、コレ感謝の気持ちですんで……"
+  ],
+  [
+    "encount/00_04_00000000.msg",
+    180,
+    1274,
+    "You got a dinged %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_04_00000000.msg",
+    216,
+    1297,
+    "Oh! Good seein' ya, Aniki!",
+    "……！\r\nご苦労様っす！"
+  ],
+  [
+    "encount/00_04_00000001.msg",
+    120,
+    1029,
+    "You got some fancy clothes, old man. Wanna tell us where you got 'em? Come on.",
+    "オッサン、いい服着てんじゃん。\r\nなに、どこで買ったの？\r\n俺らにも教えてくんない？"
+  ],
+  [
+    "encount/00_04_00000001.msg",
+    132,
+    1108,
+    "Why you keepin' your mouth shut? What, you scared? We'll give you a reason to really be scared!",
+    "何でダマってんの？\r\nコワくなっちゃった？　アレ？\r\nでも、もっとコワイ目にあってもらうけどね！"
+  ],
+  [
+    "encount/00_04_00000001.msg",
+    156,
+    1205,
+    "Sorry about that, buddy. We'll stay out of your way.",
+    "ワ……ワルかったッス……\r\nもう、カンベンしてください……"
+  ],
+  [
+    "encount/00_04_00000001.msg",
+    168,
+    1258,
+    "Here... This should cover the cost of getting the stains out of your clothes.",
+    "こ……これ、\r\nクリーニング代ですぅ……"
+  ],
+  [
+    "encount/00_04_00000001.msg",
+    180,
+    1336,
+    "You got an okay %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_04_00000001.msg",
+    216,
+    1358,
+    "Oh! Nice weather we're havin', huh?",
+    "……！\r\nご苦労様っす！"
+  ],
+  [
+    "encount/00_04_00000002.msg",
+    120,
+    981,
+    "You're lookin' pretty sharp, fella. I feel bad fer people like you, weighed down by buttloads of cash. Let me do ya a favor and take some off yer hands.",
+    "アンタ、ええ身なりしてんなぁ。\r\n金持ってる人には、可愛そうな俺たちに\r\n寄付してってもらう決まりなんですわ。"
+  ],
+  [
+    "encount/00_04_00000002.msg",
+    132,
+    1134,
+    "Whoa, where do ya think you're goin'? I said I was gonna take your money!",
+    "おっと、逃げられへんでぇ～……。\r\nええから、おとなしく金よこせや！！"
+  ],
+  [
+    "encount/00_04_00000002.msg",
+    156,
+    1209,
+    "Sorry about that! I just wanted a little spendin' cash is all.",
+    "す、す、すんまへんっ！\r\nちょっとおこづかい欲しかっただけなんですっ。"
+  ],
+  [
+    "encount/00_04_00000002.msg",
+    168,
+    1272,
+    "Look, I know I was bein' an ass. Take this and we'll call it even, yeah?",
+    "あの、迷惑かけてもうたんで、\r\nこれ、お詫びですぅ……。"
+  ],
+  [
+    "encount/00_04_00000002.msg",
+    180,
+    1345,
+    "You got a whisky-soaked %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_04_00000002.msg",
+    216,
+    1375,
+    "Guess I should look for a job, huh?",
+    "し、仕事でもさがそうっかなぁ？"
+  ],
+  [
+    "encount/00_04_00000003.msg",
+    120,
+    965,
+    "Heh, you're surrounded. Nowhere to run, big guy! You're totally screwed!",
+    "へっへっへ、掴まえたぜ！\r\n逃げたきゃ、逃げな！\r\nまぁ、無理だけど！！"
+  ],
+  [
+    "encount/00_04_00000003.msg",
+    132,
+    1038,
+    "Give us some cash so we can go party. This is gonna hurt, but life's a bitch!",
+    "さてと、貰うもん貰ってさっさと\r\n飲みにでも行くか！\r\n悪いけど、痛ぇ目にあってもらうぜ！"
+  ],
+  [
+    "encount/00_04_00000003.msg",
+    156,
+    1117,
+    "Hey, I'm real sorry! We won't cause any more trouble!",
+    "す、す、す、すいませんでした！\r\nもうしません！\r\n許してください！！"
+  ],
+  [
+    "encount/00_04_00000003.msg",
+    168,
+    1171,
+    "Here, lemme apologize.",
+    "これはお詫びの印です！\r\nお受け取りください！"
+  ],
+  [
+    "encount/00_04_00000003.msg",
+    180,
+    1194,
+    "You got a boozy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_04_00000003.msg",
+    216,
+    1216,
+    "I'll just be on my way!",
+    "し、失礼いたしました！！"
+  ],
+  [
+    "encount/00_05_00000000.msg",
+    120,
+    1093,
+    "You look like you're havin' fun, old man. Feelin' a little drunk, huh? I could use a good drink myself.",
+    "兄ぃちゃん、いい感じだねぇー。\r\nほろ酔いって感じ？\r\n俺もさ、いい酒、飲みたいんだよねぇー。"
+  ],
+  [
+    "encount/00_05_00000000.msg",
+    132,
+    1197,
+    "You wanna cover my tab? I won't take no for an answer!",
+    "悪いけど、おサイフおいてってくれる？\r\nまぁ、兄ぃちゃんには拒否権ないんだけどね！"
+  ],
+  [
+    "encount/00_05_00000000.msg",
+    156,
+    1253,
+    "Are you even drunk, man? Oh, our tab? No, don't worry about that! Really, it's fine! Just leave us alone!",
+    "お前、ほ、ホントに酔っ払いかよぉ！\r\nえ、サイフ？　サイフとかもう結構ですっ！\r\nカンベンしてくださいぃぃ！"
+  ],
+  [
+    "encount/00_05_00000000.msg",
+    168,
+    1359,
+    "If I give you this, will you go away?",
+    "こ、これ、よかったらどうぞっ……"
+  ],
+  [
+    "encount/00_05_00000000.msg",
+    180,
+    1397,
+    "You got a clean %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_05_00000000.msg",
+    216,
+    1419,
+    "You sure hold your booze well...",
+    "お前、ほ、ホントに酔っ払いかよぉ！"
+  ],
+  [
+    "encount/00_05_00000001.msg",
+    120,
+    933,
+    "Hey, old-timer! Your foul breath is really pissin' me off!",
+    "オイ、オッサン！\r\nテメェの臭ぇ息のせいで、\r\n気分悪くなったじゃねぇか！"
+  ],
+  [
+    "encount/00_05_00000001.msg",
+    132,
+    992,
+    "Give us all your cash if you don't want any trouble!",
+    "慰謝料として有り金全部置いてけや！"
+  ],
+  [
+    "encount/00_05_00000001.msg",
+    156,
+    1046,
+    "Wait, what? Wow, I don't feel angry at all anymore! Haha!",
+    "あ、あれ？\r\n気分良くなっちゃった！\r\nははは！"
+  ],
+  [
+    "encount/00_05_00000001.msg",
+    168,
+    1104,
+    "Sorry about that. Here, you can have this.",
+    "すいませんでした。\r\nこ、これで今日は許してください。"
+  ],
+  [
+    "encount/00_05_00000001.msg",
+    180,
+    1147,
+    "You got a flawless %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_05_00000001.msg",
+    216,
+    1172,
+    "I don't think I'll be getting angry at anything for a while!",
+    "もう全然気分悪くないです！"
+  ],
+  [
+    "encount/00_05_00000002.msg",
+    120,
+    933,
+    "Hey, look at this drunk! The fuck you think you're doin', stumblin' around like that?",
+    "おぅ！酔っ払い！\r\nテメエ誰に断り入れて酔っ払ってんだ？"
+  ],
+  [
+    "encount/00_05_00000002.msg",
+    132,
+    1019,
+    "People 'round these parts need my permission to be drunk like that! Now you gotta pay the fine!",
+    "この辺りじゃあな、\r\n酔っ払うにも俺の許可が必要なんだよ！\r\n罰金出せやコラ！"
+  ],
+  [
+    "encount/00_05_00000002.msg",
+    156,
+    1116,
+    "You're strong...",
+    "つ、強ぇ……"
+  ],
+  [
+    "encount/00_05_00000002.msg",
+    168,
+    1133,
+    "You don't need anyone's permission to be drunk! Drink till you drop!",
+    "俺の思い違いでした……\r\n誰の許可も必要ないっす！\r\n酒は自由だー!!"
+  ],
+  [
+    "encount/00_05_00000002.msg",
+    180,
+    1202,
+    "You got an icy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_05_00000002.msg",
+    216,
+    1223,
+    "Drink the night away, pal!",
+    "好きなだけ飲んじゃってください……"
+  ],
+  [
+    "encount/00_05_00000003.msg",
+    120,
+    981,
+    "Hey, you! You've got some nerve bein' drunk in front of me!",
+    "おうあんた！\r\n何オレの目の前で酔ってんだ！"
+  ],
+  [
+    "encount/00_05_00000003.msg",
+    132,
+    1041,
+    "My doctor told me I can't drink anymore 'cause it's too hard on my body! You're just rubbin' it in my face now! You better pay up to apologize!",
+    "こっちぁ医者に酒止められてストレスたまってんだ！\r\nうらやましいじゃねえか！\r\n慰謝料払えよ!!"
+  ],
+  [
+    "encount/00_05_00000003.msg",
+    156,
+    1186,
+    "Oh man, my liver...",
+    "うぉぉ……肝臓に来たゼ……"
+  ],
+  [
+    "encount/00_05_00000003.msg",
+    168,
+    1206,
+    "You better go drink enough booze for the both of us...!",
+    "こ、コレでもっと楽しいお酒、\r\n飲んでください……"
+  ],
+  [
+    "encount/00_05_00000003.msg",
+    180,
+    1262,
+    "You got a fiery %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_05_00000003.msg",
+    216,
+    1284,
+    "You been drinkin' a lot, man?",
+    "た、楽しく飲んでますか？"
+  ],
+  [
+    "encount/00_06_00000000.msg",
+    120,
+    981,
+    "You. Did you see what I was doin' just now?",
+    "お前、今、俺が、アレしてたとこ\r\n見てたろ？"
+  ],
+  [
+    "encount/00_06_00000000.msg",
+    132,
+    1025,
+    "I guess I can't take the risk. You’re gonna have to die!",
+    "見られちまったらしかたねぇ……\r\n死んでもらうぜ！"
+  ],
+  [
+    "encount/00_06_00000000.msg",
+    156,
+    1085,
+    "Wait, you didn't see anything?",
+    "ひぃぃぃっ……\r\nあ、アレ？　何も見てなかったんっスカ？"
+  ],
+  [
+    "encount/00_06_00000000.msg",
+    168,
+    1116,
+    "Haha... I've been havin' a lot of weird misunderstandings like this lately... Here, take this.",
+    "ハハッ……　最近、勘違いが多くて……\r\nこれ、詫びっス。"
+  ],
+  [
+    "encount/00_06_00000000.msg",
+    180,
+    1211,
+    "You got a peppery %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_06_00000000.msg",
+    216,
+    1235,
+    "This is gettin' to be a problem...",
+    "ハハッ……　最近、勘違いが多くて……\r\n困っちゃうなぁ～、なんて……"
+  ],
+  [
+    "encount/00_06_00000001.msg",
+    120,
+    917,
+    "Quit starin' at me like I'm trash.",
+    "さっきから気持ち悪りぃ目で見てんじゃねぇぞ\r\nこのカマ野郎！\r\nオレにその気はねぇんだよ！"
+  ],
+  [
+    "encount/00_06_00000001.msg",
+    132,
+    952,
+    "You're the trash here! And you know what we do with trash? Take it out!",
+    "二度とそんな目でオレを\r\n見られなくしてやるよ！"
+  ],
+  [
+    "encount/00_06_00000001.msg",
+    156,
+    1025,
+    "Ugh, sorry. I'm just a little self-conscious.",
+    "ぐええ……\r\nすんません。\r\n勘違いでした。　自意識過剰でした。"
+  ],
+  [
+    "encount/00_06_00000001.msg",
+    168,
+    1071,
+    "Here, let me give you this. Sorry again.",
+    "こ、これはお詫びです。\r\n受け取ってください。"
+  ],
+  [
+    "encount/00_06_00000001.msg",
+    180,
+    1112,
+    "You got an oily %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_06_00000001.msg",
+    216,
+    1134,
+    "Sorry I called you trash...",
+    "勘違いしてすんませんでした。"
+  ],
+  [
+    "encount/00_07_00000000.msg",
+    120,
+    949,
+    "Why you glarin' at us like that?",
+    "テメェ、何こっち睨んで素通りしてんだ。"
+  ],
+  [
+    "encount/00_07_00000000.msg",
+    132,
+    982,
+    "You want me to deck you!?",
+    "ぶん殴んぞ!?"
+  ],
+  [
+    "encount/00_07_00000000.msg",
+    156,
+    1009,
+    "Oof...",
+    "うっぷ……"
+  ],
+  [
+    "encount/00_07_00000000.msg",
+    168,
+    1016,
+    "You really pack a punch... Here, just take this and go.",
+    "フ、フン。　結構骨のある奴じゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/00_07_00000000.msg",
+    180,
+    1072,
+    "You got a slime-covered %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_07_00000000.msg",
+    216,
+    1102,
+    "You won't get off so easy next time! Oww...",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/00_07_00000001.msg",
+    120,
+    949,
+    "Why you glarin' at us like that?",
+    "テメェ、何こっち睨んで素通りしてんだ。"
+  ],
+  [
+    "encount/00_07_00000001.msg",
+    132,
+    982,
+    "You want me to deck you!?",
+    "ぶん殴んぞ!?"
+  ],
+  [
+    "encount/00_07_00000001.msg",
+    156,
+    1009,
+    "Oof...",
+    "うっぷ……"
+  ],
+  [
+    "encount/00_07_00000001.msg",
+    168,
+    1016,
+    "You really pack a punch... Here, just take this and go.",
+    "フ、フン。　結構骨のある奴じゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/00_07_00000001.msg",
+    180,
+    1072,
+    "You got a gleaming %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/00_07_00000001.msg",
+    216,
+    1097,
+    "You won't get off so easy next time. Oww...",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/01_00_00000000.msg",
+    120,
+    965,
+    "Ain't gonna be no one in this town who don't know me!",
+    "筋モンがオレのこと知らねえたぁ\r\n言わせねえぞ！"
+  ],
+  [
+    "encount/01_00_00000000.msg",
+    132,
+    1019,
+    "Like hell you can just walk by a yakuza like me without showin' respect!",
+    "挨拶ナシで通れるほど、\r\n極道は甘くねえぜ！"
+  ],
+  [
+    "encount/01_00_00000000.msg",
+    156,
+    1093,
+    "Holy shit, you're strong... Wait, aren't you a former yakuza?",
+    "つ、つええ。\r\nあ、あんた、ま、まさか\r\n直系の組織の人間か？"
+  ],
+  [
+    "encount/01_00_00000000.msg",
+    168,
+    1155,
+    "I'm sorry, sir. Forgive me, sir. Please take this as an apology.",
+    "こ、これはお詫びです。\r\n勘弁してください……"
+  ],
+  [
+    "encount/01_00_00000000.msg",
+    180,
+    1220,
+    "You got a prim and proper %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000000.msg",
+    216,
+    1252,
+    "You'll let me off the hook, right?",
+    "も、もう勘弁してください……"
+  ],
+  [
+    "encount/01_00_00000001.msg",
+    120,
+    949,
+    "Hey, you know whose turf this is? Must not, 'cause otherwise you'd be payin' your respects to us yakuza.",
+    "お前、他所のシマから来た新入りか？\r\n極道なら、ちゃんと挨拶するのが\r\n筋ってもんだろう。"
+  ],
+  [
+    "encount/01_00_00000001.msg",
+    132,
+    1054,
+    "Guess we got no choice. We'll beat some manners into you!",
+    "仕方ねぇな。\r\n渡世の礼儀ってものを教えてやるぜ！"
+  ],
+  [
+    "encount/01_00_00000001.msg",
+    156,
+    1113,
+    "Damn, you're too strong...",
+    "くそっ、強いじゃねえか……"
+  ],
+  [
+    "encount/01_00_00000001.msg",
+    168,
+    1140,
+    "I'll let you off the hook this time. Count yourself lucky.",
+    "今回はこれで見逃してやる。\r\nありがたく思え。"
+  ],
+  [
+    "encount/01_00_00000001.msg",
+    180,
+    1199,
+    "You got an intact %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000001.msg",
+    216,
+    1223,
+    "Don't think I'm gonna forget this.",
+    "これで許したってわけじゃねえぞ。"
+  ],
+  [
+    "encount/01_00_00000002.msg",
+    120,
+    949,
+    "You bastard. I saw you glarin' at me.",
+    "テメェ。\r\n今、俺のこと睨んだだろ？"
+  ],
+  [
+    "encount/01_00_00000002.msg",
+    132,
+    987,
+    "You lookin' for a fight? Huh!?",
+    "それって、ケンカ売ったってことでいいんだよな！\r\nあぁ!?"
+  ],
+  [
+    "encount/01_00_00000002.msg",
+    156,
+    1019,
+    "Gah...",
+    "ぐっ……"
+  ],
+  [
+    "encount/01_00_00000002.msg",
+    168,
+    1026,
+    "Guess you were lookin' for a fight... Here, this is all I got.",
+    "ケンカ売るだけのことはあるな……\r\nオラ、これ持ってけ。"
+  ],
+  [
+    "encount/01_00_00000002.msg",
+    180,
+    1089,
+    "You got an agreeable %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000002.msg",
+    216,
+    1116,
+    "Yakuza never forget anyone who picks a fight with 'em...",
+    "極道にケンカ売ったってこと、\r\n忘れんじゃねえぞ。"
+  ],
+  [
+    "encount/01_00_00000003.msg",
+    120,
+    1045,
+    "Don't you know that this turf belongs to our aniki?",
+    "俺はここらの見張りを\r\n兄貴に任されてんだよ。"
+  ],
+  [
+    "encount/01_00_00000003.msg",
+    132,
+    1097,
+    "The hell? You think I'm a chump just 'cause I'm new?",
+    "あぁ？\r\n俺が、新入りだからってなめてんじゃねぇぞ！"
+  ],
+  [
+    "encount/01_00_00000003.msg",
+    156,
+    1151,
+    "Ugh... Shit... If only our aniki was here...",
+    "うぅ……クソ、兄貴さえいれば……"
+  ],
+  [
+    "encount/01_00_00000003.msg",
+    168,
+    1196,
+    "Here, take this...",
+    "おら、もっていけ……"
+  ],
+  [
+    "encount/01_00_00000003.msg",
+    180,
+    1215,
+    "You got a premium %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000003.msg",
+    216,
+    1239,
+    "You'd be dead if our aniki were here...",
+    "クソ、兄貴さえいれば……"
+  ],
+  [
+    "encount/01_00_00000004.msg",
+    120,
+    933,
+    "I haven't seen you around before.",
+    "見かけない顔だな。"
+  ],
+  [
+    "encount/01_00_00000004.msg",
+    132,
+    967,
+    "This is our turf. You think you can just ignore us 'round here?",
+    "ここら一帯、\r\n俺らに挨拶なしで通らないでもらおうか？"
+  ],
+  [
+    "encount/01_00_00000004.msg",
+    156,
+    1032,
+    "Sorry I stopped you...",
+    "ご、ご自由にお通り下さい……"
+  ],
+  [
+    "encount/01_00_00000004.msg",
+    168,
+    1055,
+    "Take this as a sign of our respect...",
+    "これ、俺らからのご挨拶の気持ちです……"
+  ],
+  [
+    "encount/01_00_00000004.msg",
+    180,
+    1093,
+    "You got a miraculous %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000004.msg",
+    216,
+    1120,
+    "Don't mind me, road's all yours!",
+    "もう、お通り下さって構いませんよ！"
+  ],
+  [
+    "encount/01_00_00000005.msg",
+    120,
+    901,
+    "Haven't seen you before. You in the business?",
+    "お前、見ない顔だな。\r\n同業者か？"
+  ],
+  [
+    "encount/01_00_00000005.msg",
+    132,
+    947,
+    "This town ain't kind to strangers. I'll make sure you never forget that.",
+    "ここは他所者には厳しい町でね。\r\n礼儀は体で覚えてもらうぜ。"
+  ],
+  [
+    "encount/01_00_00000005.msg",
+    156,
+    1021,
+    "Damn, you're a strong bastard... Sorry 'bout that.",
+    "オレの方が礼儀なってなかったですね……"
+  ],
+  [
+    "encount/01_00_00000005.msg",
+    168,
+    1072,
+    "You really beat some sense into me.",
+    "俺なりの筋、通させてもらいます。"
+  ],
+  [
+    "encount/01_00_00000005.msg",
+    180,
+    1108,
+    "You got a well-deserved %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000005.msg",
+    216,
+    1138,
+    "Sorry again!",
+    "し、失礼しました……"
+  ],
+  [
+    "encount/01_00_00000006.msg",
+    120,
+    1013,
+    "I hate to do this to you, but I'm gonna need your wallet. I've been takin' those hostesses out to eat, and they got expensive tastes, you know?",
+    "悪ぃけど、ちょっとお財布出してくれないかね？\r\nキャバの姉ちゃんと高いメシ食ったら、\r\n金が無くなっちゃってねぇ。"
+  ],
+  [
+    "encount/01_00_00000006.msg",
+    132,
+    1157,
+    "You ain't gonna give it to me? Guess I'm gonna get to work off all that food!",
+    "出せないってんなら…\r\n食後の運動の相手になってもらうぜ！"
+  ],
+  [
+    "encount/01_00_00000006.msg",
+    156,
+    1236,
+    "Oof... I feel like I burned off all those calories and then some.",
+    "ウ……食ったもん全部出て\r\nスッキリしたぜ。"
+  ],
+  [
+    "encount/01_00_00000006.msg",
+    168,
+    1302,
+    "Sorry for botherin' you! You can have this!",
+    "あ！　これはお詫びです！\r\n受け取ってください！"
+  ],
+  [
+    "encount/01_00_00000006.msg",
+    180,
+    1346,
+    "You got a soothing %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000006.msg",
+    216,
+    1371,
+    "Workin' out just after eatin' is givin' me some real bad cramps...",
+    "もう、食後の運動はこりごりです。"
+  ],
+  [
+    "encount/01_00_00000007.msg",
+    120,
+    981,
+    "This is our turf. You gonna pay our protection fee or what?",
+    "ここらはウチのシマなんだよ。\r\n歩きたいならショバ代、払ってもらおうか。"
+  ],
+  [
+    "encount/01_00_00000007.msg",
+    132,
+    1041,
+    "Hey, I'm tellin' you, hand over your wallet!",
+    "金出せって言ってんだ、オラァ！"
+  ],
+  [
+    "encount/01_00_00000007.msg",
+    156,
+    1087,
+    "I'm sorry! It's all my fault! I'll never do it again!",
+    "ひ、ひい。\r\n俺が悪かった！　マジすんませんでした。"
+  ],
+  [
+    "encount/01_00_00000007.msg",
+    168,
+    1141,
+    "Here, this should cover the protection fee, right?",
+    "これで勘弁してください……。"
+  ],
+  [
+    "encount/01_00_00000007.msg",
+    180,
+    1192,
+    "You got a rare %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000007.msg",
+    216,
+    1213,
+    "I... I got nothin' else.",
+    "も、もう何もでないっす……"
+  ],
+  [
+    "encount/01_00_00000008.msg",
+    120,
+    965,
+    "Ain't gonna be no one in this town who don't know me!",
+    "筋モンがオレのこと知らねえたぁ\r\n言わせねえぞ！"
+  ],
+  [
+    "encount/01_00_00000008.msg",
+    132,
+    1019,
+    "Like hell you can just walk by a yakuza like me without showin' respect!",
+    "挨拶ナシで通れるほど、\r\n極道は甘くねえぜ！"
+  ],
+  [
+    "encount/01_00_00000008.msg",
+    156,
+    1093,
+    "Holy shit, you're strong... Wait, aren't you a former yakuza?",
+    "つ、つええ。\r\nあ、あんた、ま、まさか\r\n直系の組織の人間か？"
+  ],
+  [
+    "encount/01_00_00000008.msg",
+    168,
+    1155,
+    "I'm sorry, sir. Forgive me, sir. Please take this as an apology.",
+    "こ、これはお詫びです。\r\n勘弁してください……"
+  ],
+  [
+    "encount/01_00_00000008.msg",
+    180,
+    1220,
+    "You got a common %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000008.msg",
+    216,
+    1243,
+    "You'll let me off the hook, right?",
+    "も、もう勘弁してください……"
+  ],
+  [
+    "encount/01_00_00000009.msg",
+    120,
+    949,
+    "Hey, you know whose turf this is? Must not, 'cause otherwise you'd be payin' your respects to us yakuza.",
+    "お前、他所のシマから来た新入りか？\r\n極道なら、ちゃんと挨拶するのが\r\n筋ってもんだろう。"
+  ],
+  [
+    "encount/01_00_00000009.msg",
+    132,
+    1054,
+    "Guess we got no choice. We'll beat some manners into you!",
+    "仕方ねぇな。\r\n渡世の礼儀ってものを教えてやるぜ！"
+  ],
+  [
+    "encount/01_00_00000009.msg",
+    156,
+    1113,
+    "Damn, you're too strong...",
+    "くそっ、強いじゃねえか……"
+  ],
+  [
+    "encount/01_00_00000009.msg",
+    168,
+    1140,
+    "I'll let you off the hook this time. Count yourself lucky.",
+    "今回はこれで見逃してやる。\r\nありがたく思え。"
+  ],
+  [
+    "encount/01_00_00000009.msg",
+    180,
+    1199,
+    "You got a diplomatic %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000009.msg",
+    216,
+    1226,
+    "Don't think I'm gonna forget this.",
+    "これで許したってわけじゃねえぞ。"
+  ],
+  [
+    "encount/01_00_00000010.msg",
+    120,
+    949,
+    "You bastard. I saw you glarin' at me.",
+    "テメェ。\r\n今、俺のこと睨んだだろ？"
+  ],
+  [
+    "encount/01_00_00000010.msg",
+    132,
+    987,
+    "You lookin' for a fight? Huh!?",
+    "それって、ケンカ売ったってことでいいんだよな！\r\nあぁ!?"
+  ],
+  [
+    "encount/01_00_00000010.msg",
+    156,
+    1019,
+    "Gah...",
+    "ぐっ……"
+  ],
+  [
+    "encount/01_00_00000010.msg",
+    168,
+    1026,
+    "Guess you were lookin' for a fight... Here, this is all I got.",
+    "ケンカ売るだけのことはあるな……\r\nオラ、これ持ってけ。"
+  ],
+  [
+    "encount/01_00_00000010.msg",
+    180,
+    1089,
+    "You got a top-notch %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000010.msg",
+    216,
+    1115,
+    "Yakuza never forget anyone who picks a fight with 'em...",
+    "極道にケンカ売ったってこと、\r\n忘れんじゃねえぞ。"
+  ],
+  [
+    "encount/01_00_00000011.msg",
+    120,
+    1045,
+    "Don't you know that this turf belongs to our aniki?",
+    "俺はここらの見張りを\r\n兄貴に任されてんだよ。"
+  ],
+  [
+    "encount/01_00_00000011.msg",
+    132,
+    1097,
+    "The hell? You think I'm a chump just 'cause I'm new?",
+    "あぁ？\r\n俺が、新入りだからってなめてんじゃねぇぞ！"
+  ],
+  [
+    "encount/01_00_00000011.msg",
+    156,
+    1151,
+    "Ugh... Shit... If only our aniki was here...",
+    "うぅ……クソ、兄貴さえいれば……"
+  ],
+  [
+    "encount/01_00_00000011.msg",
+    168,
+    1196,
+    "Here, take this...",
+    "おら、もっていけ……"
+  ],
+  [
+    "encount/01_00_00000011.msg",
+    180,
+    1215,
+    "You got a rough %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000011.msg",
+    216,
+    1237,
+    "You'd be dead if our aniki were here...",
+    "クソ、兄貴さえいれば……"
+  ],
+  [
+    "encount/01_00_00000012.msg",
+    120,
+    933,
+    "I haven't seen you around before.",
+    "見かけない顔だな。"
+  ],
+  [
+    "encount/01_00_00000012.msg",
+    132,
+    967,
+    "This is our turf. You think you can just ignore us 'round here?",
+    "ここら一帯、\r\n俺らに挨拶なしで通らないでもらおうか？"
+  ],
+  [
+    "encount/01_00_00000012.msg",
+    156,
+    1032,
+    "Sorry I stopped you...",
+    "ご、ご自由にお通り下さい……"
+  ],
+  [
+    "encount/01_00_00000012.msg",
+    168,
+    1055,
+    "Take this as a sign of our respect...",
+    "これ、俺らからのご挨拶の気持ちです……"
+  ],
+  [
+    "encount/01_00_00000012.msg",
+    180,
+    1093,
+    "You got an underwhelming %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000012.msg",
+    216,
+    1124,
+    "Don't mind me, road's all yours!",
+    "もう、お通り下さって構いませんよ！"
+  ],
+  [
+    "encount/01_00_00000013.msg",
+    120,
+    901,
+    "Haven't seen you before. You in the business?",
+    "お前、見ない顔だな。\r\n同業者か？"
+  ],
+  [
+    "encount/01_00_00000013.msg",
+    132,
+    947,
+    "This town ain't kind to strangers. I'll make sure you never forget that.",
+    "ここは他所者には厳しい町でね。\r\n礼儀は体で覚えてもらうぜ。"
+  ],
+  [
+    "encount/01_00_00000013.msg",
+    156,
+    1021,
+    "Damn, you're a strong bastard... Sorry 'bout that.",
+    "オレの方が礼儀なってなかったですね……"
+  ],
+  [
+    "encount/01_00_00000013.msg",
+    168,
+    1072,
+    "You really beat some sense into me.",
+    "俺なりの筋、通させてもらいます。"
+  ],
+  [
+    "encount/01_00_00000013.msg",
+    180,
+    1108,
+    "You got a tolerable %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000013.msg",
+    216,
+    1134,
+    "Sorry again!",
+    "し、失礼しました……"
+  ],
+  [
+    "encount/01_00_00000014.msg",
+    120,
+    1013,
+    "I hate to do this to you, but I'm gonna need your wallet. I've been takin' those hostesses out to eat, and they got expensive tastes, you know?",
+    "悪ぃけど、ちょっとお財布出してくれないかね？\r\nキャバの姉ちゃんと高いメシ食ったら、\r\n金が無くなっちゃってねぇ。"
+  ],
+  [
+    "encount/01_00_00000014.msg",
+    132,
+    1157,
+    "You ain't gonna give it to me? Guess I'm gonna get to work off all that food!",
+    "出せないってんなら…\r\n食後の運動の相手になってもらうぜ！"
+  ],
+  [
+    "encount/01_00_00000014.msg",
+    156,
+    1236,
+    "Oof... I feel like I burned off all those calories and then some.",
+    "ウ……食ったもん全部出て\r\nスッキリしたぜ。"
+  ],
+  [
+    "encount/01_00_00000014.msg",
+    168,
+    1302,
+    "Sorry for botherin' you! You can have this!",
+    "あ！　これはお詫びです！\r\n受け取ってください！"
+  ],
+  [
+    "encount/01_00_00000014.msg",
+    180,
+    1346,
+    "You got an unappetizing %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000014.msg",
+    216,
+    1376,
+    "Workin' out just after eatin' is givin' me some real bad cramps...",
+    "もう、食後の運動はこりごりです。"
+  ],
+  [
+    "encount/01_00_00000015.msg",
+    120,
+    981,
+    "This is our turf. You gonna pay our protection fee or what?",
+    "ここらはウチのシマなんだよ。\r\n歩きたいならショバ代、払ってもらおうか。"
+  ],
+  [
+    "encount/01_00_00000015.msg",
+    132,
+    1041,
+    "Hey, I'm tellin' you, hand over your wallet!",
+    "金出せって言ってんだ、オラァ！"
+  ],
+  [
+    "encount/01_00_00000015.msg",
+    156,
+    1087,
+    "I'm sorry! It's all my fault! I'll never do it again!",
+    "ひ、ひい。\r\n俺が悪かった！　マジすんませんでした。"
+  ],
+  [
+    "encount/01_00_00000015.msg",
+    168,
+    1141,
+    "Here, this should cover the protection fee, right?",
+    "これで勘弁してください……。"
+  ],
+  [
+    "encount/01_00_00000015.msg",
+    180,
+    1192,
+    "You got a mediocre %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000015.msg",
+    216,
+    1217,
+    "I... I got nothin' else.",
+    "も、もう何もでないっす……"
+  ],
+  [
+    "encount/01_00_00000016.msg",
+    120,
+    965,
+    "Ain't gonna be no one in this town who don't know me!",
+    "筋モンがオレのこと知らねえたぁ\r\n言わせねえぞ！"
+  ],
+  [
+    "encount/01_00_00000016.msg",
+    132,
+    1019,
+    "Like hell you can just walk by a yakuza like me without showin' respect!",
+    "挨拶ナシで通れるほど、\r\n極道は甘くねえぜ！"
+  ],
+  [
+    "encount/01_00_00000016.msg",
+    156,
+    1093,
+    "Holy shit, you're strong... Wait, aren't you a former yakuza?",
+    "つ、つええ。\r\nあ、あんた、ま、まさか\r\n直系の組織の人間か？"
+  ],
+  [
+    "encount/01_00_00000016.msg",
+    168,
+    1155,
+    "I'm sorry, sir. Forgive me, sir. Please take this as an apology.",
+    "こ、これはお詫びです。\r\n勘弁してください……"
+  ],
+  [
+    "encount/01_00_00000016.msg",
+    180,
+    1220,
+    "You got a beauteous %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000016.msg",
+    216,
+    1246,
+    "You'll let me off the hook, right?",
+    "も、もう勘弁してください……"
+  ],
+  [
+    "encount/01_00_00000017.msg",
+    120,
+    949,
+    "Hey, you know whose turf this is? Must not, 'cause otherwise you'd be payin' your respects to us yakuza.",
+    "お前、他所のシマから来た新入りか？\r\n極道なら、ちゃんと挨拶するのが\r\n筋ってもんだろう。"
+  ],
+  [
+    "encount/01_00_00000017.msg",
+    132,
+    1054,
+    "Guess we got no choice. We'll beat some manners into you!",
+    "仕方ねぇな。\r\n渡世の礼儀ってものを教えてやるぜ！"
+  ],
+  [
+    "encount/01_00_00000017.msg",
+    156,
+    1113,
+    "Damn, you're too strong...",
+    "くそっ、強いじゃねえか……"
+  ],
+  [
+    "encount/01_00_00000017.msg",
+    168,
+    1140,
+    "I'll let you off the hook this time. Count yourself lucky.",
+    "今回はこれで見逃してやる。\r\nありがたく思え。"
+  ],
+  [
+    "encount/01_00_00000017.msg",
+    180,
+    1199,
+    "You got a stolen %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000017.msg",
+    216,
+    1222,
+    "Don't think I'm gonna forget this.",
+    "これで許したってわけじゃねえぞ。"
+  ],
+  [
+    "encount/01_00_00000018.msg",
+    120,
+    949,
+    "You bastard. I saw you glarin' at me.",
+    "テメェ。\r\n今、俺のこと睨んだだろ？"
+  ],
+  [
+    "encount/01_00_00000018.msg",
+    132,
+    987,
+    "You lookin' for a fight? Huh!?",
+    "それって、ケンカ売ったってことでいいんだよな！\r\nあぁ!?"
+  ],
+  [
+    "encount/01_00_00000018.msg",
+    156,
+    1019,
+    "Gah...",
+    "ぐっ……"
+  ],
+  [
+    "encount/01_00_00000018.msg",
+    168,
+    1026,
+    "Guess you were lookin' for a fight... Here, this is all I got.",
+    "ケンカ売るだけのことはあるな……\r\nオラ、これ持ってけ。"
+  ],
+  [
+    "encount/01_00_00000018.msg",
+    180,
+    1089,
+    "You got an amazing %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000018.msg",
+    216,
+    1114,
+    "Yakuza never forget anyone who picks a fight with 'em...",
+    "極道にケンカ売ったってこと、\r\n忘れんじゃねえぞ。"
+  ],
+  [
+    "encount/01_00_00000019.msg",
+    120,
+    1045,
+    "Don't you know that this turf belongs to our aniki?",
+    "俺はここらの見張りを\r\n兄貴に任されてんだよ。"
+  ],
+  [
+    "encount/01_00_00000019.msg",
+    132,
+    1097,
+    "The hell? You think I'm a chump just 'cause I'm new?",
+    "あぁ？\r\n俺が、新入りだからってなめてんじゃねぇぞ！"
+  ],
+  [
+    "encount/01_00_00000019.msg",
+    156,
+    1151,
+    "Ugh... Shit... If only our aniki was here...",
+    "うぅ……クソ、兄貴さえいれば……"
+  ],
+  [
+    "encount/01_00_00000019.msg",
+    168,
+    1196,
+    "Here, take this...",
+    "おら、もっていけ……"
+  ],
+  [
+    "encount/01_00_00000019.msg",
+    180,
+    1215,
+    "You got a disheveled %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000019.msg",
+    216,
+    1242,
+    "You'd be dead if our aniki were here...",
+    "クソ、兄貴さえいれば……"
+  ],
+  [
+    "encount/01_00_00000020.msg",
+    120,
+    933,
+    "I haven't seen you around before.",
+    "見かけない顔だな。"
+  ],
+  [
+    "encount/01_00_00000020.msg",
+    132,
+    967,
+    "This is our turf. You think you can just ignore us 'round here?",
+    "ここら一帯、\r\n俺らに挨拶なしで通らないでもらおうか？"
+  ],
+  [
+    "encount/01_00_00000020.msg",
+    156,
+    1032,
+    "Sorry I stopped you...",
+    "ご、ご自由にお通り下さい……"
+  ],
+  [
+    "encount/01_00_00000020.msg",
+    168,
+    1055,
+    "Take this as a sign of our respect...",
+    "これ、俺らからのご挨拶の気持ちです……"
+  ],
+  [
+    "encount/01_00_00000020.msg",
+    180,
+    1093,
+    "You got an unexpected %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000020.msg",
+    216,
+    1121,
+    "Don't mind me, road's all yours!",
+    "もう、お通り下さって構いませんよ！"
+  ],
+  [
+    "encount/01_00_00000021.msg",
+    120,
+    901,
+    "Haven't seen you before. You in the business?",
+    "お前、見ない顔だな。\r\n同業者か？"
+  ],
+  [
+    "encount/01_00_00000021.msg",
+    132,
+    947,
+    "This town ain't kind to strangers. I'll make sure you never forget that.",
+    "ここは他所者には厳しい町でね。\r\n礼儀は体で覚えてもらうぜ。"
+  ],
+  [
+    "encount/01_00_00000021.msg",
+    156,
+    1021,
+    "Damn, you're a strong bastard... Sorry 'bout that.",
+    "オレの方が礼儀なってなかったですね……"
+  ],
+  [
+    "encount/01_00_00000021.msg",
+    168,
+    1072,
+    "You really beat some sense into me.",
+    "俺なりの筋、通させてもらいます。"
+  ],
+  [
+    "encount/01_00_00000021.msg",
+    180,
+    1108,
+    "You got an untarnished %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000021.msg",
+    216,
+    1137,
+    "Sorry again!",
+    "し、失礼しました……"
+  ],
+  [
+    "encount/01_00_00000022.msg",
+    120,
+    1013,
+    "I hate to do this to you, but I'm gonna need your wallet. I've been takin' those hostesses out to eat, and they got expensive tastes, you know?",
+    "悪ぃけど、ちょっとお財布出してくれないかね？\r\nキャバの姉ちゃんと高いメシ食ったら、\r\n金が無くなっちゃってねぇ。"
+  ],
+  [
+    "encount/01_00_00000022.msg",
+    132,
+    1157,
+    "You ain't gonna give it to me? Guess I'm gonna get to work off all that food!",
+    "出せないってんなら…\r\n食後の運動の相手になってもらうぜ！"
+  ],
+  [
+    "encount/01_00_00000022.msg",
+    156,
+    1236,
+    "Oof... I feel like I burned off all those calories and then some.",
+    "ウ……食ったもん全部出て\r\nスッキリしたぜ。"
+  ],
+  [
+    "encount/01_00_00000022.msg",
+    168,
+    1302,
+    "Sorry for botherin' you! You can have this!",
+    "あ！　これはお詫びです！\r\n受け取ってください！"
+  ],
+  [
+    "encount/01_00_00000022.msg",
+    180,
+    1346,
+    "You got an ideal %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000022.msg",
+    216,
+    1369,
+    "Workin' out just after eatin' is givin' me some real bad cramps...",
+    "もう、食後の運動はこりごりです。"
+  ],
+  [
+    "encount/01_00_00000023.msg",
+    120,
+    981,
+    "This is our turf. You gonna pay our protection fee or what?",
+    "ここらはウチのシマなんだよ。\r\n歩きたいならショバ代、払ってもらおうか。"
+  ],
+  [
+    "encount/01_00_00000023.msg",
+    132,
+    1041,
+    "Hey, I'm tellin' you, hand over your wallet!",
+    "金出せって言ってんだ、オラァ！"
+  ],
+  [
+    "encount/01_00_00000023.msg",
+    156,
+    1087,
+    "I'm sorry! It's all my fault! I'll never do it again!",
+    "ひ、ひい。\r\n俺が悪かった！　マジすんませんでした。"
+  ],
+  [
+    "encount/01_00_00000023.msg",
+    168,
+    1141,
+    "Here, this should cover the protection fee, right?",
+    "これで勘弁してください……。"
+  ],
+  [
+    "encount/01_00_00000023.msg",
+    180,
+    1192,
+    "You got a protection fee of %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000023.msg",
+    216,
+    1226,
+    "I... I got nothin' else.",
+    "も、もう何もでないっす……"
+  ],
+  [
+    "encount/01_00_00000024.msg",
+    120,
+    965,
+    "Ain't gonna be no one in this town who don't know me!",
+    "筋モンがオレのこと知らねえたぁ\r\n言わせねえぞ！"
+  ],
+  [
+    "encount/01_00_00000024.msg",
+    132,
+    1019,
+    "Like hell you can just walk by a yakuza like me without showin' respect!",
+    "挨拶ナシで通れるほど、\r\n極道は甘くねえぜ！"
+  ],
+  [
+    "encount/01_00_00000024.msg",
+    156,
+    1093,
+    "Holy shit, you're strong... Wait, aren't you a former yakuza?",
+    "つ、つええ。\r\nあ、あんた、ま、まさか\r\n直系の組織の人間か？"
+  ],
+  [
+    "encount/01_00_00000024.msg",
+    168,
+    1155,
+    "I'm sorry, sir. Forgive me, sir. Please take this as an apology.",
+    "こ、これはお詫びです。\r\n勘弁してください……"
+  ],
+  [
+    "encount/01_00_00000024.msg",
+    180,
+    1220,
+    "You got a forgiveness-filled %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000024.msg",
+    216,
+    1255,
+    "You'll let me off the hook, right?",
+    "も、もう勘弁してください……"
+  ],
+  [
+    "encount/01_00_00000025.msg",
+    120,
+    949,
+    "Hey, you know whose turf this is? Must not, 'cause otherwise you'd be payin' your respects to us yakuza.",
+    "お前、他所のシマから来た新入りか？\r\n極道なら、ちゃんと挨拶するのが\r\n筋ってもんだろう。"
+  ],
+  [
+    "encount/01_00_00000025.msg",
+    132,
+    1054,
+    "Guess we got no choice. We'll beat some manners into you!",
+    "仕方ねぇな。\r\n渡世の礼儀ってものを教えてやるぜ！"
+  ],
+  [
+    "encount/01_00_00000025.msg",
+    156,
+    1113,
+    "Damn, you're too strong...",
+    "くそっ、強いじゃねえか……"
+  ],
+  [
+    "encount/01_00_00000025.msg",
+    168,
+    1140,
+    "I'll let you off the hook this time. Count yourself lucky.",
+    "今回はこれで見逃してやる。\r\nありがたく思え。"
+  ],
+  [
+    "encount/01_00_00000025.msg",
+    180,
+    1199,
+    "You got a lucky %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000025.msg",
+    216,
+    1221,
+    "Don't think I'm gonna forget this.",
+    "これで許したってわけじゃねえぞ。"
+  ],
+  [
+    "encount/01_00_00000026.msg",
+    120,
+    949,
+    "You bastard. I saw you glarin' at me.",
+    "テメェ。\r\n今、俺のこと睨んだだろ？"
+  ],
+  [
+    "encount/01_00_00000026.msg",
+    132,
+    987,
+    "You lookin' for a fight? Huh!?",
+    "それって、ケンカ売ったってことでいいんだよな！\r\nあぁ!?"
+  ],
+  [
+    "encount/01_00_00000026.msg",
+    156,
+    1019,
+    "Gah...",
+    "ぐっ……"
+  ],
+  [
+    "encount/01_00_00000026.msg",
+    168,
+    1026,
+    "Guess you were lookin' for a fight... Here, this is all I got.",
+    "ケンカ売るだけのことはあるな……\r\nオラ、これ持ってけ。"
+  ],
+  [
+    "encount/01_00_00000026.msg",
+    180,
+    1089,
+    "You got a promising %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000026.msg",
+    216,
+    1115,
+    "Yakuza never forget anyone who picks a fight with 'em...",
+    "極道にケンカ売ったってこと、\r\n忘れんじゃねえぞ。"
+  ],
+  [
+    "encount/01_00_00000027.msg",
+    120,
+    1045,
+    "Don't you know that this turf belongs to our aniki?",
+    "俺はここらの見張りを\r\n兄貴に任されてんだよ。"
+  ],
+  [
+    "encount/01_00_00000027.msg",
+    132,
+    1097,
+    "The hell? You think I'm a chump just 'cause I'm new?",
+    "あぁ？\r\n俺が、新入りだからってなめてんじゃねぇぞ！"
+  ],
+  [
+    "encount/01_00_00000027.msg",
+    156,
+    1151,
+    "Ugh... Shit... If only our aniki was here...",
+    "うぅ……クソ、兄貴さえいれば……"
+  ],
+  [
+    "encount/01_00_00000027.msg",
+    168,
+    1196,
+    "Here, take this...",
+    "おら、もっていけ……"
+  ],
+  [
+    "encount/01_00_00000027.msg",
+    180,
+    1215,
+    "You got a mouthwatering %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000027.msg",
+    216,
+    1245,
+    "You'd be dead if our aniki were here...",
+    "クソ、兄貴さえいれば……"
+  ],
+  [
+    "encount/01_00_00000028.msg",
+    120,
+    933,
+    "I haven't seen you around before.",
+    "見かけない顔だな。"
+  ],
+  [
+    "encount/01_00_00000028.msg",
+    132,
+    967,
+    "This is our turf. You think you can just ignore us 'round here?",
+    "ここら一帯、\r\n俺らに挨拶なしで通らないでもらおうか？"
+  ],
+  [
+    "encount/01_00_00000028.msg",
+    156,
+    1032,
+    "Sorry I stopped you...",
+    "ご、ご自由にお通り下さい……"
+  ],
+  [
+    "encount/01_00_00000028.msg",
+    168,
+    1055,
+    "Take this as a sign of our respect...",
+    "これ、俺らからのご挨拶の気持ちです……"
+  ],
+  [
+    "encount/01_00_00000028.msg",
+    180,
+    1093,
+    "You got a respectful %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000028.msg",
+    216,
+    1120,
+    "Don't mind me, road's all yours!",
+    "もう、お通り下さって構いませんよ！"
+  ],
+  [
+    "encount/01_00_00000029.msg",
+    120,
+    901,
+    "Haven't seen you before. You in the business?",
+    "お前、見ない顔だな。\r\n同業者か？"
+  ],
+  [
+    "encount/01_00_00000029.msg",
+    132,
+    947,
+    "This town ain't kind to strangers. I'll make sure you never forget that.",
+    "ここは他所者には厳しい町でね。\r\n礼儀は体で覚えてもらうぜ。"
+  ],
+  [
+    "encount/01_00_00000029.msg",
+    156,
+    1021,
+    "Damn, you're a strong bastard... Sorry 'bout that.",
+    "オレの方が礼儀なってなかったですね……"
+  ],
+  [
+    "encount/01_00_00000029.msg",
+    168,
+    1072,
+    "You really beat some sense into me.",
+    "俺なりの筋、通させてもらいます。"
+  ],
+  [
+    "encount/01_00_00000029.msg",
+    180,
+    1108,
+    "You got a sensible %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000029.msg",
+    216,
+    1133,
+    "Sorry again!",
+    "し、失礼しました……"
+  ],
+  [
+    "encount/01_00_00000030.msg",
+    120,
+    1013,
+    "I hate to do this to you, but I'm gonna need your wallet. I've been takin' those hostesses out to eat, and they got expensive tastes, you know?",
+    "悪ぃけど、ちょっとお財布出してくれないかね？\r\nキャバの姉ちゃんと高いメシ食ったら、\r\n金が無くなっちゃってねぇ。"
+  ],
+  [
+    "encount/01_00_00000030.msg",
+    132,
+    1157,
+    "You ain't gonna give it to me? Guess I'm gonna get to work off all that food!",
+    "出せないってんなら…\r\n食後の運動の相手になってもらうぜ！"
+  ],
+  [
+    "encount/01_00_00000030.msg",
+    156,
+    1236,
+    "Oof... I feel like I burned off all those calories and then some.",
+    "ウ……食ったもん全部出て\r\nスッキリしたぜ。"
+  ],
+  [
+    "encount/01_00_00000030.msg",
+    168,
+    1302,
+    "Sorry for botherin' you! You can have this!",
+    "あ！　これはお詫びです！\r\n受け取ってください！"
+  ],
+  [
+    "encount/01_00_00000030.msg",
+    180,
+    1346,
+    "You got a breathtaking %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000030.msg",
+    216,
+    1375,
+    "Workin' out just after eatin' is givin' me some real bad cramps...",
+    "もう、食後の運動はこりごりです。"
+  ],
+  [
+    "encount/01_00_00000031.msg",
+    120,
+    981,
+    "This is our turf. You gonna pay our protection fee or what?",
+    "ここらはウチのシマなんだよ。\r\n歩きたいならショバ代、払ってもらおうか。"
+  ],
+  [
+    "encount/01_00_00000031.msg",
+    132,
+    1041,
+    "Hey, I'm tellin' you, hand over your wallet!",
+    "金出せって言ってんだ、オラァ！"
+  ],
+  [
+    "encount/01_00_00000031.msg",
+    156,
+    1087,
+    "I'm sorry! It's all my fault! I'll never do it again!",
+    "ひ、ひい。\r\n俺が悪かった！　マジすんませんでした。"
+  ],
+  [
+    "encount/01_00_00000031.msg",
+    168,
+    1141,
+    "Here, this should cover the protection fee, right?",
+    "これで勘弁してください……。"
+  ],
+  [
+    "encount/01_00_00000031.msg",
+    180,
+    1192,
+    "You got a rewarding %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_00_00000031.msg",
+    216,
+    1218,
+    "I... I got nothin' else.",
+    "も、もう何もでないっす……"
+  ],
+  [
+    "encount/01_01_00000000.msg",
+    120,
+    885,
+    "What the fuck you starin' at?",
+    "テメエ、いまオレにガンつけただろう！"
+  ],
+  [
+    "encount/01_01_00000000.msg",
+    132,
+    915,
+    "The only idiots who stare at me are the ones who wanna get their faces caved in!",
+    "オレにガン飛ばすってことは、\r\n殴られる覚悟があるっつうことだよな！"
+  ],
+  [
+    "encount/01_01_00000000.msg",
+    156,
+    997,
+    "You're too strong. Forgive me! You'll overlook this just this once, right?",
+    "つ、つよすぎる。\r\nすまなかった。　許してください！"
+  ],
+  [
+    "encount/01_01_00000000.msg",
+    168,
+    1072,
+    "Here, I'll even give you this!",
+    "これ、お詫びの印に……"
+  ],
+  [
+    "encount/01_01_00000000.msg",
+    180,
+    1103,
+    "You got a simple %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_01_00000000.msg",
+    216,
+    1126,
+    "I won't mess with you ever again, promise!",
+    "も、もうアンタには絡まないよ……"
+  ],
+  [
+    "encount/01_01_00000001.msg",
+    120,
+    1077,
+    "You really fucked up now, old man!",
+    "テメェ、この間はよくもやってくれたな！\r\nあぁ!?"
+  ],
+  [
+    "encount/01_01_00000001.msg",
+    132,
+    1112,
+    "What!? The hell do you mean, you got no idea what I'm talkin' about? Let me help you remember!",
+    "知らねぇだと!?\r\nだったら思い出させてやろうじゃねぇか！"
+  ],
+  [
+    "encount/01_01_00000001.msg",
+    156,
+    1208,
+    "Grah...",
+    "ぐえ……"
+  ],
+  [
+    "encount/01_01_00000001.msg",
+    168,
+    1216,
+    "Th... Think I got the wrong guy... Sorry 'bout that...",
+    "ひ、人違いだったみたいッス。\r\nスンマセンでした……"
+  ],
+  [
+    "encount/01_01_00000001.msg",
+    180,
+    1271,
+    "You got a slim %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_01_00000001.msg",
+    216,
+    1292,
+    "I already said I'm sorry, didn't I!? Leave me alone!",
+    "だからもう謝ったじゃないッスか！\r\n勘弁してくださいよ！"
+  ],
+  [
+    "encount/01_01_00000002.msg",
+    120,
+    901,
+    "You got some balls, strutting around like that on our turf.",
+    "いい歳こいて\r\n調子乗った格好してやがんなぁ。"
+  ],
+  [
+    "encount/01_01_00000002.msg",
+    132,
+    961,
+    "Standin' out like that is a great way to get your shit kicked in!",
+    "そんな目立つカッコしてると、\r\n“本職”にケンカ売られちゃうぜ！"
+  ],
+  [
+    "encount/01_01_00000002.msg",
+    156,
+    1028,
+    "Fuck. You were supposed to be the one to get your shit kicked in...",
+    "クソッ。\r\nこれじゃ、どっちが本職か\r\nわからねえな……"
+  ],
+  [
+    "encount/01_01_00000002.msg",
+    168,
+    1096,
+    "Sorry, man. Will this make up for it?",
+    "すまねぇな。\r\nこいつで勘弁してくれや。"
+  ],
+  [
+    "encount/01_01_00000002.msg",
+    180,
+    1134,
+    "You got a mellow %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_01_00000002.msg",
+    216,
+    1157,
+    "Can't believe I got my shit kicked in by an old man...",
+    "あんたみたいなオッサンにやられるとは\r\n俺もまだまだだな。"
+  ],
+  [
+    "encount/01_01_00000003.msg",
+    120,
+    997,
+    "Hey! You just stepped on my wallet!",
+    "オイ！　テメエ今、俺のサイフ踏んだろうが！"
+  ],
+  [
+    "encount/01_01_00000003.msg",
+    132,
+    1033,
+    "Don't try to tell me you didn't! You better pay for a new one!",
+    "踏んでネエとは、言わせねぇぞ！\r\nキッチリ、弁償してもらうぜ！"
+  ],
+  [
+    "encount/01_01_00000003.msg",
+    156,
+    1097,
+    "I lied about the wallet... I just wanted some money...",
+    "サイフの話は、ウソです……\r\nちょっとお金が欲しかったんで……つい。"
+  ],
+  [
+    "encount/01_01_00000003.msg",
+    168,
+    1152,
+    "I'm real sorry about that...",
+    "本当に、スンマセン……"
+  ],
+  [
+    "encount/01_01_00000003.msg",
+    180,
+    1181,
+    "You got a weighty %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_01_00000003.msg",
+    216,
+    1205,
+    "I'm real sorry...",
+    "スンマセン……"
+  ],
+  [
+    "encount/01_01_00000004.msg",
+    120,
+    1141,
+    "Hey, hey, hey! I'm a yakuza, don'cha know!? So? Scared yet? Quakin' in yer boots?",
+    "おらおらおら！　俺はヤクザだぞ！\r\nどうだ！　怖いだろ!?　おうおうおう！"
+  ],
+  [
+    "encount/01_01_00000004.msg",
+    132,
+    1223,
+    "...Why the hell you ain't quakin'? You think I ain't shit 'cause I'm new? Well who the fuck are you, anyway!?",
+    "……なんで怖がらないんだよ！\r\n俺が新入りだと思ってナメてやがるな！\r\n一般人のくせに…ナメんじゃねえぞおお！"
+  ],
+  [
+    "encount/01_01_00000004.msg",
+    156,
+    1334,
+    "Holy shit! You some kinda monster or something?",
+    "ひ、ひいいい！　バ、バケモノ的な強さ…\r\nこ、怖いよぉぉぉ！"
+  ],
+  [
+    "encount/01_01_00000004.msg",
+    168,
+    1382,
+    "Here, take this! Just stay the hell away from me!",
+    "こ、これ、あげますんで！\r\nもうボクに近寄らないでください！"
+  ],
+  [
+    "encount/01_01_00000004.msg",
+    180,
+    1432,
+    "You got an everyday %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_01_00000004.msg",
+    216,
+    1458,
+    "Maybe I'm not cut out for the yakuza life... I'm goin' back to the country...",
+    "やっぱり俺にはヤクザなんて向いてないのかな…\r\n田舎に帰ろうかな…"
+  ],
+  [
+    "encount/01_01_00000005.msg",
+    120,
+    1157,
+    "Hey, buddy! What's your problem, huh? Got somethin' to say?",
+    "おうおう、なんだ兄ちゃん。\r\n文句あんのか？やんのかコラ！"
+  ],
+  [
+    "encount/01_01_00000005.msg",
+    132,
+    1217,
+    "Say somethin', and I'll deck you. Got nothin' to say? Then... I'll beat it outta you!",
+    "やるなら、相手になってやるぜ！\r\nやらないなら……ぶっ殺す！"
+  ],
+  [
+    "encount/01_01_00000005.msg",
+    156,
+    1304,
+    "You're too strong... I screwed up, bigtime...",
+    "つ、強すぎっす。\r\nシャレにならないっす…"
+  ],
+  [
+    "encount/01_01_00000005.msg",
+    168,
+    1350,
+    "Hope I didn't mess up your clothes or anything. Here, this should cover the cleaning cost. Sorry.",
+    "ふ、服とか汚れちゃいましたかね……？\r\nこ、これクリーニング代です。　すんません。"
+  ],
+  [
+    "encount/01_01_00000005.msg",
+    180,
+    1448,
+    "You got a regular old %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_01_00000005.msg",
+    216,
+    1476,
+    "I screwed up, bigtime...",
+    "つ、強すぎっす。\r\nく、悔い改めるっす…"
+  ],
+  [
+    "encount/01_03_00000000.msg",
+    92,
+    872,
+    "Hey, you. Were you plannin' on goin' this way?",
+    "おいお前。\r\n今、素通りするつもりだったな。"
+  ],
+  [
+    "encount/01_03_00000000.msg",
+    104,
+    919,
+    "Don't you know you gotta ask permission to use this road? We're gonna show you what happens when you go against the yakuza!",
+    "この道を通るのに俺にアイサツなしか？\r\n極道なめてんじゃねえぞ。"
+  ],
+  [
+    "encount/01_03_00000000.msg",
+    128,
+    1044,
+    "I'm sorry!",
+    "す、すいませんでした！"
+  ],
+  [
+    "encount/01_03_00000000.msg",
+    140,
+    1055,
+    "Here, let me give you this for the trouble we caused you! Take it!",
+    "これはほんのお詫びの品です。\r\nと、とっておいてください。"
+  ],
+  [
+    "encount/01_03_00000000.msg",
+    152,
+    1122,
+    "You got a complimentary %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_03_00000000.msg",
+    188,
+    1152,
+    "I'm really sorry!",
+    "すいませんでした！"
+  ],
+  [
+    "encount/01_03_00000001.msg",
+    92,
+    968,
+    "Whoa, hold on. Where're you from? You don't exactly look like the most upstanding guy.",
+    "おい、待て待て。\r\nお前どこのモンだ？\r\nカタギじゃねえってことくらい、わかるぜ？"
+  ],
+  [
+    "encount/01_03_00000001.msg",
+    104,
+    1055,
+    "Sorry, but we can't let some random-ass punk wander 'round our turf. Hope you understand.",
+    "他所のシマの奴にウロチョロされたら\r\n困るんだよ。\r\nちょっとツラ貸してもらうぜ。"
+  ],
+  [
+    "encount/01_03_00000001.msg",
+    128,
+    1146,
+    "Damn... I lost.",
+    "痛ぇ……俺の負けだ。"
+  ],
+  [
+    "encount/01_03_00000001.msg",
+    140,
+    1162,
+    "Take this as an apology. Hope it's enough.",
+    "これは詫びだ。　足しにしてくれ。"
+  ],
+  [
+    "encount/01_03_00000001.msg",
+    152,
+    1205,
+    "You got an edible %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_03_00000001.msg",
+    188,
+    1229,
+    "Got nothing else for you...",
+    "もう用はねえよ……"
+  ],
+  [
+    "encount/01_03_00000002.msg",
+    92,
+    968,
+    "Whoa, hold up. You ain't exactly the most honest guy, are you?",
+    "オイ、ちょっと待て。\r\nアンタ、どうみてもカタギじゃねぇなぁ？"
+  ],
+  [
+    "encount/01_03_00000002.msg",
+    104,
+    1031,
+    "Don't you realize you're steppin' all over our turf? Sorry, but I'm gonna have to show you your place.",
+    "ここは俺らのシマなんでね。\r\n大きな顔して歩かないでもらえますかねぇ？"
+  ],
+  [
+    "encount/01_03_00000002.msg",
+    128,
+    1135,
+    "You're not a normal guy, are you...",
+    "やっぱり、ただ者じゃねぇってか……"
+  ],
+  [
+    "encount/01_03_00000002.msg",
+    140,
+    1171,
+    "I need to do some thinking. Hope this makes up for the trouble...",
+    "は、反省してますんで。\r\nコイツで勘弁してください……"
+  ],
+  [
+    "encount/01_03_00000002.msg",
+    152,
+    1237,
+    "You got a tender %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_03_00000002.msg",
+    188,
+    1260,
+    "Thank you for your kindness, sir!",
+    "うす、今日もおつとめご苦労様です！"
+  ],
+  [
+    "encount/01_03_00000003.msg",
+    92,
+    920,
+    "Hey, buddy. You forget something?",
+    "おい兄ちゃん、なんか忘れとらんか……？"
+  ],
+  [
+    "encount/01_03_00000003.msg",
+    104,
+    954,
+    "You remember yet? Yeah, that's right. You forgot to show me some respect!",
+    "思い当たらんか……　そうかそうか……\r\n……わしへの挨拶忘れとる言うとるんじゃ！"
+  ],
+  [
+    "encount/01_03_00000003.msg",
+    128,
+    1029,
+    "I'm sorry! I was the one who forgot to show respect!",
+    "すみません挨拶忘れてたのは私のほうでした。"
+  ],
+  [
+    "encount/01_03_00000003.msg",
+    140,
+    1082,
+    "I don't know if this'll make up for it, but here, this is the best I can do.",
+    "これは挨拶代わりと言いますか何と言いますか……\r\n非礼のお詫びと言いますか……"
+  ],
+  [
+    "encount/01_03_00000003.msg",
+    152,
+    1159,
+    "You got an enchanting %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_03_00000003.msg",
+    188,
+    1187,
+    "Sorry to bother you!",
+    "お、お疲れさまです！"
+  ],
+  [
+    "encount/01_03_00000004.msg",
+    92,
+    968,
+    "Whoa, hold up. You ain't exactly the most honest guy, are you?",
+    "オイ、ちょっと待て。\r\nアンタ、どうみてもカタギじゃねぇなぁ？"
+  ],
+  [
+    "encount/01_03_00000004.msg",
+    104,
+    1031,
+    "Don't you realize you're steppin' all over our turf? Sorry, but I'm gonna have to show you your place.",
+    "ここは俺らのシマなんでね。\r\n大きな顔して歩かないでもらえますかねぇ？"
+  ],
+  [
+    "encount/01_03_00000004.msg",
+    128,
+    1135,
+    "You're not a normal guy, are you...",
+    "やっぱり、ただ者じゃねぇってか……"
+  ],
+  [
+    "encount/01_03_00000004.msg",
+    140,
+    1171,
+    "I need to do some thinking. Hope this makes up for the trouble...",
+    "は、反省してますんで。\r\nコイツで勘弁してください……"
+  ],
+  [
+    "encount/01_03_00000004.msg",
+    152,
+    1237,
+    "You got a consolation %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_03_00000004.msg",
+    188,
+    1265,
+    "Thank you for your kindness, sir!",
+    "うす、今日もおつとめご苦労様です！"
+  ],
+  [
+    "encount/01_03_00000005.msg",
+    92,
+    920,
+    "Hey, buddy. You forget something?",
+    "おい兄ちゃん、なんか忘れとらんか……？"
+  ],
+  [
+    "encount/01_03_00000005.msg",
+    104,
+    954,
+    "You remember yet? Yeah, that's right. You forgot to show me some respect!",
+    "思い当たらんか……　そうかそうか……\r\n……わしへの挨拶忘れとる言うとるんじゃ！"
+  ],
+  [
+    "encount/01_03_00000005.msg",
+    128,
+    1029,
+    "I'm sorry! I was the one who forgot to show respect!",
+    "すみません挨拶忘れてたのは私のほうでした。"
+  ],
+  [
+    "encount/01_03_00000005.msg",
+    140,
+    1082,
+    "I don't know if this'll make up for it, but here, this is the best I can do.",
+    "これは挨拶代わりと言いますか何と言いますか……\r\n非礼のお詫びと言いますか……"
+  ],
+  [
+    "encount/01_03_00000005.msg",
+    152,
+    1159,
+    "You got a good %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_03_00000005.msg",
+    188,
+    1180,
+    "Sorry to bother you!",
+    "お、お疲れさまです！"
+  ],
+  [
+    "encount/01_04_00000000.msg",
+    120,
+    949,
+    "Hey, buddy. You got a pretty high opinion of yourself. But y'see, that's a problem.",
+    "よぉ兄ちゃん。\r\nずいぶん大きな顔して歩いてっけどよぉ、\r\nそういうことされると困んだよ。"
+  ],
+  [
+    "encount/01_04_00000000.msg",
+    132,
+    1033,
+    "I hate young shits like you! I'm gonna have to show you your place!",
+    "若いのがイライラしちゃってるからさ、\r\n責任とって相手してやってくれや!!"
+  ],
+  [
+    "encount/01_04_00000000.msg",
+    156,
+    1102,
+    "How are you so strong?",
+    "な、なんつぅ強さだ……"
+  ],
+  [
+    "encount/01_04_00000000.msg",
+    168,
+    1125,
+    "Sorry... I definitely learned something today.",
+    "す、すまん。\r\n俺も勉強させてもらったわ……"
+  ],
+  [
+    "encount/01_04_00000000.msg",
+    180,
+    1172,
+    "You got a sentimental %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_04_00000000.msg",
+    216,
+    1200,
+    "Guess I shouldn't go out lookin' for fights, huh?",
+    "相手見てケンカしねぇとなあ……"
+  ],
+  [
+    "encount/01_04_00000001.msg",
+    120,
+    1045,
+    "You just kicked a rock into my subordinate. Pretty sure he broke somethin'.",
+    "今お前が蹴った石ころに俺の舎弟が\r\n当たって大怪我したんだがのう。"
+  ],
+  [
+    "encount/01_04_00000001.msg",
+    132,
+    1121,
+    "I think we need to have a little talk.",
+    "ちょっと顔貸してもらおうか。"
+  ],
+  [
+    "encount/01_04_00000001.msg",
+    156,
+    1161,
+    "Sorry, sorry! Nothin' broke after all!",
+    "すいませんでした！\r\n怪我なんかしてなかったです！"
+  ],
+  [
+    "encount/01_04_00000001.msg",
+    168,
+    1200,
+    "Here, sorry for takin' up your time...",
+    "これはお時間をとらせたお詫びに……"
+  ],
+  [
+    "encount/01_04_00000001.msg",
+    180,
+    1239,
+    "You got a natto-covered %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_04_00000001.msg",
+    216,
+    1269,
+    "Oh, ha.... haha... Was that not enough?",
+    "へ、へへ。　あれじゃ足らないっすか？"
+  ],
+  [
+    "encount/01_04_00000002.msg",
+    120,
+    1029,
+    "What the hell were you lookin' at? You got balls, I'll give you that.",
+    "さっきメンチきってただろう？\r\nいい度胸してるじゃねえか。"
+  ],
+  [
+    "encount/01_04_00000002.msg",
+    132,
+    1099,
+    "Hey, you guys. Teach this guy some manners!",
+    "おいお前ら。\r\nちょっと礼儀ってモンを教えてやれ！"
+  ],
+  [
+    "encount/01_04_00000002.msg",
+    156,
+    1144,
+    "Sorry... Guess we're the ones who need to learn some manners...",
+    "ス、スイマセン。\r\n礼儀知らずは俺たちのほうでした……"
+  ],
+  [
+    "encount/01_04_00000002.msg",
+    168,
+    1208,
+    "You'll let us go, right?",
+    "これで勘弁してください。"
+  ],
+  [
+    "encount/01_04_00000002.msg",
+    180,
+    1233,
+    "You got a pure %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_04_00000002.msg",
+    216,
+    1254,
+    "Please let us go...",
+    "もう勘弁してください……"
+  ],
+  [
+    "encount/01_04_00000003.msg",
+    120,
+    869,
+    "You the guy fuckin' with my boys?",
+    "この間ウチの組のモンを\r\nかわいがってくれたってのはテメェか？"
+  ],
+  [
+    "encount/01_04_00000003.msg",
+    132,
+    903,
+    "We're gonna show you what happens when you pick fights with yakuza!",
+    "極道にケンカ売ったらどうなるか、\r\nちゃんと、体で味わってもらうぜ！"
+  ],
+  [
+    "encount/01_04_00000003.msg",
+    156,
+    972,
+    "Eek!",
+    "ひ、ひぃぃ！"
+  ],
+  [
+    "encount/01_04_00000003.msg",
+    168,
+    977,
+    "My mistake! I'm sorry! Please let me go!",
+    "お、俺が悪かったよ！\r\nこれで許してくれ。"
+  ],
+  [
+    "encount/01_04_00000003.msg",
+    180,
+    1018,
+    "You got a defiled %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_04_00000003.msg",
+    216,
+    1042,
+    "Please let me go!",
+    "もう、勘弁してくれ！"
+  ],
+  [
+    "encount/01_05_00000000.msg",
+    120,
+    1045,
+    "You reek of alcohol, buddy. You comin' back from a party? Huh?",
+    "酒の臭いプンプンさせやがって。\r\n飲み会の帰りか、あぁ？"
+  ],
+  [
+    "encount/01_05_00000000.msg",
+    132,
+    1108,
+    "Look, I've been havin' a real bad day. Just stand still for a second!",
+    "こっちはトラブル続きでイライラしてんだ！\r\n面かせや、コラ!!"
+  ],
+  [
+    "encount/01_05_00000000.msg",
+    156,
+    1179,
+    "Guh...",
+    "ぐえ……"
+  ],
+  [
+    "encount/01_05_00000000.msg",
+    168,
+    1186,
+    "How 'bout another round, huh? Ha... Haha...",
+    "こ、これで二軒目でもいかがッスか？\r\nは、はは……"
+  ],
+  [
+    "encount/01_05_00000000.msg",
+    180,
+    1230,
+    "You got a crushed %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_05_00000000.msg",
+    216,
+    1254,
+    "I gotta get to work...",
+    "さぁて、仕事仕事っと……"
+  ],
+  [
+    "encount/01_05_00000001.msg",
+    120,
+    1045,
+    "You reek of alcohol, buddy. You comin' back from a party? Huh?",
+    "酒の臭いプンプンさせやがって。\r\n飲み会の帰りか、あぁ？"
+  ],
+  [
+    "encount/01_05_00000001.msg",
+    132,
+    1108,
+    "Look, I've been havin' a real bad day. Just stand still for a second!",
+    "こっちはトラブル続きでイライラしてんだ！\r\n面かせや、コラ!!"
+  ],
+  [
+    "encount/01_05_00000001.msg",
+    156,
+    1179,
+    "Guh...",
+    "ぐえ……"
+  ],
+  [
+    "encount/01_05_00000001.msg",
+    168,
+    1186,
+    "How 'bout another round, huh? Ha... Haha...",
+    "こ、これで二軒目でもいかがッスか？\r\nは、はは……"
+  ],
+  [
+    "encount/01_05_00000001.msg",
+    180,
+    1230,
+    "You got a shabby %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_05_00000001.msg",
+    216,
+    1253,
+    "I gotta get to work...",
+    "さぁて、仕事仕事っと……"
+  ],
+  [
+    "encount/01_05_00000002.msg",
+    120,
+    1061,
+    "Hey, buddy. Why're you walkin' around like you own the town while you're so drunk? That's dangerous, y'know?",
+    "おい兄ちゃん。\r\n酔っ払ってんのにそんなに堂々と街歩いてたら\r\n危ないぜ。"
+  ],
+  [
+    "encount/01_05_00000002.msg",
+    132,
+    1170,
+    "Why don't I show you just how dangerous that can be? 'Course, my tutorin' fee's pretty high!",
+    "どれくらい危ないか、俺が教えてやろうか？\r\n授業料は…高くつくけどな！"
+  ],
+  [
+    "encount/01_05_00000002.msg",
+    156,
+    1264,
+    "Guess drunk people can be pretty dangerous...\r\nI think I've learned my lesson.",
+    "酔っ払いを敵にまわすことも危ないんですね…。\r\n勉強させていただきました。"
+  ],
+  [
+    "encount/01_05_00000002.msg",
+    168,
+    1343,
+    "This is all I got, but... Consider it your tutorin' fee.",
+    "こんなものしかないんですが……\r\n授業料です。　お受け取りください。"
+  ],
+  [
+    "encount/01_05_00000002.msg",
+    180,
+    1400,
+    "You got a robust %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_05_00000002.msg",
+    216,
+    1423,
+    "I learned a valuable lesson! Let me call you \"sensei\"!",
+    "べ、勉強させていただきました！\r\n先生と呼ばせてください！"
+  ],
+  [
+    "encount/01_05_00000003.msg",
+    120,
+    1045,
+    "Heeey, old man. Y'know, walkin' around that drunk can cause a bunch of problems for the people around you.",
+    "あ～あ～、オッサンよぉ。\r\nそんなベロベロに酔ったまま歩いちゃってさぁ、\r\n周りの迷惑考えたことあんのかぁ？"
+  ],
+  [
+    "encount/01_05_00000003.msg",
+    132,
+    1152,
+    "You're gonna have to pay for that trouble, and I'm here to collect!",
+    "迷惑料、俺にまとめて払えやオラァ！"
+  ],
+  [
+    "encount/01_05_00000003.msg",
+    156,
+    1221,
+    "Crap... Sorry for attackin' you in the middle of the street...",
+    "痛てぇぇ……\r\nすんません、いきなり道の真ん中で\r\n暴れだしたりして……"
+  ],
+  [
+    "encount/01_05_00000003.msg",
+    168,
+    1284,
+    "Here, take this. It's an apology from the people around you.",
+    "周りの皆さんの分まで、\r\nお詫び代受け取ってください。"
+  ],
+  [
+    "encount/01_05_00000003.msg",
+    180,
+    1345,
+    "You got a priceless %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_05_00000003.msg",
+    216,
+    1371,
+    "...I'm not causin' problems for anyone else, alright?",
+    "……もう、周りにご迷惑かけてないスよ？"
+  ],
+  [
+    "encount/01_06_00000000.msg",
+    120,
+    933,
+    "The fuck are you lookin' at? You lookin' for a fight?",
+    "何ジロジロ見てんだよ。\r\nもしかしてケンカ売ってる？"
+  ],
+  [
+    "encount/01_06_00000000.msg",
+    132,
+    987,
+    "Well, have I got a fight for you!",
+    "買ってやろうじゃねえかコノヤロウ！"
+  ],
+  [
+    "encount/01_06_00000000.msg",
+    156,
+    1022,
+    "How are you so old and so strong? Shit.",
+    "な、なんだこの強いオッサン……\r\nくそ。"
+  ],
+  [
+    "encount/01_06_00000000.msg",
+    168,
+    1062,
+    "All right, all right, you win. I won't bother you anymore, so let me go, okay?",
+    "まいった、まいったよ。\r\nもう絡まないからこれで許してくれよ。"
+  ],
+  [
+    "encount/01_06_00000000.msg",
+    180,
+    1141,
+    "You got a fine %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_06_00000000.msg",
+    216,
+    1162,
+    "I'm not lookin' at you, okay?",
+    "もう見んなよ……"
+  ],
+  [
+    "encount/01_06_00000001.msg",
+    120,
+    933,
+    "Hey, buddy. I saw you starin' back there.",
+    "おい兄ちゃん。\r\nさっきから何キョロキョロ見とるんや？"
+  ],
+  [
+    "encount/01_06_00000001.msg",
+    132,
+    975,
+    "I got somethin' on my face? Or are you just tryin' to piss me off!?",
+    "ワシの顔に何かついとったんか？\r\nそれともインネンつけとんのか!?"
+  ],
+  [
+    "encount/01_06_00000001.msg",
+    156,
+    1044,
+    "Please forgive me...",
+    "失礼しました……"
+  ],
+  [
+    "encount/01_06_00000001.msg",
+    168,
+    1065,
+    "This is all I can give you, but... I hope it's enough!",
+    "こんなものしかないんですけど……\r\nこ、これで許してくださいぃ！"
+  ],
+  [
+    "encount/01_06_00000001.msg",
+    180,
+    1120,
+    "You got a juicy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_06_00000001.msg",
+    216,
+    1142,
+    "I don't got anything else!",
+    "す、すんませんでした！"
+  ],
+  [
+    "encount/01_07_00000000.msg",
+    120,
+    949,
+    "Why in the fuck are you glarin' at us like that?",
+    "テメェ、何こっち睨んで素通りしてんだ。"
+  ],
+  [
+    "encount/01_07_00000000.msg",
+    132,
+    998,
+    "You want me to fuckin' deck you!?",
+    "ぶん殴んぞ!?"
+  ],
+  [
+    "encount/01_07_00000000.msg",
+    156,
+    1033,
+    "Oof...",
+    "うっぷ……"
+  ],
+  [
+    "encount/01_07_00000000.msg",
+    168,
+    1040,
+    "Hnngh. You really pack a punch... I'm just gonna overlook this one.",
+    "フ、フン。　結構骨のある奴じゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/01_07_00000000.msg",
+    180,
+    1108,
+    "You got a lubricated %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_07_00000000.msg",
+    216,
+    1135,
+    "I'll... get you next time.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/01_07_00000001.msg",
+    120,
+    901,
+    "Why in the fuck are you glarin' at us like that?",
+    "テメェ、何こっち睨んで素通りしてんだ。"
+  ],
+  [
+    "encount/01_07_00000001.msg",
+    132,
+    950,
+    "You want me to fuckin' deck you!?",
+    "ぶん殴んぞ!?"
+  ],
+  [
+    "encount/01_07_00000001.msg",
+    156,
+    985,
+    "Oof...",
+    "うっぷ……"
+  ],
+  [
+    "encount/01_07_00000001.msg",
+    168,
+    992,
+    "Hnngh. You really pack a punch... I'm just gonna overlook this one.",
+    "フ、フン。　結構骨のある奴じゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/01_07_00000001.msg",
+    180,
+    1060,
+    "You got a miniature %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/01_07_00000001.msg",
+    216,
+    1086,
+    "You better watch your back.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/02_00_00000000.msg",
+    120,
+    1109,
+    "We're all in pretty bad moods, y'know? Mind if we take it out on you?",
+    "俺たち、ムシャクシャしてんでさぁ……\r\nちょっと殴られてくんない？"
+  ],
+  [
+    "encount/02_00_00000000.msg",
+    132,
+    1179,
+    "The hell's that look for? Maybe we should just try to kill you instead! Take this!",
+    "なんだ、その目は！\r\nいっぺん死んでみるか！　コラァッ!!"
+  ],
+  [
+    "encount/02_00_00000000.msg",
+    156,
+    1263,
+    "We're sorry! It... It's nothing personal...",
+    "す、すんませんしたぁ……\r\nだ……だれでもよかったんですぅ……"
+  ],
+  [
+    "encount/02_00_00000000.msg",
+    168,
+    1307,
+    "Um... Here, sorry...",
+    "こ、これ……\r\nワビ代ですぅ……"
+  ],
+  [
+    "encount/02_00_00000000.msg",
+    180,
+    1328,
+    "You got a spicy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000000.msg",
+    216,
+    1350,
+    "We're sorry... Don't hurt us anymore!",
+    "す、すんません……\r\nもう、殴らないでくださいぃぃぃ……"
+  ],
+  [
+    "encount/02_00_00000001.msg",
+    120,
+    1125,
+    "I came here to have some fun, but I'm all outta money. Hell, I don't even have enough to take the train home.",
+    "遊びに来たんだけどさぁ……\r\n金、足りなくなったんだよね。\r\n帰りの電車賃もネーくらいにさ。"
+  ],
+  [
+    "encount/02_00_00000001.msg",
+    132,
+    1235,
+    "That's why you're gonna gimme yours! Refuse all you want, but I'm takin' it one way or another!",
+    "だ・か・ら、オカネちょーだい！\r\nま、くれないっつっても、もらうんだけどね！"
+  ],
+  [
+    "encount/02_00_00000001.msg",
+    156,
+    1332,
+    "Sorry... I've learned my lesson!",
+    "す、すんませんでした……\r\nいい勉強になりましたぁぁぁ……"
+  ],
+  [
+    "encount/02_00_00000001.msg",
+    168,
+    1365,
+    "Here... Take this... as... as thanks!",
+    "こ、これ……\r\n勉強代ですんで……受け取ってください。"
+  ],
+  [
+    "encount/02_00_00000001.msg",
+    180,
+    1403,
+    "You got a radiant %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000001.msg",
+    216,
+    1427,
+    "How'm I gonna take the train home now...",
+    "ホントに電車賃もなくなっちゃった……"
+  ],
+  [
+    "encount/02_00_00000002.msg",
+    120,
+    1221,
+    "I ran out of money and got evicted from my apartment. I'm lookin' for a new place around here, but the rent is so damn high!",
+    "貯金が尽きてアパート追い出されちゃったのよ。\r\nこの辺で新しい家を探してるんだけど、\r\n家賃が結構高くてさ～。"
+  ],
+  [
+    "encount/02_00_00000002.msg",
+    132,
+    1346,
+    "So you're gonna help me out, buddy. 100,000 yen should about cover it. So you gonna spot me or what!?",
+    "っつー訳で、俺の再出発のために援助よろしく！\r\n１０万円くらいでいいからさ。\r\nいいから早く金だせコラァ!!"
+  ],
+  [
+    "encount/02_00_00000002.msg",
+    156,
+    1449,
+    "Okay, okay, enough! I get it, alright? You beat it into me.",
+    "もう充分です。　結構です。\r\nあんたの気持ちは痛い程受け取りましたから。"
+  ],
+  [
+    "encount/02_00_00000002.msg",
+    168,
+    1509,
+    "Man, you beat it into me so hard, I think I'm gonna cry. Here, this is all I got on me.",
+    "沢山もらいすぎちゃって、俺もぉ涙目。\r\nこれ、お釣りです。"
+  ],
+  [
+    "encount/02_00_00000002.msg",
+    180,
+    1597,
+    "You got a stimulating %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000002.msg",
+    216,
+    1625,
+    "Shit, I think... Yeah, you definitely broke something. What now? I can't afford to go to the ER...",
+    "あ、折れてる。\r\nこれ、ぜってー折れてる。\r\nどーすんだよ、治療費ねーよやべーよ。"
+  ],
+  [
+    "encount/02_00_00000003.msg",
+    120,
+    1077,
+    "So what'cha smilin' about, old man? Were you headin' to the hostess club or something?",
+    "オッサン、何ニヤニヤしてんだ？\r\nどうせこれからキャバクラでも行こうとか\r\n考えてんだろ。"
+  ],
+  [
+    "encount/02_00_00000003.msg",
+    132,
+    1164,
+    "Must be nice to have money. Actually, it makes me so damn mad, I think I'm gonna take it out on you!",
+    "いいよな～、オトナは金もっててさ。\r\n正直、ムカつくんだよね。\r\n……ちょっと殴らせろよ！"
+  ],
+  [
+    "encount/02_00_00000003.msg",
+    156,
+    1266,
+    "Shit, this sucks... Can't believe I lost a fight I started...",
+    "くそっ、ダセぇ……\r\nこっちから喧嘩売って負けちまうなんて……"
+  ],
+  [
+    "encount/02_00_00000003.msg",
+    168,
+    1328,
+    "You're goin' to a hostess club, right? Let me help pay for that.",
+    "これで、キャバクラでも行ってよ。\r\n迷惑料ね。"
+  ],
+  [
+    "encount/02_00_00000003.msg",
+    180,
+    1393,
+    "You got a creaky %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000003.msg",
+    216,
+    1416,
+    "Ahh, this sucks...",
+    "あー面白くねぇ……"
+  ],
+  [
+    "encount/02_00_00000004.msg",
+    120,
+    981,
+    "Hey, I said stop! You think it's okay to ignore me?",
+    "おい呼んでんのに\r\nなにシカトしてんだよ！"
+  ],
+  [
+    "encount/02_00_00000004.msg",
+    132,
+    1033,
+    "You ain't gettin' away from me!",
+    "調子乗ってんじゃねえぞコラァ！！"
+  ],
+  [
+    "encount/02_00_00000004.msg",
+    156,
+    1066,
+    "Aieee! No more!",
+    "あひいいぃぃ\r\nも、もうやめて！"
+  ],
+  [
+    "encount/02_00_00000004.msg",
+    168,
+    1082,
+    "Here! Now leave me alone! I'm begging you...",
+    "これで許してくれよ！\r\nたのむ……"
+  ],
+  [
+    "encount/02_00_00000004.msg",
+    180,
+    1127,
+    "You got a weather-worn %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000004.msg",
+    216,
+    1156,
+    "You'll let me go... right?",
+    "ゆるしてよ……ね？"
+  ],
+  [
+    "encount/02_00_00000005.msg",
+    120,
+    1061,
+    "So remember back there? Y'know, when you ran into me?",
+    "さっきですね、\r\nあなたにぶつかったんですよね。"
+  ],
+  [
+    "encount/02_00_00000005.msg",
+    132,
+    1115,
+    "Yeah, you smashed my phone, asswipe. You know what I want... Pay up!",
+    "その時、ポケットに入れてた携帯が壊れたみたいで。\r\n分かってると思うけど……弁償しろよ!!"
+  ],
+  [
+    "encount/02_00_00000005.msg",
+    156,
+    1185,
+    "Ouch... I lied about my phone bein' smashed, sorry.",
+    "……痛いよ。\r\n携帯が壊れたなんて、ウソついてごめんなさい。"
+  ],
+  [
+    "encount/02_00_00000005.msg",
+    168,
+    1237,
+    "This'll make up for it, right?",
+    "これで許してください。"
+  ],
+  [
+    "encount/02_00_00000005.msg",
+    180,
+    1268,
+    "You got a bitter %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000005.msg",
+    216,
+    1291,
+    "I'll be good from now on...",
+    "もう、悪いことはしませんから……"
+  ],
+  [
+    "encount/02_00_00000006.msg",
+    120,
+    965,
+    "C'mon, man, what are you thinkin'? Struttin' around like you own the place at your age?",
+    "ジョーシキ的に考えてさあ、\r\nこんな所堂々と走り回ってる歳じゃねぇだろ？"
+  ],
+  [
+    "encount/02_00_00000006.msg",
+    132,
+    1053,
+    "This is a public street, so why don't you stay out of everybody's way!?",
+    "目障りなんで、\r\n道の端っこをこそこそ歩いてくれませんかねぇ！"
+  ],
+  [
+    "encount/02_00_00000006.msg",
+    156,
+    1126,
+    "Eeek! I wasn't tryin' to be rude or anything! You look pretty good for your age!",
+    "ひ、ひぃぃぃい！\r\n生意気言ってすみませんでした！\r\nすっげぇお若いです！"
+  ],
+  [
+    "encount/02_00_00000006.msg",
+    168,
+    1207,
+    "I hope this can make up for it...",
+    "これで許してやって下さい……"
+  ],
+  [
+    "encount/02_00_00000006.msg",
+    180,
+    1241,
+    "You got a sparkling %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000006.msg",
+    216,
+    1267,
+    "You're real intimidating...",
+    "か、貫禄ってもんをお持ちですよね……"
+  ],
+  [
+    "encount/02_00_00000007.msg",
+    120,
+    1029,
+    "Hey, old dude. You look like you got a lot of cash stashed away for retirement.",
+    "オジサマさぁ、\r\nなんか金と元気あまってるって感じっすよね。"
+  ],
+  [
+    "encount/02_00_00000007.msg",
+    132,
+    1109,
+    "How's about helpin' some young guys down on their luck? I mean, it's not like you're gonna need it for much longer!",
+    "金に困った若者にちょっと援助してくれませぇん？\r\nお礼に、いーい気持ちに、\r\nノしてやっからよぉ!!"
+  ],
+  [
+    "encount/02_00_00000007.msg",
+    156,
+    1226,
+    "Sorry! I think I'm done...",
+    "す、すみ、すみません!!\r\nも、こっちが限界っス！"
+  ],
+  [
+    "encount/02_00_00000007.msg",
+    168,
+    1253,
+    "I-I think I learned my lesson. Thanks for showin' me the way...",
+    "こ、これ、色々教えていただいた\r\nお礼の気持ちなんで……"
+  ],
+  [
+    "encount/02_00_00000007.msg",
+    180,
+    1317,
+    "You got a piping hot %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000007.msg",
+    216,
+    1344,
+    "I think I'm gonna stay out of people's way for a while...",
+    "俺、\r\nもっとオトナになるっす……"
+  ],
+  [
+    "encount/02_00_00000008.msg",
+    120,
+    1109,
+    "We're all in pretty bad moods, y'know? Mind if we take it out on you?",
+    "俺たち、ムシャクシャしてんでさぁ……\r\nちょっと殴られてくんない？"
+  ],
+  [
+    "encount/02_00_00000008.msg",
+    132,
+    1179,
+    "The hell's that look for? Maybe we should just try to kill you instead! Take this!",
+    "なんだ、その目は！\r\nいっぺん死んでみるか！　コラァッ!!"
+  ],
+  [
+    "encount/02_00_00000008.msg",
+    156,
+    1263,
+    "We're sorry! It... It's nothing personal...",
+    "す、すんませんしたぁ……\r\nだ……だれでもよかったんですぅ……"
+  ],
+  [
+    "encount/02_00_00000008.msg",
+    168,
+    1307,
+    "Um... Here, sorry...",
+    "こ、これ……\r\nワビ代ですぅ……"
+  ],
+  [
+    "encount/02_00_00000008.msg",
+    180,
+    1328,
+    "You got a salty %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000008.msg",
+    216,
+    1350,
+    "We're sorry... Don't hurt us anymore!",
+    "す、すんません……\r\nもう、殴らないでくださいぃぃぃ……"
+  ],
+  [
+    "encount/02_00_00000009.msg",
+    120,
+    1141,
+    "I came here to have some fun, but I'm all outta money. Hell, I don't even have enough to take the train home.",
+    "遊びに来たんだけどさぁ……\r\n金、足りなくなったんだよね。\r\n帰りの電車賃もネーくらいにさ。"
+  ],
+  [
+    "encount/02_00_00000009.msg",
+    132,
+    1251,
+    "That's why you're gonna gimme yours! Refuse all you want, but I'm takin' it one way or another!",
+    "だ・か・ら、オカネちょーだい！\r\nま、くれないっつっても、もらうんだけどね！"
+  ],
+  [
+    "encount/02_00_00000009.msg",
+    156,
+    1348,
+    "Sorry... I've learned my lesson!",
+    "す、すんませんでした……\r\nいい勉強になりましたぁぁぁ……"
+  ],
+  [
+    "encount/02_00_00000009.msg",
+    168,
+    1381,
+    "Here... Take this... as... as thanks!",
+    "こ、これ……\r\n勉強代ですんで……受け取ってください。"
+  ],
+  [
+    "encount/02_00_00000009.msg",
+    180,
+    1419,
+    "You got a nice, dry %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000009.msg",
+    216,
+    1445,
+    "How'm I gonna take the train home now...",
+    "ホントに電車賃もなくなっちゃった……"
+  ],
+  [
+    "encount/02_00_00000010.msg",
+    120,
+    1221,
+    "I ran out of money and got evicted from my apartment. I'm lookin' for a new place around here, but the rent is so damn high!",
+    "貯金が尽きてアパート追い出されちゃったのよ。\r\nこの辺で新しい家を探してるんだけど、\r\n家賃が結構高くてさ～。"
+  ],
+  [
+    "encount/02_00_00000010.msg",
+    132,
+    1346,
+    "So you're gonna help me out, buddy. 100,000 yen should about cover it. So you gonna spot me or what!?",
+    "っつー訳で、俺の再出発のために援助よろしく！\r\n１０万円くらいでいいからさ。\r\nいいから早く金だせコラァ!!"
+  ],
+  [
+    "encount/02_00_00000010.msg",
+    156,
+    1449,
+    "Okay, okay, enough! I get it, alright? You beat it into me.",
+    "もう充分です。　結構です。\r\nあんたの気持ちは痛い程受け取りましたから。"
+  ],
+  [
+    "encount/02_00_00000010.msg",
+    168,
+    1509,
+    "Man, you beat it into me so hard, I think I'm gonna cry. Here, this is all I got on me.",
+    "沢山もらいすぎちゃって、俺もぉ涙目。\r\nこれ、お釣りです。"
+  ],
+  [
+    "encount/02_00_00000010.msg",
+    180,
+    1597,
+    "You got a blood-caked %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000010.msg",
+    216,
+    1625,
+    "Shit, I think... Yeah, you definitely broke something. What now? I can't afford to go to the ER...",
+    "あ、折れてる。\r\nこれ、ぜってー折れてる。\r\nどーすんだよ、治療費ねーよやべーよ。"
+  ],
+  [
+    "encount/02_00_00000011.msg",
+    120,
+    1077,
+    "So what'cha smilin' about, old man? Were you headin' to the hostess club or something?",
+    "オッサン、何ニヤニヤしてんだ？\r\nどうせこれからキャバクラでも行こうとか\r\n考えてんだろ。"
+  ],
+  [
+    "encount/02_00_00000011.msg",
+    132,
+    1164,
+    "Must be nice to have money. Actually, it makes me so damn mad, I think I'm gonna take it out on you!",
+    "いいよな～、オトナは金もっててさ。\r\n正直、ムカつくんだよね。\r\n……ちょっと殴らせろよ！"
+  ],
+  [
+    "encount/02_00_00000011.msg",
+    156,
+    1266,
+    "Shit, this sucks... Can't believe I lost a fight I started...",
+    "くそっ、ダセぇ……\r\nこっちから喧嘩売って負けちまうなんて……"
+  ],
+  [
+    "encount/02_00_00000011.msg",
+    168,
+    1328,
+    "You're goin' to a hostess club, right? Let me help pay for that.",
+    "これで、キャバクラでも行ってよ。\r\n迷惑料ね。"
+  ],
+  [
+    "encount/02_00_00000011.msg",
+    180,
+    1393,
+    "You got a strangely small %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000011.msg",
+    216,
+    1425,
+    "Ahh, this sucks...",
+    "あー面白くねぇ……"
+  ],
+  [
+    "encount/02_00_00000012.msg",
+    120,
+    981,
+    "Hey, I said stop! You think it's okay to ignore me?",
+    "おい呼んでんのに\r\nなにシカトしてんだよ！"
+  ],
+  [
+    "encount/02_00_00000012.msg",
+    132,
+    1033,
+    "You ain't gettin' away from me!",
+    "調子乗ってんじゃねえぞコラァ！！"
+  ],
+  [
+    "encount/02_00_00000012.msg",
+    156,
+    1066,
+    "Aieee! No more!",
+    "あひいいぃぃ\r\nも、もうやめて！"
+  ],
+  [
+    "encount/02_00_00000012.msg",
+    168,
+    1082,
+    "Here! Now leave me alone! I'm begging you...",
+    "これで許してくれよ！\r\nたのむ……"
+  ],
+  [
+    "encount/02_00_00000012.msg",
+    180,
+    1127,
+    "You got a crusty %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000012.msg",
+    216,
+    1150,
+    "You'll let me go... right?",
+    "ゆるしてよ……ね？"
+  ],
+  [
+    "encount/02_00_00000013.msg",
+    120,
+    1061,
+    "So remember back there? Y'know, when you ran into me?",
+    "さっきですね、\r\nあなたにぶつかったんですよね。"
+  ],
+  [
+    "encount/02_00_00000013.msg",
+    132,
+    1115,
+    "Yeah, you smashed my phone, asswipe. You know what I want... Pay up!",
+    "その時、ポケットに入れてた携帯が壊れたみたいで。\r\n分かってると思うけど……弁償しろよ!!"
+  ],
+  [
+    "encount/02_00_00000013.msg",
+    156,
+    1185,
+    "Ouch... I lied about my phone bein' smashed, sorry.",
+    "……痛いよ。\r\n携帯が壊れたなんて、ウソついてごめんなさい。"
+  ],
+  [
+    "encount/02_00_00000013.msg",
+    168,
+    1237,
+    "This'll make up for it, right?",
+    "これで許してください。"
+  ],
+  [
+    "encount/02_00_00000013.msg",
+    180,
+    1268,
+    "You got a phosphorescent %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000013.msg",
+    216,
+    1299,
+    "I'll be good from now on...",
+    "もう、悪いことはしませんから……"
+  ],
+  [
+    "encount/02_00_00000014.msg",
+    120,
+    965,
+    "C'mon, man, what are you thinkin'? Struttin' around like you own the place at your age?",
+    "ジョーシキ的に考えてさあ、\r\nこんな所堂々と走り回ってる歳じゃねぇだろ？"
+  ],
+  [
+    "encount/02_00_00000014.msg",
+    132,
+    1053,
+    "This is a public street, so why don't you stay out of everybody's way!?",
+    "目障りなんで、\r\n道の端っこをこそこそ歩いてくれませんかねぇ！"
+  ],
+  [
+    "encount/02_00_00000014.msg",
+    156,
+    1126,
+    "Eeek! I wasn't tryin' to be rude or anything! You look pretty good for your age!",
+    "ひ、ひぃぃぃい！\r\n生意気言ってすみませんでした！\r\nすっげぇお若いです！"
+  ],
+  [
+    "encount/02_00_00000014.msg",
+    168,
+    1207,
+    "I hope this can make up for it...",
+    "これで許してやって下さい……"
+  ],
+  [
+    "encount/02_00_00000014.msg",
+    180,
+    1241,
+    "You got a questionable %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000014.msg",
+    216,
+    1270,
+    "You're real intimidating...",
+    "か、貫禄ってもんをお持ちですよね……"
+  ],
+  [
+    "encount/02_00_00000015.msg",
+    120,
+    1029,
+    "Hey, old dude. You look like you got a lot of cash stashed away for retirement.",
+    "オジサマさぁ、\r\nなんか金と元気あまってるって感じっすよね。"
+  ],
+  [
+    "encount/02_00_00000015.msg",
+    132,
+    1109,
+    "How's about helpin' some young guys down on their luck? I mean, it's not like you're gonna need it for much longer!",
+    "金に困った若者にちょっと援助してくれませぇん？\r\nお礼に、いーい気持ちに、\r\nノしてやっからよぉ!!"
+  ],
+  [
+    "encount/02_00_00000015.msg",
+    156,
+    1226,
+    "Sorry! I think I'm done...",
+    "す、すみ、すみません!!\r\nも、こっちが限界っス！"
+  ],
+  [
+    "encount/02_00_00000015.msg",
+    168,
+    1253,
+    "I-I think I learned my lesson. Thanks for showin' me the way...",
+    "こ、これ、色々教えていただいた\r\nお礼の気持ちなんで……"
+  ],
+  [
+    "encount/02_00_00000015.msg",
+    180,
+    1317,
+    "You got a fragile %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000015.msg",
+    216,
+    1341,
+    "I think I'm gonna stay out of people's way for a while...",
+    "俺、\r\nもっとオトナになるっす……"
+  ],
+  [
+    "encount/02_00_00000016.msg",
+    120,
+    1109,
+    "We're all in pretty bad moods, y'know? Mind if we take it out on you?",
+    "俺たち、ムシャクシャしてんでさぁ……\r\nちょっと殴られてくんない？"
+  ],
+  [
+    "encount/02_00_00000016.msg",
+    132,
+    1179,
+    "The hell's that look for? Maybe we should just try to kill you instead! Take this!",
+    "なんだ、その目は！\r\nいっぺん死んでみるか！　コラァッ!!"
+  ],
+  [
+    "encount/02_00_00000016.msg",
+    156,
+    1263,
+    "We're sorry! It... It's nothing personal...",
+    "す、すんませんしたぁ……\r\nだ……だれでもよかったんですぅ……"
+  ],
+  [
+    "encount/02_00_00000016.msg",
+    168,
+    1307,
+    "Um... Here, sorry...",
+    "こ、これ……\r\nワビ代ですぅ……"
+  ],
+  [
+    "encount/02_00_00000016.msg",
+    180,
+    1328,
+    "You got a ratty %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000016.msg",
+    216,
+    1350,
+    "We're sorry... Don't hurt us anymore!",
+    "す、すんません……\r\nもう、殴らないでくださいぃぃぃ……"
+  ],
+  [
+    "encount/02_00_00000017.msg",
+    120,
+    1125,
+    "I came here to have some fun, but I'm all outta money. Hell, I don't even have enough to take the train home.",
+    "遊びに来たんだけどさぁ……\r\n金、足りなくなったんだよね。\r\n帰りの電車賃もネーくらいにさ。"
+  ],
+  [
+    "encount/02_00_00000017.msg",
+    132,
+    1235,
+    "That's why you're gonna gimme yours! Refuse all you want, but I'm takin' it one way or another!",
+    "だ・か・ら、オカネちょーだい！\r\nま、くれないっつっても、もらうんだけどね！"
+  ],
+  [
+    "encount/02_00_00000017.msg",
+    156,
+    1332,
+    "Sorry... I've learned my lesson!",
+    "す、すんませんでした……\r\nいい勉強になりましたぁぁぁ……"
+  ],
+  [
+    "encount/02_00_00000017.msg",
+    168,
+    1365,
+    "Here... Take this... as... as thanks!",
+    "こ、これ……\r\n勉強代ですんで……受け取ってください。"
+  ],
+  [
+    "encount/02_00_00000017.msg",
+    180,
+    1403,
+    "You got a rusty %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000017.msg",
+    216,
+    1425,
+    "How'm I gonna take the train home now...",
+    "ホントに電車賃もなくなっちゃった……"
+  ],
+  [
+    "encount/02_00_00000018.msg",
+    120,
+    1221,
+    "I ran out of money and got evicted from my apartment. I'm lookin' for a new place around here, but the rent is so damn high!",
+    "貯金が尽きてアパート追い出されちゃったのよ。\r\nこの辺で新しい家を探してるんだけど、\r\n家賃が結構高くてさ～。"
+  ],
+  [
+    "encount/02_00_00000018.msg",
+    132,
+    1346,
+    "So you're gonna help me out, buddy. 100,000 yen should about cover it. So you gonna spot me or what!?",
+    "っつー訳で、俺の再出発のために援助よろしく！\r\n１０万円くらいでいいからさ。\r\nいいから早く金だせコラァ!!"
+  ],
+  [
+    "encount/02_00_00000018.msg",
+    156,
+    1449,
+    "Okay, okay, enough! I get it, alright? You beat it into me.",
+    "もう充分です。　結構です。\r\nあんたの気持ちは痛い程受け取りましたから。"
+  ],
+  [
+    "encount/02_00_00000018.msg",
+    168,
+    1509,
+    "Man, you beat it into me so hard, I think I'm gonna cry. Here, this is all I got on me.",
+    "沢山もらいすぎちゃって、俺もぉ涙目。\r\nこれ、お釣りです。"
+  ],
+  [
+    "encount/02_00_00000018.msg",
+    180,
+    1597,
+    "You got a pleasant %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000018.msg",
+    216,
+    1622,
+    "Shit, I think... Yeah, you definitely broke something. What now? I can't afford to go to the ER...",
+    "あ、折れてる。\r\nこれ、ぜってー折れてる。\r\nどーすんだよ、治療費ねーよやべーよ。"
+  ],
+  [
+    "encount/02_00_00000019.msg",
+    120,
+    1077,
+    "So what'cha smilin' about, old man? Were you headin' to the hostess club or something?",
+    "オッサン、何ニヤニヤしてんだ？\r\nどうせこれからキャバクラでも行こうとか\r\n考えてんだろ。"
+  ],
+  [
+    "encount/02_00_00000019.msg",
+    132,
+    1164,
+    "Must be nice to have money. Actually, it makes me so damn mad, I think I'm gonna take it out on you!",
+    "いいよな～、オトナは金もっててさ。\r\n正直、ムカつくんだよね。\r\n……ちょっと殴らせろよ！"
+  ],
+  [
+    "encount/02_00_00000019.msg",
+    156,
+    1266,
+    "Shit, this sucks... Can't believe I lost a fight I started...",
+    "くそっ、ダセぇ……\r\nこっちから喧嘩売って負けちまうなんて……"
+  ],
+  [
+    "encount/02_00_00000019.msg",
+    168,
+    1328,
+    "You're goin' to a hostess club, right? Let me help pay for that.",
+    "これで、キャバクラでも行ってよ。\r\n迷惑料ね。"
+  ],
+  [
+    "encount/02_00_00000019.msg",
+    180,
+    1393,
+    "You got a wholesome %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000019.msg",
+    216,
+    1419,
+    "Ahh, this sucks...",
+    "あー面白くねぇ……"
+  ],
+  [
+    "encount/02_00_00000020.msg",
+    120,
+    981,
+    "Hey, I said stop! You think it's okay to ignore me?",
+    "おい呼んでんのに\r\nなにシカトしてんだよ！"
+  ],
+  [
+    "encount/02_00_00000020.msg",
+    132,
+    1033,
+    "You ain't gettin' away from me!",
+    "調子乗ってんじゃねえぞコラァ！！"
+  ],
+  [
+    "encount/02_00_00000020.msg",
+    156,
+    1066,
+    "Aieee! No more!",
+    "あひいいぃぃ\r\nも、もうやめて！"
+  ],
+  [
+    "encount/02_00_00000020.msg",
+    168,
+    1082,
+    "Here! Now leave me alone! I'm begging you...",
+    "これで許してくれよ！\r\nたのむ……"
+  ],
+  [
+    "encount/02_00_00000020.msg",
+    180,
+    1127,
+    "You got a crumbling %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000020.msg",
+    216,
+    1153,
+    "You'll let me go... right?",
+    "ゆるしてよ……ね？"
+  ],
+  [
+    "encount/02_00_00000021.msg",
+    120,
+    1061,
+    "So remember back there? Y'know, when you ran into me?",
+    "さっきですね、\r\nあなたにぶつかったんですよね。"
+  ],
+  [
+    "encount/02_00_00000021.msg",
+    132,
+    1115,
+    "Yeah, you smashed my phone, asswipe. You know what I want... Pay up!",
+    "その時、ポケットに入れてた携帯が壊れたみたいで。\r\n分かってると思うけど……弁償しろよ!!"
+  ],
+  [
+    "encount/02_00_00000021.msg",
+    156,
+    1185,
+    "Ouch... I lied about my phone bein' smashed, sorry.",
+    "……痛いよ。\r\n携帯が壊れたなんて、ウソついてごめんなさい。"
+  ],
+  [
+    "encount/02_00_00000021.msg",
+    168,
+    1237,
+    "This'll make up for it, right?",
+    "これで許してください。"
+  ],
+  [
+    "encount/02_00_00000021.msg",
+    180,
+    1268,
+    "You got a shredded %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000021.msg",
+    216,
+    1293,
+    "I'll be good from now on...",
+    "もう、悪いことはしませんから……"
+  ],
+  [
+    "encount/02_00_00000022.msg",
+    120,
+    965,
+    "C'mon, man, what are you thinkin'? Struttin' around like you own the place at your age?",
+    "ジョーシキ的に考えてさあ、\r\nこんな所堂々と走り回ってる歳じゃねぇだろ？"
+  ],
+  [
+    "encount/02_00_00000022.msg",
+    132,
+    1053,
+    "This is a public street, so why don't you stay out of everybody's way!?",
+    "目障りなんで、\r\n道の端っこをこそこそ歩いてくれませんかねぇ！"
+  ],
+  [
+    "encount/02_00_00000022.msg",
+    156,
+    1126,
+    "Eeek! I wasn't tryin' to be rude or anything! You look pretty good for your age!",
+    "ひ、ひぃぃぃい！\r\n生意気言ってすみませんでした！\r\nすっげぇお若いです！"
+  ],
+  [
+    "encount/02_00_00000022.msg",
+    168,
+    1207,
+    "I hope this can make up for it...",
+    "これで許してやって下さい……"
+  ],
+  [
+    "encount/02_00_00000022.msg",
+    180,
+    1241,
+    "You got a scratched-up %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000022.msg",
+    216,
+    1270,
+    "You're real intimidating...",
+    "か、貫禄ってもんをお持ちですよね……"
+  ],
+  [
+    "encount/02_00_00000023.msg",
+    120,
+    1029,
+    "Hey, old dude. You look like you got a lot of cash stashed away for retirement.",
+    "オジサマさぁ、\r\nなんか金と元気あまってるって感じっすよね。"
+  ],
+  [
+    "encount/02_00_00000023.msg",
+    132,
+    1109,
+    "How's about helpin' some young guys down on their luck? I mean, it's not like you're gonna need it for much longer!",
+    "金に困った若者にちょっと援助してくれませぇん？\r\nお礼に、いーい気持ちに、\r\nノしてやっからよぉ!!"
+  ],
+  [
+    "encount/02_00_00000023.msg",
+    156,
+    1226,
+    "Sorry! I think I'm done...",
+    "す、すみ、すみません!!\r\nも、こっちが限界っス！"
+  ],
+  [
+    "encount/02_00_00000023.msg",
+    168,
+    1253,
+    "I-I think I learned my lesson. Thanks for showin' me the way...",
+    "こ、これ、色々教えていただいた\r\nお礼の気持ちなんで……"
+  ],
+  [
+    "encount/02_00_00000023.msg",
+    180,
+    1317,
+    "You got a watery %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000023.msg",
+    216,
+    1340,
+    "I think I'm gonna stay out of people's way for a while...",
+    "俺、\r\nもっとオトナになるっす……"
+  ],
+  [
+    "encount/02_00_00000024.msg",
+    120,
+    1109,
+    "We're all in pretty bad moods, y'know? Mind if we take it out on you?",
+    "俺たち、ムシャクシャしてんでさぁ……\r\nちょっと殴られてくんない？"
+  ],
+  [
+    "encount/02_00_00000024.msg",
+    132,
+    1179,
+    "The hell's that look for? Maybe we should just try to kill you instead! Take this!",
+    "なんだ、その目は！\r\nいっぺん死んでみるか！　コラァッ!!"
+  ],
+  [
+    "encount/02_00_00000024.msg",
+    156,
+    1263,
+    "We're sorry! It... It's nothing personal...",
+    "す、すんませんしたぁ……\r\nだ……だれでもよかったんですぅ……"
+  ],
+  [
+    "encount/02_00_00000024.msg",
+    168,
+    1307,
+    "Um... Here, sorry...",
+    "こ、これ……\r\nワビ代ですぅ……"
+  ],
+  [
+    "encount/02_00_00000024.msg",
+    180,
+    1328,
+    "You got an exquisite %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000024.msg",
+    216,
+    1355,
+    "We're sorry... Don't hurt us anymore!",
+    "す、すんません……\r\nもう、殴らないでくださいぃぃぃ……"
+  ],
+  [
+    "encount/02_00_00000025.msg",
+    120,
+    1125,
+    "I came here to have some fun, but I'm all outta money. Hell, I don't even have enough to take the train home.",
+    "遊びに来たんだけどさぁ……\r\n金、足りなくなったんだよね。\r\n帰りの電車賃もネーくらいにさ。"
+  ],
+  [
+    "encount/02_00_00000025.msg",
+    132,
+    1235,
+    "That's why you're gonna gimme yours! Refuse all you want, but I'm takin' it one way or another!",
+    "だ・か・ら、オカネちょーだい！\r\nま、くれないっつっても、もらうんだけどね！"
+  ],
+  [
+    "encount/02_00_00000025.msg",
+    156,
+    1332,
+    "Sorry... I've learned my lesson!",
+    "す、すんませんでした……\r\nいい勉強になりましたぁぁぁ……"
+  ],
+  [
+    "encount/02_00_00000025.msg",
+    168,
+    1365,
+    "Here... Take this... as... as thanks!",
+    "こ、これ……\r\n勉強代ですんで……受け取ってください。"
+  ],
+  [
+    "encount/02_00_00000025.msg",
+    180,
+    1403,
+    "You got a minty %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000025.msg",
+    216,
+    1425,
+    "How'm I gonna take the train home now...",
+    "ホントに電車賃もなくなっちゃった……"
+  ],
+  [
+    "encount/02_00_00000026.msg",
+    120,
+    1221,
+    "I ran out of money and got evicted from my apartment. I'm lookin' for a new place around here, but the rent is so damn high!",
+    "貯金が尽きてアパート追い出されちゃったのよ。\r\nこの辺で新しい家を探してるんだけど、\r\n家賃が結構高くてさ～。"
+  ],
+  [
+    "encount/02_00_00000026.msg",
+    132,
+    1346,
+    "So you're gonna help me out, buddy. 100,000 yen should about cover it. So you gonna spot me or what!?",
+    "っつー訳で、俺の再出発のために援助よろしく！\r\n１０万円くらいでいいからさ。\r\nいいから早く金だせコラァ!!"
+  ],
+  [
+    "encount/02_00_00000026.msg",
+    156,
+    1449,
+    "Okay, okay, enough! I get it, alright? You beat it into me.",
+    "もう充分です。　結構です。\r\nあんたの気持ちは痛い程受け取りましたから。"
+  ],
+  [
+    "encount/02_00_00000026.msg",
+    168,
+    1509,
+    "Man, you beat it into me so hard, I think I'm gonna cry. Here, this is all I got on me.",
+    "沢山もらいすぎちゃって、俺もぉ涙目。\r\nこれ、お釣りです。"
+  ],
+  [
+    "encount/02_00_00000026.msg",
+    180,
+    1597,
+    "You got a fishy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000026.msg",
+    216,
+    1619,
+    "Shit, I think... Yeah, you definitely broke something. What now? I can't afford to go to the ER...",
+    "あ、折れてる。\r\nこれ、ぜってー折れてる。\r\nどーすんだよ、治療費ねーよやべーよ。"
+  ],
+  [
+    "encount/02_00_00000027.msg",
+    120,
+    1077,
+    "So what'cha smilin' about, old man? Were you headin' to the hostess club or something?",
+    "オッサン、何ニヤニヤしてんだ？\r\nどうせこれからキャバクラでも行こうとか\r\n考えてんだろ。"
+  ],
+  [
+    "encount/02_00_00000027.msg",
+    132,
+    1164,
+    "Must be nice to have money. Actually, it makes me so damn mad, I think I'm gonna take it out on you!",
+    "いいよな～、オトナは金もっててさ。\r\n正直、ムカつくんだよね。\r\n……ちょっと殴らせろよ！"
+  ],
+  [
+    "encount/02_00_00000027.msg",
+    156,
+    1266,
+    "Shit, this sucks... Can't believe I lost a fight I started...",
+    "くそっ、ダセぇ……\r\nこっちから喧嘩売って負けちまうなんて……"
+  ],
+  [
+    "encount/02_00_00000027.msg",
+    168,
+    1328,
+    "You're goin' to a hostess club, right? Let me help pay for that.",
+    "これで、キャバクラでも行ってよ。\r\n迷惑料ね。"
+  ],
+  [
+    "encount/02_00_00000027.msg",
+    180,
+    1393,
+    "You got a high-quality %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000027.msg",
+    216,
+    1422,
+    "Ahh, this sucks...",
+    "あー面白くねぇ……"
+  ],
+  [
+    "encount/02_00_00000028.msg",
+    120,
+    981,
+    "Hey, I said stop! You think it's okay to ignore me?",
+    "おい呼んでんのに\r\nなにシカトしてんだよ！"
+  ],
+  [
+    "encount/02_00_00000028.msg",
+    132,
+    1033,
+    "You ain't gettin' away from me!",
+    "調子乗ってんじゃねえぞコラァ！！"
+  ],
+  [
+    "encount/02_00_00000028.msg",
+    156,
+    1066,
+    "Aieee! No more!",
+    "あひいいぃぃ\r\nも、もうやめて！"
+  ],
+  [
+    "encount/02_00_00000028.msg",
+    168,
+    1082,
+    "Here! Now leave me alone! I'm begging you...",
+    "これで許してくれよ！\r\nたのむ……"
+  ],
+  [
+    "encount/02_00_00000028.msg",
+    180,
+    1127,
+    "You got a low-quality %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000028.msg",
+    216,
+    1155,
+    "You'll let me go... right?",
+    "ゆるしてよ……ね？"
+  ],
+  [
+    "encount/02_00_00000029.msg",
+    120,
+    1061,
+    "So remember back there? Y'know, when you ran into me?",
+    "さっきですね、\r\nあなたにぶつかったんですよね。"
+  ],
+  [
+    "encount/02_00_00000029.msg",
+    132,
+    1115,
+    "Yeah, you smashed my phone, asswipe. You know what I want... Pay up!",
+    "その時、ポケットに入れてた携帯が壊れたみたいで。\r\n分かってると思うけど……弁償しろよ!!"
+  ],
+  [
+    "encount/02_00_00000029.msg",
+    156,
+    1185,
+    "Ouch... I lied about my phone bein' smashed, sorry.",
+    "……痛いよ。\r\n携帯が壊れたなんて、ウソついてごめんなさい。"
+  ],
+  [
+    "encount/02_00_00000029.msg",
+    168,
+    1237,
+    "This'll make up for it, right?",
+    "これで許してください。"
+  ],
+  [
+    "encount/02_00_00000029.msg",
+    180,
+    1268,
+    "You got a fragrant %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000029.msg",
+    216,
+    1293,
+    "I'll be good from now on...",
+    "もう、悪いことはしませんから……"
+  ],
+  [
+    "encount/02_00_00000030.msg",
+    120,
+    965,
+    "C'mon, man, what are you thinkin'? Struttin' around like you own the place at your age?",
+    "ジョーシキ的に考えてさあ、\r\nこんな所堂々と走り回ってる歳じゃねぇだろ？"
+  ],
+  [
+    "encount/02_00_00000030.msg",
+    132,
+    1053,
+    "This is a public street, so why don't you stay out of everybody's way!?",
+    "目障りなんで、\r\n道の端っこをこそこそ歩いてくれませんかねぇ！"
+  ],
+  [
+    "encount/02_00_00000030.msg",
+    156,
+    1126,
+    "Eeek! I wasn't tryin' to be rude or anything! You look pretty good for your age!",
+    "ひ、ひぃぃぃい！\r\n生意気言ってすみませんでした！\r\nすっげぇお若いです！"
+  ],
+  [
+    "encount/02_00_00000030.msg",
+    168,
+    1207,
+    "I hope this can make up for it...",
+    "これで許してやって下さい……"
+  ],
+  [
+    "encount/02_00_00000030.msg",
+    180,
+    1241,
+    "You got a passable %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000030.msg",
+    216,
+    1266,
+    "You're real intimidating...",
+    "か、貫禄ってもんをお持ちですよね……"
+  ],
+  [
+    "encount/02_00_00000031.msg",
+    120,
+    1029,
+    "Hey, old dude. You look like you got a lot of cash stashed away for retirement.",
+    "オジサマさぁ、\r\nなんか金と元気あまってるって感じっすよね。"
+  ],
+  [
+    "encount/02_00_00000031.msg",
+    132,
+    1109,
+    "How's about helpin' some young guys down on their luck? I mean, it's not like you're gonna need it for much longer!",
+    "金に困った若者にちょっと援助してくれませぇん？\r\nお礼に、いーい気持ちに、\r\nノしてやっからよぉ!!"
+  ],
+  [
+    "encount/02_00_00000031.msg",
+    156,
+    1226,
+    "Sorry! I think I'm done...",
+    "す、すみ、すみません!!\r\nも、こっちが限界っス！"
+  ],
+  [
+    "encount/02_00_00000031.msg",
+    168,
+    1253,
+    "I-I think I learned my lesson. Thanks for showin' me the way...",
+    "こ、これ、色々教えていただいた\r\nお礼の気持ちなんで……"
+  ],
+  [
+    "encount/02_00_00000031.msg",
+    180,
+    1317,
+    "You got an impressive %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_00_00000031.msg",
+    216,
+    1345,
+    "I think I'm gonna stay out of people's way for a while...",
+    "俺、\r\nもっとオトナになるっす……"
+  ],
+  [
+    "encount/02_01_00000000.msg",
+    120,
+    917,
+    "Don't think I've seen you around here before. This ain't a town where strangers can prance around wherever they feel like it.",
+    "アンタ、見ねぇ顔じゃん？\r\nここはよそ者が肩で風きって\r\n歩いていい街じゃねぇのよ。"
+  ],
+  [
+    "encount/02_01_00000000.msg",
+    132,
+    1043,
+    "Know what I'm sayin'? So get lost!",
+    "とっとと失せな！"
+  ],
+  [
+    "encount/02_01_00000000.msg",
+    156,
+    1079,
+    "Forgive me!",
+    "し、失礼しましたぁ！！"
+  ],
+  [
+    "encount/02_01_00000000.msg",
+    168,
+    1091,
+    "Here, let me apologize... This'll make us square, right?",
+    "こ、これはお詫びです……\r\nどうか、受け取ってください。"
+  ],
+  [
+    "encount/02_01_00000000.msg",
+    180,
+    1148,
+    "You got an astonishing %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_01_00000000.msg",
+    216,
+    1177,
+    "You want me to show you around the town?",
+    "よ、良かったら案内しましょうか？"
+  ],
+  [
+    "encount/02_01_00000001.msg",
+    120,
+    1173,
+    "Hey, you... You look like the asshole who stole my girl!",
+    "お前のそのツラァ……\r\n俺の女を寝取ったヤツに似てるんだよ！"
+  ],
+  [
+    "encount/02_01_00000001.msg",
+    132,
+    1230,
+    "I can't stand that smug look on your face... Hope you're ready to get your shit kicked in!",
+    "気にくわねぇツラしやがって……\r\nボッコボコにしてやらぁ!!"
+  ],
+  [
+    "encount/02_01_00000001.msg",
+    156,
+    1322,
+    "Sorry for attackin' you... It's my fault she dumped me...",
+    "ゆ……許してくださいぃぃぃ……\r\nフラれたのは、ボクのせいですぅ……"
+  ],
+  [
+    "encount/02_01_00000001.msg",
+    168,
+    1380,
+    "Here... This is a gift!",
+    "こ……これ、\r\nお受け取りくださいぃぃぃぃ……"
+  ],
+  [
+    "encount/02_01_00000001.msg",
+    180,
+    1404,
+    "You got a spoiled %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_01_00000001.msg",
+    216,
+    1428,
+    "Sorry about that... We're good, right...?",
+    "すんませんでした……\r\nもう、許してくださいぃぃぃぃぃ……"
+  ],
+  [
+    "encount/02_01_00000002.msg",
+    120,
+    1205,
+    "You stepped on my goddamn foot! You can't just walk away from me!",
+    "俺の足踏んだだろコラァ！\r\nなに素通りしてんだ！"
+  ],
+  [
+    "encount/02_01_00000002.msg",
+    132,
+    1271,
+    "You gotta make up for it somehow! Hurry up and gimme your wallet!",
+    "罰として財布置いてけよ！\r\nさっさと出せコラァ！"
+  ],
+  [
+    "encount/02_01_00000002.msg",
+    156,
+    1338,
+    "Wow... You're strong, buddy! Haha... ha...",
+    "い、いや～お強いですね。\r\nあはは。"
+  ],
+  [
+    "encount/02_01_00000002.msg",
+    168,
+    1381,
+    "Oh, lemme give you something. I mean, I'm not askin' you to let me off the hook, but, well...",
+    "あっ　こ、これ差し上げますよ。\r\n別にこれで許してってワケじゃないですよ？"
+  ],
+  [
+    "encount/02_01_00000002.msg",
+    180,
+    1475,
+    "You got an unsullied %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_01_00000002.msg",
+    216,
+    1502,
+    "Ahaha... ha... How you feelin'?",
+    "あ、あはは。　ご機嫌いかがですか？"
+  ],
+  [
+    "encount/02_01_00000003.msg",
+    120,
+    1125,
+    "Hey, you got money, right, gramps? How's about givin' me a little?",
+    "ねえオジサン金持ってんでしょ？\r\nそれちょ～だい。"
+  ],
+  [
+    "encount/02_01_00000003.msg",
+    132,
+    1192,
+    "Well? I'm waitin'! Hurry it up!",
+    "ホラ、さっさとよこせよ！"
+  ],
+  [
+    "encount/02_01_00000003.msg",
+    156,
+    1225,
+    "Whoa! You're a monster...",
+    "あわわ……\r\nバケモンかよ……"
+  ],
+  [
+    "encount/02_01_00000003.msg",
+    168,
+    1251,
+    "Sorry, man... This is all I got... Honest!",
+    "わ、悪かったよ……\r\n今これしかねえんだ、ほ、本当だよ……！？"
+  ],
+  [
+    "encount/02_01_00000003.msg",
+    180,
+    1294,
+    "You got a shiny %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_01_00000003.msg",
+    216,
+    1316,
+    "Leave me alone...!",
+    "ひっ　もう許して……"
+  ],
+  [
+    "encount/02_01_00000004.msg",
+    120,
+    1125,
+    "You're the old man who's been hittin' on my girl! You better make it up to me!",
+    "テッメエかよオレのオンナ弄んだオヤジぁよお！\r\nどーオトシマエ付けてくれんスかねぇ!?"
+  ],
+  [
+    "encount/02_01_00000004.msg",
+    132,
+    1204,
+    "You got two choices: Pay me, or pay the doctor after I beat the shit outta you!",
+    "痛い目に会いたくなきゃあ、\r\nイシャリョーかなんか、払えやオラァ！"
+  ],
+  [
+    "encount/02_01_00000004.msg",
+    156,
+    1285,
+    "Huh? Y'know, I don't think you're the old man I was lookin' for... Yeah, you're totally the wrong guy...",
+    "あ、あっれぇ？\r\n良く見れば、あなたじゃねえオヤジでした。\r\n全然似てなかったッス……"
+  ],
+  [
+    "encount/02_01_00000004.msg",
+    168,
+    1390,
+    "I must be drunk or something... Here, take this for the trouble...",
+    "オレ、よっぱらってたんすかねぇ……\r\nこここ、これ、迷惑料っす。"
+  ],
+  [
+    "encount/02_01_00000004.msg",
+    180,
+    1457,
+    "You got a crunchy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_01_00000004.msg",
+    216,
+    1481,
+    "I wasn't makin' shit up to try and extort you or anything, honest! I wasn't, okay!?",
+    "そんな、キレたフリでカツアゲとか、\r\nそんなんじゃないんすよ？\r\nフリじゃないっすよ？"
+  ],
+  [
+    "encount/02_01_00000005.msg",
+    120,
+    981,
+    "Dropped all my money at that pachinko parlor. You mind spottin' me?",
+    "そこのパチンコ屋でお金落としちゃったんすけどぉ、\r\nちょっとお金貸してくれませんかぁ？"
+  ],
+  [
+    "encount/02_01_00000005.msg",
+    132,
+    1049,
+    "C'mon, be a good samaritan. Hand over your wallet!",
+    "親切で助けると思ってさぁ、\r\n財布ごとくれよ！"
+  ],
+  [
+    "encount/02_01_00000005.msg",
+    156,
+    1101,
+    "I guess if I lose my money, I should go to the police first, huh?",
+    "そ、そうですよね、\r\nお金落としちゃったら、まず警察っすよね……"
+  ],
+  [
+    "encount/02_01_00000005.msg",
+    168,
+    1167,
+    "I think I know where I went wrong... Thanks for your help.",
+    "ご親切に教えていただいちまって、\r\nもうしわけないっス……"
+  ],
+  [
+    "encount/02_01_00000005.msg",
+    180,
+    1226,
+    "You got a crumpled %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_01_00000005.msg",
+    216,
+    1251,
+    "Thanks for your help...",
+    "も、もう教えていただかなくても大丈夫っす……"
+  ],
+  [
+    "encount/02_03_00000000.msg",
+    92,
+    1096,
+    "Hey... Don't ignore me, asshole.",
+    "オラ……\r\nシカトこいてんじゃねぇよ。"
+  ],
+  [
+    "encount/02_03_00000000.msg",
+    104,
+    1129,
+    "I'll teach you what happens when you walk past me and don't say shit!",
+    "調子くれてっと、\r\n教育すんぞ、ゴラァ！"
+  ],
+  [
+    "encount/02_03_00000000.msg",
+    128,
+    1200,
+    "Ugh... Sorry...",
+    "う……うぅ……\r\nす、すみませんでした……"
+  ],
+  [
+    "encount/02_03_00000000.msg",
+    140,
+    1216,
+    "Here... Guess you taught me something today...",
+    "これ……\r\n授業料です……"
+  ],
+  [
+    "encount/02_03_00000000.msg",
+    152,
+    1263,
+    "You got a slick %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_03_00000000.msg",
+    188,
+    1285,
+    "Don't worry... Just ignore me...",
+    "いや……\r\nボクのことはシカトしてください……"
+  ],
+  [
+    "encount/02_03_00000001.msg",
+    92,
+    1112,
+    "Hey, buddy. You weren't just gonna walk by without a word, were you?",
+    "はいはい、オッサン。\r\nオレらにアイサツなしか？"
+  ],
+  [
+    "encount/02_03_00000001.msg",
+    104,
+    1181,
+    "If you don't want me to bash your face in, you better empty your pockets!",
+    "タコにされたくなかったら、\r\n有り金全部、置いてけやァッ!!"
+  ],
+  [
+    "encount/02_03_00000001.msg",
+    128,
+    1256,
+    "What the hell, man? You gotta be kiddin' me...",
+    "なんだ、テメェ……\r\nふざけやがって……"
+  ],
+  [
+    "encount/02_03_00000001.msg",
+    140,
+    1303,
+    "No more... Take this and get outta here...",
+    "もういいからよ……\r\nこれもって、どっか行けよ……"
+  ],
+  [
+    "encount/02_03_00000001.msg",
+    152,
+    1346,
+    "You got a slippery %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_03_00000001.msg",
+    188,
+    1371,
+    "Dammit... Just leave us alone, man...",
+    "ちくしょう……\r\nもう、俺たちのことはほっとけよ……"
+  ],
+  [
+    "encount/02_03_00000002.msg",
+    92,
+    1064,
+    "Hey, pops! I saw you lookin' at me!",
+    "おい、オッサン！\r\n今、ガンつけてただろ!!"
+  ],
+  [
+    "encount/02_03_00000002.msg",
+    104,
+    1100,
+    "You can't run away now! Gimme all your cash!",
+    "逃げようったって、そうはいかねぇぜ！\r\n金出せよ!!"
+  ],
+  [
+    "encount/02_03_00000002.msg",
+    128,
+    1146,
+    "Dammit... Ow... Sorry about botherin' you, man...",
+    "うう……いてぇ。\r\nケチつけて、すんませんでした……"
+  ],
+  [
+    "encount/02_03_00000002.msg",
+    140,
+    1196,
+    "Take this as an apology.",
+    "これ、お詫びです。"
+  ],
+  [
+    "encount/02_03_00000002.msg",
+    152,
+    1221,
+    "You got a heavy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_03_00000002.msg",
+    188,
+    1243,
+    "Ow, ow... What do you want now?",
+    "いてててて……\r\nもう、堪忍してください。"
+  ],
+  [
+    "encount/02_03_00000003.msg",
+    92,
+    1112,
+    "Hey, Gramps. You're pretty ripped for an old guy, aren't you?",
+    "オッサン。\r\nなんか良いガタイしてんじゃん？"
+  ],
+  [
+    "encount/02_03_00000003.msg",
+    104,
+    1174,
+    "Sorry if this is kinda sudden, but how about we go a round, huh?",
+    "突然で悪いんすけど、ちょっとオレと、\r\n遊んでくれませんかねぇ！"
+  ],
+  [
+    "encount/02_03_00000003.msg",
+    128,
+    1240,
+    "Ah, crap... I just wanted a friendly match...",
+    "あ、やっべ、やっぺぇっ痛ぇよ……\r\n運動どころじゃねぇってコレ……"
+  ],
+  [
+    "encount/02_03_00000003.msg",
+    140,
+    1286,
+    "Never mind, forget I even asked... It was just a random thought!\r\nSorry, man!",
+    "か、体動かしたくなっちゃって、つい……\r\n出来心だったんです！\r\nす、すみませんしたぁ！"
+  ],
+  [
+    "encount/02_03_00000003.msg",
+    152,
+    1364,
+    "You got a surprisingly light %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_03_00000003.msg",
+    188,
+    1399,
+    "I'll try to find someone I might actually be able to beat next time...",
+    "次はギリギリ勝てる奴にしねぇとなぁ……"
+  ],
+  [
+    "encount/02_03_00000004.msg",
+    92,
+    1064,
+    "Whoa, hold it, hold it. Can I borrow you for a sec?",
+    "はいスト～ップ。\r\nちょっとお時間よろしいですか～？"
+  ],
+  [
+    "encount/02_03_00000004.msg",
+    104,
+    1116,
+    "I've been feelin' kinda off lately. You mind lettin' me knock you around a bit?",
+    "今オレご機嫌斜めなんで、\r\nちょっと殴られてもらえます～？"
+  ],
+  [
+    "encount/02_03_00000004.msg",
+    128,
+    1197,
+    "Ow, dammit! Stop, man, stop! You're gonna kill me!",
+    "あだだだ……！\r\nた、タンマタンマ！　死んじゃう！"
+  ],
+  [
+    "encount/02_03_00000004.msg",
+    140,
+    1248,
+    "Here, take this! You're damn scary, man!",
+    "こ、これで許して！\r\nもうほんとヤバイから！"
+  ],
+  [
+    "encount/02_03_00000004.msg",
+    152,
+    1289,
+    "You got a brand new %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_03_00000004.msg",
+    188,
+    1315,
+    "Sheesh... I told you, you're scary!",
+    "い、いやもう\r\nマジヤバイッすから……"
+  ],
+  [
+    "encount/02_03_00000005.msg",
+    92,
+    1000,
+    "Hey, got a minute? You ran into me a while ago, you know?",
+    "あー、ちょっといいっすかぁ？\r\nちょい前に、アンタ俺に肩ぶつけてったんすけどぉ。"
+  ],
+  [
+    "encount/02_03_00000005.msg",
+    104,
+    1058,
+    "You gonna pay for my clinic visit or what? Hey, say something, asshole!",
+    "治療代くらい出してくれるんすよねぇ？\r\nなんとか言えやオラァ!!"
+  ],
+  [
+    "encount/02_03_00000005.msg",
+    128,
+    1131,
+    "Huh? Oh no, did I hurt you!? I'm real sorry about that!",
+    "へ？　治療代？\r\nあ！　かすり傷とかできちゃいましたか!?\r\nホントすんません！"
+  ],
+  [
+    "encount/02_03_00000005.msg",
+    140,
+    1187,
+    "Hope this is enough to cover your visit to the doctor...",
+    "こ、こいつで足りるといいんすけど……"
+  ],
+  [
+    "encount/02_03_00000005.msg",
+    152,
+    1244,
+    "You got a squeaky clean %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_03_00000005.msg",
+    188,
+    1274,
+    "Um... Do you know a good doctor?",
+    "あ、あの……良い病院しらねっすか？"
+  ],
+  [
+    "encount/02_04_00000000.msg",
+    120,
+    1189,
+    "Hey there, welcome! You wouldn't mind givin' me all your cash, would you?",
+    "はいはい、いらっしゃいませぇ。\r\n有り金、置いてってもらえませんかぁ。"
+  ],
+  [
+    "encount/02_04_00000000.msg",
+    132,
+    1263,
+    "I'm tellin' you to take out your wallet. Hurry up, chump!",
+    "サイフ、出せって言ってんだよ。\r\n早くしろよ、ボケがぁ!!"
+  ],
+  [
+    "encount/02_04_00000000.msg",
+    156,
+    1322,
+    "Bastard... How did you win against so many of us?",
+    "ボケがぁ……\r\nこれだけの仲間、集めたのによォ……"
+  ],
+  [
+    "encount/02_04_00000000.msg",
+    168,
+    1372,
+    "Th...This is all we got on us... Please, just let us go...",
+    "ぜ……全員分の有り金ですぅ……\r\nこれで、カンベンしてください……"
+  ],
+  [
+    "encount/02_04_00000000.msg",
+    180,
+    1431,
+    "You got a seedy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_04_00000000.msg",
+    216,
+    1453,
+    "Dammit... I don't even have enough for the train now...",
+    "いや、もう……\r\n電車代も持ってないですぅ……"
+  ],
+  [
+    "encount/02_04_00000001.msg",
+    120,
+    1125,
+    "You look pretty strong, buddy. How about you join our team?",
+    "アンタ、なかなか腕が立ちそうだな。\r\nどうだ、俺のチームに入らねぇか？"
+  ],
+  [
+    "encount/02_04_00000001.msg",
+    132,
+    1185,
+    "'Course, we gotta test you first. We just wanna see what you can do.",
+    "んじゃ、まずは試験ってことで、\r\n軽く実力を見させてもらおうか。"
+  ],
+  [
+    "encount/02_04_00000001.msg",
+    156,
+    1255,
+    "Stop, stop! You're disqualified! If I let you join, you're gonna end up takin' over!",
+    "ダメダメ！　不合格！\r\nお前が入ったら、俺のリーダーの座が\r\n危うくなるだろうが！"
+  ],
+  [
+    "encount/02_04_00000001.msg",
+    168,
+    1340,
+    "Here's a consolation prize... And uh... sorry about bothering you.",
+    "こいつは残念賞ってことで。\r\n……っつうか、スンマセンでした。"
+  ],
+  [
+    "encount/02_04_00000001.msg",
+    180,
+    1407,
+    "You got a huge %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_04_00000001.msg",
+    216,
+    1428,
+    "That's too bad. You only get one chance, you know...",
+    "残念だったな～。\r\nチャンスは一度だけなんだよ。"
+  ],
+  [
+    "encount/02_04_00000002.msg",
+    120,
+    1157,
+    "Hehehe... Hey, pops, you got money, right?\r\nShare the wealth, man.",
+    "へへへ……\r\nねえオジサン金持ってんでしょ？\r\nそれちょーだい。"
+  ],
+  [
+    "encount/02_04_00000002.msg",
+    132,
+    1224,
+    "You won't? Well, you're gonna pay one way or another!",
+    "ヤなの……？\r\nじゃあやっちゃうよ！？"
+  ],
+  [
+    "encount/02_04_00000002.msg",
+    156,
+    1279,
+    "No way... This can't be happening...",
+    "ま、マジで……？\r\nありえねえ……"
+  ],
+  [
+    "encount/02_04_00000002.msg",
+    168,
+    1316,
+    "Hey... I guess I should apologize, huh? Hope this'll make up for it.",
+    "あ、あのその、お詫びといっては\r\nなんですがコレ……"
+  ],
+  [
+    "encount/02_04_00000002.msg",
+    180,
+    1385,
+    "You got a soft %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_04_00000002.msg",
+    216,
+    1406,
+    "Hi there!",
+    "ど、どもッス！"
+  ],
+  [
+    "encount/02_04_00000003.msg",
+    120,
+    1109,
+    "Hey pops, you alone? It ain't safe walkin' down this way on your own, y'know?",
+    "オジサン、一人っすかぁ？\r\nこのへんの一人歩きはヤバイぜぇ？"
+  ],
+  [
+    "encount/02_04_00000003.msg",
+    132,
+    1187,
+    "Haven't you heard? There've been some thugs huntin' down old guys walkin' this way... And you're face to face with 'em!",
+    "最近、オヤジ狩りって\r\n流行ってんの知ってる？\r\nアレって、俺らがやってんだよね！"
+  ],
+  [
+    "encount/02_04_00000003.msg",
+    156,
+    1308,
+    "How did you win against all of us...? This doesn't make sense...",
+    "囲んで勝てねえとか……\r\n意味分かんねぇ……"
+  ],
+  [
+    "encount/02_04_00000003.msg",
+    168,
+    1373,
+    "We've been kinda rude to you, huh? Here. Hope this'll make up for it!",
+    "み、身の程知らずっした！\r\nこ、こいつで許してくださいぃい！"
+  ],
+  [
+    "encount/02_04_00000003.msg",
+    180,
+    1443,
+    "You got a fuzzy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_04_00000003.msg",
+    216,
+    1465,
+    "Are you alone? D-Don't go into any dark alleys!",
+    "お、お一人ですか？\r\nお気をつけてお通りください！"
+  ],
+  [
+    "encount/02_05_00000000.msg",
+    120,
+    1285,
+    "Well well, someone's in heaven. Looks like you can afford a few drinks, eh? You better buy us a few rounds, too.",
+    "気持ちよさそうじゃん、オッサン。\r\nそんなにお酒飲んじゃダメだって。\r\n俺たちにも、おごってくれよ。"
+  ],
+  [
+    "encount/02_05_00000000.msg",
+    132,
+    1398,
+    "No? Well then... Guess we're gonna have to drag you down to hell!",
+    "それじゃ……\r\n天国気分で地獄行きですかぁ!?"
+  ],
+  [
+    "encount/02_05_00000000.msg",
+    156,
+    1465,
+    "Dammit... How the hell did you beat us? You're drunk!",
+    "ち……ちくしょう……\r\n酔ってるくせに……なんだよ、コイツ……"
+  ],
+  [
+    "encount/02_05_00000000.msg",
+    168,
+    1519,
+    "Well, uh... Here! Go buy yourself some nice booze...!",
+    "これで……\r\nいい酒でも飲んでください……"
+  ],
+  [
+    "encount/02_05_00000000.msg",
+    180,
+    1573,
+    "You got a moist %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_05_00000000.msg",
+    216,
+    1595,
+    "Hehehe... Uh, yeah, we don't drink...",
+    "へへへへ……\r\nボクたち、下戸なんで……"
+  ],
+  [
+    "encount/02_05_00000001.msg",
+    120,
+    1029,
+    "Hey man, you're lookin' pretty unsteady. You okay?",
+    "オジサンさぁ、\r\n足元フラフラだけど大丈夫ぅ？"
+  ],
+  [
+    "encount/02_05_00000001.msg",
+    132,
+    1080,
+    "Careful, you might get attacked by someone like me!",
+    "俺みたいなのに狩られっちまうよぉ!?"
+  ],
+  [
+    "encount/02_05_00000001.msg",
+    156,
+    1133,
+    "Ugh... You're stronger than you look...",
+    "うぇっぷ……\r\nは、ハンパねぇ……"
+  ],
+  [
+    "encount/02_05_00000001.msg",
+    168,
+    1173,
+    "Sorry for ruinin' your good time...",
+    "ご機嫌だったとこ、\r\n邪魔してすんませんした……"
+  ],
+  [
+    "encount/02_05_00000001.msg",
+    180,
+    1209,
+    "You got a saliva-flecked %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_05_00000001.msg",
+    216,
+    1240,
+    "That's some strong alcohol...",
+    "さ、酒強いんすね…"
+  ],
+  [
+    "encount/02_05_00000002.msg",
+    120,
+    1061,
+    "Hey, someone's in a good mood! Where you comin' back from? A hostess club? A bar?",
+    "なんかご機嫌じゃん？\r\nどこで飲んだの？\r\nキャバ？　クラブぅ？"
+  ],
+  [
+    "encount/02_05_00000002.msg",
+    132,
+    1143,
+    "You must be loaded, huh? How about givin' us some cash?",
+    "……ずいぶんカネ持ってそうだよね？\r\n俺にも分けてくんなぁい!?"
+  ],
+  [
+    "encount/02_05_00000002.msg",
+    156,
+    1200,
+    "Whoa... This guy's fierce...",
+    "あ、あれぇ？\r\nこのヒト、強ぇんだけどぉ……？"
+  ],
+  [
+    "encount/02_05_00000002.msg",
+    168,
+    1229,
+    "Hey, you'll let us go, right?",
+    "これくらいで、見逃してくれませんか……？"
+  ],
+  [
+    "encount/02_05_00000002.msg",
+    180,
+    1259,
+    "You got an appealing %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_05_00000002.msg",
+    216,
+    1286,
+    "Sorry for bothering you...",
+    "調子こいてました……\r\nすんません。"
+  ],
+  [
+    "encount/02_05_00000003.msg",
+    120,
+    1045,
+    "You reek of booze, old man! The hell are you thinkin' walkin' around like that?",
+    "オッサン、酒臭ぇんだよ！\r\nんな匂いさせてフラフラすんなっつーの！"
+  ],
+  [
+    "encount/02_05_00000003.msg",
+    132,
+    1125,
+    "Don't you know you're bothering everyone? Take a nap and sleep off the booze!",
+    "臭ぇ息まき散らされっとすっげぇメーワクなんでぇ、\r\nしばらく寝かしといてやんよ！"
+  ],
+  [
+    "encount/02_05_00000003.msg",
+    156,
+    1204,
+    "Whoa, sorry! Yeah, that was all an excuse to attack you...",
+    "あ、スンマセン。\r\nいきなりインネンつけてスンマセン……"
+  ],
+  [
+    "encount/02_05_00000003.msg",
+    168,
+    1263,
+    "Here, I hope this'll make up for it.",
+    "これ、よかったら貰ってください。"
+  ],
+  [
+    "encount/02_05_00000003.msg",
+    180,
+    1300,
+    "You got a decent %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_05_00000003.msg",
+    216,
+    1323,
+    "I hurt all over... Just gonna lie down here for a minute...",
+    "全身痛ぇ……\r\n道のスミで寝てようかな……"
+  ],
+  [
+    "encount/02_06_00000000.msg",
+    120,
+    1093,
+    "The hell you think you're gawkin' at? You're ruinin' the town, you know that? You got three seconds to get lost.",
+    "さっきから何キョロキョロしてんだ？\r\n目障りだからさっさと消えてくんねぇ？\r\n痛い目に遭いたくなかったら３秒以内に失せろや。"
+  ],
+  [
+    "encount/02_06_00000000.msg",
+    132,
+    1206,
+    "One... two... three...\r\nTime's up!",
+    "い～ち、に～、さ～ん。\r\nはいダメ～。"
+  ],
+  [
+    "encount/02_06_00000000.msg",
+    156,
+    1242,
+    "Sorry for gettin' in your way! Guess we got some growin' up to do... Take all the time you want to look around!",
+    "お、おお、邪魔して悪かったな……\r\nこっちも大人げなかったわ。\r\n３秒と言わず、好きなだけ見てってくれ。"
+  ],
+  [
+    "encount/02_06_00000000.msg",
+    168,
+    1354,
+    "Yeah, just relax. And here.",
+    "コイツもやるから、ゆっくりしていってね。"
+  ],
+  [
+    "encount/02_06_00000000.msg",
+    180,
+    1382,
+    "You got a comforting %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_06_00000000.msg",
+    216,
+    1409,
+    "Enjoying the view? Would you like some tea or something?",
+    "まだじっくり見ます？\r\nお茶でも持ってきましょうか？"
+  ],
+  [
+    "encount/02_06_00000001.msg",
+    120,
+    1045,
+    "The hell you want, old man? You think I didn't see you starin'?",
+    "オッサン、何か用なのかよ。\r\nじろじろ見てきやがってよぉ。"
+  ],
+  [
+    "encount/02_06_00000001.msg",
+    132,
+    1109,
+    "If you wanna fight, all you had to do was ask!\r\nWell!?",
+    "ケンカならいつでも買ってやんぞ!?\r\nああん!?"
+  ],
+  [
+    "encount/02_06_00000001.msg",
+    156,
+    1165,
+    "Oh, you didn't want anything from me? Guess I made a mistake!",
+    "あ、オレに用じゃなかったんすか？\r\nそ、そいつぁ考えつかなかったなぁ！"
+  ],
+  [
+    "encount/02_06_00000001.msg",
+    168,
+    1227,
+    "...Yeah, I just wanted to fight. Sorry.",
+    "変なインネンつけちまったお詫びっす……"
+  ],
+  [
+    "encount/02_06_00000001.msg",
+    180,
+    1267,
+    "You got an exciting %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_06_00000001.msg",
+    216,
+    1293,
+    "Don't stare so much... It's embarrassing...",
+    "あんまじっくり見られたら、\r\n照れちゃうじゃないスか……"
+  ],
+  [
+    "encount/02_07_00000000.msg",
+    120,
+    965,
+    "Why the hell are you glarin' at us like that?",
+    "テメェ、何こっち睨んで素通りしてんだ。"
+  ],
+  [
+    "encount/02_07_00000000.msg",
+    132,
+    1011,
+    "You want me to deck you or somethin'!? Huh!?",
+    "ぶん殴んぞ!?"
+  ],
+  [
+    "encount/02_07_00000000.msg",
+    156,
+    1057,
+    "Oof...",
+    "うっぷ……"
+  ],
+  [
+    "encount/02_07_00000000.msg",
+    168,
+    1064,
+    "Hnngh. You really pack a punch... I'm just gonna overlook this one.",
+    "フ、フン。　結構骨のある奴じゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/02_07_00000000.msg",
+    180,
+    1132,
+    "You got a majestic %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_07_00000000.msg",
+    216,
+    1157,
+    "I'll... get you next time.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/02_07_00000001.msg",
+    120,
+    917,
+    "Why the hell are you glarin' at us like that?",
+    "テメェ、何こっち睨んで素通りしてんだ。"
+  ],
+  [
+    "encount/02_07_00000001.msg",
+    132,
+    963,
+    "You want me to deck you or somethin'!? Huh!?",
+    "ぶん殴んぞ!?"
+  ],
+  [
+    "encount/02_07_00000001.msg",
+    156,
+    1009,
+    "Oof...",
+    "うっぷ……"
+  ],
+  [
+    "encount/02_07_00000001.msg",
+    168,
+    1016,
+    "Hnngh. You really pack a punch... I'm just gonna overlook this one.",
+    "フ、フン。　結構骨のある奴じゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/02_07_00000001.msg",
+    180,
+    1084,
+    "You got a nifty %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/02_07_00000001.msg",
+    216,
+    1106,
+    "You better watch your back.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/03_00_00000000.msg",
+    120,
+    789,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_00_00000000.msg",
+    132,
+    794,
+    "test!!",
+    "test!!"
+  ],
+  [
+    "encount/03_00_00000000.msg",
+    156,
+    802,
+    "test..",
+    "test.."
+  ],
+  [
+    "encount/03_00_00000000.msg",
+    168,
+    809,
+    "te..test",
+    "te..test"
+  ],
+  [
+    "encount/03_00_00000000.msg",
+    180,
+    818,
+    "You got a giant %s",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_00_00000000.msg",
+    216,
+    839,
+    "test..",
+    "test.."
+  ],
+  [
+    "encount/03_01_00000000.msg",
+    120,
+    757,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_01_00000000.msg",
+    132,
+    762,
+    "test!!",
+    "test!!"
+  ],
+  [
+    "encount/03_01_00000000.msg",
+    156,
+    770,
+    "test..",
+    "test.."
+  ],
+  [
+    "encount/03_01_00000000.msg",
+    168,
+    777,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_01_00000000.msg",
+    180,
+    782,
+    "You got a smaller-than-usual %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_01_00000000.msg",
+    216,
+    817,
+    "test..",
+    "test.."
+  ],
+  [
+    "encount/03_02_00000000.msg",
+    136,
+    969,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_02_00000000.msg",
+    148,
+    974,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_02_00000000.msg",
+    172,
+    980,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_02_00000000.msg",
+    184,
+    985,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_02_00000000.msg",
+    208,
+    991,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_02_00000000.msg",
+    220,
+    996,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_02_00000000.msg",
+    232,
+    1001,
+    "You got an inoffensive %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_02_00000000.msg",
+    268,
+    1030,
+    "test..",
+    "test"
+  ],
+  [
+    "encount/03_03_00000000.msg",
+    92,
+    684,
+    "Activating Street Encounter Test A.",
+    "通過エンカウントテストＡ起動します。"
+  ],
+  [
+    "encount/03_03_00000000.msg",
+    116,
+    721,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_03_00000000.msg",
+    128,
+    726,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_03_00000000.msg",
+    140,
+    731,
+    "You got a middle-of-the-road %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_03_00000000.msg",
+    176,
+    766,
+    "test..",
+    "test"
+  ],
+  [
+    "encount/03_04_00000000.msg",
+    120,
+    777,
+    "Activating Surrounding Test A",
+    "囲みテストＡ起動します。"
+  ],
+  [
+    "encount/03_04_00000000.msg",
+    144,
+    808,
+    "test",
+    "test"
+  ],
+  [
+    "encount/03_04_00000000.msg",
+    156,
+    813,
+    "Oof... Wasn't this supposed to be a surrounding test...?",
+    "フ、フン。　囲みテストじゃねぇか……"
+  ],
+  [
+    "encount/03_04_00000000.msg",
+    168,
+    870,
+    "You got a disappointing %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_04_00000000.msg",
+    204,
+    900,
+    "test..",
+    "test"
+  ],
+  [
+    "encount/03_05_00000000.msg",
+    120,
+    889,
+    "Activating Drunk Test A",
+    "酔いテストＡ起動します。"
+  ],
+  [
+    "encount/03_05_00000000.msg",
+    144,
+    914,
+    "Ulp...",
+    "うっぷ……"
+  ],
+  [
+    "encount/03_05_00000000.msg",
+    156,
+    921,
+    "Oof... Wasn't this supposed to be a drunk test...?\r\nI'll let you off this time.",
+    "フ、フン。　酔いテストじゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/03_05_00000000.msg",
+    168,
+    1001,
+    "You got a testing %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_05_00000000.msg",
+    204,
+    1025,
+    "I'll... get you next time.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/03_05_00000001.msg",
+    120,
+    889,
+    "Activating Drunk Test B",
+    "酔いテストB起動します。"
+  ],
+  [
+    "encount/03_05_00000001.msg",
+    144,
+    914,
+    "Ulp...",
+    "うっぷ……"
+  ],
+  [
+    "encount/03_05_00000001.msg",
+    156,
+    921,
+    "Oof... Wasn't this supposed to be a drunk test...?\r\nI'll let you off this time.",
+    "フ、フン。　酔いテストじゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/03_05_00000001.msg",
+    168,
+    1001,
+    "You got a booze-soaked %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_05_00000001.msg",
+    204,
+    1030,
+    "I'll... get you next time.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/03_06_00000000.msg",
+    120,
+    889,
+    "Activating Subject Test A",
+    "主観テストA起動します。"
+  ],
+  [
+    "encount/03_06_00000000.msg",
+    144,
+    916,
+    "Ulp...",
+    "うっぷ……"
+  ],
+  [
+    "encount/03_06_00000000.msg",
+    156,
+    923,
+    "Oof... Wasn't this supposed to be a subject test...?\r\nI'll let you off this time.",
+    "フ、フン。　主観テストじゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/03_06_00000000.msg",
+    168,
+    1005,
+    "You got a test %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_06_00000000.msg",
+    204,
+    1026,
+    "I'll... get you next time.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/03_06_00000001.msg",
+    120,
+    889,
+    "Activating Subject Test B",
+    "主観テストB起動します。"
+  ],
+  [
+    "encount/03_06_00000001.msg",
+    144,
+    916,
+    "Ulp...",
+    "うっぷ……"
+  ],
+  [
+    "encount/03_06_00000001.msg",
+    156,
+    923,
+    "Oof... Wasn't this supposed to be a subject test...?\r\nI'll let you off this time.",
+    "フ、フン。　主観テストじゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/03_06_00000001.msg",
+    168,
+    1005,
+    "You got a test %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_06_00000001.msg",
+    204,
+    1026,
+    "I'll... get you next time.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/03_07_00000000.msg",
+    120,
+    949,
+    "Why in the fuck are you glarin' at us like that?",
+    "テメェ、何こっち睨んで素通りしてんだ。"
+  ],
+  [
+    "encount/03_07_00000000.msg",
+    132,
+    998,
+    "You want me to fuckin' deck you!?",
+    "ぶん殴んぞ!?"
+  ],
+  [
+    "encount/03_07_00000000.msg",
+    156,
+    1033,
+    "Oof...",
+    "うっぷ……"
+  ],
+  [
+    "encount/03_07_00000000.msg",
+    168,
+    1040,
+    "Hnngh. You really pack a punch... I'm just gonna overlook this one.",
+    "フ、フン。　結構骨のある奴じゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/03_07_00000000.msg",
+    180,
+    1108,
+    "You got a fine %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_07_00000000.msg",
+    216,
+    1129,
+    "I'll... get you next time.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/03_07_00000001.msg",
+    120,
+    949,
+    "Why in the fuck are you glarin' at us like that?",
+    "テメェ、何こっち睨んで素通りしてんだ。"
+  ],
+  [
+    "encount/03_07_00000001.msg",
+    132,
+    998,
+    "You want me to fuckin' deck you!?",
+    "ぶん殴んぞ!?"
+  ],
+  [
+    "encount/03_07_00000001.msg",
+    156,
+    1033,
+    "Oof...",
+    "うっぷ……"
+  ],
+  [
+    "encount/03_07_00000001.msg",
+    168,
+    1040,
+    "Hnngh. You really pack a punch... I'm just gonna overlook this one.",
+    "フ、フン。　結構骨のある奴じゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/03_07_00000001.msg",
+    180,
+    1108,
+    "You got a decent %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_07_00000001.msg",
+    216,
+    1131,
+    "I'll... get you next time.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/03_07_00000002.msg",
+    120,
+    949,
+    "Why in the fuck are you glarin' at us like that?",
+    "テメェ、何こっち睨んで素通りしてんだ。"
+  ],
+  [
+    "encount/03_07_00000002.msg",
+    132,
+    998,
+    "You want me to fuckin' deck you!?",
+    "ぶん殴んぞ!?"
+  ],
+  [
+    "encount/03_07_00000002.msg",
+    156,
+    1033,
+    "Oof...",
+    "うっぷ……"
+  ],
+  [
+    "encount/03_07_00000002.msg",
+    168,
+    1040,
+    "Hnngh. You really pack a punch... I'm just gonna overlook this one.",
+    "フ、フン。　結構骨のある奴じゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/03_07_00000002.msg",
+    180,
+    1108,
+    "You got a speedy %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_07_00000002.msg",
+    216,
+    1131,
+    "I'll... get you next time.",
+    "つ、次からは気をつけんだぞ。"
+  ],
+  [
+    "encount/03_07_00000003.msg",
+    120,
+    949,
+    "Why in the fuck are you glarin' at us like that?",
+    "テメェ、何こっち睨んで素通りしてんだ。"
+  ],
+  [
+    "encount/03_07_00000003.msg",
+    132,
+    998,
+    "You want me to fuckin' deck you!?",
+    "ぶん殴んぞ!?"
+  ],
+  [
+    "encount/03_07_00000003.msg",
+    156,
+    1033,
+    "Oof...",
+    "うっぷ……"
+  ],
+  [
+    "encount/03_07_00000003.msg",
+    168,
+    1040,
+    "Hnngh. You really pack a punch... I'm just gonna overlook this one.",
+    "フ、フン。　結構骨のある奴じゃねぇか……\r\n今日のところは許してやるよ。"
+  ],
+  [
+    "encount/03_07_00000003.msg",
+    180,
+    1108,
+    "You got a moist %s.",
+    "「%s」を入手した"
+  ],
+  [
+    "encount/03_07_00000003.msg",
+    216,
+    1130,
+    "I'll... get you next time.",
+    "つ、次からは気をつけんだぞ。"
+  ]
+]

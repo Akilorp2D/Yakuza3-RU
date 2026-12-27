@@ -1,0 +1,2721 @@
+[
+  {
+    "i": 0,
+    "ja": "（ハァ……ハァ……ハァ……\r\n　なんだアイツ、すごい身のこなしだ）",
+    "ru": "(Фух… Фух… Вот это он стал проворный…)",
+    "en": "(Hah... phew... What the hell? When did he get so agile?)",
+    "ids": [
+      "0126012b:196"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "（しかたない。\r\n　一度、店に戻るか……）",
+    "ru": "(Чёрт. Надо вернуться в заведение...)",
+    "en": "(Damn. Guess I should head back to the shop...)",
+    "ids": [
+      "0126012b:208"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "……そうかい。\r\n逃げられてしまいまったか……",
+    "ru": "Ох... Он сбежал?",
+    "en": "Oh... Did he get away?",
+    "ids": [
+      "0126012b:280"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "しかたないな……\r\n今度食い逃げがでたら、また頼むよ。",
+    "ru": "Ладно. Если он вернётся, наверное, придётся снова попросить вас о помощи...",
+    "en": "Okay. Well... if he comes back, I might have to ask you for help again...",
+    "ids": [
+      "0126012b:292"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "ハァ……ハァ……ハァ……\r\nア、アンタ……もしかして!?",
+    "ru": "Ух... фух... Ты... это ты?..",
+    "en": "Urgh... hah... Are... are you...?",
+    "ids": [
+      "0126012b:352"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "俺よ！　俺!!\r\nほら……ちょっと前に、神室町で食い逃げやってた！",
+    "ru": "Эй, это я! Помнишь того, кто сбегал без оплаты в Камурочо?",
+    "en": "Hey, it's me! You know, the old Kamurocho dine-and-dasher!",
+    "ids": [
+      "0126012b:364"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "もしかして、あの食い逃げ野郎か!?\r\nいや、でも……",
+    "ru": "Погоди, ты <Italic>тот самый</Italic>? Но...",
+    "en": "Wait, you're <Italic>that</Italic> dine-and-dasher? But...",
+    "ids": [
+      "0126012b:376"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "いやぁ……結局、食い逃げがやめられず、\r\n逃げ回っていたら、\r\nこんなに痩せちゃいました！",
+    "ru": "Да не смог я завязать. Так набегался,\r\nпока удирал, что вон как похудел!",
+    "en": "Oh, I tried, but I just couldn't give it up. I dashed my way across Japan, and, well... Look how much weight I lost!",
+    "ids": [
+      "0126012b:388"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "ブログも大人気なんですよ。\r\n『食い逃げダイエット』。\r\n知ってます？",
+    "ru": "У меня ещё и популярный блог! Слышал, может, про «Диету: поел и беги»?",
+    "en": "I run a popular blog, too! Maybe you've heard of the \"Dine and Dash Diet\" going around?",
+    "ids": [
+      "0126012b:400"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "0126012b:412",
+      "01260139:60",
+      "0126013a:288",
+      "01260143:260",
+      "01260155:676",
+      "01260181:296",
+      "01260186:72",
+      "012601ab:440",
+      "012601ab:668",
+      "012601ab:1328",
+      "012601b2:60",
+      "012601b2:144"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "どうしました？",
+    "ru": "Что-то не так?",
+    "en": "Something wrong?",
+    "ids": [
+      "0126012b:424"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "いや……あぁ。\r\nとりあえず、食い逃げした店に来てもらおうか。",
+    "ru": "Ладно. Пойдём туда, откуда ты сбежал.",
+    "en": "Never mind. Just come back to the shop with me.",
+    "ids": [
+      "0126012b:436"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "ソーキそばとゴーヤーチャンプルー。\r\nしめて２３００円。\r\n……払えないなら、皿洗いでもいいんだよ。",
+    "ru": "Лапша со свиными рёбрышками, жареная горькая дыня... С вас 2 300 иен. Не можете заплатить, тогда мойте посуду.",
+    "en": "Pork rib noodles, bitter melon stir-fry... It comes to 2,300 yen. If you can't pay, you can wash dishes for me.",
+    "ids": [
+      "0126012b:508"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "すんませんでした。\r\nつい、クセで……",
+    "ru": "Простите. По привычке вышло…",
+    "en": "I'm so sorry. I just can't help myself...",
+    "ids": [
+      "0126012b:520"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "今回は大目に見るけど、\r\n食い逃げは犯罪なんだから……\r\n二度としちゃダメだからね。",
+    "ru": "В этот раз я вас отпущу, но не забывайте: поесть и сбежать без оплаты ⑬ преступление. Больше так не делайте.",
+    "en": "I'll let you go this time, but remember that dining and dashing is a crime. Don't ever do this again.",
+    "ids": [
+      "0126012b:532"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "捕まえてくれて助かったよ。\r\nしかし……若い連中の考えてることは、\r\nよくわからんね。",
+    "ru": "Спасибо, что привели его. Ума не приложу, о чём нынче молодёжь думает.",
+    "en": "Thank you for bringing him to justice. I just don't know what kids these days are thinking.",
+    "ids": [
+      "0126012b:556"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "「<Color:8>金の皿<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>золотая пластина<Color:Default>.",
+    "en": "You got a <Color:8>Gold Plate<Color:Default>.",
+    "ids": [
+      "0126012b:568"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "……やっぱり、アンタだけだね。\r\n俺を捕まえられる男は。",
+    "ru": "Так и думал… Только вы и можете меня поймать.",
+    "en": "I knew it'd be you! You're the only man who can catch me.",
+    "ids": [
+      "0126012b:604"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "お前……いい加減にしろよ。",
+    "ru": "Послушай, завязывай уже.",
+    "en": "Look, just give it up.",
+    "ids": [
+      "0126012b:616"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "あ！　そうだ、聞いてくれますか？\r\nダイエットにも成功して、\r\n有名人になって、彼女もできたんすよ!!",
+    "ru": "А, кстати! Я похудел, стал знаменитым,\r\nи у меня даже девушка появилась!",
+    "en": "Oh, yeah! My new diet made me famous, and I even got a girlfriend! That manager from the gelato place, remember?",
+    "ids": [
+      "0126012b:628"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "神室町のジェラート屋の店長。\r\nなんだか……強い女性っていいですよね。\r\n思いっきり叱られて……目覚めちゃいまして。",
+    "ru": "Управляющая кафе-мороженого в Камурочо.\r\nМне нравятся женщины с характером.\r\nОна меня так отчитала… Тут я и растаял.",
+    "en": "I've got a thing for strong women. I sorta fell for her when she was scolding me, and now we're on a vacation together. Eheh...",
+    "ids": [
+      "0126012b:640"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "実は……今日は一緒に旅行に来てたんです。\r\nえへへへへ……今回を最後に、\r\nもう、食い逃げにロマンを求めないっす。",
+    "ru": "Мы тут вместе в поездке. Хе-хе…\r\nЭто был последний забег. Больше не буду\r\nискать в побегах мужскую романтику.",
+    "en": "So... what I'm trying to say is, I'm done for real. Today marks my final dash. Cause no matter what thrills I get from it...",
+    "ids": [
+      "0126012b:652"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "やっぱり……\r\n女性こそが、男のロマンですよ!!",
+    "ru": "Вот она, мужская романтика: женщины!",
+    "en": "It can't compare to the special lady in my life!",
+    "ids": [
+      "0126012b:664"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "（よくわからんが……これで一件落着か）",
+    "ru": "(Не понял… Но вроде всё решилось)",
+    "en": "(I don't get it, but at least he's done.)",
+    "ids": [
+      "0126012b:688"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "経験値　８０００　を手に入れた。",
+    "ru": "Получено 8 000 очков опыта.",
+    "en": "You got 8,000 EXP.",
+    "ids": [
+      "0126012b:712",
+      "01260143:332"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "やれやれ……\r\nまた食い逃げとは、どうしたものやら。",
+    "ru": "Ну надо же, опять поел и сбежал…\r\nИ что делать?",
+    "en": "Ho boy... Should have known he'd pull this stunt again.",
+    "ids": [
+      "0126012b:772"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "……どうした？",
+    "ru": "Что случилось?",
+    "en": "What happened?",
+    "ids": [
+      "0126012b:784",
+      "0126012b:988"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "前に来た食い逃げ犯が、また店に来て\r\n「ちゃんとお金を払うからどうしても食べたい」って\r\n言うから、食べさせたんだが……",
+    "ru": "Снова пришёл. Сказал, очень хочет поесть,\r\nобещал заплатить. Я и накормил…",
+    "en": "That dine-and-dasher came back! He insisted he'd pay this time if we just let him eat.",
+    "ids": [
+      "0126012b:796"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "……また逃げられちまいまして。",
+    "ru": "И опять сбежал.",
+    "en": "But then the bill comes, and out the door he goes!",
+    "ids": [
+      "0126012b:808"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "あ……\r\nまた、来てる。",
+    "ru": "А... Опять он...",
+    "en": "Oh... He's back...",
+    "ids": [
+      "0126012b:820"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "私としては、どうしてあの男が食い逃げしたのか\r\nワケが知りたい。\r\n金に困ってる様子でもなかったしな……",
+    "ru": "Хотелось бы понять, зачем он это делает. На человека с денежными проблемами он не похож...",
+    "en": "I just want to know why he keeps doing this. I got the sense he's not having money troubles or anything...",
+    "ids": [
+      "0126012b:844"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "あの、お礼はしますから、\r\nあの食い逃げ、とっ捕まえてもらえませんでしょうか？",
+    "ru": "Можете его поймать? Если поможете, я найду чем вас отблагодарить.",
+    "en": "Could you catch the dine-and-dasher? If you help, I'll dig up some reward for you.",
+    "ids": [
+      "0126012b:868"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "すまんな……\r\n力になれそうにない。",
+    "ru": "Простите. Ничем не могу помочь.",
+    "en": "Sorry. Not much I can do.",
+    "ids": [
+      "0126012b:880",
+      "0126012b:1072"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "あぁ……\r\nそりゃそうだな。\r\nすまんな、変なお願いしちまって。",
+    "ru": "Ладно... Простите за беспокойство.",
+    "en": "All right... Sorry to have bothered you.",
+    "ids": [
+      "0126012b:892",
+      "0126012b:1084"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "あ……あぁ……\r\n行っちゃった……",
+    "ru": "Ох, нет... Сбежал.",
+    "en": "Oh, no... He got away.",
+    "ids": [
+      "0126012b:916",
+      "0126012b:1108"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "わかった。\r\nアイツを捕まえたらいいんだな。",
+    "ru": "Ладно. Надо его поймать, верно?",
+    "en": "Fine. I just need to catch him, right?",
+    "ids": [
+      "0126012b:940",
+      "0126012b:1132"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "すまんな、こんなこと頼んじまって。\r\n捕まえてくれたらお礼するよ。",
+    "ru": "Простите, что втягиваю вас. Я вас отблагодарю.",
+    "en": "Sorry to drag you into this. I'll make sure it's worth your time.",
+    "ids": [
+      "0126012b:952",
+      "0126012b:1144"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "食い逃げなんて何年ぶりかねぇ……\r\nいやぁ……どうしたもんか？",
+    "ru": "У нас уже много лет никто не убегал, не заплатив... И что теперь делать?",
+    "en": "It's been years since our last dine and dash... How do I handle this?",
+    "ids": [
+      "0126012b:976"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "いやね、食い逃げだよ、食い逃げ。\r\n平成になってから、\r\n食い逃げなんてほとんどなかったのにさー。",
+    "ru": "Поел и сбежал. За эпоху Хэйсэй\r\nу нас такого почти не было.",
+    "en": "Wow, a dine-and-dasher... We haven't had one in almost twenty years.",
+    "ids": [
+      "0126012b:1000"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "お!!\r\nアイツだ、アイツ!!",
+    "ru": "Эй! Вон он! Там!",
+    "en": "Hey! There he is! Over there!",
+    "ids": [
+      "0126012b:1012"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "店を空けるわけにもいかないし……\r\n食い逃げを見逃すわけにもいかない……",
+    "ru": "Что же делать? Заведение оставить не могу, но и отпускать его просто так нельзя...",
+    "en": "What do I do? I can't leave the shop, but I can't just let him go, either...",
+    "ids": [
+      "0126012b:1036"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "お礼はずむからさ、\r\nあの食い逃げ、とっ捕まえてもらえんかね？",
+    "ru": "Можете его поймать? Уверен,\nя найду чем вас отблагодарить.",
+    "en": "Could you catch the dine-and-dasher? I'm sure I can find something to pay you with.",
+    "ids": [
+      "0126012b:1060"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "食い逃げ犯を追いかける",
+    "ru": "Догнать беглеца",
+    "en": "Chase the Dine-and-Dasher",
+    "ids": [
+      "0126012b:1168",
+      "0126012b:1192"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "ほうっておく",
+    "ru": "Не вмешиваться",
+    "en": "Leave Him Be",
+    "ids": [
+      "0126012b:1180",
+      "0126012b:1204"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "……ぅぁぁぅぁ……ぅぅぅぅぅぁ……ぁぃ……",
+    "ru": "Н-н-нгх... Н-н-н-н-нгх...",
+    "en": "Nnngh... Nnnnnnngh...",
+    "ids": [
+      "01260139:72"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "（たしかに……音がしているな\r\n　声も……聞こえる気がする）",
+    "ru": "(Оттуда точно доносится какой-то\r\nшум. Может, даже голос...)",
+    "en": "(There's definitely some kind of noise coming out of there.\r\nPossibly even a voice...)",
+    "ids": [
+      "01260139:84"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "（４４番のコインロッカーとか言っていたな……\r\n　もう少し近づいてみるか）",
+    "ru": "(Речь шла о ячейке № 44… Подойду ближе)",
+    "en": "(The girl mentioned Locker 44... Let's take a closer look.)",
+    "ids": [
+      "01260139:96"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "くっ……\r\nお、覚えてやがれっ!!",
+    "ru": "Ух... Ты за это заплатишь!",
+    "en": "Ungh... You'll pay for this!",
+    "ids": [
+      "0126013a:120"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "なんだったんだ、アイツら……",
+    "ru": "Что это за ребята были?..",
+    "en": "What were those guys up to just now...?",
+    "ids": [
+      "0126013a:192"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "４４番のコインロッカーのカギ……\r\nさっきのヤツラが落としていったのか。",
+    "ru": "Ключ № 44… Они обронили?",
+    "en": "Looks like they dropped this.",
+    "ids": [
+      "0126013a:204"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "<Color:8>琉球街コインロッカーの鍵【４４番】<Color:Default>を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>ключ от ячейки № 44 в Рюкю<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 44<Color:Default>.",
+    "ids": [
+      "0126013a:216"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "ぅぁぁぅぁぅぅぅぅぅぁぁぃぃぃぅぅ……",
+    "ru": "Н-н-н-н-уа-а-а-а...",
+    "en": "Nnnnnnnnwwwoooooaaagghhhhh...",
+    "ids": [
+      "0126013a:252"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "（確かに……\r\n　４４番のロッカーから声が聞こえる）",
+    "ru": "(Точно… Голос из ячейки № 44)",
+    "en": "(Yeah, there's definitely a voice coming out of there.)",
+    "ids": [
+      "0126013a:264"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "……おい、オッサン。\r\nこんな時間になにしてんだよ。",
+    "ru": "Эй, старик… Чего тут ночью?",
+    "en": "Hey, old man... Isn't it past your bedtime?",
+    "ids": [
+      "0126013a:276"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "さっさと家に帰れよ。\r\n夜はイロイロと物騒だからさ。",
+    "ru": "Лучше иди домой. Ночью тут всякое бывает.",
+    "en": "You better run on home. Lotta crazy shit goes down around here at night, if you catch my drift.",
+    "ids": [
+      "0126013a:300"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "……あぁ、そうだな。",
+    "ru": "Пожалуй, ты прав.",
+    "en": "Yeah, I guess you're right.",
+    "ids": [
+      "0126013a:312"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "それがいい。\r\n夜になったら、このあたりには来ないことだな。",
+    "ru": "Вот и хорошо. По ночам лучше сюда не ходи.",
+    "en": "That's what I like to hear. And you stay the hell away from\r\nthis place come sundown, got it?",
+    "ids": [
+      "0126013a:324"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "４４番のコインロッカーから、妙な音が聞こえる。\r\n呪いのコインロッカーのウワサ……\r\n聞いたことないか？",
+    "ru": "Из ячейки 44 странные звуки слышны. Слыхали про\r\nпроклятую ячейку?",
+    "en": "There's a weird sound coming from Locker 44. You boys ever\r\nhear of the cursed locker rumors going around?",
+    "ids": [
+      "0126013a:408"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "４４番だと……",
+    "ru": "Номер 44?..",
+    "en": "Whoa, whoa, whoa!",
+    "ids": [
+      "0126013a:420"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "お前、どうして４４番のこと知ってんだ!!",
+    "ru": "Откуда ты знаешь про ячейку № 44?!",
+    "en": "How the hell'd you know about Locker 44!? Who told ya!?",
+    "ids": [
+      "0126013a:432"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "はぁ？\r\nなにを言ってるんだ、お前たち。",
+    "ru": "А? Вы о чём вообще?",
+    "en": "Oh, so there is something suspicious going on here. Thanks for confirming that.",
+    "ids": [
+      "0126013a:444"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "残念だったな、オッサン。\r\n４４番のことを知ってるとなったら……\r\nタダで済ますわけにはいかねぇなぁ!!",
+    "ru": "Не повезло тебе, старик. Раз знаешь\r\nпро ячейку № 44, так просто не уйдёшь.",
+    "en": "Yeah? Well let me confirm something else for you: anyone who knows about this locker gets the living shit kicked out of 'em!",
+    "ids": [
+      "0126013a:456"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "立ち去る",
+    "ru": "Уйти",
+    "en": "Leave",
+    "ids": [
+      "0126013a:480"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "男にウワサ話を聞く",
+    "ru": "Спросить о слухе",
+    "en": "Ask About the Rumor",
+    "ids": [
+      "0126013a:492"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "くっ……\r\nな、なんだ……お前……",
+    "ru": "Ух... Да кто ты такой?..",
+    "en": "Guh... What's the deal with you...?",
+    "ids": [
+      "0126013b:76"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "それで……\r\nこの携帯電話は何なんだ？",
+    "ru": "Лучше скажи, что это за телефон.",
+    "en": "How about you tell me \"what the deal is\" with this cell phone?",
+    "ids": [
+      "0126013b:88"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "う……　そ、それは……",
+    "ru": "Это, э-э...",
+    "en": "That's, uh...",
+    "ids": [
+      "0126013b:100"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "別に俺は刑事じゃない。\r\n他人を傷つけるような代物じゃないんだったら、\r\nサツに突き出すようなマネはしないぜ。",
+    "ru": "Я не из полиции. Если эта штука никому\r\nне вредит, сдавать вас не стану.",
+    "en": "Don't worry, I'm not with the police. As long as you're not using this thing to hurt anybody, I might consider looking the other way.",
+    "ids": [
+      "0126013b:112"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "……改造携帯だよ。\r\nそれで電話をかければ、通話料はかからないし、\r\n契約者も別だから、足もつかない。",
+    "ru": "Переделанный телефон. Плата за звонки\r\nне идёт, договор на другого человека.\r\nСледов не оставляет.",
+    "en": "...Okay. It's a modified cell phone. All calls are free, and since it's under a prepaid contract, none of the data leads back to a single individual.",
+    "ids": [
+      "0126013b:124"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "それを他のヤツに売って商売していたのか。",
+    "ru": "И вы их продавали, значит?",
+    "en": "And you're selling these illegally or something?",
+    "ids": [
+      "0126013b:136"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "だから、コインロッカーを使って取引してたんだよ。\r\n直接受け渡しをしてたら、\r\n警察に現場を押さえられるかもしれないからな。",
+    "ru": "Угу. Не хотели, чтобы нас поймали\nпри передаче товара из рук в руки,\nвот и решили использовать ячейку.",
+    "en": "That's the idea. We didn't wanna chance getting caught in the act of handing over the goods directly, so we thought about using the locker instead.",
+    "ids": [
+      "0126013b:148"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "最近じゃ、呪いのコインロッカーとか\r\n変なウワサのおかげで、\r\nヒトが寄り付かなくて安心してたのによ……",
+    "ru": "А из-за слухов про проклятую ячейку сюда\r\nдавно никто не совался. Мы уже успокоились…",
+    "en": "And thanks to the recent spread of the so-called \"cursed\r\nlockers,\" people have been staying out of our hair. So far\r\nit's worked out great... until you came along.",
+    "ids": [
+      "0126013b:160"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "ちっ……琉球街での商売もこれまでか。\r\n行くぞ、お前ら。",
+    "ru": "Из-за тебя нашему делу в центре Рюкю, считай, конец. Ну, валим отсюда, парни.",
+    "en": "Guess that means our business in Downtown Ryukyu is pretty much boned, thanks to you. Well, let's get outta here, fellas.",
+    "ids": [
+      "0126013b:172"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "（まあ、これで奴らも\r\n　こんなチンケな悪巧みは暫くしないだろう。\r\n　……見逃してやるか。）",
+    "ru": "(Похоже, не скоро они снова устроят здесь мутные сделки. На этот раз спущу им с рук)",
+    "en": "(Guess they won't be making any shady deals around here for a while. I'll let it slide, just this once.)",
+    "ids": [
+      "0126013b:244"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "経験値　２０００　を手に入れた。",
+    "ru": "Получено 2 000 очков опыта.",
+    "en": "You got 2,000 EXP.",
+    "ids": [
+      "0126013b:268"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "ん……",
+    "ru": "Хм?",
+    "en": "Hmm?",
+    "ids": [
+      "0126013b:280"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "ク……クロムさん、アイツです！\r\nアイツが俺たちからコインロッカーのカギをっ!!",
+    "ru": "Х-Хром... Это он! Тот гад,\nчто забрал ключ от ячейки!",
+    "en": "Ch-Chrome... It's him! That's the bastard who took our locker key!",
+    "ids": [
+      "0126013b:292"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "すんませんね。\r\nコインロッカーのカギ、返してもらえませんかね？",
+    "ru": "Извините, не могли бы вы вернуть ключ\r\nот ячейки?",
+    "en": "Hey. I'd appreciate it if you could give us back that locker key, big fella. That locker's reeeeal important to us.",
+    "ids": [
+      "0126013b:304"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "コインロッカーのカギ？\r\nこの携帯電話のことか？",
+    "ru": "Ключ? Вы про этот телефон?",
+    "en": "You mean the one that had this phone inside?",
+    "ids": [
+      "0126013b:316"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "……開けちゃいましたか。\r\nその携帯電話を見られたんじゃ……\r\n無事に済ますわけにはいかない。",
+    "ru": "Открыли, значит. Раз видели телефон,\r\nпросто так не уйдёте.",
+    "en": "...So you opened it. Well, now that you've seen what's\r\ninside... We can't let you go unharmed.",
+    "ids": [
+      "0126013b:328"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "殺してもいい……\r\nその携帯電話、取り戻せやぁぁぁっ!!",
+    "ru": "Прикончите его, если придётся...\nТолько телефон верните!",
+    "en": "Kill him if you have to... Just get that cell phone back!",
+    "ids": [
+      "0126013b:340"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "（赤い風船、しぼんじまったが……\r\n　あのボウズに渡しにいくか）",
+    "ru": "(Красный шарик сдулся...\r\nВсё равно отнесу его мальчику)",
+    "en": "(This balloon is pretty much deflated, but maybe the kid\r\nwill want it anyway.)",
+    "ids": [
+      "0126013d:108"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "あ、あの……\r\nその赤い風船……あなたのでしょうか？",
+    "ru": "Эм... Простите, господин... Это ваш шарик?",
+    "en": "Um... Excuse me, sir... But is that your balloon?",
+    "ids": [
+      "0126013d:120"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "いや……迷子のボウズに頼まれて、\r\n取りに来ただけだ。",
+    "ru": "Нет... Один мальчик потерялся и попросил меня его достать.",
+    "en": "No... Some kid who got lost asked me to get this for him.",
+    "ids": [
+      "0126013d:132"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "この風船がないと、母親に会えないって、\r\n泣いていたんで、放っとけなくてな。",
+    "ru": "Сказал, что без шарика больше не увидит маму. Он так плакал, что я не смог отказать.",
+    "en": "He told me he couldn't see his mom again if he didn't have it. And after seeing him cry the way he did, there's no way I could turn him down.",
+    "ids": [
+      "0126013d:144"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "もしかして……\r\n１０才ぐらいの男の子ですか？",
+    "ru": "А этому мальчику... случайно не лет десять?",
+    "en": "By any chance... Would this child be around ten years old?",
+    "ids": [
+      "0126013d:156"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "あぁ、そうだが……\r\nもしかして、アンタ……",
+    "ru": "Да, примерно... Погодите,\nвы случайно не его мама?",
+    "en": "Yeah, I'd say he's about that age... Wait a minute, you\r\nwouldn't happen to be his mother, would you?",
+    "ids": [
+      "0126013d:168"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "その男の子のところに、\r\n連れて行ってもらえませんでしょうか？",
+    "ru": "Не могли бы вы отвести меня к мальчику?",
+    "en": "Yes, I am! Could you please take me to him?",
+    "ids": [
+      "0126013d:180"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "あぁ、こっちだ。",
+    "ru": "Конечно. За мной.",
+    "en": "Sure. Follow me.",
+    "ids": [
+      "0126013d:192"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "（さっきの男の子か……\r\n　まだ、母親に会えていないようだな）",
+    "ru": "(Тот самый мальчик. Похоже,\nтак маму и не нашёл)",
+    "en": "(That's the kid from before. Looks like he still hasn't\r\nfound his mom.)",
+    "ids": [
+      "01260143:164"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "ひぐっ……\r\nふ……風船が、飛んでっちゃう……",
+    "ru": "Мой... *всхлип* Мой шарик... улетел...",
+    "en": "My... *sniffle* My balloon... flew away...",
+    "ids": [
+      "01260143:176"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "あの赤い風船があれば、お母さんに会えるのか？",
+    "ru": "Значит, если у тебя будет красный шарик, мама тебя найдёт?",
+    "en": "So if you've got that red balloon, your mom can find you?",
+    "ids": [
+      "01260143:188"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "あの赤い風船を持ってたら、\r\n絶対に迎えにくるって……約束してたから……",
+    "ru": "Она обещала меня забрать, если у меня\r\nбудет красный шарик. Обещала...",
+    "en": "She promised that, as long as I had the red balloon, she'd\r\ncome and get me. And she's never broken a promise before.",
+    "ids": [
+      "01260143:200"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "（赤い風船か……）",
+    "ru": "(Красный шарик...)",
+    "en": "(So he needs his red balloon to reunite with his mother...)",
+    "ids": [
+      "01260143:212",
+      "01260143:536"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "ボウズ……あの風船はあきらめろ。\r\nもう飛んでってる。",
+    "ru": "Забудь про шарик. Он давно улетел.",
+    "en": "Forget about that balloon already. It's long gone.",
+    "ids": [
+      "01260143:224"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "あ……風船が……",
+    "ru": "Нет... Не может быть...",
+    "en": "No... It can't be...",
+    "ids": [
+      "01260143:236"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "ひぐっ……お母さん……",
+    "ru": "А-а-а... *всхлип* Мама...",
+    "en": "Waauhhh... *sniffle* Mommy...",
+    "ids": [
+      "01260143:248"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "わかった。\r\n俺が取ってきてやるから、\r\nもう、泣くんじゃない。",
+    "ru": "Ладно. Я принесу его. Больше не плачь.",
+    "en": "All right. I'll tell you what, I'll get that balloon for you\r\nif you dry those tears and stay strong. Can you do that for\r\nme?",
+    "ids": [
+      "01260143:344",
+      "01260143:572"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "ひぐっ……ホ、ホントに？",
+    "ru": "П-правда?..",
+    "en": "*sniffle* Okay... You really think you can find my balloon, mister?",
+    "ids": [
+      "01260143:356",
+      "01260143:584"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "あぁ、まかせろ。\r\nそれじゃ、ここで待ってるんだぞ。",
+    "ru": "Ещё бы. Подожди здесь, я мигом его верну.",
+    "en": "You bet. Wait right here and I'll get it back to you in\r\nno time.",
+    "ids": [
+      "01260143:368"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "うん!!",
+    "ru": "Хорошо!",
+    "en": "Okay!",
+    "ids": [
+      "01260143:380",
+      "01260143:608"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "<Action:Turn_Camera_Up@Adventure><Action:Turn_Camera_Down@Adventure><Action:Turn_Camera_Left@Adventure><Action:Turn_Camera_Right@Adventure>でカメラを動かして、\r\n「赤い風船」を見失わないように追いかけてください。",
+    "ru": "Управляйте камерой с помощью <Action:Turn_Camera_Up@Adventure><Action:Turn_Camera_Down@Adventure><Action:Turn_Camera_Left@Adventure><Action:Turn_Camera_Right@Adventure>, чтобы не\r\nупустить красный шарик из виду.",
+    "en": "Control the camera with the<Action:Turn_Camera_Up@Adventure><Action:Turn_Camera_Down@Adventure><Action:Turn_Camera_Left@Adventure><Action:Turn_Camera_Right@Adventure>\r\nin order to keep track of the red balloon.",
+    "ids": [
+      "01260143:392",
+      "01260143:620"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "（……迷子か？\r\n　神室町に子供が一人なんて）",
+    "ru": "(Потерялся? Ребёнок один в Камурочо...)",
+    "en": "(...Is he lost? A kid that age shouldn't be wandering around town alone.)",
+    "ids": [
+      "01260143:452"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "うわぁぁぁぁん！\r\nふ……風船が、飛んでっちゃうよぉ！",
+    "ru": "А-а-а! Мой... мой шарик улетел!",
+    "en": "Waaah! My... My balloon flew away!",
+    "ids": [
+      "01260143:464"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "どうした？\r\n迷子にでもなったのか？",
+    "ru": "Что случилось, малыш? Ты потерялся?",
+    "en": "What's the matter, little guy? Are you lost?",
+    "ids": [
+      "01260143:476"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "ひぐっ……\r\nふ……風船……\r\nあの風船がないとお母さんに会えない……",
+    "ru": "М-м... Мой шарик... *всхлип* Он улетел...\r\nА без него... Я больше никогда не увижу маму.",
+    "en": "Muh... My balloon... *sniffle* It flew away...\r\nAnd if I don't have it... I'll never see my mommy again.",
+    "ids": [
+      "01260143:488"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "風船？",
+    "ru": "Шарик?",
+    "en": "Why do you need a balloon to see your mom?",
+    "ids": [
+      "01260143:500"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "あれか……",
+    "ru": "Ой, это ведь...",
+    "en": "Oh, is that...",
+    "ids": [
+      "01260143:512"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "迷子になっても……\r\n赤い風船を持ってたら、\r\nお母さんが……来てくれる……から……",
+    "ru": "Даже если потеряюсь, с красным шариком\r\nмама меня найдёт... Обещала...",
+    "en": "Mommy said that if I had a red balloon, she could always\r\nfind me, even if I was really lost... And... and... *sniffle*\r\nWaaaauuuhhh!",
+    "ids": [
+      "01260143:524"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "ボウズ……男なら泣くんじゃない。\r\nたかが風船だろ。",
+    "ru": "Ну, малыш, мужчины не плачут.\r\nЭто ведь всего лишь шарик.",
+    "en": "Stop crying and start acting your age. I'm sure your mother will get you another one if you behave like a good boy.",
+    "ids": [
+      "01260143:548"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "うわぁぁぁぁぁん!!\r\nお、お母さんに……会いたい！",
+    "ru": "А-А-А-А! Хочу к маме!",
+    "en": "WAAAAAAAAHHH! I want my mommy!",
+    "ids": [
+      "01260143:560"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "あぁ、まかせろ。\r\nそれじゃ、ここで待ってるんだぞ。",
+    "ru": "Ещё бы. Подожди здесь, я мигом его верну.",
+    "en": "You bet. Wait right here and I'll have it back to you in\r\nno time.",
+    "ids": [
+      "01260143:596"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "俺が取ってきてやろう",
+    "ru": "Я верну его тебе, малыш",
+    "en": "I'll get it back for you, kid.",
+    "ids": [
+      "01260143:680"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "あの風船はあきらめろ",
+    "ru": "Забудь про шарик",
+    "en": "Forget about it already.",
+    "ids": [
+      "01260143:692"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "俺が取ってきてやろう",
+    "ru": "Я верну его тебе",
+    "en": "I'll get it back for you.",
+    "ids": [
+      "01260143:704"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "男なら泣くんじゃない",
+    "ru": "Не плачь, ты же мужчина",
+    "en": "Stop crying and behave.",
+    "ids": [
+      "01260143:716"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "あ、おじさん。",
+    "ru": "Простите, господин.",
+    "en": "Excuse me, sir.",
+    "ids": [
+      "01260150:88"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "あそこのコインロッカー、使わないほうがいいよ。",
+    "ru": "Вам лучше держаться подальше от этих ячеек.",
+    "en": "You should really stay away from those lockers.",
+    "ids": [
+      "01260150:100"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "……なんのことだ？",
+    "ru": "Почему?",
+    "en": "And why is that?",
+    "ids": [
+      "01260150:112"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "ハルコ、やめなよ。\r\nそういうの言わないほうがいいって。",
+    "ru": "Харуко! Тише... Не надо такого рассказывать.",
+    "en": "Haruko! Shh... You shouldn't say stuff like that.",
+    "ids": [
+      "01260150:124"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "あそこの４４番のコインロッカー、\r\n呪われてるってウワサがあるんだ。",
+    "ru": "Говорят, вон та ячейка номер 44 проклята.",
+    "en": "People say that Locker 44 over there is cursed.",
+    "ids": [
+      "01260150:136"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "夜中にうめき声が聞こえてきたり……\r\nガタガタ音がしたり……",
+    "ru": "По ночам оттуда слышны стоны и лязг.",
+    "en": "People hear groaning and clanging noises coming out of it\r\nat night.",
+    "ids": [
+      "01260150:148"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "あ……すみません。\r\nこの子、ウワサとか好きで……\r\n気にしないでくださいね。",
+    "ru": "Извините, она любит всякие слухи...\r\nНе обращайте внимания.",
+    "en": "I'm sorry. This girl loves to spread silly rumors. Don't\r\ntake her seriously, okay?",
+    "ids": [
+      "01260150:160"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "ほら、もう行こう。\r\n夜になるとコインロッカーから声が聞こえるなんて\r\nウソに決まってるんだから。",
+    "ru": "Пойдём. Не верю, что по ночам\r\nиз ячейки слышатся голоса.",
+    "en": "Let's go, you guys. Everybody knows all that stuff about\r\nhorrific sounds coming out of the locker is all a big lie.",
+    "ids": [
+      "01260150:172"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "（呪いのコインロッカーか……）",
+    "ru": "(Проклятая ячейка, значит... Жутковато)",
+    "en": "(A cursed locker, huh... Spooky.)",
+    "ids": [
+      "01260150:232"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "あ……あ……\r\n俺の……車が……",
+    "ru": "Ох... Моя машина...",
+    "en": "Waugh... *sniffle* My car...",
+    "ids": [
+      "01260155:136"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "ひ……ひぃ……\r\nだから、当たられ屋なんて\r\n止めようって言ったんだよ……",
+    "ru": "Я же говорил, пора завязывать с подставами!",
+    "en": "Aaaaagh! I told you we oughta stop doing hit-and-stops...",
+    "ids": [
+      "01260155:148"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "走ってる車にぶつかって慰謝料を取る\r\n当たり屋ってのは知ってるが、\r\n人にぶつけて修理費を取る当たられ屋ってのは……",
+    "ru": "Слышал, как бросаются под колёса ради денег.\r\nНо чтобы наезжать на людей и требовать\r\nденег за ремонт...",
+    "en": "I've heard of guys who jump in front of cars, but actually trying to run into people? And even demanding repair money?",
+    "ids": [
+      "01260155:160",
+      "01260155:364"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "こ……高級車に乗ってるだけで、\r\nビビル奴らが多いから……\r\n大抵は金を払うってのによ……",
+    "ru": "Ну... Людей обычно пугает дорогая машина. Никто и не спорит... Просто платят.",
+    "en": "Well... people usually get intimidated by the luxury car, so nobody puts up a fight... They usually just pay.",
+    "ids": [
+      "01260155:172",
+      "01260155:376"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "金を払わなかったのは、アンタがはじめてだ。\r\nなんだよ、お前……",
+    "ru": "Ты первый, кто нам не заплатил...\nТы вообще кто такой?",
+    "en": "You're actually the first person who hasn't paid us... What's your deal, anyway?",
+    "ids": [
+      "01260155:184",
+      "01260155:388"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "そうか……\r\nついてなかったな。",
+    "ru": "Видимо, сегодня не ваш день.",
+    "en": "I guess this just isn't your day.",
+    "ids": [
+      "01260155:196",
+      "01260155:400"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "は、はい……すみませんでした。\r\nこれ……ワビですんで。",
+    "ru": "Д-да... Извините. Вот в знак извинения.",
+    "en": "Okay... uh... we apologize. To make up for the trouble we caused, please accept this.",
+    "ids": [
+      "01260155:208",
+      "01260155:412"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "「<Color:8>５万円<Color:Default>」を受け取った",
+    "ru": "Получено <Color:8>50 000 иен<Color:Default>.",
+    "en": "You got <Color:8>50,000 yen<Color:Default>.",
+    "ids": [
+      "01260155:220"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "この車……\r\nレッカーに頼まなくて大丈夫かなぁ……",
+    "ru": "Эвакуатор не понадобится?..",
+    "en": "Sure we shouldn't call a tow truck?",
+    "ids": [
+      "01260155:256"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "経験値　３０００　を手に入れた。",
+    "ru": "Получено 3 000 очков опыта.",
+    "en": "You got 3,000 EXP.",
+    "ids": [
+      "01260155:280",
+      "01260155:448",
+      "01260155:772",
+      "01260182:320",
+      "01260186:240",
+      "012601ab:716",
+      "012601ab:1376"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "ひ……ひぃ……\r\nなんなんだよ……お前……",
+    "ru": "А-а-а! Ты <Italic>кто</Italic> такой?!",
+    "en": "Aaaaagh! Who <Italic>are</Italic> you?",
+    "ids": [
+      "01260155:340"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "だ……だから、当たられ屋なんて\r\n止めようって言ったのに……",
+    "ru": "Я же говорил, пора завязывать с подставами...",
+    "en": "I told you we oughta stop doing hit-and-stops...",
+    "ids": [
+      "01260155:352"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "「<Color:8>３万円<Color:Default>」を受け取った",
+    "ru": "Получено <Color:8>30 000 иен<Color:Default>.",
+    "en": "You got <Color:8>30,000 yen<Color:Default>.",
+    "ids": [
+      "01260155:424"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "おっと……",
+    "ru": "Ого⑬",
+    "en": "Whoa⑬",
+    "ids": [
+      "01260155:532"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "（もうすこしで\r\n　事故になるところだったな……）",
+    "ru": "(Он чуть меня не сбил!)",
+    "en": "(That guy almost hit me!)",
+    "ids": [
+      "01260155:604"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "おうおう!!\r\nテメェ、なにオレの車の前に飛び出してんだ!!",
+    "ru": "Эй! Ты зачем выскочил прямо под мою машину?!",
+    "en": "Hey! The hell are you doing!? Did you guys see how he jumped in front of me!?",
+    "ids": [
+      "01260155:616"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "あ～ぁ、車にキズついちゃったじゃねぇか。\r\n高かったんだぞ、コレ！\r\nどうしてくれんだよ。",
+    "ru": "Ой-ой... Ты, похоже, машину повредил.\r\nЗнаешь, сколько она стоит? Придётся\r\nзаплатить!",
+    "en": "Oh, no... Looks like you damaged the car.\r\nYou have any idea how much this car costs?\r\nYou better pay for this!",
+    "ids": [
+      "01260155:628"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "ぶつかってないのに、\r\nどうやったらキズがつくんだ？",
+    "ru": "Как я мог её повредить, если даже не коснулся?",
+    "en": "How could I have damaged your car if I didn't even touch it?",
+    "ids": [
+      "01260155:640"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "なに口答えしてんの？\r\nこの車、いくらすると思ってんの？\r\nこのキズ直すだけでも５０万はかかるんだぞ。",
+    "ru": "Умника из себя строишь? Ты хоть знаешь, сколько эта машина стоит? Один ремонт обойдётся в 500 000 иен!",
+    "en": "Are you trying to be a wiseass now? You got any idea how much this car is worth? It's gonna cost 500,000 yen just to fix this!",
+    "ids": [
+      "01260155:652"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "あー、なんか首が痛くなってきた。\r\nムチウチかもしれないなぁ……\r\n急ブレーキしたからなぁ。",
+    "ru": "Уф, шея разболелась. Видимо, потянул, когда резко затормозил…",
+    "en": "Ugh, my neck's starting to hurt. I think I might have whiplash⑬I had to slam on the brakes, thanks to him...",
+    "ids": [
+      "01260155:664"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "まぁ……こっちも悪かったと思うからさ。\r\n１０万で示談にしてやるよ。\r\nそれとも……警察に行って、修理費全額払うか？",
+    "ru": "Ладно, мы тоже отчасти виноваты. Можем разойтись за 100 000. А можем пойти в полицию, и тогда заплатишь за всё.",
+    "en": "Well, part of this was our fault. We could settle this for 100,000... or we could go to the cops and you could pay for it all.",
+    "ids": [
+      "01260155:688"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "……いいだろう。\r\n１０万円でいいんだな。",
+    "ru": "Ладно. 100 000 иен, да?",
+    "en": "Fine. 100,000 yen, right?",
+    "ids": [
+      "01260155:700"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "お！　払うってか？\r\n物わかりのいい奴、好きだぜ。",
+    "ru": "О, заплатишь? Люблю понятливых людей.",
+    "en": "Oh, good. You're gonna pay up? Smart move. Always better when we can settle this the easy way.",
+    "ids": [
+      "01260155:724",
+      "01260155:832"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "「<Color:8>１０万円<Color:Default>」を渡した",
+    "ru": "Передано <Color:8>100 000 иен<Color:Default>.",
+    "en": "You handed over <Color:8>100,000 yen<Color:Default>.",
+    "ids": [
+      "01260155:736"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "ひ……ふ……みの……１０枚。\r\nはい、まいどあり。",
+    "ru": "Одна... две... три... Десять купюр.\r\nСпасибо.",
+    "en": "One... two... three... That's ten bills.\r\nThanks.",
+    "ids": [
+      "01260155:748"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "ひ……ふ……みの……\r\nん？　足りねぇぞ……",
+    "ru": "Одна... две... три... А? Не хватает.",
+    "en": "One... two... three... huh?\r\nThis ain't enough.",
+    "ids": [
+      "01260155:844"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "……テメェ、示談で許してやるって\r\n言ってやってんのにヨォォォォッ!!",
+    "ru": "Мы тут пытаемся по-человечески договориться, а ты нам такое подсовываешь?!",
+    "en": "Here we are tryin' to solve this like gentlemen, and you pull this shit on us!?",
+    "ids": [
+      "01260155:856"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "なめたマネしやがって!!\r\n払いたくなるまで、殴りつぶしてやらァァァッ！",
+    "ru": "Думаешь, с нами можно так шутить,\nприятель?! Не хочешь отдавать\nденьги, так мы их из тебя выбьем!",
+    "en": "You think you can mess with us, pal!? Well, if you won't cough up the cash, maybe we'll just beat it out of you!",
+    "ids": [
+      "01260155:868"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "払うわけないだろう。\r\nキズもついてないし、\r\nそのムチウチだって本当かどうか。",
+    "ru": "С чего мне вам платить? Машина цела. А про больную шею с чего я тебе должен верить?",
+    "en": "Why would I pay you? The car isn't damaged. And why should I believe you have whiplash?",
+    "ids": [
+      "01260155:880"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "な……なんだと!!\r\nテメェ、こっちが示談で許してやるって\r\n言ってやってんのにヨォォォォッ!!",
+    "ru": "Чего сказал?! Я ему предлагаю разойтись миром, а он вот как со мной разговаривает?!",
+    "en": "What did you say!? I try and let you off easy, and this is how you treat me!?",
+    "ids": [
+      "01260155:892"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "いい度胸だ!!\r\n払いたくなるまで、殴りつぶしてやらァァァッ！",
+    "ru": "Ну и наглый же ты, гад. Не хочешь отдавать деньги, так я их из тебя выбью!",
+    "en": "You've got guts, jerk. Well, if you won't cough up the cash, I'll just beat it out of you!",
+    "ids": [
+      "01260155:904"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "払わない",
+    "ru": "Не платить",
+    "en": "Don't Pay",
+    "ids": [
+      "01260155:928"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "１０万円払う",
+    "ru": "Заплатить 100 000 иен",
+    "en": "Pay 100,000 Yen",
+    "ids": [
+      "01260155:940"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "（あ……\r\n　風船が……）",
+    "ru": "(Вон он летит...)",
+    "en": "(There it goes...)",
+    "ids": [
+      "0126016f:60"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "携帯電話……？\r\nそうか……",
+    "ru": "Просто телефон? ...А, теперь понятно.",
+    "en": "Just a cell phone? ...Oh, now I see the picture.",
+    "ids": [
+      "01260170:60"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "聞こえていた音や声は、この携帯電話からか。",
+    "ru": "Все эти звуки шли из него.",
+    "en": "All those noises were coming out of this thing.",
+    "ids": [
+      "01260170:72"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "お前……\r\nばあさんから年金をひったくったヤツだな。",
+    "ru": "Это ты, мерзавец, стащил пенсию у старушки?",
+    "en": "You're the jerk who ran off with a sweet old lady's pension, aren't you?",
+    "ids": [
+      "0126017c:60",
+      "01260182:332"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "な……なんだよ、アンタ……",
+    "ru": "Т... ты ещё кто такой?",
+    "en": "Who the hell are you?",
+    "ids": [
+      "0126017c:84"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "いいから、こっちに来い。\r\nばあさんに金を返すんだ。",
+    "ru": "Иди со мной. Вернёшь ей деньги.",
+    "en": "Just come with me. You're gonna give her that money back.",
+    "ids": [
+      "0126017c:96"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "ぎゃっ!!",
+    "ru": "А-а!",
+    "en": "Gah!",
+    "ids": [
+      "01260181:128"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "ね……年金がぁ！\r\nつ、つかまえてぇぇぇぇ!!",
+    "ru": "М-моя пенсия! Ловите его!",
+    "en": "Huh? That was my pension check, you thief! Catch him! Catch hiiim!",
+    "ids": [
+      "01260181:140"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "わかった！\r\nばあさんはそこで待ってろ!!",
+    "ru": "Понял! Бабушка, подождите здесь!",
+    "en": "Got it! You wait right there!",
+    "ids": [
+      "01260181:164"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "待てっ!!",
+    "ru": "Стой!",
+    "en": "Stop!",
+    "ids": [
+      "01260181:176"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "警察に連絡したほうがいいな。",
+    "ru": "Вам лучше обратиться в полицию.",
+    "en": "You're better off calling the police, ma'am.",
+    "ids": [
+      "01260181:200"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "あ……いや……\r\nた、多分なんですが、ひったくっていったのは……\r\nウチの孫でして……",
+    "ru": "Ой, ну... Видите ли, сумку, скорее всего, украл... мой внук.",
+    "en": "Oh, well... As it happens, it's possible the purse-snatcher was... my grandson.",
+    "ids": [
+      "01260181:212"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "はぁ？",
+    "ru": "А?",
+    "en": "Huh?",
+    "ids": [
+      "01260181:224"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "最近、悪い連中とつるんで、\r\nワシにこづかいをせびりに来てたんですわ……",
+    "ru": "Последнее время с дурной компанией связался, всё приходит, деньги у меня выпрашивает.",
+    "en": "Lately he's taken up with a rough crowd, and he keeps comin' by to squeeze me for pocket money.",
+    "ids": [
+      "01260181:236"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "警察に言ったりしたら、\r\nあの子が牢屋に入れられちまいますんで……",
+    "ru": "Если я обращусь в полицию, его посадят... Не могу я так.",
+    "en": "If I tell the police, they'll throw him in jail... and I can't have that.",
+    "ids": [
+      "01260181:248"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "それでも、あれはやりすぎだ。",
+    "ru": "Но согласитесь, это уже слишком.",
+    "en": "Still, you have to admit this has gotten out of hand.",
+    "ids": [
+      "01260181:260"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "あとでワシが言い聞かせますから……\r\nすみませんが……ここは……",
+    "ru": "Я потом сама его образумлю...\r\nПожалуйста, не надо полиции.",
+    "en": "I can't disagree with you there. I'll have a talk with him later, but I'm not sure I can do much more than that... I hope you understand.",
+    "ids": [
+      "01260181:272"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "きっと、アイス屋さんの裏にでも\r\n隠れちょるはずですから。\r\n私が説教しに行ってやりますよってに。",
+    "ru": "Наверное, прячется за лавкой мороженого.\r\nПойду его отругаю.",
+    "en": "Anyway, he's probably hidin' over behind the ice cream shop again. I'll go give him a piece of my mind.",
+    "ids": [
+      "01260181:284"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "ひったくり犯を追う",
+    "ru": "Догнать вора",
+    "en": "Chase the Crook",
+    "ids": [
+      "01260181:356"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "警察に連絡する",
+    "ru": "Вызвать полицию",
+    "en": "Call the Cops",
+    "ids": [
+      "01260181:368"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "は……はひぃぃぃ……\r\nも、もうカンベンして……ください……",
+    "ru": "Пожалуйста, хватит... Простите, ладно?",
+    "en": "Please, I've had enough... I'm sorry, okay?",
+    "ids": [
+      "01260182:104"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "謝るのなら、\r\nさっきのばあさんに謝るんだな。",
+    "ru": "Не передо мной извиняйся. Перед той женщиной, которую обокрал.",
+    "en": "Don't apologize to me. Apologize to the woman you stole from.",
+    "ids": [
+      "01260182:116"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "タ……隆史!!\r\nやっぱり、ここにおったんか！",
+    "ru": "Такаси! Так и знала, что ты здесь!",
+    "en": "Takashi! I knew you'd be here!",
+    "ids": [
+      "01260182:128"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "ば……ばあちゃん!?\r\nどうしてここに……",
+    "ru": "Бабушка?! Как ты меня нашла?",
+    "en": "Grandma!? How'd you find me?",
+    "ids": [
+      "01260182:140"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "アンタ、なにかあったら、\r\nいつもここで泣いちょったやろが。\r\nそれで、見に来てみたんよ。",
+    "ru": "Как что случалось, ты здесь плакал.\r\nВот я и решила заглянуть.",
+    "en": "This has always been your favorite spot to mope and cry whenever anythin' goes wrong. I knew you'd come crawlin' back.",
+    "ids": [
+      "01260182:152"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "なんだ……知ってるのか？",
+    "ru": "Вы... его знаете?",
+    "en": "You... know him?",
+    "ids": [
+      "01260182:164",
+      "01260186:84"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "思ったとおり、ワシの孫じゃ。\r\n身内からひったくるとは……\r\nホントに情けない。",
+    "ru": "Как и думала, мой внук.\r\nКрасть у родных... Стыдоба.",
+    "en": "Oh, heavens yes. He's my grandson. Stealin' from your own flesh and blood, Taka... That's just pitiful.",
+    "ids": [
+      "01260182:176"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "じいさんの船に乗せて、\r\n性根、入れ替えさせちゃる!!\r\nこっち来い！",
+    "ru": "А знаешь что? Отправлю-ка я тебя\nна дедову лодку! Там из тебя\nсделают человека! А ну иди сюда!",
+    "en": "You know what? I'll stick you out on your grandfather's boat! That'll adjust yer attitude, eh? Now get over here!",
+    "ids": [
+      "01260182:188"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "じ……じいちゃんの船!?\r\nそ、それだけは……",
+    "ru": "На... на дедову лодку?! Только не это!",
+    "en": "Granddad's boat? But you know I don't like the ocean!",
+    "ids": [
+      "01260182:200",
+      "01260186:120"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "あんさん、ホントありがとさんな。\r\nこれ……おこづかいな。",
+    "ru": "Спасибо за помощь, молодой человек. Вот вам немного за труды.",
+    "en": "Thanks for the help, young man. Here's a little somethin' for your trouble.",
+    "ids": [
+      "01260182:224",
+      "01260186:144"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "「<Color:8>３０００円<Color:Default>」を受け取った",
+    "ru": "Получено <Color:8>3 000 иен<Color:Default>.",
+    "en": "You got <Color:8>3,000 yen<Color:Default>.",
+    "ids": [
+      "01260182:236",
+      "01260186:156"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "ご、ごめんよ、ばあちゃん！\r\nじいちゃんには言わないでくれよぉ!!",
+    "ru": "П... прости, бабушка! Пожалуйста, только дедушке не говори!",
+    "en": "I'm sorry, Grandma! Just please, don't tell Granddad!",
+    "ids": [
+      "01260182:248"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "な……なんだお前!!\r\nこうなったら……やったらァァァァァッ!!",
+    "ru": "Т... ты ещё кто такой?! Я просто так не сдамся!",
+    "en": "Who the hell are you!? I'm not goin' down without a fight!",
+    "ids": [
+      "01260182:356"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "タ……隆史!!\r\nやっぱり、お前かっ!!",
+    "ru": "Такаси! Так и знала, что это ты!",
+    "en": "Takashi! I knew it was you!",
+    "ids": [
+      "01260186:60"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "ワシの孫じゃ……\r\n最近、悪いヤツらとつきあいはじめて、\r\nこづかいをせびるようになったと思ったら……",
+    "ru": "Мой внук... Связался с дурной компанией,\r\nстал у меня карманные деньги выпрашивать...",
+    "en": "Oh, yes. Taka here is my grandson... He fell in with the wrong crowd and started shakin' people down for pocket money. Guess it was only a matter of time 'til I was next.",
+    "ids": [
+      "01260186:96"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "じいさんの船に乗せて、\r\n性根、入れ替えさせちゃる!!\r\nこっち来い！",
+    "ru": "Отправлю тебя на дедову лодку!\r\nТам уж тебя перевоспитают! Иди сюда.",
+    "en": "What were you thinking stealing from your own flesh and blood!? I'll stick you out on your grandfather's boat! That'll adjust your attitude, eh? Now get over here!",
+    "ids": [
+      "01260186:108"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "ご、ごめんよ、ばあちゃん！\r\nじいちゃんには言わないでくれよぉ!!",
+    "ru": "П... прости, бабушка! Пожалуйста, только дедушке не говори!",
+    "en": "I'm sorry, Grandma!  Just please, don't tell Granddad!",
+    "ids": [
+      "01260186:168"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "きゃっ!!",
+    "ru": "А-а!",
+    "en": "Ahh!",
+    "ids": [
+      "0126018c:60"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "あぁ……すまない。",
+    "ru": "Ой... Извините.",
+    "en": "Oh... Excuse me.",
+    "ids": [
+      "0126018c:72"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "いえ、こちらこそすみません。\r\nおケガは……ございませんでしたか？",
+    "ru": "Нет, это я виновата. Вы не ушиблись?",
+    "en": "No, it was my fault. Are... Are you okay?",
+    "ids": [
+      "0126018c:84"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "あんたこそケガはないか？",
+    "ru": "А вы сами не ушиблись?",
+    "en": "Yeah, I'm fine. Hope I didn't knock into you too hard.",
+    "ids": [
+      "0126018c:96"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "はい、大丈夫です。\r\nあら……きれいなネックレスされてますね。",
+    "ru": "О, нисколько... Кстати, заметила ваше ожерелье. Какое красивое.",
+    "en": "Oh, not at all... And by the way, I couldn't help but notice that necklace you have there. It's lovely.",
+    "ids": [
+      "0126018c:108"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "（なに？　……恋サンゴのネックレスのことか）",
+    "ru": "(Наверное, про коралловое ожерелье любви)",
+    "en": "(She must mean the Coral Love Necklace.)",
+    "ids": [
+      "0126018c:120"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "それでは……これで。",
+    "ru": "Ну, мне, пожалуй, пора...",
+    "en": "Well, guess I should be going...",
+    "ids": [
+      "0126018c:132"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "（ネックレスに興味を示していたな。\r\n　もしかして恋愛運があがったのか……？）",
+    "ru": "(Ожерелье ей понравилось...\r\nМожет, мне теперь в любви везёт?)",
+    "en": "(She actually noticed my necklace... Maybe what that salesman was telling me was true?)",
+    "ids": [
+      "0126018c:144"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "ん……？",
+    "ru": "Хм?..",
+    "en": "Hm...?",
+    "ids": [
+      "0126018c:204"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "やられた!!\r\nさっきの女……スリか！",
+    "ru": "(Вот чёрт! Та женщина ⑬ карманница!)",
+    "en": "...My wallet! That woman must've been a pickpocket!",
+    "ids": [
+      "0126018c:216"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "（５万抜かれてる……\r\n　くそっ……いつのまに……）",
+    "ru": "(Утащила 50 000 иен прямо\nу меня из-под носа...)",
+    "en": "(She just lifted 50,000 yen right out from under my nose...)",
+    "ids": [
+      "0126018c:240"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "「<Color:8>５万円<Color:Default>」を失った",
+    "ru": "Вы потеряли <Color:8>50 000 иен<Color:Default>.",
+    "en": "You lost <Color:8>50,000 yen<Color:Default>.",
+    "ids": [
+      "0126018c:252"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "（恋愛運もあがってなけりゃ、\r\n　金運もあがってないじゃないか。\r\n　このネックレス本当に効能があるのか？）",
+    "ru": "(Ни в любви, ни в деньгах удачи.\r\nОжерелье вообще работает?)",
+    "en": "(So much for being lucky. I'd be improving my luck just throwing this thing away.)",
+    "ids": [
+      "0126018c:264",
+      "0126018c:312"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "（全部やられた……\r\n　ついてないな……まったく。）",
+    "ru": "(Забрала всё... Вот уж не повезло)",
+    "en": "(The only thing she left was the shirt on my back... and I guess my pants, too. But how could I be so careless?)",
+    "ids": [
+      "0126018c:288"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "所持金を失った",
+    "ru": "Вы потеряли все деньги.",
+    "en": "You lost all your money.",
+    "ids": [
+      "0126018c:300"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "もーっ!!\r\nこのネックレス、全然効果ないよ。",
+    "ru": "Говорю вам, это ожерелье вообще не работает!",
+    "en": "I'm telling you, this necklace doesn't work at all!",
+    "ids": [
+      "0126018d:60"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "そうですか……\r\n効果がないとしたら、\r\nあなたに悪霊がついているのかもしれませんね。",
+    "ru": "Вот как... Если не действует,\r\nвозможно, в вас вселился злой дух.",
+    "en": "I see... If you haven't noticed any positive effects, then\r\nit could only mean one thing: you must have been possessed\r\nby an evil spirit.",
+    "ids": [
+      "0126018d:72"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "はぁ？\r\n悪霊……？",
+    "ru": "Что? Злой дух?..",
+    "en": "Wait... That can't be right... How is that even possible...?",
+    "ids": [
+      "0126018d:84"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "恋サンゴのネックレスを購入いただいているので、\r\n特別料金で除霊をいたしますよ。\r\nいかがいたしますか？",
+    "ru": "Раз вы купили наше коралловое ожерелье любви,\r\nмы изгоним духа по особой цене. Как вам?",
+    "en": "Since you've already purchased one of our patent-pending\r\nCoral Love Necklaces, I'd be willing to cleanse that spirit\r\nfor you... at a special discount rate, of course. Well?",
+    "ids": [
+      "0126018d:96"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "……もういいよ！\r\n二度と使うか、こんなネックレス!!",
+    "ru": "...Ни за что! Больше никогда не надену это дурацкое ожерелье!",
+    "en": "...Not a chance! I'm never using this stupid necklace again!",
+    "ids": [
+      "0126018d:108"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "ひ、ひぃぃぃぃぃ……\r\nすんませんでしたぁ……",
+    "ru": "А-а-а-а! Очень извиняюсь!",
+    "en": "Aaaaaagh! I'm so sorry!",
+    "ids": [
+      "012601ab:212"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "な……なんなのよ……\r\nムチャクチャだわ、こんなの……",
+    "ru": "Ох... Какая же катастрофа...",
+    "en": "Ohh... What an absolute disaster...",
+    "ids": [
+      "012601ab:224"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "それで、このネックレス、\r\n本当のところはどうなんだ？",
+    "ru": "Итак, каково же настоящее действие ожерелья?",
+    "en": "Tell me the truth about these necklaces. These claims you've been making are completely bogus, aren't they?",
+    "ids": [
+      "012601ab:236"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "アンタの考えてる通りよ……\r\nこの恋サンゴのネックレスに霊力なんてないわ。",
+    "ru": "Вы верно догадались. Наши коралловые\r\nожерелья любви на самом деле\nникакой силой не обладают...",
+    "en": "It's just as you suspected. Our Coral Love Necklaces don't\r\nactually possess any sort of power...",
+    "ids": [
+      "012601ab:248"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "沖縄の海に沈んでいるサンゴを集めて、\r\nネックレスにしただけ……",
+    "ru": "Просто добываем кораллы в водах\r\nОкинавы и делаем из них ожерелья.",
+    "en": "We simply harvest coral from beneath the Okinawan sea and\r\ncraft it into necklaces.",
+    "ids": [
+      "012601ab:260"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "この田島にしたって、\r\n祈祷師の格好させてるだけで、\r\n本当に霊力の修行をしたわけじゃないわ。",
+    "ru": "Тадзима только одет как жрец.\r\nНикаким духовным практикам он не обучался.",
+    "en": "Tajima here hasn't really gone through any spiritual\r\ntraining either. We just slapped some obscure-looking\r\nbaubles on him for that \"extra-mystical\" touch.",
+    "ids": [
+      "012601ab:272"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "すみませんでした！！！！",
+    "ru": "Простите нас!",
+    "en": "Please... don't send me to the afterlife! I'm begging you!",
+    "ids": [
+      "012601ab:284"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "安易な詐欺商売だな。",
+    "ru": "Примитивное мошенничество.",
+    "en": "So basically you're just a couple of scam artists, huh? I should've known.",
+    "ids": [
+      "012601ab:296"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "これ……\r\nネックレス代と迷惑料……",
+    "ru": "Примите это. Стоимость вашего ожерелья\r\nи немного денег за причинённые неприятности.",
+    "en": "Please take this. It's the purchase price of your necklace,\r\nalong with some money for all the trouble we've caused.",
+    "ids": [
+      "012601ab:308"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "「<Color:8>１０万円<Color:Default>」を受け取った",
+    "ru": "Получено <Color:8>100 000 иен<Color:Default>.",
+    "en": "You got <Color:8>100,000 yen<Color:Default>.",
+    "ids": [
+      "012601ab:320"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "だからってわけじゃないけど……\r\nこのネックレスのこと、\r\n誰にも言わないで欲しいの。",
+    "ru": "...Надеюсь, вы согласитесь\nсохранить это в тайне.",
+    "en": "...I hope you can find it in your heart to keep this under wraps.",
+    "ids": [
+      "012601ab:332"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "確かに、インチキ商品かもしれないけど……\r\nこのネックレスをつけたことで、\r\n勇気が出たって人もいるのよ。",
+    "ru": "Может, товар и обманка, но есть люди,\r\nкоторым с ним стало смелее.",
+    "en": "It may seem like a swindle to you, but this necklace was\r\noriginally meant to give people hope and lift their spirits.",
+    "ids": [
+      "012601ab:344"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "「恋人に告白する勇気をもらった」とか\r\n「仕事が上手くいくようになった」って\r\n信じている人もいるの。",
+    "ru": "Некоторые верят, что он помог признаться\r\nв любви или улучшить дела на работе.",
+    "en": "We've had so many customers tell us it's given them the\r\ncourage to express their feelings of love to someone, or\r\nhelped them get through their day at work...",
+    "ids": [
+      "012601ab:356"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "そんな人たちの心の支え……\r\n奪わないで欲しいの。",
+    "ru": "Прошу, не лишайте их этой надежды.",
+    "en": "Please don't take that magic away from them.",
+    "ids": [
+      "012601ab:368"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "信じて買うかどうかは本人の気持ち次第だからな。\r\nだが店にウソの情報を宣伝するように\r\n促すような真似はやめろ。",
+    "ru": "Верить и покупать или нет ⑬ дело каждого.\r\nНо перестаньте заставлять магазины\r\nрекламировать ложь.",
+    "en": "Well, it's up to the individual if they want to believe a stupid story about some sponge-type creature scrubbed off the ocean floor. But you need to stop forcing shops to lie.",
+    "ids": [
+      "012601ab:380"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "それは……\r\n売るためには仕方ないことなのよ。",
+    "ru": "Но иначе его не продать...",
+    "en": "But if we do that, none of these will sell... and our business would sink to the bottom of the sea!",
+    "ids": [
+      "012601ab:392"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "このネックレスのサンゴ……\r\nこれは本物の沖縄のサンゴだ。\r\n作りもしっかりしていて物自体は悪くない。",
+    "ru": "Коралл настоящий, окинавский.\r\nСделано добротно, вещь неплохая.",
+    "en": "You said the coral in this necklace is authentic Okinawan coral, right? It's actually a pretty nice piece of work.",
+    "ids": [
+      "012601ab:404"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "当たり前よ！\r\n沖縄のサンゴは世界一なんですもの!!",
+    "ru": "Конечно! А коралл Окинавы лучший в мире!",
+    "en": "Of course it is! And Okinawan coral is the best in the world!",
+    "ids": [
+      "012601ab:416"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "だったらちゃんと商品で勝負しろ。\r\nそれでもクレームをつけてくるヤツがいたら、\r\nその時はちゃんと突っ返せばいいだろ。",
+    "ru": "Тогда продавайте за качество.\r\nЕсли будут претензии, отвечайте за товар.",
+    "en": "Then focus on the quality of your product. If you sell it\r\nhonestly without making false claims, you shouldn't have to\r\ndole out any refunds.",
+    "ids": [
+      "012601ab:428"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "じゃあな。",
+    "ru": "Ну, бывайте.",
+    "en": "Well. So long.",
+    "ids": [
+      "012601ab:452"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "……ちょっと待って！",
+    "ru": "Подождите!",
+    "en": "Wait!",
+    "ids": [
+      "012601ab:464"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "何だ？",
+    "ru": "Что такое?",
+    "en": "What is it?",
+    "ids": [
+      "012601ab:476"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "ありがとう。\r\nこれからは気持ちを入れ替えてやってみるわ。\r\nちゃんとしたアクセサリーブランドとしてね。",
+    "ru": "Спасибо. Я изменю подход.\r\nБуду продавать украшения как честный бренд.",
+    "en": "I wanted to say thank you. You've given me the courage to\r\ntry this from a whole new angle... as an honest, everyday\r\nlife accessory.",
+    "ids": [
+      "012601ab:488"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "ああ。新しい商品ができたら、教えてくれ。\r\nじゃあな。",
+    "ru": "Хорошо. Сообщите, когда будет новый товар.",
+    "en": "Sure. I'll be looking forward to when it hits the shelves.",
+    "ids": [
+      "012601ab:500"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "お待ちしておりました。\r\n除霊をなさりに来られたのですね。\r\n５万円でお受けいたしますが……",
+    "ru": "Мы вас ждали. Вы на изгнание духа,\r\nда? Это будет стоить 50 000 иен.",
+    "en": "We've been waiting for you. You're here for the exorcism,\r\naren't you? It'll cost 50,000 yen.",
+    "ids": [
+      "012601ab:524"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "……じゃあ、\r\n除霊とやらをしてもらおうか。",
+    "ru": "Пожалуй, лучше избавиться\nот того, что меня преследует.",
+    "en": "I guess I'd better get rid of whatever's plaguing me.",
+    "ids": [
+      "012601ab:536",
+      "012601ab:1196"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "では、お布施として、\r\n５万円をいただきますね。",
+    "ru": "Хорошо. За эту священную услугу потребуется\r\nпожертвование в 50 000 иен.",
+    "en": "Very well. We require an offering of 50,000 yen for this\r\nsacred service.",
+    "ids": [
+      "012601ab:548",
+      "012601ab:1208"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "おっと……\r\n手持ちが足りないようだな。",
+    "ru": "Ох... Кажется, денег не хватает.",
+    "en": "Oops... Looks like I'm short on cash.",
+    "ids": [
+      "012601ab:572",
+      "012601ab:1232"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "そうですか？\r\nでは、お待ちしておりますから、\r\nいつでもお越しくださいね。",
+    "ru": "Вот как? Будем ждать вас снова.",
+    "en": "I see. Well, you can come seek spiritual deliverance from us\r\nat any time... provided you have the means, of course.",
+    "ids": [
+      "012601ab:584",
+      "012601ab:1244"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "それでは……\r\n除霊を行いますね。\r\n心を静かにして、目をつぶってください。",
+    "ru": "Теперь начнём... Прошу вас закрыть глаза и\r\nрасслабиться...",
+    "en": "Now, let us begin... I ask you to close your\r\neyes, and relax your mind...",
+    "ids": [
+      "012601ab:608",
+      "012601ab:1268"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "むむむむむむ……\r\n悪霊退散!!",
+    "ru": "М-м-м-м...\r\nЗлой дух, прочь!",
+    "en": "Mmmmmmmm... mum... mum... mum...\r\nCOME OUT, YOU WICKED, WICKED SPIRIT, YOU!",
+    "ids": [
+      "012601ab:632",
+      "012601ab:1292"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "はい、除霊できました。\r\nこれで、恋サンゴのネックレスの効力が\r\n最大限に発揮されるでしょう。",
+    "ru": "Дух изгнан. Теперь сила кораллового ожерелья\r\nлюбви проявится в полной мере.",
+    "en": "You have now been purged of all evil. Wasn't that easy?\r\nNow you should be able to feel the full effects of your\r\nCoral Love Necklace.",
+    "ids": [
+      "012601ab:656",
+      "012601ab:1316"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "はい、ありがとうございました。\r\nまたなにかありましたら、\r\n事務所までお越しくださいね。",
+    "ru": "Спасибо, что обратились к нам. Если возникнут\r\nдругие проблемы, заходите в любое время.",
+    "en": "Thank you for your patronage. Feel free to drop by anytime\r\nif you experience any further issues.",
+    "ids": [
+      "012601ab:680",
+      "012601ab:1340"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "（本当に……\r\n　これで運がよくなったのか……？）",
+    "ru": "(И вправду теперь удача на моей стороне?..)",
+    "en": "(Somehow I don't feel any... less possessed.)",
+    "ids": [
+      "012601ab:692",
+      "012601ab:1352"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "そんなことはいいから、\r\nこのネックレスを返品してくれ。",
+    "ru": "Забудьте. Я здесь, чтобы вернуть ожерелье и получить деньги обратно.",
+    "en": "Forget it. I'm here to return this necklace for a refund.",
+    "ids": [
+      "012601ab:740",
+      "012601ab:1400"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "こういったケースの場合はお受け致しかねます。\r\n商品に問題があるなら、返金いたしますが、\r\n問題があるのは、お客様の悪霊の方なのですから。",
+    "ru": "Боюсь, в данном случае мы не можем. Мы рады\r\nвозмещать стоимость некачественного товара,\r\nно корень вашей проблемы явно злой дух.",
+    "en": "I'm afraid we can't do that in this case. We're happy to\r\nprovide refunds for faulty merchandise, but the root of this\r\nproblem is clearly an evil spirit.",
+    "ids": [
+      "012601ab:752",
+      "012601ab:1412"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "ワケのわからんことはいい。\r\nインチキ商品だから返すって言ってるんだ。",
+    "ru": "Перестаньте водить меня за нос\r\nи верните деньги. Можете забрать\nсвою бесполезную побрякушку.",
+    "en": "Stop giving me the runaround and give me my money instead.\r\nYou can have your worthless trinket back.",
+    "ids": [
+      "012601ab:764",
+      "012601ab:1424"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "しつこいわねぇ……\r\nお客さんがお帰りよ!!\r\n外まで案内してさしあげて！",
+    "ru": "Какой настойчивый... Господа!\r\nКлиент уходит. Проводите его!",
+    "en": "My, aren't you persistent...\r\nGentlemen, it seems we have a \"dissatisfied customer\" on our\r\nhands... I'd appreciate it if you \"showed him to the door\"!",
+    "ids": [
+      "012601ab:776",
+      "012601ab:1436"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "オラ！\r\n仕事の邪魔なんだよ!!\r\nさっさと出て行けよな！",
+    "ru": "Эй! Мешаешь работе! Убирайся отсюда!",
+    "en": "You interfering with our business, tough guy!?\r\nWell, I suggest you be more appreciative of all the hard\r\nwork that went into making this necklace... and get gone!",
+    "ids": [
+      "012601ab:860",
+      "012601ab:1520"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "なんだと……",
+    "ru": "Что?",
+    "en": "Not without my money.",
+    "ids": [
+      "012601ab:872",
+      "012601ab:1532"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "痛い目に合わないとわからねぇのか!?\r\nケガしてもしらねぇぞ！\r\nこのボケがァッ!!",
+    "ru": "Без боли не понимаешь?!\r\nСам напросился, придурок!",
+    "en": "Okay... I asked you nicely! Now I'm gonna have to go\r\nhermatypic on your ass... and bury your remains in a reef!",
+    "ids": [
+      "012601ab:884",
+      "012601ab:1544"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "すまない……\r\nちょっと出直しさせてもらう。",
+    "ru": "Извини. Может, в следующий раз.",
+    "en": "Sorry. Maybe next time.",
+    "ids": [
+      "012601ab:908",
+      "012601ab:1568"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "あら、そうですか？\r\nでは、お待ちしておりますから、\r\nいつでもお越しくださいね。",
+    "ru": "Полностью понимаю. Вы можете вернуться в любое\r\nвремя.",
+    "en": "I understand completely. You're welcome to come back\r\nat any time.",
+    "ids": [
+      "012601ab:920",
+      "012601ab:1580"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "それで……\r\n恋サンゴのネックレスがどうかいたしまたか？",
+    "ru": "Итак, что вы хотели узнать о наших\r\nкоралловых ожерельях любви?",
+    "en": "So, what is it you wanted to know about our\r\nCoral Love Necklaces?",
+    "ids": [
+      "012601ab:944"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "恋愛運と金運が良くなるとか言われて\r\n買ったんだが、それ……本当か？",
+    "ru": "Сказали, что эта вещь принесёт удачу в любви\r\nи деньгах. Есть в этом хоть капля правды?",
+    "en": "I was told this thing would bring me luck with love and\r\nmoney, but is there any truth to that?",
+    "ids": [
+      "012601ab:956"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "えぇ、もちろんですよ。\r\n全国からお礼の手紙やメールを\r\nたくさんいただいております。",
+    "ru": "Разумеется. Мы получили бесчисленное\r\nмножество благодарственных писем\nи сообщений со всей Японии.",
+    "en": "Of course there is. We've received countless thank-you\r\nletters and emails from all over Japan.",
+    "ids": [
+      "012601ab:968"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "どうも信用ならねぇな……",
+    "ru": "...Что-то не верится.",
+    "en": "...Somehow I don't buy that.",
+    "ids": [
+      "012601ab:980"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "お客様は、恋愛運と金運が良くなりませんでしたか？\r\nそれでしたら大変申し訳ありません。",
+    "ru": "Вам не повезло в любви и деньгах?\r\nТогда приносим свои извинения.",
+    "en": "Haven't your finances and romantic opportunities risen drastically since your purchase? If not, then might I suggest holding out a little while longer?",
+    "ids": [
+      "012601ab:992"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "ただし当社の調査では、\r\nご購入者様の９９％以上の方に「効果があった」と\r\n仰っていただいてますので。",
+    "ru": "По нашим данным, более 99 процентов покупателей\r\nговорят, что ожерелье им помогло.",
+    "en": "You see, statistics compiled by our data analysts have shown\r\nthat over 99％ of our customers are completely satisfied\r\nwith our product.",
+    "ids": [
+      "012601ab:1004"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "ご返品ということでしたら、\r\n喜んで対応させていただきます。",
+    "ru": "Если хотите возврата денег, с радостью поможем.",
+    "en": "If it is indeed a refund you want, we'll be more than happy\r\nto assist you.",
+    "ids": [
+      "012601ab:1016"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "ですが、その前に……\r\nよもや、と思いますが……\r\nもし効果が出ない可能性があるとすれば……",
+    "ru": "Но перед этим... Возможно, есть причина,\r\nпочему оно не подействовало...",
+    "en": "But before that... I do feel obligated to tell you why you haven't noticed any of its trademark effects.",
+    "ids": [
+      "012601ab:1028"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "……な、なんだ？",
+    "ru": "Послушаем.",
+    "en": "Let's hear it.",
+    "ids": [
+      "012601ab:1040"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "それは、あなた様に何か良くない\r\n“霊”がとりついているのかもしれませんね。",
+    "ru": "Возможно, к вам привязался\nкакой-то недобрый дух.",
+    "en": "It's very possible that you have an evil spirit corrupting\r\nyour natural energies.",
+    "ids": [
+      "012601ab:1052"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "はぁ？　霊だと？",
+    "ru": "А? В смысле, я одержим?",
+    "en": "Huh? You mean I'm possessed?",
+    "ids": [
+      "012601ab:1064"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "田島先生！\r\nちょっと来ていただけますか？",
+    "ru": "Тадзима-сэнсэй! Не подойдёте на минутку?",
+    "en": "Tajima-sensei! Would you kindly come here for a moment?",
+    "ids": [
+      "012601ab:1076"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "はい、なんでしょうか？",
+    "ru": "Конечно. Что здесь случилось?",
+    "en": "Certainly. What seems to be the matter here?",
+    "ids": [
+      "012601ab:1100"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "この方……ネックレスの効果が出ないそうなの。\r\nちょっと霊視してもらえますか？",
+    "ru": "Этому клиенту ожерелье не помогло.\r\nНе посмотрите, нет ли на нём духов?",
+    "en": "Our customer hasn't experienced any of the amazing benefits\r\nour product has to offer. Perhaps you could examine him?",
+    "ids": [
+      "012601ab:1112"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "わかりました……\r\nでは……",
+    "ru": "Понял... Тогда приступим.",
+    "en": "Ah. Then I shall begin the cleanse immediately.",
+    "ids": [
+      "012601ab:1124"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "むむむむむむ……",
+    "ru": "М-м-м-м... Ам... Ам... Ам...",
+    "en": "Mmmmmmmm... mum... mum... mum...",
+    "ids": [
+      "012601ab:1148"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "確かに……悪霊がついていますね。\r\n恋サンゴのネックレスの霊力を嫌う悪霊が\r\n悪さをしているようです。",
+    "ru": "Действительно, есть злой дух.\r\nОн враждебен силе кораллового ожерелья\r\nи, похоже, вредит вам.",
+    "en": "Oh, he's got an evil spirit, all right. Big one, too.\r\nI sensed it bears a deep hatred of the love coral's\r\nunquestionable spiritual properties.",
+    "ids": [
+      "012601ab:1172"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "もしよろしければ、\r\n田島先生に除霊をしてもらいませんか？\r\n今なら、５万円でお受けいたしますが……",
+    "ru": "Хотите, Тадзима-сэнсэй изгонит злого духа?\r\nСейчас это стоит 50 000 иен.",
+    "en": "If you like, Tajima-sensei could rip that evil spirit\r\nright out of you. We're offering this service at a\r\nspecial price of 50,000 yen today.",
+    "ids": [
+      "012601ab:1184"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "除霊してもらう",
+    "ru": "Изгнать злого духа",
+    "en": "Get Exorcised",
+    "ids": [
+      "012601ab:1604",
+      "012601ab:1640"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "ネックレスを返品する",
+    "ru": "Вернуть ожерелье",
+    "en": "Return the Necklace",
+    "ids": [
+      "012601ab:1616",
+      "012601ab:1652"
+    ]
+  },
+  {
+    "i": 278,
+    "ja": "いったん出直す",
+    "ru": "Вернуться позже",
+    "en": "Come Back Later",
+    "ids": [
+      "012601ab:1628",
+      "012601ab:1664"
+    ]
+  },
+  {
+    "i": 279,
+    "ja": "ジイさん、なに黙ってんのよ。\r\n別に金を出せとか、言ってんじゃねぇだろ。",
+    "ru": "Дед, чего молчишь?\r\nМы ведь не требуем денег, а?",
+    "en": "What's the matter, grandpa? Speak up! It ain't like we're tryin'\r\nto mug you or nothin'. We're real upstanding youth, see.",
+    "ids": [
+      "012601b2:72"
+    ]
+  },
+  {
+    "i": 280,
+    "ja": "おい……\r\nなにやってるんだ。",
+    "ru": "Эй... Вы что творите?",
+    "en": "Hey... What do you think you're doing?",
+    "ids": [
+      "012601b2:84"
+    ]
+  },
+  {
+    "i": 281,
+    "ja": "ちっ……\r\nおい、行こうぜ。",
+    "ru": "Чёрт... Надо валить.",
+    "en": "Dammit... We gotta bounce.",
+    "ids": [
+      "012601b2:96"
+    ]
+  },
+  {
+    "i": 282,
+    "ja": "あぁ……\r\nなんだよ、いいカモかと思ったのによ。",
+    "ru": "А я думал, лёгкая добыча.",
+    "en": "And I thought for sure we had that old dude in the bag, too.",
+    "ids": [
+      "012601b2:120"
+    ]
+  },
+  {
+    "i": 283,
+    "ja": "大丈夫か？",
+    "ru": "Ты в порядке?",
+    "en": "You okay?",
+    "ids": [
+      "012601b2:156"
+    ]
+  },
+  {
+    "i": 284,
+    "ja": "すまんかったな。\r\nアイツら、どうにもしつこくて……",
+    "ru": "Да. Спасибо вам. Они никак не хотели оставить меня в покое.",
+    "en": "I am. Thank you for that. They just wouldn't leave me alone.",
+    "ids": [
+      "012601b2:168"
+    ]
+  },
+  {
+    "i": 285,
+    "ja": "なにかされたのか？",
+    "ru": "Они вам что-то сделали?",
+    "en": "You still look worried. Is there something wrong?",
+    "ids": [
+      "012601b2:180"
+    ]
+  },
+  {
+    "i": 286,
+    "ja": "いや……歩き疲れただけだよ。\r\n神室町には、ひさしぶりに来たんでな。",
+    "ru": "Нет-нет... Просто немного выдохся,\r\nвот и всё. Давно не бывал в этом городе.",
+    "en": "No, no... I'm just a little pooped out, that's all.\r\nIt's been quite some time since I was back in this town.",
+    "ids": [
+      "012601b2:192"
+    ]
+  },
+  {
+    "i": 287,
+    "ja": "この街に来るのは６０年以上ぶりだよ。\r\n戦後の闇市の頃以来だからな……",
+    "ru": "Больше шестидесяти лет здесь не бывал.\r\nЕщё со времён послевоенного чёрного рынка.",
+    "en": "In fact, it's been more than sixty years... Back in the\r\npostwar days, this place was one big black market.",
+    "ids": [
+      "012601b2:204"
+    ]
+  },
+  {
+    "i": 288,
+    "ja": "そうだ……\r\nちょっと聞きたいんだが、\r\nこのあたりに<Color:7>すっぽん通り<Color:Default>ってのはあるかい？",
+    "ru": "Кстати... Я хотел кое-что спросить. Не слышали ли вы про <Color:7>улицу Суппон<Color:Default> где-то здесь?",
+    "en": "Which reminds me... There's something I'd like to ask you. Would you happen to have heard of a <Color:7>Suppon Street<Color:Default> somewhere around here?",
+    "ids": [
+      "012601b2:216"
+    ]
+  },
+  {
+    "i": 289,
+    "ja": "すっぽん通り？",
+    "ru": "Улица Суппон?",
+    "en": "Suppon Street?",
+    "ids": [
+      "012601b2:228"
+    ]
+  },
+  {
+    "i": 290,
+    "ja": "あぁ、すっぽん通りにある\r\n「人生」って名前の飲み屋に用があって\r\n神室町まで来たんだ。",
+    "ru": "Да. Есть у меня дело в баре на улице Суппон,\r\nназывается «Дзинсэй». Думал, знаю, где он...",
+    "en": "Yeah. I've got some business with a bar on Suppon Street,\r\ngoes by the name of Jinsei. I thought I knew where it was...",
+    "ids": [
+      "012601b2:240"
+    ]
+  },
+  {
+    "i": 291,
+    "ja": "だが……こうも街が変わってたんじゃ、\r\nどうにも勝手がいかなくてな……\r\n歩き過ぎて、足も思うように動かなくて……",
+    "ru": "Город так изменился, что не ориентируюсь.\r\nМного ходил, ноги совсем устали.",
+    "en": "But damn if this place hasn't changed in sixty years! I feel\r\nlike a complete newcomer. Not to mention I've been walking\r\nso much, I can barely stand...",
+    "ids": [
+      "012601b2:252"
+    ]
+  },
+  {
+    "i": 292,
+    "ja": "あんたの親切に乗っかるようで悪いが……\r\nすっぽん通りの「人生」って店を見かけたら、\r\n教えに来てもらえないかな。",
+    "ru": "Не хочется злоупотреблять вашей добротой,\r\nно не могли бы вы найти «Дзинсэй» на улице\r\nСуппон и объяснить, как туда дойти?",
+    "en": "I hate to take advantage of your kindness, but do you think\r\nyou could find me that Jinsei place on Suppon Street and let\r\nme know how to get there?",
+    "ids": [
+      "012601b2:264"
+    ]
+  },
+  {
+    "i": 293,
+    "ja": "私はもうすこし、\r\nここで休ませてもらうから。",
+    "ru": "Мне нужно ещё немного здесь отдохнуть.",
+    "en": "I need to rest here a little longer.",
+    "ids": [
+      "012601b2:276"
+    ]
+  },
+  {
+    "i": 294,
+    "ja": "（すっぽん通りの「人生」か……）",
+    "ru": "(Значит, ищу «Дзинсэй» на улице Суппон...)",
+    "en": "(So, I'm looking for a Jinsei on Suppon Street...)",
+    "ids": [
+      "012601b2:288"
+    ]
+  }
+]

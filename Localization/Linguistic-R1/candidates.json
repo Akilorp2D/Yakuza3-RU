@@ -1,0 +1,2152 @@
+[
+  [
+    "wdr_en/msg/uid000200b7.msg",
+    200,
+    "Это человек, который стрелял в Дайго и Накахару⑬владельца земли,\r\nкоторую хотят выкупить под курорт.",
+    "This is the man who shot Daigo and Nakahara⑬the man\r\nwho owns the land targeted by the resort deal.",
+    "大吾……　それとリゾートの買収候補地の土地を\r\n持っていた名嘉原という男を撃った犯人だ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid000201f4.msg",
+    208,
+    "Нажмите <Action:Button_R3@Adventure>, чтобы включить вид от первого лица. Осматривайтесь с помощью <Action:Turn_Camera_Up@Adventure><Action:Turn_Camera_Down@Adventure><Action:Turn_Camera_Left@Adventure><Action:Turn_Camera_Right@Adventure>. Так можно лучше рассмотреть окружающие предметы⑬это особенно полезно при поиске.\n\nНайдите потерянный поблизости ключ в режиме от первого лица.",
+    "Press <Action:Button_R3@Adventure> to enter first-person mode.\r\nUse the <Action:Turn_Camera_Up@Adventure><Action:Turn_Camera_Down@Adventure><Action:Turn_Camera_Left@Adventure><Action:Turn_Camera_Right@Adventure> to look around.\r\nYou can get a good look at things in this mode⑬\r\nuseful when you're searching for something.\r\n\r\nUse first-person mode to find the key that's\r\nbeen dropped somewhere in the area.",
+    "<Action:Button_R3@Adventure>を押すと「主観モード」になります。\r\n<Action:Turn_Camera_Up@Adventure><Action:Turn_Camera_Down@Adventure><Action:Turn_Camera_Left@Adventure><Action:Turn_Camera_Right@Adventure>で視点を動かすことができます。\r\nこのモード⑬では、じっくりと見ることができるので、\r\nなにかを探すときに有効です。\r\n\r\n主観モードで、このあたりに落ちている\r\n「カギ」を見つけてください。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid000201f4.msg",
+    268,
+    "Нет⑬я уже везде искала.",
+    "No⑬and I've looked everywhere.",
+    "はい……落ちてそうな場所は、\r\nだいたい探したんですけど……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid000203ad.msg",
+    928,
+    "Влюбился⑬это значит…",
+    "Well, you're at the age that boys start⑬",
+    "恋わずらいってのはだな……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid000203bc.msg",
+    2412,
+    "За один мяч можно получить 0⑬150 очков.\r\nПопадание в лунку первым ударом⑬300 очков.",
+    "Each shot is worth between 0 to 150 points⑬depending how close to the hole it gets⑬while a hole-in-one is worth 300 points.",
+    "１球につきポイントは０～１５０です。\r\nホールインワンは３００点となっております。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0002072b.msg",
+    156,
+    "Если что-то случится, я позвоню в полицию. Мне не нужна\r\nпомощь якудза⑬и уж точно не нужна помощь сына, если он\r\nсебя таковым считает!",
+    "I'll call the police if I'm in trouble. I don't need help\r\nfrom the yakuza⑬and I certainly don't need help\r\nfrom my son if that's what he considers himself!",
+    "困った時は警察に助けてもらえばいい。\r\nとにかくワシは絶対に極道もんとは\r\n関わりたくないんだ。　たとえ息子と言えどもな……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00020793.msg",
+    240,
+    "Но мне надо отнести всё это в ломба⑬То есть... Сама виновата, что сглупила. Будет стыдно тащить тебя с собой!",
+    "But I need to take all this to the pawn sh⑬ I mean, it's my fault for being such a dummy. I'd feel bad if I dragged you along!",
+    "だってこのお土産を質屋に……\r\nううん、私がうっかり忘れ物しただけなのに、\r\n秋元君にまで来てもらうなんて悪いわ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00020794.msg",
+    1208,
+    "А? Но я же уже заложи⑬То есть... Надену это для тебя, когда вернёмся в Токио!",
+    "Huh? But I already pawned⑬ I mean... I'll put it on for you once we get back to Tokyo!",
+    "え？　だってアレは質屋に……\r\nううん。　じゃあ今度東京に戻ったらするわ！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00020935.msg",
+    268,
+    "Что?! Это⑬Это правда, Хирано-сан?!",
+    "What!? Is that⑬ Is that true, Hirano-san!?",
+    "え!?\r\n……そ、そうなの、広野さん!?",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid002009cc.msg",
+    2820,
+    "В этой стойке накапливается пыл, но вы не можете двигаться и уязвимы для атак. Выбирайте подходящий момент⑬можно использовать с разными приёмами!",
+    "This will let you build up Heat, but leave you unable to move and vulnerable to enemy attacks. Recovery Stance can be used with many different moves and skills⑬give it a try!",
+    "この状態ではヒートが溜まりますが、\r\n動けないので、隙になります。\r\n使い所が大事なテクニックです。\r\n様々な攻撃で残心が可能です。試してみてください。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid002009cc.msg",
+    3072,
+    "Хм, три приёма⑬я выучил их наизусть, обучить нетрудно.",
+    "Teaching the techniques themselves is no problem⑬I know them like the back of my own hand. The problem lies in the tradition of teaching these techniques.",
+    "うむ……三つの奥義なんじゃがの。\r\n奥義の内容はワシの体に染み込ませておるゆえ\r\n教えるのに問題はない。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid002009cc.msg",
+    3576,
+    "В этой стойке накапливается пыл, но вы не можете двигаться и уязвимы для атак. Выбирайте подходящий момент⑬можно использовать с разными приёмами!",
+    "This will let you build up Heat, but leave you unable to move and vulnerable to enemy attacks. Recovery Stance can be used with many different moves and skills⑬give it a try!",
+    "この状態ではヒートが溜まりますが、\r\n動けないので、隙になります。\r\n使い所が大事なテクニックです。\r\n様々な攻撃で残心が可能です。試してみてください。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00200a47.msg",
+    164,
+    "Спасибо! Ой, пора возвращаться в заведение.\r\nПриходи ещё⑬в следующий раз как клиент!",
+    "Thank you for everything! Oops! I'd better get back inside. My boss is gonna be pissed... But feel free to come back to visit⑬as a customer next time!",
+    "ありがとうよ！\r\nおっとそろそろ店の方に戻らなきゃな。\r\nまた来てくれ！　今度は客としてな！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00260045.msg",
+    848,
+    "Для начала как насчёт ста тысяч⑬нет, миллиона иен⑬в счёт возмещения ущерба!",
+    "For starters, how 'bout a hundred thousand⑬no, a million yen⑬for compensation!",
+    "そ……そうだな！\r\n慰謝料１０万……いや、１００万で許したる!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00260059.msg",
+    244,
+    "Чё⑬Уходите, что ли? Сраные трусы!",
+    "Wha⑬ Walkin' away, are ya? Fuckin' wusses!",
+    "へっ！\r\nザマァねぇぜ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00260136.msg",
+    84,
+    "Ч... Что?! Не может быть... Кажется⑬кажется, я их выронил...",
+    "Wh...What!? No way... I think⑬I think I dropped it...",
+    "あ……あれ!?\r\nもしかして……全部、落としちゃったかも……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid002601e6.msg",
+    516,
+    "А ведь вы правы! Если я умру⑬это уже конец.",
+    "Hey, you're right! If I die⑬I'm dead.",
+    "そ……そうですね!!\r\n死んだら終わりですもんね。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00260204.msg",
+    108,
+    "Кирю-сан... Не надо заходить так далеко. Пожалуйста⑬пощади его...",
+    "Kiryu-san... You don't have to go that far. Please⑬have mercy on him...",
+    "桐生さん……\r\n息子をここまで追い込んだのは俺の責任だ……\r\nもう……勘弁してやってくれ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00260220.msg",
+    96,
+    "Вместе с ним честь и право носить сам символ Смертельного Боулера⑬вот эту причёску афро.",
+    "With it comes honor, and the right to wear the very symbol of \"Death Bowler\"⑬this afro.",
+    "デスボウラーの象徴……\r\nこのアフロをあんたに譲るよ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00260231.msg",
+    268,
+    "Это тоже твоё. Ты ведь погасил долг Масахико? Спасибо за это. Я немного добавил⑬за хлопоты.",
+    "This is yours, too. You covered Masahiko's debt, didn't you? Thank you for that. I've added a little⑬for your trouble.",
+    "それと……これ。\r\nマサヒコの借金、立て替えてくれてたんだろ。\r\nホントにありがと。　ちょっと足しといたから。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00260231.msg",
+    652,
+    "Это тоже твоё. Ты ведь погасил долг Масахико? Спасибо за это. Я немного добавил⑬за хлопоты.",
+    "This is yours, too. You covered Masahiko's debt, didn't you? Thank you for that. I've added a little⑬for your trouble.",
+    "それと……これ。\r\nマサヒコの借金、立て替えてくれてたんだろ。\r\nホントにありがと。　ちょっと足しといたから。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00260233.msg",
+    264,
+    "Ладно. Пожалуй, сыграю роль второго плана в главном представлении твоей жизни⑬ради твоей бабушки, сам понимаешь.",
+    "Okay. I suppose I'll take a supporting role in the performance of your lifetime⑬for your grandmother's sake, you understand.",
+    "よし。\r\nそれじゃお前の一世一代の芝居に乗ってやろう。\r\nお前の婆ちゃんのためだぞ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0009.msg",
+    14844,
+    "А кофеин наоборот⑬бодрит.",
+    "She also said that caffeine's just the opposite⑬it brings you up.",
+    "それで、カフェインは逆に\r\n高揚効果があるんだって……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c000a.msg",
+    15664,
+    "На меня сегодня девушка с работы наехала:\r\n«Ты хоть умеешь говорить „прости“?»",
+    "One of the other hostesses got mad at me today. She was like, \"Does the word 'sorry' even exist in your vocabulary?\"",
+    "今日、お店の子に怒られたの。\r\n“あんた、ごめんなさいって言えないの？”\r\nって言われて。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0016.msg",
+    3796,
+    "Только пить я не могу⑬ни капли!",
+    "Only downside is, I can't drink⑬not even a sip!",
+    "けど全然お酒飲まれへんねん。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0016.msg",
+    4276,
+    "Ты не в моём вкусе⑬совсем не в моём⑬но от тебя\r\nхотя бы не хочется отодвинуться.",
+    "Don't take that to mean much⑬you ain't even close to being my type⑬yet you don't give off any bad vibes, either.",
+    "アタシのタイプとは違うけど、\r\n嫌な感じはせぇへんな。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0016.msg",
+    7204,
+    "За два часа до срока накидала проект⑬с виду хоть на выставку⑬\r\nи его выбрали! <Color:7>⑮<Color:Default>",
+    "So I whipped up some documents in the span of two hours⑬real professional-like, might I add⑬and that's what got picked! <Color:7>⑮<Color:Default>",
+    "２時間前にササっと作って出したんですけど、\r\nそしたらそれが採用されてしまったんや<Color:7>⑮<Color:Default>",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0016.msg",
+    11980,
+    "Его уже положили в тарелку⑬не спросив меня⑬и маринад успел попасть в карри.",
+    "Well, since they so graciously dumped an entire mountain of rakkyo on there⑬without me asking⑬the curry was already drenched in pickle goo by the time I picked 'em off.",
+    "すでに乗ってきてる時点で、\r\nカレーにらっきょうの汁とかついてるやん。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0016.msg",
+    13828,
+    "Я встречаю его в Камурочо⑬и каждый раз именно с тобой!",
+    "I only bump into him whenever I'm in Kamurocho⑬specifically, whenever I'm with you!",
+    "<Color:7>神室町で、\r\nしかも桐生さんと一緒の時やんか!?<Color:Default>",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0016.msg",
+    14236,
+    "А если⑬вот что главное⑬ему вздумается выкинуть какую-нибудь глупость, ты ему наваляешь!",
+    "And⑬here's the best part⑬if he tries something stupid, you can just beat him down! Bam! Crack! Kapow!",
+    "<Color:7>しょーもないこと考えてたら、\r\n桐生さんがしばいたったらエエねん！<Color:Default>",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0016.msg",
+    15880,
+    "Точно! Вот увидишь, я ещё себя покажу⑬стану такой девушкой, что ахнешь!",
+    "Okay! Then that's what I'll do! You're gonna see a whole new Rin emerge⑬more beautiful, more powerful, and more mature than ever before!",
+    "<Color:7>そやな！\r\nアタシこれからもっとエエ女になんで！<Color:Default>",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c001d.msg",
+    5540,
+    "Всё решено⑬я этому придурку такого не прощу!",
+    "Too late! I've already decided⑬I'm throwing that jerk in the trash where he belongs!",
+    "あのバカぜってぇ許さねぇ！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c001d.msg",
+    9044,
+    "Ещё какая⑬по мне не скажешь, а с домашними делами я на ты!",
+    "Then I'm gonna be the best wife you ever saw! And don't let my starlet looks fool you⑬I'm actually a pretty good caretaker!",
+    "<Color:7>やりますよぉ！\r\nこう見えて家事は得意!!<Color:Default>",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c001d.msg",
+    9848,
+    "Нашла столько фотографий⑬и платья, и банкетные залы⑬чего там только нет!",
+    "I was going through all sorts of pictures⑬wedding dresses, venues, catering, honeymoon packages⑬the whole shebang!",
+    "花嫁衣裳とか結婚式場とか、\r\nそれ関係の写真がたくさん出てきてさ！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c001d.msg",
+    12068,
+    "Хе-хе. Да им самим в радость было⑬они нас с удовольствием угощали.",
+    "Hey, they were happy about it. It's not like we were using them or anything⑬it was more like a mutual exchange. They showered us with money, we gave them attention. Simple.",
+    "ふふふっ。\r\nでも、みんな喜んでおごってくれたけど？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c001f.msg",
+    11568,
+    "Смотришь вживую, сердце колотится! В зале такой жар и азарт!",
+    "Watching it live really got my heart pumping! You could feel the heat and excitement in the air!",
+    "生で観るとホント興奮しちゃいますねっ！\r\nなんかあの熱気で\r\nあのテンション!!",
+    [
+      "heat"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c001f.msg",
+    15816,
+    "Да много чего⑬за кожей поухаживать, например…",
+    "There's a lot to do⑬like skin treatments, for example...",
+    "トリートメントとか、色々やることはあるけど、",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0021.msg",
+    5804,
+    "Но это как у пожилой пары: можно молчать и всё равно понимать друг друга.",
+    "But I think it's like how a lot of older couples are. Even when they're not talking, there's still a connection there.",
+    "でも、老夫婦とかと一緒だと思う。\r\n何もしゃべらなくても、心は通じ合ってるみたいな。",
+    [
+      "literal_metaphor"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0036.msg",
+    8192,
+    "На Окинаве, говорят, безработица высокая⑬и разводов много, да?",
+    "Okinawa has a pretty high rate of unemployment⑬and a high divorce rate, too.",
+    "<Color:7>沖縄って、失業率も多いし、\r\n離婚率も多いっていうでしょ？<Color:Default>",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0036.msg",
+    17372,
+    "Может, их жара доконала?",
+    "Maybe the heat fries their brains.",
+    "暑さでやられてるんじゃないか？",
+    [
+      "heat"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0217.msg",
+    456,
+    "Опаздываешь! Ну, выкладывай⑬чем ты всё это время занимался?",
+    "You're late! Now spill it⑬what were you up to this whole time?",
+    "遅い!!\r\nもう、なにやってたん!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0217.msg",
+    1368,
+    "М-м… Не пойми неправильно⑬я очень рада, что ты хочешь купить мне подарок⑬но разве нам не стоит пойти куда-нибудь, где всё больше похоже на свидание?",
+    "Mm... Don't get me wrong⑬I'm real happy you're buyin' me a present and all⑬but don't ya think we should go somewhere a little more... date-like?",
+    "プレゼントしてくれるのは嬉しいけど……\r\nせっかくのデートなんやし、\r\n前とは別の場所が良かったなぁ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0217.msg",
+    2568,
+    "М-м… Не пойми неправильно⑬я очень рада, что ты хочешь купить мне подарок⑬но разве нам не стоит пойти куда-нибудь, где всё больше похоже на свидание?",
+    "Mm... Don't get me wrong⑬I'm real happy you're buyin' me a present and all⑬but don't ya think we should go somewhere a little more... date-like?",
+    "プレゼントしてくれるのは嬉しいけど……\r\nせっかくのデートなんやし、\r\n前とは別の場所が良かったなぁ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid006c0217.msg",
+    3768,
+    "Ну… Не пойми неправильно⑬я очень рада, что ты хочешь купить мне подарок⑬но разве нам не стоит пойти куда-нибудь, где всё больше похоже на свидание?",
+    "Well... Don't get me wrong⑬I'm real happy you're buyin' me a present and all⑬but don't ya think we should go somewhere a little more... date-like?",
+    "プレゼントしてくれるのは嬉しいけど……\r\nせっかくのデートなんやし、\r\n前とは別の場所が良かったなぁ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0083009c.msg",
+    448,
+    "Большое спасибо! Вы спасли мою работу⑬по крайней мере, на сегодня.",
+    "Thanks so much! You've saved my business⑬for the night, at least.",
+    "ありがとうございました!!\r\nいやぁ、助かりました。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid008300cb.msg",
+    324,
+    "Хех, я тебя чуть не затоптал, как и остальных. Словно\r\nлев за газелью гнался⑬ни единого шанса у тебя не было.",
+    "Heh, I practically ran you over, just like the rest of 'em.\r\nIt was like a lion chasing down a gazelle⑬you didn't stand a chance.",
+    "残念だったな。\r\n今回も俺の勝ちだ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid008300cb.msg",
+    984,
+    "...Жалкое зрелище. Возвращайся, когда отрастишь себе\r\nпару! ...Ног, я имею в виду. Таких, чтобы от меня\r\nубежать. Вот это было бы интересно.",
+    "...Pathetic. Come back when you decide to grow a pair!\r\n...Of feet, that is. Feet that can outrun me. I'd like that.",
+    "待ってるからな。\r\nいつでも来い。すぐに捕まえてやる。",
+    [
+      "style"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00830315.msg",
+    132,
+    "Теперь здесь штаб Общества честной\r\nжизни⑬ОЧЖ. Я его представитель.",
+    "Now it serves as the headquarters for the Honest Living\r\nAssociation⑬the HLA. I'm their representative.",
+    "今はここを<Color:7>堅生会<Color:Default>の本部として使っています。\r\n私は堅生会の代表を務めております。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0083037e.msg",
+    240,
+    "Ха-ха-ха, дай угадаю⑬ты один из клиентов Рэйми? Хм, завести мужика она умеет… Небось вьёт из тебя верёвки.",
+    "Hahaha, don't tell me⑬you're one of Reimi's customers, aren't you? Heh, at least she knows how to turn a man on... Bet she's got you wrapped around her little finger, too.",
+    "なんだてめえは？　麗美の客か？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0083038e.msg",
+    72,
+    "Ах, Кирю-сан… Я слышала, что ты парень горячий… Но стоило тебе поделиться со мной своим жаром, и я вся горю изнутри. <Color:255,200,200,255>⑮<Color:Default>",
+    "Oh, Kiryu-san... I've heard the rumors about how heated you can get... But now that you've shared some of that heat with me... It feels like I'm burning up inside. <Color:255,200,200,255>⑮<Color:Default>",
+    "もう～桐生さんったら<Color:255,200,200,255>⑮<Color:Default>\r\n頑張りすぎちゃう？",
+    [
+      "heat"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0083038f.msg",
+    380,
+    "Надоест ей играть, и бедолагу за дверь⑬какими бы серьёзными он ни считал их отношения.",
+    "And once she grows tired of playing her little game? She tosses the poor sap⑬no matter how serious they think it is.",
+    "飽きたら、すぐにポイって捨てる……\r\nどんだけ入れ込んでてもね。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00910005.msg",
+    2528,
+    "Если вам что-нибудь понадобится⑬что угодно, от денег до совета в отношениях⑬приходите к нам.",
+    "If you ever need anything⑬anything at all, from money to relationship advice⑬please come see us.",
+    "桐生さんも悩みとかあったらいつでも来てください。\r\n借金から恋の悩みまで、何でもお伺いしますよ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00910047.msg",
+    280,
+    "Когда семьи идут войной друг на друга,\r\nвсе⑬даже глава⑬рискуют жизнью.",
+    "When it's an all-out conflict, everybody⑬even the boss⑬has his life on the line.",
+    "組同士が全面衝突となれば\r\n組員はもちろん、トップも命を張ることになる。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00910081.msg",
+    268,
+    "Он понимал, как трудно вам будет жить вне клана,\r\nи искал вас⑬хотел помочь, пока не поздно.",
+    "He knew exactly what you were up against. That's why he tried so hard to find you⑬so he could help you in time.",
+    "あなたはきっと堅気の世界では生きていけない。\r\nそう言って柏木さんは\r\nあなたを助けるために探していたんです。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid009100ac.msg",
+    2796,
+    "Последний приём, который можно освоить, победив самого себя. Прерывает режим жара в обмен на часть здоровья. Как применить: нажмите <Action:Button_L3@Combat> и <Action:Button_R3@Combat> <Color:109,193,240,255>одновременно в режиме жара<Color:Default>, <Color:255,255,150,255>когда полоска здоровья мигает<Color:Default>.",
+    "This is the final ability, gained by defeating your inner self.\r\nCancels Heat Mode in exchange for some health.\r\n\r\nActivation Method\r\nPress <Action:Button_L3@Combat> and <Action:Button_R3@Combat> <Color:109,193,240,255>together in Heat Mode<Color:Default> <Color:255,255,150,255>if health is flashing<Color:Default>.",
+    "内なる自分との戦いに勝利し得た最終能力。\r\nヒート状態と引き換えに体力を少量回復。\r\n\r\n【発動方法】\r\n<Color:255,255,150,255>体力赤点滅<Color:Default>時に<Action:Button_L3@Combat><Color:109,193,240,255>と<Color:Default><Action:Button_R3@Combat><Color:109,193,240,255>を同時押し<Color:Default>",
+    [
+      "heat"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid009100ac.msg",
+    3240,
+    "Позволяет защищаться от противников с клинками голыми руками! Осваивается в бою с Дзёдзи Кадзамой в IF7. Как применить: <Action:Battle_Guard@Combat> <Color:109,193,240,255>в режиме жара<Color:Default>.",
+    "Enables you to defend against enemies armed with blades using nothing but your bare hands! Learned by fighting Joji Kazama in IF7.\r\n\r\n\r\nActivation Method\r\n<Action:Battle_Guard@Combat> <Color:109,193,240,255>when in Heat Mode<Color:Default>.",
+    "敵の刃物攻撃を素手でガードできる神秘の技。\r\nIF7での風間 譲二との戦いで習得。\r\n\r\n【発動方法】\r\n<Color:109,193,240,255>ヒート状態中に<Color:Default><Action:Battle_Guard@Combat>",
+    [
+      "heat"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid009100ac.msg",
+    3684,
+    "У «Огненного кулака лотоса» появляется эффект накопления жара. Осваивается в бою с Лау Ка Луном в IF7. Как применить: выполняя «Огненный кулак лотоса», удерживайте <Action:Battle_Heavy_Attack@Combat>, чтобы накопить жар.",
+    "Adds a recharging effect to Lotus Flare Fist. Learned by fighting Lau Ka Long in IF7.\r\n\r\n\r\nActivation Method\r\nHeat charges up while holding down <Action:Battle_Heavy_Attack@Combat> when using Lotus Flare Fist.",
+    "蓮家に伝わる秘拳の構えに気を高める力を付加。\r\nＩＦ７での劉家龍との闘いから体得した。\r\n\r\n【発動方法】\r\n蓮家閃気掌の<Action:Battle_Heavy_Attack@Combat>長押し中にヒートが溜まる",
+    [
+      "heat"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid009100ac.msg",
+    6660,
+    "Моё последнее изобретение! Inner Fighter 7, лучший аркадный автомат. Это прототип⑬единственный в мире.",
+    "My latest invention! Inner Fighter 7, the ultimate arcade machine. It's a prototype⑬the only one in existence.",
+    "このマシンはな、世紀のアーケードマシン\r\n「インナーファイター７」というものだ。\r\n試作品ゆえに１台しか存在しないがな。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid009100e0.msg",
+    712,
+    "И неспокойный⑬особенно у пустой стоянки\r\nпри входе в квартал Чемпионов.",
+    "And one of the most dangerous, too⑬especially around the deserted parking lot by the entrance to the Champion District.",
+    "しかも、チャンピオン街入り口には\r\nひと気の少ない駐車場があって\r\n物騒なことこの上ないよな。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0091014e.msg",
+    184,
+    "И незачем втягивать невинных. Когда захочешь, я\r\nсражусь с тобой лицом к лицу⑬и одержу верх. Вот и\r\nвсё, что я хотел сказать.",
+    "And there's no need to get innocent people involved.\r\nI'll take you head on whenever you want⑬and win.\r\nThat's all I have to say.",
+    "お前の主義に付き合う気は無い。\r\nどうしても主義を貫きたいなら、\r\n力をつけて、もう一度来い。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0091014e.msg",
+    508,
+    "В моих глазах ты⑬Кадзума Кирю⑬сильнейшее живое\r\nсущество. Пока ты жив, мне не достичь совершенства. Вот\r\nответ на твои вопросы.",
+    "In my eyes, you⑬Kazuma Kiryu⑬are the strongest life form.\r\nAs long as you remain alive, I cannot truly be complete.\r\nAnd that is the answer to your questions.",
+    "その生かしてしまう行いは……\r\n桐生一馬が犯した行為は……\r\n我が一族にとって欺瞞であり、大罪なのだ！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0091014e.msg",
+    544,
+    "Ты говоришь, что убивать — долг перед кланом, но если\r\nтобой движет только это⑬чужие убеждения⑬то ты ничем не\r\nлучше зверя.",
+    "You claim killing is your clan's mandate, but if that's\r\nyour only motivation⑬someone else's ideology⑬then you're\r\nno better than an animal.",
+    "……どういう意味だ？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b5000a.msg",
+    576,
+    "О, так и сделаю. Просто стыдно, что один парень одолел\r\nвас обоих⑬одному навалял, другого обогнал! Вам обоим\r\nдолжно быть стыдно!",
+    "Oh, I intend to. I'm just embarrassed that one man got the\r\nbest of you both⑬smackin' one and outrunnin' the other!\r\nYou two oughta be outright ashamed!",
+    "そのつもりだ。\r\n殴るも、逃げるも、同じ男にやられるなんて、\r\n恥ずかしいと思わないのか？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b50014.msg",
+    912,
+    "Э-э⑬Эй!",
+    "Uh⑬ Hey!",
+    "お、おい！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b5004b.msg",
+    100,
+    "И попробуй эту свинину из Рюкю! Закусывай, пока можешь⑬будь здесь Накахара-сан, тебе бы ни кусочка не досталось!",
+    "And try this Ryukyu pork! Have some snacks while you can⑬if Nakahara-san were here, you wouldn't get a single bite!",
+    "アグーも食べりー。\r\n名嘉原さんが一緒だったら、\r\nつまみ食いしたら怒られるもんねぇ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b5013c.msg",
+    484,
+    "...Нет, она бы не стала⑬Или стала бы?!",
+    "...No, she wouldn't⑬ Would she!?",
+    "……も、もしかして!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b5013c.msg",
+    880,
+    "А, точно! Вот мой номер. Если её найдём, я лично вас\r\nотблагодарю! Ну, пока⑬звоните!",
+    "Oh, that's right! Here's my number. I'll have to personally\r\nthank you if we end up finding her! Right then, I'm off⑬\r\ncall me later!",
+    "あ、そうだ！　これ私の携帯番号です。\r\n奈美が見つかりましたら、お礼させてください。\r\nそれでは、後でご連絡ください!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b50154.msg",
+    384,
+    "Не знаю, как вас отблагодарить, Кирю-сан. Это немного,\r\nно пожалуйста⑬возьмите.",
+    "I can't thank you enough for all your help, Kiryu-san.\r\nIt's not much, but please⑬take this.",
+    "桐生さん、ありがとうございました。\r\nこれ……少ないですけど。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b50154.msg",
+    612,
+    "«Такуя у нас. Хочешь его вернуть — приходи за ним⑬одна. И чтобы никакой полиции Камурочо».",
+    "\"We have Takuya. If you want him back, come get him⑬alone. And leave the Kamuro PD out of it.\"",
+    "タクヤを預かったって……\r\n返して欲しければ、一人で来い……\r\n警察には届けるなって……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b50154.msg",
+    888,
+    "Большим, чем обычный человек. Чем дольше ждёте, тем хуже будет⑬поверьте.",
+    "More than a civilian. But the longer you wait, the worse this'll get⑬trust me.",
+    "警察も無能じゃない。\r\n早くしたほうがいいぞ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b50154.msg",
+    1104,
+    "Эй! Это ты похитил Такую? Отдай его⑬живо!",
+    "Hey! Are you the punk who kidnapped Takuya?\r\nHand him over⑬now!",
+    "お前がタクヤを誘拐した犯人か!!\r\nタクヤを返してもらう！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b50154.msg",
+    1284,
+    "Эй! Это ты похитил Такую? Отдай его⑬живо!",
+    "Hey! Are you the punk who kidnapped Takuya?\r\nHand him over⑬now!",
+    "お前がタクヤを誘拐した犯人か!!\r\nタクヤを返してもらう！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b5017f.msg",
+    472,
+    "Заткнись! Я и так достаточно силён! Мне больше не нужны\r\nтренировки⑬пусти меня на дохё, и я тебе покажу!",
+    "Shut up! I'm good enough already! Besides, I don't need\r\nany more practice⑬just get me into the ring and I'll show you!",
+    "うるせぇっ!!\r\n稽古なんかしなくても、俺は強いんだ!!\r\nすぐに幕内にあがってやる！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b50180.msg",
+    372,
+    "Что?! Это всё брехня моего менеджера! Это же моё\r\nтело⑬кому, как не мне, знать лучше всех?!",
+    "What!? That's just some bullshit my manager is saying!\r\nIt's my body anyway⑬I oughta know it best, don't ya think!?",
+    "そんなの事務所が言ってるだけだ！\r\nテメェの身体だ……テメェが一番よくわかってる。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b501a7.msg",
+    276,
+    "Слишком медленно⑬ужасно медленно! Чем же ты всё это\r\nвремя занимался?!",
+    "That was too slow⑬much too slow! What could you have\r\npossibly been doing to waste so much time?",
+    "遅い……遅すぎるよ！\r\n今まで何をやってたんだい!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b501af.msg",
+    220,
+    "Я из Токио⑬я здесь всего лишь в отпуске! Совсем не знаю этих мест!",
+    "I'm from Tokyo⑬I'm only here on vacation! I don't know this place at all!",
+    "わ……私、東京から旅行で来ているので、\r\nこの辺の土地勘が無いんです!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b501b0.msg",
+    148,
+    "Мама тебя ищет. Подожди здесь⑬я её позову.",
+    "Your mother's been looking for you. Wait here⑬I'll go get her.",
+    "お母さんが捜してるぞ。\r\nちょっと待ってろ、いま呼んでくるから。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b5020c.msg",
+    536,
+    "В тот день был его⑬Оды-сана⑬день рождения.",
+    "That day was his⑬Oda-san's⑬birthday.",
+    "事件が起こった日……\r\nあの日は彼の、織田さんの誕生日だった。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b5020c.msg",
+    3632,
+    "У кого-нибудь из вас есть доказательства⑬по-настоящему\r\nнеопровержимые доказательства⑬что именно Акэти-сан\r\nубил Оду-сана?",
+    "Do any of you have any evidence⑬any truly conclusive\r\nevidence⑬that Akechi-san was really the one who killed\r\nOda-san?",
+    "しかし、誰か一人でも、\r\n明智さんが織田さんを殺したという決定的な証拠を\r\nお持ちの方はいらっしゃいますか？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b5030e.msg",
+    204,
+    "Ещё бы! Работа в «Эйскук» для меня просто мечта. Рамэна там не на дни хватит⑬на десятилетия!",
+    "You better believe it! After all, workin' at Acecook's practically my dream job. Forget ramen for days⑬they got ramen for decades!",
+    "へへへ……\r\nカップめんのエースコックは、まさに天職ですよ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00b5032d.msg",
+    200,
+    "Чтобы добиться насыщенного вкуса тонкоцу, пришлось раздробить свиную кость⑬буквально растереть в порошок. Иначе коллаген в бульон не попадёт.",
+    "See, in order to bring out that rich tonkotsu flavor, I had to crush the pork bone⑬and I mean pulverize it. Otherwise the collagen wouldn't leak out into the soup.",
+    "カップめんで、\r\nこの濃厚豚骨スープを表現するのには、\r\nまさに骨が折れましたよ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e40633.msg",
+    956,
+    "Хм? Поговорим потом.\r\nСейчас ищу человека⑬сильного бойца.",
+    "What? I'm busy right now. I'm looking for somebody⑬\r\nsomebody really strong.",
+    "ん？　後にしてくれ。\r\n私は今、人を探しているのだ。\r\n強い男をな。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e40920.msg",
+    288,
+    "Эй! С кем это ты разговариваешь?!\r\nЭто же Нобу-кун⑬<Color:7>пятьдесят уличных боёв без поражений<Color:Default>!",
+    "Hey, who do you think you're talking to!? This is Nobu-kun,\r\nyou know⑬<Color:7>undefeated in fifty street battles<Color:Default>!",
+    "テメェ！　誰に口利いてんだぁ!?\r\n<Color:7>ストリートバトル５０戦無敗<Color:Default>のノブ君に\r\n向かって何言ってやがる！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e40c2f.msg",
+    88,
+    "Зрители хотят эффектных приёмов⑬вроде завершающих ударов.\r\nПроведёшь такой —\r\nпублика в восторге!",
+    "Everybody apparently wants to see really fancy moves⑬\r\nlike finishing moves. Finishing moves are sure to get\r\nthe crowd goin'!",
+    "やっぱ必殺技みたいな派手な技を\r\n客は見たいらしいぜ。\r\n必殺技が決まったら盛り上がるもんな！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e40c2f.msg",
+    280,
+    "Зрители хотят эффектных приёмов⑬вроде завершающих ударов.\r\nПроведёшь такой —\r\nпублика в восторге!",
+    "Everybody apparently wants to see really fancy moves⑬\r\nlike finishing moves. Finishing moves are sure to get\r\nthe crowd goin'!",
+    "で、やっぱ必殺技みたいな派手な技を\r\n客は見たいらしいぜ。\r\n必殺技が決まったら盛り上がるもんな！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e6004e.msg",
+    480,
+    "А?! Зачем ты⑬Нет! Нам больше не нужны бургеры!",
+    "Huh!? Why are you⑬ No! We don't need any more burgers!",
+    "え!?　なに言ってるんです！\r\nハンバーガーは、もういいでしょう!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60064.msg",
+    136,
+    "Отменить такую масштабную стройку — рабочие лишились работы на несколько лет⑬Вот уж тяжело им будет...",
+    "Canceling a job of that magnitude must've put a lot of people out of work⑬and we're talking years of work. It's a real shame...",
+    "しかしアレだけのでかい規模の工事を中止したら、\r\n工事現場の人たちも数年分の仕事なくして\r\n大変だろうなぁ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60070.msg",
+    208,
+    "Многие окинавские песни о любви⑬как и следующая, про молодого человека, который тоскует по возлюбленной. Называется «Красота луны».",
+    "A lot of Okinawan folk songs have themes of love⑬like this next tune about a young man pining for a woman. It's called \"The Moon's Beauty.\"",
+    "沖縄の民謡って、恋の歌も多いんです。\r\n次に歌う「月ぬ美しゃ」も\r\nある青年が女性を想った歌です。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60071.msg",
+    604,
+    "Давай так⑬две красотки и выпивка без ограничений за 5 000 иен! Идёт?",
+    "Tell you what⑬two hot chicks, and all you can drink for 5,000 yen! Sound good?",
+    "ね!?　これでどうです？\r\n５０００円で飲み放題と女の子２人。\r\n遊んでいきたくなったッショ!?",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60075.msg",
+    112,
+    "Молодец, мелкий. Теперь мы сможем⑬Эй! Ты кто такой, чёрт возьми?!",
+    "Nice work, little man. Now we can⑬ Hey! Who the hell are you!?",
+    "よくやったな……って!?\r\n誰だ、お前は!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60084.msg",
+    312,
+    "Пожалуйста! Я могу заплатить за это⑬даже до 200 000 иен. Вы бы нам обоим очень помогли, так что...",
+    "Please! I can pay you for it⑬up to 200,000 yen, even. You'd be doing the two of us a big favor, so...",
+    "お願いします!!\r\nお金なら、売値の倍の２０万円まで用意しますんで、\r\nすみませんが、話してきてもらえませんか？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60084.msg",
+    348,
+    "Если передумаете, возвращайтесь⑬очень вас прошу!",
+    "If you change your mind, come back⑬I'm begging you!",
+    "弱きを助けるのが琉道一家でしょう？\r\n気が変わったら、また来てくださいねぇ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60085.msg",
+    472,
+    "(Повар говорит, что продаст её обратно втридорога⑬за 300 000 иен)",
+    "(The chef is saying he'll sell it back for three times the price⑬300,000 yen.)",
+    "（居酒屋の板前なんだが……\r\n　３倍の３０万円でなら、売ると言ってるんだが）",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60086.msg",
+    540,
+    "Давай. Не волнуйся⑬я пока отложу этого морского леща, пока не разберёмся.",
+    "You go do that. Don't worry⑬I'll hold off on this sea bream until we figure it out.",
+    "あぁ、いいぜ。\r\nあの琉球鯛、料理せずに待っててやるよ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60086.msg",
+    1044,
+    "Давай. Не волнуйся⑬я пока отложу этого морского леща, пока не разберёмся.",
+    "You go do that. Don't worry⑬I'll hold off on this sea bream until we figure it out.",
+    "あぁ、いいぜ。\r\nあの琉球鯛、料理せずに待っててやるよ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60091.msg",
+    124,
+    "Обида живёт годами⑬десятилетиями! Когда-нибудь выжившие могут явиться мстить клану Тодзё...",
+    "People can hold grudges for years⑬even decades! The ones who've stuck around may end up striking at the Tojo Clan sooner or later...",
+    "人の恨みは何年、何十年経っても消えん。\r\nいつの日か、生き残った人間が\r\n東城会に復讐しに現れるかも知れんぞ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60095.msg",
+    172,
+    "Но эта принципиальность, наверное, и привлекает⑬Не прогибаются под бандитов.",
+    "Still, I guess that's part of what makes the place so appealing⑬they don't make deals with those brutes.",
+    "でも、そういう筋の通ったところが\r\nまた魅力なのかなぁ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60098.msg",
+    124,
+    "Да и ты был тяжело ранен, а теперь бодрый как ни в чём не бывало! Это как у тебя организм такой?",
+    "Then again, so were you, and just look at you now! You'd never know you once had a brush with death. Just what are you made of, huh?",
+    "しかしアンタも相当な怪我してたろうに、\r\nもうピンピンしてるんだからなぁ……\r\n一体どんな身体してるんだ？",
+    [
+      "literal_metaphor"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e600a8.msg",
+    136,
+    "А девочка, которая приехала с Кирю-саном⑬Харука, кажется? Какая ответственная. Вот что значит дети с материка!",
+    "And the girl he brought with him⑬Haruka-chan, was it? She's so responsible, cooking and cleaning like that. Kids from the mainland sure are dependable.",
+    "桐生さんと一緒に来た女の子、遥ちゃんでしたっけ？\r\nあの子もしっかりしててえらいわ。\r\nやっぱり内地の子は違うのね～。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e600b9.msg",
+    84,
+    "Но жители его любят⑬При каждом обходе за взносами угощают вкусностями.",
+    "But he's still wet behind the ears, so to speak, so he's not really a full-fledged yakuza yet. Still, folks around here love him⑬feed him every time he comes to collect.",
+    "でも、シマの住民には好かれててさ。\r\n上納金の回収に行くたびに住民からおやつを\r\nもらってるらしいぜ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e600e8.msg",
+    72,
+    "Мягкими методами шестого главы или Касиваги нынешний Камурочо всё равно не усмирить. Нужен боевой человек⑬такой, как Канда.",
+    "It just goes to show that Kamurocho can't be tamed by weaklings like the sixth chairman or Kashiwagi. It needs someone who ain't afraid to get rough⑬someone like Kanda.",
+    "六代目や柏木のような穏便なやり方じゃ、\r\nどのみち今の神室町は押さえられない。\r\n神田のような武闘派がトップに収まらねぇと。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e600f9.msg",
+    60,
+    "За этим забором Западный парк Камурочо⑬Его ещё называют Чистилищем. До недавнего времени там жили мы, бездомные.",
+    "Beyond that fence is West Park⑬otherwise known as Purgatory. Lot of homeless folk lived there up until recently, myself included.",
+    "この塀の裏にある神室町西公園は、\r\n通称“賽の河原”って言ってよ、\r\nちょっと前まで俺たちホームレスの住処だったんだ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60117.msg",
+    1528,
+    "Вроде неплохой человек, несмотря ни на что. Пусть проспится в подсобке. Ещё раз спасибо⑬правда, очень выручили.",
+    "Seems like a decent guy, despite everything. He can sleep it off in the back office. Thanks again⑬I really appreciate it.",
+    "まぁ……悪い人じゃなさそうなんで、\r\n事務所で寝ててもらいますよ。\r\nいやあ、本当にありがとうございました。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e6012c.msg",
+    220,
+    "О, вы один из немногих счастливчиков⑬избранных? Поздравляю! Позвольте проводить вас в наш офис!",
+    "Oh, are you one of the lucky few⑬the chosen? Congratulations! Allow me to show you to our office!",
+    "あ、当選された方ですか？\r\nおめでとうございます！\r\nでは、事務所までご案内しますね!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e6013b.msg",
+    84,
+    "Да, понял! Обещаю, запомню! Возьмите, пожалуйста! Это всё, что у меня есть⑬честно!",
+    "Yes, sir! I'll remember that, I promise! Please take this! It's all I got⑬really!",
+    "は、はい！　気をつけるッス!!\r\nこれでカンベンしてくださいぃぃぃぃぃ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e6013b.msg",
+    120,
+    "Да, понял! Обещаю, запомню! Возьмите, пожалуйста! Это всё, что у меня есть⑬честно!",
+    "Yes, sir! I'll remember that, I promise! Please take this! It's all I got⑬really!",
+    "は、はい！　気をつけるッス!!\r\nこれでカンベンしてくださいぃぃぃぃぃ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e6013b.msg",
+    156,
+    "Да, понял! Обещаю, запомню! Возьмите, пожалуйста! Это всё, что у меня есть⑬честно!",
+    "Yes, sir! I'll remember that, I promise! Please take this! It's all I got⑬really!",
+    "は、はい！　気をつけるッス!!\r\nこれでカンベンしてくださいぃぃぃぃぃ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60157.msg",
+    420,
+    "Потому что я в жизни не играл в бильярд⑬ни разу!\r\nНеужели не видите, что я с самого начала обречён? Ему\r\nнужен достойный соперник, а я совсем не такой!",
+    "Because I've never played pool in my life⑬not even once!\r\nCan't you see I'm doomed from the very start? He wants a\r\nworthy opponent, and I'm the total opposite!",
+    "私はビリヤードなんてしたことがない！\r\nそんなんじゃ、最初から負けるのが決まってる!!\r\n白石さんは、強い相手との勝負を望んでいるんです！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e6015f.msg",
+    308,
+    "Пожалуйста⑬я отдам вам что угодно, только найдите и верните мою Лазанью.",
+    "Please⑬I'll give you anything if you can just find my Lasagna and bring her back to me.",
+    "お願いです。\r\nどんなお礼もしますから、\r\nペロを捕まえてきてください……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e6015f.msg",
+    368,
+    "Боюсь... у меня больше ничего нет, но, пожалуйста⑬примите это в знак моей благодарности.",
+    "I... I'm afraid this is all I have, but please⑬take it, with my gratitude.",
+    "あの……\r\n私にはこれぐらいしかできませんが……\r\nお受け取りください。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e6019a.msg",
+    60,
+    "А-а... П-простите⑬простите меня!",
+    "Yeek... I'm⑬I'm sorry!",
+    "ヒ……ヒィィィィィィ……\r\nす、すんませんでしたぁ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60228.msg",
+    128,
+    "Вот сценарий. Учи только реплики Тацу⑬главного героя⑬и постарайся их запомнить.",
+    "Here's the script. You only have to worry about Tatsu's⑬the hero's⑬lines. Memorize 'em as best you can.",
+    "これが台本だから、読んでおいて。\r\n主人公の辰（たつ）の台詞だけ\r\n覚えておけばいいから。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e602f5.msg",
+    612,
+    "Спасибо за покупку. Кстати⑬вас случайно не интересуют зарубежные товары?",
+    "Thank you for shopping with us. Incidentally⑬is sir perhaps in the market for foreign merchandise?",
+    "いつもお買い上げ、ありがとうございます。\r\nなにか、新作などで、\r\n欲しい商品などはございませんか？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e602f5.msg",
+    708,
+    "Имейте в виду⑬те воры, о которых я предупреждал, исчезли без следа! Может, их поймали.",
+    "You should know⑬those bag snatchers I warned you about have vanished without a trace! Perhaps they've been caught.",
+    "以前お話ししたひったくりですが、\r\nパタリとなくなったんですよ！\r\n誰かがまとめて捕まえてくれたんでしょうか？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e602f5.msg",
+    864,
+    "Спасибо за покупку. Кстати⑬вас случайно не интересуют зарубежные товары?",
+    "Thank you for shopping with us. Incidentally⑬is sir perhaps in the market for foreign merchandise?",
+    "いつもお買い上げ、ありがとうございます。\r\nなにか、新作などで、\r\n欲しい商品などはございませんか？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e602f5.msg",
+    1140,
+    "Спасибо за покупку. Кстати⑬вас случайно не интересуют зарубежные товары?",
+    "Thank you for shopping with us. Incidentally⑬is sir perhaps in the market for foreign merchandise?",
+    "いつもお買い上げ、ありがとうございます。\r\nなにか、新作などで、\r\n欲しい商品などはございませんか？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60318.msg",
+    204,
+    "Ага, курудзата. Должно получиться сладко и вкусно⑬для\r\nсока гораздо лучше белого сахара.",
+    "Aha, some kuruzata. This should be sweet and delicious⑬\r\nmuch better than white sugar when it comes to makin' juice.",
+    "「くるざーたー」は、これだね。\r\n甘くておいしいんだよ。\r\nさーたーよりも、くるざーたーのほうが合うんだよ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60337.msg",
+    112,
+    "Ну, об их происхождении⑬о пути к руководству⑬всё такое. Вот только о Минэ, главе Хакухо-кай, ничего не знаю...",
+    "Oh, I'm tryin' to get a bead on their life stories⑬how they got to where they are today⑬that kind of thing. Mine's a tricky one, however...",
+    "まぁ、その人物の出自っていうか、\r\n幹部に登り詰めるまでの足跡を辿る内容なんだが、\r\n白峯会の峯会長だけはサッパリわからねぇ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60338.msg",
+    100,
+    "Хочу, чтобы она вышла за человека с честной профессией⑬в отличие от меня. Пусть живёт нормальной жизнью...",
+    "But I want her to marry somebody with an honest job⑬not some crook like me. She deserves a normal life...",
+    "娘には、私と違って真っ当な職の男と結婚して、\r\n普通の人生を歩んでもらいたいんだが……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60338.msg",
+    112,
+    "А как насчёт того парня⑬Кобаси-куна? Молодой директор быстро растущей компании мобильного контента! Идеальная пара.",
+    "What about that guy⑬what's his name? Kohashi-kun? He's president of that cell phone software company! I feel like he'd be a perfect fit.",
+    "それなら、ほら、あの小橋君はいかがですか？\r\n今急成長中の携帯コンテンツ開発会社の若手社長！\r\n相手として申し分ないかと。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60339.msg",
+    88,
+    "Кто, по-вашему, станет новым председателем Гражданской либеральной партии⑬Тамия или Судзуки?",
+    "Who do you think'll be the next president of the Citizens' Liberal Party⑬Tamiya or Suzuki?",
+    "民自党の次の総裁、田宮と鈴木、\r\nどっちになると思います？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e60353.msg",
+    112,
+    "Говорят, на секретаря политика покушались⑬Это же покушение, да?",
+    "Apparently, somebody tried to kill some politician's secretary⑬like an assassination attempt or something.",
+    "なんか、政治家の先生の秘書が狙われたとかって。\r\nそれってさ、暗殺ってヤツじゃない？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00e6035a.msg",
+    100,
+    "Работаю в больнице⑬при медфакультете университета Тото.",
+    "I work in a hospital⑬Touto Hospital, to be exact. Maybe you've heard of it.",
+    "勤務医だよ。\r\n東都大医学部附属病院ってところ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee001f.msg",
+    724,
+    "И без оружия⑬играем честно. Ну что ж... Если сможешь за\r\nмной угнаться, попробуй расквасить мне лицо!",
+    "And weapons are off limits⑬gotta keep it clean. Now then...\r\nIf you think you can keep the pace... then try and bust my face!",
+    "言っておくが、武器を使ったら反則だからな。\r\nそれじゃ……試合開始だ！\r\nかかって来いやっ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee001f.msg",
+    832,
+    "Это тебе не чёртово немое кино, приятель. Наскреби\r\nденьжат⑬не знаю, наваляй каким-нибудь громилам⑬и\r\nвозвращайся, когда почувствуешь себя мужчиной.",
+    "This ain't no goddamn silent film, buddy. Go scrape up some\r\ncash⑬I dunno, beat up some thugs or something⑬and come\r\nback when you're feeling like a man.",
+    "おいおい、ダンマリかよ。\r\n俺サマが、いつでも相手してやっからよ、\r\n金を稼いだら、また来な。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee001f.msg",
+    952,
+    "И без оружия⑬играем честно. Ну что ж... Если сможешь за\r\nмной угнаться, попробуй расквасить мне лицо!",
+    "And weapons are off limits⑬gotta keep it clean. Now then...\r\nIf you think you can keep the pace... then try and bust my face!",
+    "言っておくが、武器を使ったら反則だからな。\r\nそれじゃ……試合開始だ！\r\nかかって来いやっ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee001f.msg",
+    1060,
+    "Это тебе не чёртово немое кино, приятель. Наскреби\r\nденьжат⑬не знаю, наваляй каким-нибудь громилам⑬и\r\nвозвращайся, когда почувствуешь себя мужчиной.",
+    "This ain't no goddamn silent film, buddy. Go scrape up some\r\ncash⑬I dunno, beat up some thugs or something⑬and come\r\nback when you're feeling like a man.",
+    "おいおい、ダンマリかよ。\r\n俺サマが、いつでも相手してやっからよ、\r\n金を稼いだら、また来な。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee001f.msg",
+    1408,
+    "И без оружия⑬играем честно. Ну что ж... Если сможешь за\r\nмной угнаться, попробуй расквасить мне лицо!",
+    "And weapons are off limits⑬gotta keep it clean. Now then...\r\nIf you think you can keep the pace... then try and bust my face!",
+    "言っておくが、武器を使ったら反則だからな。\r\nそれじゃ……試合開始だ！\r\nかかって来いやっ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0034.msg",
+    648,
+    "Ох, как жаль... Понимаешь, товар-то качественный. Высший класс⑬уж я-то знаю.",
+    "Oh, that's a shame... See, this is quality merchandise here. Real top-notch stuff⑬and I'd know.",
+    "そうかい……\r\nいい買い物だと思うんだけどなぁ。\r\nホントにいい買い物だと思うんだけどなぁ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0034.msg",
+    876,
+    "Ох, как жаль... Понимаешь, товар-то качественный. Высший класс⑬уж я-то знаю.",
+    "Oh, that's a shame... See, this is quality merchandise here. Real top-notch stuff⑬and I'd know.",
+    "そうかい……\r\nいい買い物だと思うんだけどなぁ。\r\nホントにいい買い物だと思うんだけどなぁ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0034.msg",
+    1104,
+    "Ох, как жаль... Понимаешь, товар-то качественный. Высший класс⑬уж я-то знаю.",
+    "Oh, that's a shame... See, this is quality merchandise here. Real top-notch stuff⑬and I'd know.",
+    "そうかい……\r\nいい買い物だと思うんだけどなぁ。\r\nホントにいい買い物だと思うんだけどなぁ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0034.msg",
+    1332,
+    "Ох, как жаль... Понимаешь, товар-то качественный. Высший класс⑬уж я-то знаю.",
+    "Oh, that's a shame... See, this is quality merchandise here. Real top-notch stuff⑬and I'd know.",
+    "そうかい……\r\nいい買い物だと思うんだけどなぁ。\r\nホントにいい買い物だと思うんだけどなぁ……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0034.msg",
+    1380,
+    "Эй, приятель. Есть кое-что, что тебя могло бы⑬О, опять ты! Не устоял перед выгодной ценой на фирменную сумку, да?",
+    "Hey, buddy. Got somethin' you might be⑬ Oh, it's you again! Couldn't resist a good deal on this brand bag, huh?",
+    "兄さん、いいものあるよ！\r\nまた来てくれたのね。\r\n今度こそ、ブランドバッグ買って行ってよ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0036.msg",
+    416,
+    "Слушай, приятель, спрошу⑬сумка с тобой?",
+    "So pal, I gotta ask⑬you got that bag with you?",
+    "兄さん!!\r\nカバン、持ってきてくれた!?",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0036.msg",
+    632,
+    "Что? Где она? Давай неси её сюда⑬побыстрее!",
+    "What? Where is it? Go on, go get it⑬and hurry!",
+    "な……!?\r\nどこにあるの？　すぐに持ってきてよ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0036.msg",
+    824,
+    "Большое спасибо! Вот⑬70 000 иен!",
+    "Thanks much! Here you go⑬70,000 yen!",
+    "アリガトねーっ!!\r\nじゃあ、はい……７万円!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0036.msg",
+    1016,
+    "О, спасибо! Огромное спасибо! Вы даже не представляете, как я вам обязана⑬вот ваши 100 000 иен!",
+    "Oh, thank you! Thank you so much! I owe you for this⑬you have no idea... Here's your 100,000 yen!",
+    "助かったーっ!!\r\nじゃあ、はい……１０万円!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0036.msg",
+    1220,
+    "О, спасибо! Огромное спасибо! Вы даже не представляете, как я вам обязана⑬вот ваши 200 000 иен!",
+    "Oh, thank you! Thank you so much! I owe you for this⑬you have no idea... Here's your 200,000 yen!",
+    "助かったーっ!!\r\nじゃあ、はい……２０万円!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0036.msg",
+    1424,
+    "О, спасибо! Огромное спасибо! Вы даже не представляете, как я вам обязана⑬вот ваши 200 000 иен!",
+    "Oh, thank you! Thank you so much! I owe you for this⑬you have no idea... Here's your 200,000 yen!",
+    "助かったーっ!!\r\nじゃあ、はい……２０万円!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0036.msg",
+    1640,
+    "Большое спасибо! Вот⑬70 000 иен!",
+    "Thanks much! Here you go⑬70,000 yen!",
+    "アリガトねーっ!!\r\nじゃあ、はい……７万円!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0036.msg",
+    1832,
+    "О, спасибо! Огромное спасибо! Вы даже не представляете, как я вам обязана⑬вот ваши 100 000 иен!",
+    "Oh, thank you! Thank you so much! I owe you for this⑬you have no idea... Here's your 100,000 yen!",
+    "助かったーっ!!\r\nじゃあ、はい……１０万円!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0038.msg",
+    416,
+    "И вот это тоже возьми. Не волнуйся⑬эта вещь настоящая. Честно.",
+    "And you can have this, too. Don't worry⑬this one's real. Honest.",
+    "それと、これもあげるよ。\r\n心配しなくても、これは本物だからさ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee004f.msg",
+    484,
+    "Этот виски производят на винокурне «Хакусю» компании «Сантори» в Южных Альпах Японии⑬крае, знаменитом горной родниковой водой.",
+    "This whisky is made at Suntory's Hakushu distillery in Japan's Southern Alps⑬an area famous for its mountain spring water.",
+    "日本の名水地である、南アルプス甲斐駒ケ岳の\r\n白州蒸留所で作られた\r\n日本らしさの香るウイスキーです。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee004f.msg",
+    1348,
+    "«Хибики» 30-летней выдержки, один из лучших виски Японии⑬нет, всего мира.",
+    "Hibiki 30 Years Old is one of the best whiskies in Japan⑬no, make that the whole world.",
+    "日本最高級、いや、世界最高級の\r\nウイスキーですね。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee004f.msg",
+    2272,
+    "Вкус очень американский⑬мягкий, шелковистый, но с резким, чистым послевкусием.",
+    "The flavor is very American⑬silky to the tongue but with a sharp, clean finish.",
+    "キレのある後味とまろやかでスムーズな味わいに\r\nアメリカらしさが感じられますね。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee004f.msg",
+    2872,
+    "Можно пить чистым, со льдом⑬а также разбавлять холодной или горячей водой.",
+    "Straight up, on the rocks, or even cut with hot or cold water⑬you can't go wrong.",
+    "ストレートやオンザロックはもちろん、水割り、\r\nお湯割りなど、様々な飲み方を楽しめます。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0050.msg",
+    504,
+    "Этот виски производят на винокурне «Хакусю» компании «Сантори» в Южных Альпах Японии⑬крае, знаменитом горной родниковой водой.",
+    "This whisky is made at Suntory's Hakushu distillery in Japan's Southern Alps⑬an area famous for its mountain spring water.",
+    "日本の名水地である、南アルプス甲斐駒ケ岳の\r\n白州蒸留所で作られた\r\n日本らしさの香るウイスキーです。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0050.msg",
+    1368,
+    "«Хибики» 30-летней выдержки, один из лучших виски Японии⑬нет, всего мира.",
+    "Hibiki 30 Years Old is one of the best whiskies in Japan⑬no, make that the whole world.",
+    "日本最高級、いや、世界最高級の\r\nウイスキーですね。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0050.msg",
+    1992,
+    "Вкус очень американский⑬мягкий, шелковистый, но с резким, чистым послевкусием.",
+    "The flavor is very American⑬silky to the tongue but with a sharp, clean finish.",
+    "キレのある後味とまろやかでスムーズな味わいに\r\nアメリカらしさが感じられますね。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0056.msg",
+    228,
+    "...Для надёжности спрошу⑬ты пришёл сюда один?",
+    "But first, I need to ask⑬did you bring anyone else here?",
+    "……っと、念のため確認するが\r\nここへは一人で来たんだよな？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0074.msg",
+    964,
+    "«Хибики» 30-летней выдержки, один из лучших виски Японии⑬нет, всего мира.",
+    "Hibiki 30 Years Old is one of the best whiskies in Japan⑬no, make that the whole world.",
+    "日本最高級、いや、世界最高級の\r\nウイスキーですね。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0074.msg",
+    1888,
+    "Вкус очень американский⑬мягкий, шелковистый, но с резким, чистым послевкусием.",
+    "The flavor is very American⑬silky to the tongue but with a sharp, clean finish.",
+    "キレのある後味とまろやかでスムーズな味わいに\r\nアメリカらしさが感じられますね。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee00b3.msg",
+    784,
+    "Эти расходы⑬разумеется⑬оплачиваются\r\nиз выданных вам средств на управление.",
+    "...And, again⑬this should be obvious⑬any expenses we incur\r\nwill be deducted from our total club revenue. Rightfully so.",
+    "それらのお金は、お渡しした運営資金から\r\n支払ってもらうことになります。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee00b3.msg",
+    1084,
+    "Эти расходы⑬разумеется⑬оплачиваются\r\nиз выданных вам средств на управление.",
+    "...And, again⑬this should be obvious⑬any expenses we incur\r\nwill be deducted from our total club revenue. Rightfully so.",
+    "それらのお金は、お渡しした運営資金から\r\n支払ってもらうことになります。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee00b3.msg",
+    1384,
+    "Эти расходы⑬разумеется⑬оплачиваются\r\nиз выданных вам средств на управление.",
+    "...And, again⑬this should be obvious⑬any expenses we incur\r\nwill be deducted from our total club revenue. Rightfully so.",
+    "それらのお金は、お渡しした運営資金から\r\n支払ってもらうことになります。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee00c6.msg",
+    944,
+    "Бар находится на юге Хацумати. Он очень просторный и популярный⑬там наверняка много новых знакомств.",
+    "Aqua Sky is a bar over in South Hatsumachi. It's quite roomy and very popular⑬the perfect place to meet new people.",
+    "初町南にある、バーです。\r\nかなり広いお店で、人気も高いです。\r\nきっと数々の出会いがあるんでしょうね。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee00c6.msg",
+    956,
+    "Там также можно играть в бильярд и дартс⑬не хотите попробовать?",
+    "While you're there, don't forget to enjoy a game of pool or darts⑬if you think you're up to the challenge!",
+    "また、ビリヤードやダーツを楽しむことが\r\n出来ますよ。\r\n挑戦されてはどうですか？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee00f3.msg",
+    396,
+    "Этот виски производят на винокурне «Хакусю» компании «Сантори» в Южных Альпах Японии⑬крае, знаменитом горной родниковой водой.",
+    "This whisky is made at Suntory's Hakushu distillery in Japan's Southern Alps⑬an area famous for its mountain spring water.",
+    "日本の名水地である、南アルプス甲斐駒ケ岳の\r\n白州蒸留所で作られた…",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee00f3.msg",
+    828,
+    "Вкус очень американский⑬мягкий, шелковистый, но с резким, чистым послевкусием.",
+    "The flavor is very American⑬silky to the tongue but with a sharp, clean finish.",
+    "キレのある後味とまろやかでスムーズな味わいに\r\nアメリカらしさが感じられるわね。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee019c.msg",
+    356,
+    "Добро пожаловать⑬О, это Кирю-сан! Аяка-сан рассказывала о вас. Сделаем вам скидку!",
+    "Welcome to⑬Oh, it's you, Kiryu-san! I heard all about you from Ayaka-san. We have a special discount for our best customers.",
+    "いらっしゃいませ……、あ、これは桐生さん！\r\n彩夏さんから話は伺ってますよ。\r\n料金、サービスさせて頂きます！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee01ff.msg",
+    148,
+    "У меня к тебе просьба⑬от одного жителя Камурочо к другому!",
+    "I have a favor to ask you⑬from one man of Kamurocho to another!",
+    "この街で一緒に生きる男として、\r\nあんたに頼みたいことがある!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0200.msg",
+    236,
+    "И хватит терпеть, как эти гады над нами издеваются! Пусть попробуют нас убить⑬мы вернём свой дом!",
+    "And we're done getting kicked around by these punks! Let them try and kill us⑬we're taking our home back!",
+    "あんなガキどもに殴られ続けるなんて耐えられねえ！\r\nアイツらと刺し違えてでも、\r\n『龍宮城』だけは取り戻すんだ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee0201.msg",
+    96,
+    "Если бездомные собираются вместе, это доказательство⑬город жив.",
+    "The homeless banded together to stop you. Take that as proof⑬this town is alive.",
+    "ホームレスが集まるってのは、\r\n街が“生きている”って証拠なんだよ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee02df.msg",
+    948,
+    "Не стесняется честно говорить, что думает⑬именно за это её считают открытой.",
+    "If she tells you something's \"like, whatever,\" don't take it personally. She just speaks her mind⑬she really does care deep down.",
+    "遠慮なしに本音をズバズバ言いますが、\r\nそこが親しみやすいと評判みたいですよ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee02df.msg",
+    1608,
+    "Возможно, вам известно, здесь произошло немало⑬как бы сказать⑬происшествий.",
+    "As you no doubt know, it's been the scene of many different⑬how shall I say⑬incidents.",
+    "ご存じかもしれませんが\r\nかなり色々な事件がありましたね……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid00ee046a.msg",
+    72,
+    "Игорный зал⑬развлекайся на здоровье.",
+    "It's a gambling hall⑬the perfect place to cut loose and have some fun.",
+    "賭場じゃよ。\r\nまあ、気軽に楽しんで行ってくれや。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01020277.msg",
+    220,
+    "Мне так нравилось всё вокруг разглядывать⑬и внутри, и\r\nснаружи, даже посреди ночи...",
+    "I was having such a great time looking around everywhere\r\nI could⑬inside, outside, in the middle of the night...",
+    "それでね、闇の中だろうが、部屋の中だろうが、\r\nどこでも見えるものだから、\r\nおもしろくって、おもしろくって……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0102057b.msg",
+    284,
+    "К тому же бывает, что с возрастом организм меняется\r\nи пищевая аллергия проходит сама.",
+    "In some cases, people have even been known to grow out of\r\nchildhood food allergies as they mature. You simply never\r\nknow what the future may hold.",
+    "それに食物アレルギーなら\r\n大人になれば体質が変わって\r\n自然と治るケースもあるからな。",
+    [
+      "literal_metaphor"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid010206d3.msg",
+    152,
+    "Было ясно, что с тобой что-то происходит, вот я и пошёл следом. Мы, журналисты, всегда в поиске свежих новостей⑬ты уже должен это знать.",
+    "Well, it was obvious something was up with you, so I simply followed along. We journalists are always on the lookout for the latest and greatest⑬you should know that by now.",
+    "僕ら新聞記者は、常に特ダネを求めて目を光らせて\r\nいるんですよ。\r\n伊達さんの行動もお見通しって訳です。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01020721.msg",
+    388,
+    "Ух, он всегда такой! Всё должно быть строго по его\r\nуказке⑬а чего хочу я, плевать! А теперь хочет утащить\r\nменя в Нагасаки?! Очнись, папаша!",
+    "Urgh, he's always been like this! Everything's always gotta\r\nbe exactly his way⑬doesn't matter what I want! And now\r\nhe wants to drag me to Nagasaki!? Get real, Pops!",
+    "いつもこれだ！　なんでも自分の決めた通りにする！\r\n俺の考えなんて関係なしだ！\r\n長崎なんて、誰が行くかよ！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0102077d.msg",
+    148,
+    "Нет, это⑬Слушай, объясню, когда придёшь! Я сейчас перед театром!",
+    "No, it's⑬ Look, I'll explain when you get here! I'm in front of the theater right now!",
+    "今、劇場前にいるから！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01260076.msg",
+    176,
+    "Ну, по телевизору ничего нет⑬все каналы проверил. И мангу уже тысячу раз перечитал.",
+    "Well, there's nothing on TV⑬and I checked all the channels. I must have read my manga a thousand times, too.",
+    "おもしろいテレビもやってないし……\r\nマンガも読んじゃったし……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01260076.msg",
+    260,
+    "Мы уже дочитали⑬до последней страницы!",
+    "We already finished it⑬every last page!",
+    "終わったよ!!\r\nドリル、全部やっちゃった。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0126011f.msg",
+    928,
+    "Р-р-р! Плевать, что хозяин сказал оставить его в покое⑬я не могу ему этого спустить!",
+    "Grrr! I don't care if the owner said to let him go⑬I can't let him get away with this!",
+    "くぅぅぅぅぅぅっ!!\r\n大将は「相手にするな」って言うけど、\r\n俺は、食い逃げはゆるせねえ！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0126011f.msg",
+    1240,
+    "Р-р-р! Плевать, что хозяин сказал оставить его в покое⑬я не могу ему этого спустить!",
+    "Grrr! I don't care if the owner said to let him go⑬I can't let him get away with this!",
+    "くぅぅぅぅぅぅっ!!\r\n大将は「相手にするな」って言うけど、\r\n俺は、食い逃げはゆるせねえ！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01260155.msg",
+    664,
+    "Уф, шея разболелась. По-моему, я её повредил⑬из-за него пришлось резко тормозить...",
+    "Ugh, my neck's starting to hurt. I think I might have whiplash⑬I had to slam on the brakes, thanks to him...",
+    "あー、なんか首が痛くなってきた。\r\nムチウチかもしれないなぁ……\r\n急ブレーキしたからなぁ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012601b4.msg",
+    844,
+    "А ведь я проделал весь этот путь до Камурочо... Эх!\r\nЖалкое зрелище, правда? Послушай старика, молодой\r\nчеловек⑬не старей!",
+    "And after I'd made it all the way out to Kamurocho, too...\r\nBah! Pitiful, is it not? Take it from me, young man⑬don't\r\nget old!",
+    "意気込んで神室町まで来たのに……\r\nははははははは……\r\n自分の身体が情けないです。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012601b4.msg",
+    1132,
+    "А ведь я проделал весь этот путь до Камурочо... Эх!\r\nЖалкое зрелище, правда? Послушай старика, молодой\r\nчеловек⑬не старей!",
+    "And after I'd made it all the way out to Kamurocho, too...\r\nBah! Pitiful, is it not? Take it from me, young man⑬don't\r\nget old!",
+    "意気込んで神室町まで来たのに……\r\nははははははは……\r\n自分の身体が情けないです。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012601b5.msg",
+    252,
+    "Эй, сборщик долгов! Вот, это твои деньги⑬всё до\r\nкопейки. Забирай и больше тут не показывайся!",
+    "Hey, collector! Here, this is yours⑬all of it. Take it and\r\nnever show your face around here again!",
+    "おい、借金取り！\r\nこの金、全部持って行け。\r\nそして……二度とここには来るな!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012601b9.msg",
+    108,
+    "Хороший вопрос. Тогда спекулировали землёй. По слухам,\r\nпонадобилась крупная сумма, чтобы отвадить земельных\r\nакул⑬и я не про рыб.",
+    "Good question. This was back when all that land speculation\r\nstuff was going on. Rumor has it they needed a tidy sum to\r\nkeep the land sharks at bay⑬and I ain't talkin' mutant fish.",
+    "どうだろうなぁ。\r\n地上げの頃の話だし……\r\nまとまった金が必要になったって聞いたけど。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012601ba.msg",
+    240,
+    "(Я нашёл бар⑬хоть толку от этого и мало. Надо сказать\r\nстарику у Башни Тысячелетия)",
+    "(I found the bar⑬for what it's worth. Guess I should go\r\ntell the old man in front of the Millennium Tower.)",
+    "（店は見つかったが……\r\n　まぁ……ミレニアムタワー前にいる、\r\n　じいさんに話してみるか）",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012601ba.msg",
+    504,
+    "(Я нашёл бар⑬хоть толку от этого и мало. Надо сказать\r\nстарику у Башни Тысячелетия)",
+    "(I found the bar⑬for what it's worth. Guess I should go\r\ntell the old man in front of the Millennium Tower.)",
+    "（店は見つかったが……\r\n　まぁ……ミレニアムタワー前にいる、\r\n　じいさんに話してみるか）",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012601de.msg",
+    72,
+    "Ой, нет⑬просто читала эту статью...",
+    "Oh, no⑬I was just reading this article...",
+    "じ、実は……\r\nこの記事を読んで……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012601de.msg",
+    216,
+    "А потом увидел вас в этом магазине⑬того самого человека с фотографии моего отца...",
+    "Then I saw you at this convenience store⑬the man in the picture with my father...",
+    "そしたら、父と一緒に写真に写っていたあなたを\r\n偶然、コンビニで見かけたもので……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012601f4.msg",
+    180,
+    "Видишь? В документе ровно восемь миллионов⑬печать, подпись, всё на месте!",
+    "See? The document states an even eight million⑬and it's been stamped, signed, everything!",
+    "こっちにある原本には、\r\nちゃんと８００万って記載されて、\r\n署名もされてるんだがな……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0126025b.msg",
+    104,
+    "Ого! Так это ты⑬тот тип, который в последнее время возомнил о себе невесть что.",
+    "Oho! So it's you⑬the joker who's been all full of himself lately.",
+    "オゥッ！\r\nアンタかよ……\r\n最近いい気になってるヤツってのは。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0126025b.msg",
+    176,
+    "Сыграй со мной несколько фреймов⑬на кону титул Смертельного Боулера!",
+    "Play a few frames with me⑬with the title of Death Bowler on the line!",
+    "デスボウラーの名前を賭けて……\r\n勝負を受けてもらう!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0126028e.msg",
+    72,
+    "Ой, нет⑬просто читала эту статью...",
+    "Oh, no⑬I was just reading this article...",
+    "じ、実は……\r\nこの記事を読んで……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0126028e.msg",
+    216,
+    "А потом увидел вас в этом магазине⑬того самого человека с фотографии моего отца...",
+    "Then I saw you at this convenience store⑬the man in the picture with my father...",
+    "そしたら、父と一緒に写真に写っていたあなたを\r\n偶然、コンビニで見かけたもので……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01260291.msg",
+    72,
+    "Ой, нет⑬просто читала эту статью...",
+    "Oh, no⑬I was just reading this article...",
+    "じ、実は……\r\nこの記事を読んで……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01260291.msg",
+    216,
+    "А потом увидел вас в этом магазине⑬того самого человека с фотографии моего отца...",
+    "Then I saw you at this convenience store⑬the man in the picture with my father...",
+    "そしたら、父と一緒に写真に写っていたあなたを\r\n偶然、コンビニで見かけたもので……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0126029a.msg",
+    72,
+    "Ой, нет⑬просто читала эту статью...",
+    "Oh, no⑬I was just reading this article...",
+    "じ、実は……\r\nこの記事を読んで……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid0126029a.msg",
+    216,
+    "А потом увидел вас в этом магазине⑬того самого человека с фотографии моего отца...",
+    "Then I saw you at this convenience store⑬the man in the picture with my father...",
+    "そしたら、父と一緒に写真に写っていたあなたを\r\n偶然、コンビニで見かけたもので……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012602e5.msg",
+    152,
+    "Так что умоляю⑬пожалуйста! Притворись, что работаешь на меня, чтобы ложь не раскрылась!",
+    "So I'm begging you⑬please! Pretend you work for me so I can keep up the lie!",
+    "頼ンます!!\r\n俺の部下ってことにして、\r\n俺のウソに付き合ってくださいっ!!",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012602e5.msg",
+    236,
+    "Да, знаю... Но думаю, бывают случаи, когда ложь оправданна⑬даже необходима.",
+    "Yeah, I know... but I think there are times where a lie is justified⑬necessary, even.",
+    "それは正論なんすけど……\r\n俺は、人間どうしても\r\nウソつかなきゃならない時があると思うんです。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid012602e5.msg",
+    380,
+    "Ладно. Пожалуй, сыграю роль второго плана в главном представлении твоей жизни⑬ради твоей бабушки, сам понимаешь.",
+    "Okay. I suppose I'll take a supporting role in the performance of your lifetime⑬for your grandmother's sake, you understand.",
+    "よし。\r\nそれじゃお前の一世一代の芝居に乗ってやろう。\r\nお前の婆ちゃんのためだぞ。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid016c001a.msg",
+    700,
+    "Глаза говорят не хуже слов⑬я одним взглядом мужчин покоряю.",
+    "That's how I get my guys in the first place⑬all it takes is one li'l glance! They say the eyes speak volumes without words... or somethin' like that.",
+    "目は口ほどにものを言うって言うやろ、\r\nアタシは視線で男を落とすねん。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid016c001a.msg",
+    1096,
+    "Ну, мужчины такие⑬чего ещё ждать от человека, который ходит в такие заведения.",
+    "You don't gotta bend all backwards tryin' to explain. I get it⑬you're a guy, that's what guys like. I mean, why else would ya be here, right?",
+    "まぁ、男なんてそんなもんやし。\r\nこんな店に遊びに来るぐらいやもんな。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid016c01fa.msg",
+    828,
+    "Говорят, многие блюда Окинавы полезны. <Color:7>⑮<Color:Default> Вкусно и полезно⑬что может быть лучше? <Color:7>⑮<Color:Default>",
+    "They say lots of Okinawan foods are good for your health. <Color:7>⑮<Color:Default> And they're delicious, too⑬what could be better than that? <Color:7>⑮<Color:Default>",
+    "沖縄の食べ物って、\r\n身体にいいものが多いんですって<Color:7>⑮⑮<Color:Default>\r\nおいしくて身体にいいって、最高ですよね<Color:7>⑮<Color:Default>",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid016c01fb.msg",
+    852,
+    "Хозяйка той лапшичной такая добрая! Как-то ходила туда с младшим братом⑬она нам подарила тэбити! <Color:7>⑮⑮⑮<Color:Default>",
+    "Yeah! The lady who works there is super nice. I went there to eat once with my brother, and she gave us two tebichi sobas⑬on the house! <Color:7>⑮⑮⑮<Color:Default>",
+    "あの屋台のおかみさん、いい人だよねぇ。\r\n前に弟と食べに行った時、\r\nテビチ、サービスしてくれたんだよ<Color:7>⑮⑮⑮<Color:Default>",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid016c01fe.msg",
+    1620,
+    "Рафтэ⑬просто объедение! Но хочу поехать на Окинаву и попробовать настоящее!",
+    "And wouldn't ya know it⑬it was delicious! Sure wish I could head over to Okinawa right now and get the full experience... Hey, maybe I should take a vacation!",
+    "ラフテー、マジ美味かった。\r\nでも……沖縄行って本場のラフテーも食べたい！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01830096.msg",
+    704,
+    "Да что вы, не надо меня благодарить!\r\nА зовут меня⑬Рикия.",
+    "Oh, uh! You don't gotta do that, ma'am! Be glad to give you\r\nmy name, though⑬it's Rikiya.",
+    "いや～、そんなお礼だなんて！\r\nあ、俺、力也って言います！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid018300ca.msg",
+    168,
+    "В <Color:109,193,240,255>режиме жара<Color:Default> доступны особые приёмы: <Color:7>приёмы жара<Color:Default>.\r\nУ каждого свои условия: например, нужно держать определённое оружие.\r\nЗначок <Sign:35><Action:Battle_Heavy_Attack@Combat> в правом верхнем углу показывает,\r\nчто доступен <Color:7>приём жара<Color:Default>.",
+    "During <Color:109,193,240,255>Heat Mode<Color:Default>, you can use secret techniques called <Color:7>Heat Actions<Color:Default>.\r\nVarious conditions, such as holding specific weapons, will enable you\r\nto use these moves.\r\n<Sign:35><Action:Battle_Heavy_Attack@Combat> will appear at the top right of the screen\r\nwhen a <Color:7>Heat Action<Color:Default> is available.",
+    "<Color:109,193,240,255>ヒート状態時<Color:Default>は<Color:7>ヒートアクション<Color:Default>\r\nという必殺奥義を使うことができます。この技は、\r\n特定の武器を持っているなど様々な条件によって使えます。\r\n<Color:7>ヒートアクション<Color:Default>の使用可能時に\r\n<Sign:35><Action:Battle_Heavy_Attack@Combat>が画面の右上に表示されます。",
+    [
+      "heat"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid018300ca.msg",
+    180,
+    "Синяя шкала в левом верхнем углу — <Color:109,193,240,255>шкала жара<Color:Default>.\r\nОна заполняется, когда вы атакуете врагов.\r\nНабрав достаточно жара, вы войдёте в <Color:109,193,240,255>режим жара<Color:Default>.\r\nОн даёт преимущества, а вокруг Кирю появится синяя аура.",
+    "The blue gauge at the upper left of the screen is called the <Color:109,193,240,255>Heat Gauge<Color:Default>.\r\nThis gauge will fill up as you attack enemies.\r\nOnce it's charged, you will enter <Color:109,193,240,255>Heat Mode<Color:Default> and be surrounded\r\nby a blue aura. This mode comes with many advantages.",
+    "左上のゲージの１つに「<Color:109,193,240,255>ヒートゲージ<Color:Default>」があります。\r\nこのゲージは敵への攻撃などで青いゲージが溜まって\r\nいき、一定以上溜めると身体からオーラが発せられ\r\n「<Color:109,193,240,255>ヒート状態<Color:Default>」になることができます。\r\nこの「<Color:109,193,240,255>ヒート状態<Color:Default>」には様々なメリットがあります。",
+    [
+      "heat"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01830381.msg",
+    168,
+    "Знаешь что⑬хватит с меня его выходок! Пойду разобью ему лицо!",
+    "You know what⑬I'm done getting screwed over by this guy! I'm gonna go smash his face in!",
+    "今から行ってあいつぶん殴る！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01830390.msg",
+    360,
+    "Ну, <Italic>немного</Italic> можно! И не волнуйся⑬я знаю хорошее место. Там прилично, но, если захотим, можно и подурачиться.",
+    "Ah, I can handle a <Italic>little</Italic>! And don't worry⑬the place I have in mind is nice. But not so nice we can't get a little loopy, if we want to.",
+    "具合悪くなっても、\r\nええとこで飲まへん？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01910061.msg",
+    284,
+    "Постой⑬Значит, это ты был только что...?",
+    "Wait⑬ You were the one who threatened me just now?",
+    "!!\r\nじゃあ、お前がさっきの……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01e6012e.msg",
+    84,
+    "Н-нет, не надо полиции! Вот⑬в знак наших извинений...",
+    "No, please! Not the police! Here⑬to make up for all the trouble we've caused.",
+    "そ、それは困ります！\r\nこ……これ、\r\nお詫びのしるしといってはなんですが……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01e6012e.msg",
+    120,
+    "Извиняться деньгами — прямо в духе мошенников. Но прощу вас⑬на этот раз.",
+    "This smells suspiciously like hush money to me, but I'll let it go⑬this time.",
+    "金で詫びるってのが、いかにも詐欺師らしいが、\r\nまあ今回は許してやる。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01e60158.msg",
+    532,
+    "Если будешь хорошо работать и отложишь денег, я верну\r\nбумаги⑬под небольшой процент, само собой.",
+    "I mean, if you work hard and save up some money, I'll give\r\nyou back the deed⑬with a teeny bit of interest, that is.",
+    "お前が真面目に働いて金を稼いだら、\r\nその時はこの権利書を返してやる。\r\nちゃんとホンの少し、利子はつけてもらうがな。",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01e601b5.msg",
+    188,
+    "Дерьмо, ушёл! Чёрт, это из-за тебя⑬Погодите... Вы\r\nслучайно не...",
+    "Shit, he got away! Dammit, look what you⑬ Wait...\r\nAre you... you wouldn't happen to be...",
+    "クソ!!　逃げられちまったじゃねえか！\r\nテメェ、この落とし前、どうつけて……って、え!?\r\nあ、あんた、も、もしかして……",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01ee00fd.msg",
+    4828,
+    "У нас замечательный тунец⑬красное мясо, жирное брюшко, обжаренная щёчка, что пожелаете! Ну как? Попробуете нашего тунца сегодня?",
+    "We have some beautiful tuna⑬red meat, fatty belly, seared cheek, you name it! How about it? Care to try our tuna today?",
+    "今日は、マグロのいいところが入ってますよ。\r\n赤身、トロ、カマトロのあぶり。\r\nマグロでいっときますか？",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01ee00fd.msg",
+    4972,
+    "Но вы⑬вы ведь большой любитель тунца, верно? Да я сразу по вам вижу!",
+    "But you⑬you're a big tuna fan, am I right? Heck, I can tell just by looking at you!",
+    "いやぁ～しかし、あんたマグロ好きそうだよね。\r\n言わなくても私にはわかりますさ！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01ee00fd.msg",
+    4984,
+    "Настоящие ценители тунца всегда берут кусочки с красивыми жировыми прожилками⑬они всегда выглядят сурово!",
+    "The real tuna connoisseurs are the ones who always go after the nicely marbled meat⑬they always look tough!",
+    "マグロが好き、特に赤身やスナズリが好きって人は、\r\n硬派な面構えって、決まってるからね！",
+    [
+      "badpunct"
+    ]
+  ],
+  [
+    "wdr_en/msg/uid01ee020c.msg",
+    696,
+    "У меня к тебе просьба⑬от одного жителя Камурочо к другому!",
+    "I have a favor to ask you⑬from one man of Kamurocho to another!",
+    "この街で一緒に生きる男として、\r\nあんたに頼みたいことがある!!",
+    [
+      "badpunct"
+    ]
+  ]
+]

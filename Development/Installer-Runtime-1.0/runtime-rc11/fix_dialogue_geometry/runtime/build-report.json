@@ -1,0 +1,545 @@
+{
+  "variants": [
+    {
+      "before": "483459b03e0cc8f808a3696d974f07ed0dd16c8f848034f98ab05782760b6c65",
+      "after": "63cc4cffdfc71eb9f7d2e0499103a6d3be849727a98774e6ee02132f19c92fa1",
+      "size": 136192,
+      "file": "dinput8-R7-from-r4.dll",
+      "sprite_sha": "7ce5bb4b40629f463a515280d48009c5cd297c18de5ef471fd5391345988ad0f",
+      "sprite_size": 5568512
+    },
+    {
+      "before": "21cdcfb02633ac00ff7d907ba495b2421c18e896cce083e7afc464252d216d47",
+      "after": "3eb8cdacbdd55fea9b24a8baa14502950c5f8a360273e6049ac687b61887a0bd",
+      "size": 135680,
+      "file": "dinput8-R7-from-r5.dll",
+      "sprite_sha": "7ce5bb4b40629f463a515280d48009c5cd297c18de5ef471fd5391345988ad0f",
+      "sprite_size": 5568512
+    }
+  ],
+  "unwind": [
+    [
+      344064,
+      344128,
+      354784
+    ],
+    [
+      344128,
+      344465,
+      354792
+    ],
+    [
+      344544,
+      344644,
+      354800
+    ],
+    [
+      344656,
+      345267,
+      354812
+    ],
+    [
+      345360,
+      345556,
+      354836
+    ],
+    [
+      345568,
+      345827,
+      354844
+    ],
+    [
+      345840,
+      345934,
+      354856
+    ],
+    [
+      345936,
+      346047,
+      354868
+    ],
+    [
+      346048,
+      346345,
+      354880
+    ],
+    [
+      346345,
+      346417,
+      354892
+    ],
+    [
+      346608,
+      346689,
+      354900
+    ],
+    [
+      346704,
+      348321,
+      354916
+    ],
+    [
+      348832,
+      348868,
+      354940
+    ],
+    [
+      349168,
+      350577,
+      354948
+    ],
+    [
+      348608,
+      348818,
+      354972
+    ],
+    [
+      348880,
+      349160,
+      354980
+    ],
+    [
+      350592,
+      350897,
+      354992
+    ],
+    [
+      350912,
+      351969,
+      355004
+    ],
+    [
+      352064,
+      352276,
+      355052
+    ]
+  ],
+  "symbols": {
+    "write_code": [
+      4992,
+      0
+    ],
+    "read_hash_expected": [
+      5152,
+      0
+    ],
+    "yui_log": [
+      6144,
+      0
+    ],
+    "yui_hook_branch": [
+      6176,
+      0
+    ],
+    "yui_hook_call": [
+      7776,
+      0
+    ],
+    "rollback_to": [
+      8080,
+      0
+    ],
+    "BCryptOpenAlgorithmProvider": [
+      15296,
+      0
+    ],
+    "BCryptHashData": [
+      15304,
+      0
+    ],
+    "BCryptGetProperty": [
+      15312,
+      0
+    ],
+    "BCryptFinishHash": [
+      15320,
+      0
+    ],
+    "BCryptDestroyHash": [
+      15328,
+      0
+    ],
+    "BCryptCreateHash": [
+      15336,
+      0
+    ],
+    "BCryptCloseAlgorithmProvider": [
+      15344,
+      0
+    ],
+    "TerminateProcess": [
+      19472,
+      0
+    ],
+    "ReadFile": [
+      19488,
+      0
+    ],
+    "HeapFree": [
+      19528,
+      0
+    ],
+    "HeapAlloc": [
+      19536,
+      0
+    ],
+    "GetProcessHeap": [
+      19560,
+      0
+    ],
+    "GetProcAddress": [
+      19568,
+      0
+    ],
+    "GetModuleHandleW": [
+      19584,
+      0
+    ],
+    "GetFileSizeEx": [
+      19608,
+      0
+    ],
+    "GetCurrentProcess": [
+      19616,
+      0
+    ],
+    "CreateFileW": [
+      19664,
+      0
+    ],
+    "CloseHandle": [
+      19672,
+      0
+    ],
+    "yui_GetCurrentProcess": [
+      20528,
+      0
+    ],
+    "yui_FlushInstructionCache": [
+      20536,
+      0
+    ],
+    "yui_VirtualProtect": [
+      20544,
+      0
+    ],
+    "feature_label": [
+      25000,
+      0
+    ],
+    "hook_count": [
+      41000,
+      0
+    ],
+    "exe_path": [
+      173920,
+      0
+    ],
+    "game_base": [
+      239824,
+      0
+    ],
+    "geometry_init": [
+      337088,
+      0
+    ],
+    "bridge": [
+      344064,
+      64
+    ],
+    "bridge_end": [
+      344128,
+      0
+    ],
+    "italic_init": [
+      344128,
+      337
+    ],
+    ".failed": [
+      344418,
+      0
+    ],
+    ".blocked": [
+      346398,
+      0
+    ],
+    "italic_init_end": [
+      344465,
+      0
+    ],
+    "shear_a_start": [
+      344465,
+      0
+    ],
+    "shear_a_end": [
+      344489,
+      0
+    ],
+    "shear_b_start": [
+      344489,
+      0
+    ],
+    "shear_b_end": [
+      344513,
+      0
+    ],
+    "node_ok": [
+      344544,
+      100
+    ],
+    "map_hook": [
+      344656,
+      611
+    ],
+    "map_delta": [
+      345280,
+      76
+    ],
+    "map_init": [
+      345360,
+      196
+    ],
+    "skip_layout.isra.0": [
+      345568,
+      259
+    ],
+    "skip_cinematic": [
+      345840,
+      94
+    ],
+    "skip_camera": [
+      345936,
+      111
+    ],
+    "skip_init": [
+      346048,
+      297
+    ],
+    "skip_guarded_init": [
+      346345,
+      72
+    ],
+    "skip_guarded_init_end": [
+      346417,
+      0
+    ],
+    "path_of": [
+      346432,
+      170
+    ],
+    "verify_asset": [
+      346608,
+      81
+    ],
+    "verify_par_member": [
+      346704,
+      1617
+    ],
+    "arcade_dispatch": [
+      348321,
+      259
+    ],
+    ".row5": [
+      348356,
+      0
+    ],
+    ".custom": [
+      348362,
+      0
+    ],
+    ".normal": [
+      348536,
+      0
+    ],
+    ".not_digit": [
+      348563,
+      0
+    ],
+    "arcade_dispatch_end": [
+      348580,
+      0
+    ],
+    "arcade_rank_draw": [
+      348608,
+      210
+    ],
+    "fatal": [
+      348832,
+      36
+    ],
+    "arcade_lookup": [
+      348880,
+      280
+    ],
+    "arcade_init": [
+      349168,
+      1409
+    ],
+    "chase_measure": [
+      350592,
+      305
+    ],
+    "chase_anchor_hook": [
+      350912,
+      1057
+    ],
+    "chase_delta": [
+      351984,
+      69
+    ],
+    "chase_init": [
+      352064,
+      212
+    ],
+    ".expect_a": [
+      352276,
+      0
+    ],
+    ".expect_b": [
+      352282,
+      0
+    ],
+    ".okay_text": [
+      352288,
+      0
+    ],
+    ".fail_text": [
+      352352,
+      0
+    ],
+    ".blocked_text": [
+      352406,
+      0
+    ],
+    "prefix.0": [
+      353440,
+      3
+    ],
+    "f.1": [
+      353472,
+      48
+    ],
+    "expected.2": [
+      354693,
+      5
+    ],
+    "p2.0": [
+      353616,
+      3
+    ],
+    "p1.1": [
+      353619,
+      3
+    ],
+    "f.2": [
+      353632,
+      24
+    ],
+    "e2.3": [
+      353656,
+      5
+    ],
+    "e1.4": [
+      353661,
+      5
+    ],
+    ".path": [
+      353666,
+      0
+    ],
+    ".log": [
+      353688,
+      0
+    ],
+    ".sha": [
+      353729,
+      0
+    ],
+    "obj_name": [
+      353840,
+      26
+    ],
+    "sha_name": [
+      353872,
+      14
+    ],
+    "kernel": [
+      353888,
+      26
+    ],
+    "time_after": [
+      353920,
+      17
+    ],
+    "time_before": [
+      353952,
+      32
+    ],
+    "score_after": [
+      353984,
+      5
+    ],
+    "score_before": [
+      353992,
+      9
+    ],
+    "level_after": [
+      354008,
+      8
+    ],
+    "level_before": [
+      354016,
+      15
+    ],
+    "rank_key": [
+      354032,
+      8
+    ],
+    "fn_before": [
+      354048,
+      16
+    ],
+    "call_before": [
+      354080,
+      35
+    ],
+    "calls": [
+      354128,
+      28
+    ],
+    "format": [
+      354176,
+      168
+    ],
+    "expected": [
+      354344,
+      14
+    ],
+    "atlas_sha": [
+      354368,
+      32
+    ],
+    "quad_original": [
+      354400,
+      162
+    ],
+    "f.0": [
+      354592,
+      96
+    ],
+    "second.1": [
+      354688,
+      5
+    ],
+    "nodes.3": [
+      354720,
+      48
+    ]
+  },
+  "features": [
+    "map",
+    "skip",
+    "arcade",
+    "Chase adaptive HUD"
+  ]
+}

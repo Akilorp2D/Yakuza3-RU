@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "checked": {
+    "WDR dialogue": 55193,
+    "WDR footer": 14411,
+    "WDR PAC": 2092,
+    "WDR shop": 2128,
+    "data/bootpar/boot_en.par": 10206,
+    "data/pausepar/pause_en.par": 3213,
+    "menu": 2601,
+    "mail": 490,
+    "subtitle": 3190,
+    "msg_replacer": 5126
+  },
+  "confirmed_glyphs": {
+    "⑬": 935,
+    "«": 3046,
+    "»": 3044,
+    "…": 7994,
+    "♪": 770
+  },
+  "unverified_glyphs": {
+    "№": 186,
+    "×": 16,
+    "→": 6,
+    "％": 22,
+    "”": 0
+  },
+  "findings": [],
+  "non_table_members_not_parsed": [
+    "data/bootpar/boot_en.par:boot_en/explanation.bin",
+    "data/bootpar/boot_en.par:boot_en/string_tbl.bin",
+    "data/bootpar/boot_en.par:boot_en/wdraccessory.bin",
+    "data/pausepar/pause_en.par:pause_en/ability.bin",
+    "data/pausepar/pause_en.par:pause_en/complete_armsshop.bin",
+    "data/pausepar/pause_en.par:pause_en/complete_shopeat.bin",
+    "data/pausepar/pause_en.par:pause_en/hitman.bin",
+    "data/pausepar/pause_en.par:pause_en/substory.bin"
+  ],
+  "game_runtime": "NOT TESTED",
+  "linguistic_quality": "NOT CERTIFIED BY THIS SCANNER"
+}

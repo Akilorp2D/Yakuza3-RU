@@ -1,0 +1,41 @@
+{
+  "comparison": {
+    "rows": 57402,
+    "other_exact": 199780,
+    "before_active": 112856,
+    "before_bad_phrase": 25140,
+    "after_active": 95508,
+    "mandatory_exact": 137054
+  },
+  "example": [
+    "«Такуя у меня. Хочешь его вернуть,\nприходи одна. В полицию не звони».",
+    [
+      14,
+      26,
+      43
+    ],
+    [
+      14,
+      34,
+      48
+    ]
+  ],
+  "after": {
+    "status": "PASS",
+    "counts": {
+      "text_rows": 57402,
+      "encounter_rows": 1082,
+      "commands": 313972,
+      "neutralized_waits": 18684,
+      "active_waits": 95508,
+      "mandatory_commands": 137054,
+      "scenario_rows": 54111,
+      "pac_rows": 2053,
+      "common_rows": 156
+    },
+    "problems": {},
+    "examples": {},
+    "runtime": "NOT TESTED"
+  },
+  "runtime": "NOT TESTED"
+}

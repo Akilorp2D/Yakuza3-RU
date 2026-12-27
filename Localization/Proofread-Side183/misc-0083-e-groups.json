@@ -1,0 +1,2011 @@
+[
+  {
+    "i": 0,
+    "ja": "いらっしゃいませ！\r\nお席へご案内いたしましょうか？",
+    "ru": "Добро пожаловать! Проводить вас к столику?",
+    "en": "Welcome! Shall I show you to a seat?",
+    "ids": [
+      "00830409:180",
+      "00830409:828",
+      "00830409:2268"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "ああ。",
+    "ru": "Конечно.",
+    "en": "Sure.",
+    "ids": [
+      "00830409:192"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "では、こちらへどうぞ。",
+    "ru": "Пожалуйста, пройдите сюда.",
+    "en": "Come right this way, please.",
+    "ids": [
+      "00830409:204",
+      "00830409:852",
+      "00830409:2376"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "いらっしゃいませ。\r\nご注文はお決まりですか？",
+    "ru": "Добро пожаловать. Вы уже\nвыбрали, что будете заказывать?",
+    "en": "Welcome. Have you decided what you would like?",
+    "ids": [
+      "00830409:276",
+      "00830409:924",
+      "00830409:2448"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "（俺がまとめて注文するか……）",
+    "ru": "(Может, заказать за всех…)",
+    "en": "(Maybe I should order for the both of us.)",
+    "ids": [
+      "00830409:288"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "え？　さーやに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "А? Сая сама должна выбирать? Нет уж, Кирю-сан,\r\nвыбирай ты!",
+    "en": "Wait, wait, you're not gonna make me decide, are you? Aww, come on, Kiryu-san!",
+    "ids": [
+      "00830409:324"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "ああ……",
+    "ru": "Ладно...",
+    "en": "All right...",
+    "ids": [
+      "00830409:336",
+      "00830409:384",
+      "00830409:432"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "え？　あたしに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "А? Мне выбирать? Нет уж, Кирю-сан, выбирай ты!",
+    "en": "Oh, you want me to decide? Come on, Kiryu-san! You should pick!",
+    "ids": [
+      "00830409:372"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "え？　わたしに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "А? Мне выбирать? Кирю-сан, нет уж, выбирай ты!",
+    "en": "Huh? You want me to decide? I think you should do the honors, Kiryu-san.",
+    "ids": [
+      "00830409:420"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "かしこまりました。\r\n少々お待ちください。",
+    "ru": "Хорошо. Одну минуту, пожалуйста.",
+    "en": "Very well. Just a moment, please.",
+    "ids": [
+      "00830409:480",
+      "00830409:624",
+      "00830409:2472",
+      "00830409:2616"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "（ふう、食ったな……）",
+    "ru": "(Уф, наелся)",
+    "en": "(Oof. I'm full.)",
+    "ids": [
+      "00830409:696",
+      "00830409:2688"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "勘定をしてもらおうか。",
+    "ru": "Счёт, пожалуйста.",
+    "en": "I'd like the check, please.",
+    "ids": [
+      "00830409:708",
+      "00830409:1164",
+      "00830409:1512",
+      "00830409:2700"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "はい、ではレジまでお願いします。",
+    "ru": "Конечно. Оплатите на кассе, пожалуйста.",
+    "en": "Of course. Please pay at the register.",
+    "ids": [
+      "00830409:720",
+      "00830409:1176",
+      "00830409:1524",
+      "00830409:2712"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "ありがとうございます。\r\nお会計、%sになります。",
+    "ru": "Спасибо. С вас %s.",
+    "en": "Thank you. Your bill comes to %s.",
+    "ids": [
+      "00830409:792",
+      "00830409:1680",
+      "00830409:2832"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "ありがとうございました。\r\nまたよろしくお願いします。",
+    "ru": "Спасибо! Приходите ещё.",
+    "en": "Thank you, sir. Please come again soon.",
+    "ids": [
+      "00830409:804",
+      "00830409:1692",
+      "00830409:2256",
+      "00830409:2844",
+      "00830409:2892"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "そうですか。\r\nまたのご来店をお待ちしています。",
+    "ru": "А, хорошо. Приходите ещё.",
+    "en": "Oh, all right. Please come again.",
+    "ids": [
+      "00830409:840",
+      "00830409:2280",
+      "00830409:2364"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "おじさん、\r\n「<Color:8>テンダーロインステーキ　サムズカット<Color:Default>」\r\n食べたいな～！",
+    "ru": "Дядя Кадзу, я хочу <Color:8>фирменный стейк из вырезки\r\n«Сэмс»<Color:Default>!",
+    "en": "Uncle Kaz, get me a <Color:8>Sam's Cut Tenderloin Steak<Color:Default>!",
+    "ids": [
+      "00830409:948"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "（遥が「<Color:8>テンダーロインステーキ　サムズカット<Color:Default>」を\r\n　食べたがっているな……）",
+    "ru": "(Харука хочет <Color:8>фирменный\nстейк из вырезки «Сэмс»<Color:Default>...)",
+    "en": "(Haruka wants to eat <Color:8>Sam's Cut Tenderloin Steak<Color:Default>...)",
+    "ids": [
+      "00830409:960"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "やったあ！　ありがとうおじさん！",
+    "ru": "Ура! Спасибо, дядя Кадзу!",
+    "en": "Yay! Thanks, Uncle Kaz!",
+    "ids": [
+      "00830409:984",
+      "00830409:1332"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "ふう～⑮　お腹いっぱい～！\r\nごちそうさまでした！",
+    "ru": "Уф... ⑮ Я наелась! Спасибо за угощение!",
+    "en": "Whew... ⑮ I'm stuffed! Thanks for the meal!",
+    "ids": [
+      "00830409:1140",
+      "00830409:1488"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "（遥は喜んでいるな……）",
+    "ru": "(Похоже, Харука довольна...)",
+    "en": "(Haruka seems happy...)",
+    "ids": [
+      "00830409:1152",
+      "00830409:1500"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "すまない、急用が出来た。\r\n失礼する。",
+    "ru": "Извини. У меня срочные дела.",
+    "en": "Sorry. I have some urgent business to attend to.",
+    "ids": [
+      "00830409:1224",
+      "00830409:1572",
+      "00830409:2748"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "そうですか。\r\nまたご利用下さい。",
+    "ru": "О, хорошо. Приходите ещё.",
+    "en": "Oh, all right. Well, please come again.",
+    "ids": [
+      "00830409:1236",
+      "00830409:1584",
+      "00830409:2760"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "「<Color:8>テンダーロインステーキ　サムズカット<Color:Default>」\r\n食べたかったな……",
+    "ru": "Но я хотела <Color:8>фирменный\nстейк из вырезки «Сэмс»<Color:Default>...",
+    "en": "But I wanted to eat a <Color:8>Sam's Cut Tenderloin Steak<Color:Default>...",
+    "ids": [
+      "00830409:1248"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "おじさん、\r\n「<Color:8>新鮮なホタテ貝柱と車海老<Color:Default>」\r\n食べたいな～！",
+    "ru": "Дядя Кадзу, я хочу <Color:8>свежие гребешки и креветки<Color:Default>!",
+    "en": "Uncle Kaz, get me some <Color:8>Fresh Scallops & Prawns<Color:Default>!",
+    "ids": [
+      "00830409:1296"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "（遥が「<Color:8>新鮮なホタテ貝柱と車海老<Color:Default>」を\r\n　食べたがっているな……）",
+    "ru": "(Харука хочет <Color:8>свежие гребешки и креветки<Color:Default>...)",
+    "en": "(Haruka wants to eat some <Color:8>Fresh Scallops & Prawns<Color:Default>...)",
+    "ids": [
+      "00830409:1308"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "「<Color:8>新鮮なホタテ貝柱と車海老<Color:Default>」\r\n食べたかったな……",
+    "ru": "Но я хотела <Color:8>свежие гребешки и креветки<Color:Default>...",
+    "en": "But I wanted to eat some <Color:8>Fresh Scallops & Prawns<Color:Default>...",
+    "ids": [
+      "00830409:1596"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "ありがとうおじさん！\r\nお礼に、これあげる！",
+    "ru": "Спасибо, дядя Кадзу! Вот тебе подарок!",
+    "en": "Thanks a ton, Uncle Kaz! I have a present for you!",
+    "ids": [
+      "00830409:1740",
+      "00830409:1848",
+      "00830409:1908",
+      "00830409:1968",
+      "00830409:2028",
+      "00830409:2088",
+      "00830409:2148"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "「<Color:8>遥のネックレス<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>ожерелье Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Necklace<Color:Default>.",
+    "ids": [
+      "00830409:1752"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "ありがとうおじさん！\r\n今度丁半やる時は私も連れて行ってね！",
+    "ru": "Спасибо, дядя Кадзу! В следующий раз\r\nвозьми меня с собой на чёт-нечёт!",
+    "en": "Thanks a ton, Uncle Kaz! I wanna come with you to play\r\ncho-han with you next time, okay?",
+    "ids": [
+      "00830409:1800"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "丁半博打でまれに遥が\r\n予想をしてくれるようになりました。",
+    "ru": "Харука иногда будет предсказывать\r\nисход игры «Чёт-нечёт».",
+    "en": "Haruka will now occasionally predict the outcome of a round\r\nwhen you are playing cho-han.",
+    "ids": [
+      "00830409:1812"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "「<Color:8>遥のお弁当<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>бэнто Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Bento<Color:Default>.",
+    "ids": [
+      "00830409:1860"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "「<Color:8>遥の救急箱<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>аптечка Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's First-Aid Kit<Color:Default>.",
+    "ids": [
+      "00830409:1920"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "「<Color:8>赤い宝石<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>красный самоцвет<Color:Default>.",
+    "en": "You got a <Color:8>Red Jewel<Color:Default>.",
+    "ids": [
+      "00830409:1980"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "「<Color:8>遥の御守り<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>амулет Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Amulet<Color:Default>.",
+    "ids": [
+      "00830409:2040"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "「<Color:8>遥のチョコレート<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>шоколад Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Chocolate<Color:Default>.",
+    "ids": [
+      "00830409:2100"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "「<Color:8>遥の飴玉<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>конфета Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Candy<Color:Default>.",
+    "ids": [
+      "00830409:2160"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "（手持ちが無いな……）",
+    "ru": "(Наличных нет…)",
+    "en": "(I don't have the cash...)",
+    "ids": [
+      "00830409:2316"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "（今は食う必要はないな……）",
+    "ru": "(Можно пока не есть…)",
+    "en": "(I'm not hungry right now...)",
+    "ids": [
+      "00830409:2340"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "すまないが、また今度にさせてもらう。",
+    "ru": "Извините, думаю, я приду в другой раз.",
+    "en": "Sorry, but I think I'll come again another time.",
+    "ids": [
+      "00830409:2352"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "食べていく",
+    "ru": "Поесть",
+    "en": "Eat",
+    "ids": [
+      "00830409:2904",
+      "00830409:2928"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "やめておく",
+    "ru": "Не сейчас",
+    "en": "Not Now",
+    "ids": [
+      "00830409:2916",
+      "00830409:2940"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "はあ～……\r\nもうちょっと神室町を色々と観ておきたいなあ……",
+    "ru": "Эх… Хотелось бы ещё побродить по Камурочо,\r\nпобольше всего посмотреть…",
+    "en": "Man... Wish I could've spent some more time on the town.\r\nNot every day you come saunterin' up to Tokyo.",
+    "ids": [
+      "00830418:104"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "（力也はまだ観光し足りないようだ……）",
+    "ru": "(Похоже, Рикия ещё хочет погулять)",
+    "en": "(Sounds like Rikiya still wants to go out.)",
+    "ids": [
+      "00830418:116"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "（放っておくか……）",
+    "ru": "(Может, оставить его в покое)",
+    "en": "(Maybe he'll be okay without me.)",
+    "ids": [
+      "00830418:128"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "力也、もう少し神室町を観て回るか？",
+    "ru": "Рикия, ещё по Камурочо пройдёмся?",
+    "en": "Rikiya, you up for another tour?",
+    "ids": [
+      "00830418:140"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "え！　いいんすか、兄貴!?",
+    "ru": "Ух ты, серьёзно, аники?!",
+    "en": "Whoa, seriously, Aniki!?",
+    "ids": [
+      "00830418:152"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "ああ、お前のそのショボくれた顔、\r\n見てらんねえしな。",
+    "ru": "Хех, конечно. Не могу смотреть,\nкак ты расстраиваешься.",
+    "en": "Heh, you bet. I can't stand seeing you look so dejected.",
+    "ids": [
+      "00830418:164"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "ありがとうございます！　兄貴!!\r\n行きましょう！　さあ行きましょう!!\r\nすぐ行きましょう!!!",
+    "ru": "Спасибо, аники! Пойдём! Ну же, пойдём скорее!",
+    "en": "Sweet, I'm ready to get rollin'! C'mon, c'mon, c'mon, c'mon!",
+    "ids": [
+      "00830418:176"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "力也を観光に連れて行ってやる",
+    "ru": "Погулять с Рикией",
+    "en": "Explore with Rikiya",
+    "ids": [
+      "00830418:224"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "そっとしておく",
+    "ru": "Оставить его",
+    "en": "Leave Him Be",
+    "ids": [
+      "00830418:236"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "いやあ、いい勝負でしたね。",
+    "ru": "Вот это была партия!",
+    "en": "My, that was a good match.",
+    "ids": [
+      "0083042f:60"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "当店ではカップルで対戦されたお客様に\r\nちょっとしたイベントを\r\nご用意しているんですけど、やってみませんか？",
+    "ru": "Для пар, сыгравших друг с другом, у нас есть\r\nнебольшая забава. Хотите попробовать?",
+    "en": "We have a small event ready for customers who are here on dates who have time for a match. Would you be interested in giving it a shot?",
+    "ids": [
+      "0083042f:72"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "イベント？",
+    "ru": "Мероприятие?",
+    "en": "An event?",
+    "ids": [
+      "0083042f:84"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "ええ、「ごほうびバンクショット」って\r\nいうんですけど。",
+    "ru": "Да, называется «Призовой удар от борта».",
+    "en": "That's right, it's called Prize Bank Shot. We have the\r\nnames of some prizes written on the billiard table.",
+    "ids": [
+      "0083042f:96"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "ビリヤードの盤上に景品の名前が書いてあるので、\r\nバンキングで止めたところの景品を贈呈！\r\nっていうちょっとした遊びなんです。",
+    "ru": "Ударьте от борта. Где шар встанет, тот приз со\r\nстола ваш!",
+    "en": "Make a bank shot onto one to win that prize! Simple, right?",
+    "ids": [
+      "0083042f:108"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "中には彼女にちょっと頑張ってもらう景品も\r\nあるんですけれど、いかがですか？",
+    "ru": "За некоторые призы вашей спутнице придётся особенно постараться. Что скажете?",
+    "en": "Your lady friend will have to work extra hard for some of these prizes. What do you say?",
+    "ids": [
+      "0083042f:132",
+      "0083042f:144"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "ふふふ……　なにをされるのかしらね？\r\nチョット面白そう。\r\n桐生さん、がんばってくださいね。",
+    "ru": "Хе-хе… И что мне придётся делать? Звучит\r\nинтересно. Удачи, Кирю-сан!",
+    "en": "Hehehe. I wonder what they mean by that. Sounds pretty fun. Good luck, Kiryu-san!",
+    "ids": [
+      "0083042f:168"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "へー、面白そうだね。\r\n桐生さん、さーやのためにもがんばってね！",
+    "ru": "О, интересно! Кирю-сан, постарайся ради Саи!",
+    "en": "Ooh, sounds fun. Kiryu-san, you gotta get me a nice prize,\r\nokay?",
+    "ids": [
+      "0083042f:180"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "よし、じゃあやってみるか。",
+    "ru": "Хорошо. Давай попробуем.",
+    "en": "All right. Let's give it a try.",
+    "ids": [
+      "0083042f:192",
+      "00830544:168"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "わかりました！",
+    "ru": "Хорошо!",
+    "en": "Got it!",
+    "ids": [
+      "0083042f:204"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "桐生さん……\r\nごめんなさい、こんなことになっちゃって……",
+    "ru": "Кирю-сан... Мне очень жаль, что так вышло...",
+    "en": "Kiryu-san... I'm really sorry about all of this...",
+    "ids": [
+      "0083044f:60"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "いや、いいんだ……",
+    "ru": "Тебе не за что извиняться.",
+    "en": "You don't have to say sorry.",
+    "ids": [
+      "0083044f:72"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "もし……　すばるの身に何かあったら……",
+    "ru": "Если… Если с Субару что-нибудь случится…",
+    "en": "If... If anything happens to Subaru, I...",
+    "ids": [
+      "0083044f:84"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "何とか捜し出してやる。\r\nこの街には詳しいんでな。",
+    "ru": "Я его найду. Я хорошо знаю этот район.",
+    "en": "We'll find him. I'm pretty familiar with this part of town.",
+    "ids": [
+      "0083044f:96"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "お願いします……",
+    "ru": "Прошу...",
+    "en": "Please...",
+    "ids": [
+      "0083044f:108"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "大丈夫か？",
+    "ru": "Ты в порядке?",
+    "en": "You okay?",
+    "ids": [
+      "008304a0:72"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "……",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "008304a0:84",
+      "008304a0:180"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "……家まで送ろう。",
+    "ru": "Пойдём, отведу тебя домой.",
+    "en": "Let's get you home.",
+    "ids": [
+      "008304a0:96"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "きりゅうかずまぁーっ！　謝ってよぉーっ！",
+    "ru": "Кадзума Кирю! Извиняйся давай!",
+    "en": "Kazuma Kiryu! You better apologize!",
+    "ids": [
+      "008304a0:108"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "だいぶ飲んだな……",
+    "ru": "Ну и много же ты выпила…",
+    "en": "I can only imagine how much you had to get this drunk.",
+    "ids": [
+      "008304a0:120"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "ひぃっ、ひぃっ……",
+    "ru": "Ик… Ик!",
+    "en": "Hic... Hic!",
+    "ids": [
+      "008304a0:132"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "落ち着いたか？",
+    "ru": "Тебе уже полегче?",
+    "en": "Feeling a little better now?",
+    "ids": [
+      "008304a0:144"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "あたしばっかりなんでぇーっ！\r\n謝ってよぉーっ！",
+    "ru": "Ну почему всё вечно достаётся\nмне-е-е?! Извиняйся!",
+    "en": "Why do bad things aaaalways happen to me? Say you're sorry!",
+    "ids": [
+      "008304a0:156"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "……放っておいて悪かったな。",
+    "ru": "Прости, что оставил тебя одну…",
+    "en": "...I'm sorry I wasn't there with you.",
+    "ids": [
+      "008304a0:168"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "ご、ごめんなさい、きりゅうかずまぁーっ！",
+    "ru": "Я… Извини меня, Кадзума Кирю!",
+    "en": "I... I'm sorry, Kazuma Kiryu!",
+    "ids": [
+      "008304a0:192"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "ん？\r\nお前……",
+    "ru": "А? Ты…",
+    "en": "Huh? Yui...",
+    "ids": [
+      "008304a0:204"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "ご、ごめんなさい、桐生さん。",
+    "ru": "Из-извини, Кирю-сан.",
+    "en": "I'm, I'm sorry, Kiryu-san.",
+    "ids": [
+      "008304a0:216"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "ふっ……",
+    "ru": "Хм…",
+    "en": "Heh...",
+    "ids": [
+      "008304a0:228"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "ありがとう、桐生さん……なんか知らないけど",
+    "ru": "Спасибо, Кирю-сан…",
+    "en": "Thanks, Kiryu-san...",
+    "ids": [
+      "008304a0:240"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "あたし、いま人に対して謝ることができたよ<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Не знаю, как вышло, но я ведь только что смогла\r\nизвиниться! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "I'm not really sure what happened, but it looks like I can actually apologize to people in person now. <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "008304a0:252"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "あぁ。",
+    "ru": "Ага.",
+    "en": "You're welcome, I guess.",
+    "ids": [
+      "008304a0:264"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "ちゃんと謝ったあたし、可愛かった？",
+    "ru": "Я мило извинилась?",
+    "en": "Do I look cute when I'm apologizing?",
+    "ids": [
+      "008304a0:276"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "ふっ……\r\nあぁ、今までで一番かもな。",
+    "ru": "Хех… Да, такой милой я тебя ещё не видел.",
+    "en": "Definitely. I've never seen you look this cute, ever.",
+    "ids": [
+      "008304a0:288"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "ウフフフッ<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Хе-хе. <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "Hehehe. <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "008304a0:300"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "これから、あたしとデートしてくれる？",
+    "ru": "Тогда пойдёшь со мной на свидание?",
+    "en": "So, will you take me on a date?",
+    "ids": [
+      "008304a0:312"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "あ、ああ……",
+    "ru": "А… Ну да.",
+    "en": "...You really want to hit the town again after all that?",
+    "ids": [
+      "008304a0:324"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "だって、桐生さんが立て替えてくれたんだから<Color:255,200,200,255>⑮<Color:Default>\r\nいっぱいお礼しなきゃね<Color:255,200,200,255>⑮<Color:Default><Color:255,200,200,255>⑮<Color:Default><Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Ты ведь за меня заплатил, Кирю-сан! <Color:255,200,200,255>⑮<Color:Default> Надо как\r\nследует тебя отблагодарить.",
+    "en": "Of course! After all, I've got to show you just how grateful I am that you came to rescue me today... <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "008304a0:336"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "あ……もしかして、龍宮城の？",
+    "ru": "О! Вы человек из «Дворца дракона»?",
+    "en": "Oh! Are you the man from the Dragon Palace?",
+    "ids": [
+      "008304db:120"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "あぁ……そうだ。\r\nそれで、武器オタクってのはどいつだ？",
+    "ru": "Да. Так где этот помешанный на оружии?",
+    "en": "Yeah. Can you show me toward this guy you're all freaking\r\nout about?",
+    "ids": [
+      "008304db:132"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "あそこに座ってる男です。\r\nナイフとかスタンガンを隠し持ってて……\r\n話しかけても返事もしないし……",
+    "ru": "Вон тот, сидит там. Прячет нож и электрошокер…\r\nСпрашиваем его, а он молчит.",
+    "en": "He's sitting right over there. He has a knife and a stun\r\ngun... and won't say a single word even when we try to talk\r\nto him.",
+    "ids": [
+      "008304db:144"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "そうか……わかった。\r\nあとは、俺が引き受けた。",
+    "ru": "Ладно. Предоставьте его мне.",
+    "en": "All right. Leave him to me.",
+    "ids": [
+      "008304db:156"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "はやく、お願いしますよ。\r\n女の子たちも不安がってしまってて……",
+    "ru": "Пожалуйста, побыстрее! Девушки напуганы...",
+    "en": "Please handle this quickly! The girls are shaken...",
+    "ids": [
+      "008304db:168"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "すいません、再入室はお断りしているんですよ。",
+    "ru": "Извините, если выйдете, обратно уже не пустят.",
+    "en": "Sorry, once you leave you can't come back.",
+    "ids": [
+      "008304db:192"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "どうぞ、席へご案内します！",
+    "ru": "Провожу вас к столику!",
+    "en": "I'll show you to your seat!",
+    "ids": [
+      "008304db:204"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "あ……さきほどの……",
+    "ru": "А, вы…",
+    "en": "Oh, it's you.",
+    "ids": [
+      "00830543:132"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "あの……繰り返しこんなこと頼むなんて\r\n筋違いかもしれませんが\r\n万引き犯を捕まえてもらえませんか？",
+    "ru": "Простите, что снова прошу, но не могли бы вы\r\nпоймать магазинных воров?",
+    "en": "I hate to ask you about this again, but could you help us\r\nnab some shoplifters?",
+    "ids": [
+      "00830543:144"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "うちのバイトや警備員の顔はバレてるんで、\r\n万引き犯を捕まえることができなくて……",
+    "ru": "Они уже знают в лицо наших продавцов и\r\nохранников. Нам их никак не поймать…",
+    "en": "These hooligans are already familiar with my staff and\r\nsecurity. But if a stranger like you were to do a stakeout...",
+    "ids": [
+      "00830543:156"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "アナタみたいな人が\r\n警備しているなんて思わないでしょう！\r\nバイト代は払いますから、助けてください!!",
+    "ru": "Кому придёт в голову, что вы здесь охраняете\r\nмагазин? Мы вам заплатим за работу. Пожалуйста,\r\nпомогите!",
+    "en": "They'd never suspect a thing! Now please, you've got to help\r\nus somehow! I'd be willing to give you compensation, of\r\ncourse! You could earn part-time wages just standing around!",
+    "ids": [
+      "00830543:168"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "万引き犯を捕まえるか……\r\nそうだな……",
+    "ru": "Поймать магазинных воров…",
+    "en": "So you want me to do undercover security...",
+    "ids": [
+      "00830543:180"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "……俺には関係ない。\r\n警察に相談するんだな。",
+    "ru": "Извините, но это не моё дело.\r\nЛучше поручите это полиции.",
+    "en": "Sorry, but that's none of my business. You should be letting\r\nthe cops take care of it instead.",
+    "ids": [
+      "00830543:192"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "あぅぅぅぅ……\r\nやっぱりしかたないですよね……\r\n変なお願いをして、すみませんでした……",
+    "ru": "А-ах… Ну что ж, ничего не поделаешь…\r\nПростите за такую просьбу.",
+    "en": "Ah... Well... Yeah, I guess it was a stupid idea. Sorry I\r\nbrought it up. Shouldn't bother you any more than I\r\nalready have, I suppose...",
+    "ids": [
+      "00830543:204"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "……いいだろう。\r\nこれもなにかの縁だ。",
+    "ru": "Ладно. Раз уж мы встретились, помогу.",
+    "en": "...I could do that, as long as it's just staking out the\r\narea. If anything, I'm cut out for this type of job.",
+    "ids": [
+      "00830543:216"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "あ……ありがとうございます!!\r\nそれではちょっと説明しますね。",
+    "ru": "О… Спасибо вам большое!\nСейчас объясню, что нужно.",
+    "en": "Oh... You're really serious!? Thank you, sir! Thank you so\r\nmuch! Okay, let me fill you in on the details.",
+    "ids": [
+      "00830543:228"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "引き受ける",
+    "ru": "Принять предложение",
+    "en": "Accept the Offer",
+    "ids": [
+      "00830543:276"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "断る",
+    "ru": "Отказаться",
+    "en": "Refuse",
+    "ids": [
+      "00830543:288"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "いやあ、いい勝負でしたね。",
+    "ru": "Вот это была игра!",
+    "en": "Well, that was quite a match.",
+    "ids": [
+      "00830544:60"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "当店ではカップルで対戦されたお客様に\r\nちょっとしたイベントを\r\nご用意しているんですけど、やってみませんか？",
+    "ru": "Кстати, у нас есть маленькая акция для пар, играющих вместе. Хотите попробовать?",
+    "en": "As a matter of fact, we're offering a little promotion here for couples who play together. Would you care to try it out?",
+    "ids": [
+      "00830544:72"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "イベント？",
+    "ru": "Что за акция?",
+    "en": "What kind of promotion?",
+    "ids": [
+      "00830544:84"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "ええ、「ごほうびルーレット」って\r\nいうんですけど。",
+    "ru": "Она называется «Призовая рулетка».",
+    "en": "It's called Prize Roulette. The names of prizes will be written on the dart board.",
+    "ids": [
+      "00830544:96"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "ダーツの盤上に景品の名前が書いてあるので、\r\nそこに当てれば景品獲得！\r\nっていうちょっとした遊びなんです。",
+    "ru": "На мишени написаны призы: попадёте в приз ⑬ выиграете его.",
+    "en": "You win whatever your dart hits. Simple, right?",
+    "ids": [
+      "00830544:108"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "中には彼女にちょっと頑張ってもらう景品も\r\nあるんです。いかがですか？",
+    "ru": "За некоторые призы вашей спутнице придётся особенно постараться. Что скажете?",
+    "en": "Your lady friend will have to work extra hard for some of these prizes. What do you say?",
+    "ids": [
+      "00830544:120"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "え～面白そうですね<Color:255,200,200,255>⑮<Color:Default>\r\n桐生さん、やってみましょうよ。",
+    "ru": "Звучит здорово. <Color:255,200,200,255>⑮<Color:Default> Кирю-сан, давай попробуем!",
+    "en": "Sounds fun. <Color:255,200,200,255>⑮<Color:Default> Kiryu-san, let's try it!",
+    "ids": [
+      "00830544:144",
+      "00830544:156"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "わかりました！",
+    "ru": "Договорились!",
+    "en": "Very well, sir!",
+    "ids": [
+      "00830544:180"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "雌豹のポーズって……\r\nそれ、なにさー<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Поза пантеры?.. Это ещё что такое? <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "A sexy panther pose... What's that supposed to mean? <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "00830665:60"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "もぅ、しょうがないなぁ。\r\n桐生さんにしか見せないんだからね<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Ну ладно. Но только для тебя, Кирю-сан! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "Fine, I'll do it. You're the only one who gets to see this,\r\nKiryu-san! <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "00830665:72"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "ダーツをプレイされますか？\r\n１プレイ２００円で\r\nお楽しみいただけますよ。",
+    "ru": "Хотите сыграть в дартс?\nОдна игра стоит 200 иен.",
+    "en": "Do you want to play darts? One game is 200 yen.",
+    "ids": [
+      "00830698:1260"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "（……手持ちがないな……）",
+    "ru": "(Сейчас не могу себе этого позволить...)",
+    "en": "(Can't afford it right now...)",
+    "ids": [
+      "00830698:1284",
+      "00830698:2328",
+      "00830699:840"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "お客様、「<Color:8>ダーツライブメンバーズカード<Color:Default>」を\r\nお持ちでないようですね。",
+    "ru": "Господин, кажется, у вас нет <Color:8>клубной карты Darts Live<Color:Default>.",
+    "en": "Sir, it seems you are not in possession of a <Color:8>Darts Live Membership Card<Color:Default>.",
+    "ids": [
+      "00830698:1320"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "ああ、そうだな。",
+    "ru": "Верно.",
+    "en": "Yeah, I don't have one.",
+    "ids": [
+      "00830698:1332"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "お持ちになると、ダーツの\r\n各種プレイ履歴を記録できて便利ですよ。",
+    "ru": "С помощью этой удобной карты можно отслеживать результаты игры в дартс.",
+    "en": "This handy little card lets you keep track of your darts results.",
+    "ids": [
+      "00830698:1344"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "当店のサービスで、\r\nカードをお持ちでないお客様には\r\n無料で差し上げているんです。",
+    "ru": "Всем, у кого ещё нет карты,\nмы выдаём её бесплатно.",
+    "en": "We give them away free to our customers. Don't forget to use it before you play a game.",
+    "ids": [
+      "00830698:1356"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "どうぞお使いください。",
+    "ru": "Возьмите.",
+    "en": "Here you go.",
+    "ids": [
+      "00830698:1368"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "「<Color:8>ダーツライブメンバーズカード<Color:Default>」を\r\n受け取った",
+    "ru": "Получена <Color:8>клубная карта Darts Live<Color:Default>.",
+    "en": "You got a <Color:8>Darts Live Membership Card<Color:Default>.",
+    "ids": [
+      "00830698:1380"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "カードにはゲーム中に表示する\r\nプレーヤー名を設定できるので、\r\nその設定をお願いします。",
+    "ru": "На карте можно указать имя,\nкоторое будет отображаться во время\nигры. Пожалуйста, введите его.",
+    "en": "If you look at the card, you'll notice that you can set the player name displayed during games, so please take a moment to do that.",
+    "ids": [
+      "00830698:1404"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "はい、これで完了です。",
+    "ru": "Хорошо, всё готово.",
+    "en": "Okay, you're all done.",
+    "ids": [
+      "00830698:1428"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "すまないな。",
+    "ru": "Спасибо.",
+    "en": "Thanks.",
+    "ids": [
+      "00830698:1440"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "いえいえ。\r\nではダーツをお楽しみください！",
+    "ru": "Не за что. А теперь приятной игры в дартс!",
+    "en": "Don't mention it. Now, enjoy your game of darts!",
+    "ids": [
+      "00830698:1452"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "（……だいぶ飲んでクラクラする……\r\n　今ダーツをしたらかなりキツそうだな……）",
+    "ru": "(Я порядком выпил, голова кружится. Сейчас в дартс будет тяжеловато)",
+    "en": "(I feel a little dizzy from all that booze. Might be hard to play darts like this.)",
+    "ids": [
+      "00830698:1476"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "よろしければ\r\n当店のスタッフがお相手しますよ。",
+    "ru": "При желании вы можете сыграть\nс одним из наших сотрудников.",
+    "en": "You can play one of our employees if you'd like.",
+    "ids": [
+      "00830698:1512",
+      "00830698:1524",
+      "00830699:924"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "（土屋美佳を誘ってみようか……）",
+    "ru": "(Пожалуй, сыграю с Микой)",
+    "en": "(I think I'll give Mika a try.)",
+    "ids": [
+      "00830698:1536",
+      "00830699:936"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "（金城奈緒を誘ってみようか……）",
+    "ru": "(Пожалуй, сыграю с Нао)",
+    "en": "(I think I'll give Nao a try.)",
+    "ids": [
+      "00830698:1548"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "当店スタッフ以外の方と対戦されますか？\r\nそれでしたら料金がお２人分の４００円に\r\nなってしまうのですが、よろしいでしょうか？",
+    "ru": "Хотите сыграть не с нашим сотрудником?\nВ таком случае игра для двоих\nбудет стоить 400 иен. Согласны?",
+    "en": "You want to play someone besides one of our employees? In that case, that will be 400 yen for two players. Do you still want to play?",
+    "ids": [
+      "00830698:1560"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "ああ、問題ない。",
+    "ru": "Да, без проблем.",
+    "en": "Yeah, no problem.",
+    "ids": [
+      "00830698:1584",
+      "00830699:984"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "かしこまりました！",
+    "ru": "Понятно.",
+    "en": "Understood.",
+    "ids": [
+      "00830698:1596",
+      "00830699:996"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "（手持ちが足りないな……）",
+    "ru": "(Денег не хватает...)",
+    "en": "(I don't have enough money...)",
+    "ids": [
+      "00830698:1620",
+      "00830699:1020"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "かしこまりました。\r\nどのルールでプレイされますか？",
+    "ru": "Хорошо. По каким правилам будете играть?",
+    "en": "All right, then. Which rules will you play with?",
+    "ids": [
+      "00830698:1680"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "０１ゲームですね。\r\nノルマのスコアは何点に設定されますか？",
+    "ru": "«01». Сколько очков?",
+    "en": "'01 game it is! Which number will it be?",
+    "ids": [
+      "00830698:1716",
+      "00830698:1728",
+      "00830698:1740",
+      "00830698:1752"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "かしこまりました。\r\nではごゆっくりどうぞ。",
+    "ru": "Хорошо.",
+    "en": "All right, then.",
+    "ids": [
+      "00830698:1836"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "そうですか、またどうぞ。",
+    "ru": "Понятно. Приходите ещё.",
+    "en": "I see. Please come again.",
+    "ids": [
+      "00830698:1860",
+      "00830699:660",
+      "00830699:780",
+      "00830699:1152"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "カードの変更には５００円頂戴します。\r\nどのカードに変更しますか？",
+    "ru": "Замена карты стоит 500 иен. Какую выберете?",
+    "en": "There's a 500 yen fee for replacing a card. Which one would you like?",
+    "ids": [
+      "00830698:1896"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "カードを交換するとこれまでのダーツプレイ戦績は\r\nすべて消えてしまいますが、よろしいですか？",
+    "ru": "Вы уверены? При замене карты все предыдущие результаты игры в дартс будут утрачены.",
+    "en": "Are you sure? You'll lose all your past darts results if you replace your card.",
+    "ids": [
+      "00830698:1920",
+      "00830698:1932",
+      "00830698:1944",
+      "00830698:1956",
+      "00830698:1968",
+      "00830698:1980",
+      "00830698:1992",
+      "00830698:2004",
+      "00830698:2016",
+      "00830698:2028"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "「<Color:8>ダーツライブメンバーズカード<Color:Default>」\r\nを交換した",
+    "ru": "Вы обменяли <Color:8>клубную карту Darts Live<Color:Default>.",
+    "en": "You exchanged your <Color:8>Darts Live Membership Card<Color:Default>.",
+    "ids": [
+      "00830698:2040",
+      "00830698:2064",
+      "00830698:2088",
+      "00830698:2112",
+      "00830698:2136",
+      "00830698:2160",
+      "00830698:2184",
+      "00830698:2208",
+      "00830698:2232",
+      "00830698:2256"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "では、新しく名前を入力してください。",
+    "ru": "Введите имя на новой карте.",
+    "en": "Please enter your name on your new card.",
+    "ids": [
+      "00830698:2280"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "またどうぞ。",
+    "ru": "Заходите ещё.",
+    "en": "Come again sometime.",
+    "ids": [
+      "00830698:2304"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "申し訳ありませんが、カードの交換には\r\n５００円頂戴しております。",
+    "ru": "Извините, замена карты стоит 500 иен.",
+    "en": "I'm sorry, but there's a 500 yen fee for replacing a card.",
+    "ids": [
+      "00830698:2316"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "当店では３種類のゲームをお楽しみいただけます。\r\nどのゲームのルールを確認されますか？",
+    "ru": "У нас три режима игры.\nПравила какого вам показать?",
+    "en": "We have three different dart games you can choose from. Which rules do you want to see?",
+    "ids": [
+      "00830698:2340"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "命中したナンバーを自分のスコアに加算してゆくゲームです。\r\n\r\n規定ラウンド終了時にスコアの高い方が勝者となります。\r\n\r\nなお、カウントアップでは\r\nＢＵＬＬ・ダブルＢＵＬＬともに５０点と見なします。",
+    "ru": "В этой игре очки за попадания прибавляются к вашему счёту.\r\n\r\nПосле выбранного числа раундов побеждает игрок с наибольшим счётом.\r\n\r\nВ режиме «Набор очков» и внешнее, и внутреннее яблочко приносят по 50 очков.",
+    "en": "In this game, the numbers you hit are added to your score.\r\n\r\nThe player with the highest score at the end of the selected number of rounds wins.\r\n\r\nIn Count-Up, both the bull's-eye and double bull's-eye are each worth 50 points.",
+    "ids": [
+      "00830698:2352"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "設定されたスコアからヒットしたポイントを\r\n引いてゆき、ちょうど０に減らすゲームです。\r\n\r\nスコアには３０１、５０１などの種類があります。\r\n\r\nなお、０１ゲームでは\r\nＢＵＬＬ・ダブルＢＵＬＬともに５０点と見なします。",
+    "ru": "В этой игре очки за попадания вычитаются из начального счёта. Нужно набрать ровно ноль.\r\n\r\nНачальный счёт: 301, 501 и другие. Оба яблочка дают по 50 очков.",
+    "en": "\r\nIn this game, the points you hit are deducted from the designated score as you try to reach exactly zero.\r\n\r\nThere are a variety of starting scores, such as 301 and 501.\r\n\r\nIn the '01 Game, both the bull's-eye and double bull's-eye are each worth 50 points.",
+    "ids": [
+      "00830698:2364"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "残り持ち点をオーバーしてしまうと\r\n「バスト」となり、バストした時点で\r\nプレーヤーを交代します。\r\n\r\n持ち点はバストした\r\nラウンドスタート時に戻ります。",
+    "ru": "Если счёт становится меньше нуля, происходит перебор, и ход переходит сопернику.\r\n\r\nВаш счёт возвращается к значению в начале раунда.",
+    "en": "You bust if you go under zero, at which point your opponent gets to play.\r\n\r\nYour points will revert to what they were when the round started.",
+    "ids": [
+      "00830698:2376"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "規定ラウンド終了までに\r\n先に持ち点をちょうど０に\r\nした方が勝者となります。\r\n\r\n規定ラウンド終了時に\r\nどちらも０にできなかった場合は\r\n残り持ち点の少ない方が勝者となります。",
+    "ru": "Побеждает тот, кто первым сведёт счёт к нулю за отведённые раунды.\r\n\r\nЕсли никто не достигнет нуля, победит игрок с меньшим остатком очков.",
+    "en": "The first player to reach exactly zero at the end of the assigned number of rounds wins. You can also win if you close all the numbers before the end of the assigned number of rounds and your score is higher than your opponent's.\r\n\r\nIf neither player can reach zero during the allotted rounds, the player with fewer remaining points is declared the winner.",
+    "ids": [
+      "00830698:2388"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "クリケットは\r\n１５～２０とＢＵＬＬのみを使用します。\r\n\r\nそして各ナンバーのシングルは１マーク、\r\nダブルは２マーク、トリプルは３マークと\r\n換算します。",
+    "ru": "В крикете используются только числа от 15 до 20 и яблочко.\r\n\r\nПопадание в одиночный сектор считается одним попаданием, в двойной ⑬ двумя, в тройной ⑬ тремя.",
+    "en": "In cricket, only the numbers 15 to 20 and the bull's-eye are used.\r\n\r\nSingles count as one hit, Doubles count as two hits, and Triples count as three hits.",
+    "ids": [
+      "00830698:2400"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "各ナンバーに対して３マークすると\r\nそのナンバーを「クローズ」できます。\r\n\r\nクローズしたナンバーに対して\r\n更に命中させると、その分\r\n自分のスコアに加点されます。",
+    "ru": "Три попадания в одно число закрывают его. Очки за дальнейшие попадания в закрытое вами число прибавляются к счёту.",
+    "en": "Three hits on a number closes it. The points from subsequent hits on a number you closed are added to your score.",
+    "ids": [
+      "00830698:2412"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "しかし、対戦相手もそのナンバーを\r\nクローズすると、以降そのナンバーに命中させても\r\n追加得点はありません。",
+    "ru": "Но если соперник тоже закроет это число, очки за попадания больше не начисляются.",
+    "en": "However, if your opponent closes that number as well, you will no longer get points when you hit it.",
+    "ids": [
+      "00830698:2424"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "規定ラウンド終了時に\r\nスコアの高い方が勝者です。\r\n\r\nただし規定ラウンド終了前に\r\n全ナンバーをクローズして、かつ相手より\r\nスコアが高い場合はその時点で勝敗が決します。",
+    "ru": "Побеждает набравший больше очков. Досрочно: закрыть все числа и иметь лучший счёт.",
+    "en": "You can also win if you close all the numbers before the end of the assigned number of rounds and your score is higher than your opponent's.",
+    "ids": [
+      "00830698:2436"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "なお、クリケットには\r\n２００点以上スコアに差がついた場合、\r\n勝っている側にそれ以上得点が入らなくなる\r\nルールがあります。\r\n\r\nこれをオーバーキルといいます。",
+    "ru": "Когда разница в счёте достигает 200 очков, лидер перестаёт получать очки.\r\n\r\nЭто правило называется «оверкилл».",
+    "en": "Cricket also has a rule stating that if a 200-point gap opens up between the players, the one in the lead will no longer get points.\r\n\r\nThis is known as overkill.",
+    "ids": [
+      "00830698:2448"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "この状態では、有効ナンバーに命中しても\r\nそのカウントや得点は無効になります。\r\n\r\nただし、得点に絡まない分のカウントは\r\n通常通り有効となります。",
+    "ru": "При оверкилле попадания и очки лидера по зачётным числам аннулируются.\r\n\r\nПопадания, не приносящие очков, засчитываются как обычно.",
+    "en": "In this state, the overkill player's hit count and points on open numbers are voided with this exception: hit counts that do not involve points are valid as usual.",
+    "ids": [
+      "00830698:2460"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "例\r\n２００点差以上で勝っていて\r\nノ－カウントのナンバー１５を狙う場合、\r\n１投目がシングル１５、２投目がシングル１５、\r\n３投目がダブル１５であれば\r\n３投目は１カウント分のみ有効となり\r\nこのラウンドの有効カウント数は３となります。",
+    "ru": "Пример. Вы ведёте на 200 очков. Первый и второй броски попадают в сектор 15, третий ⑬ в удвоение 15. За третий бросок засчитывается только одно попадание, всего за раунд ⑬ три.",
+    "en": "Example) You are winning by 200 points, and your first throw hits 15, your second throw also hits 15, and your third throw hits double 15: The hit count of the third throw is limited to one, resulting in a total hit count of three for the round.",
+    "ids": [
+      "00830698:2472"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "なお、得点差が１９９点以下の状態であれば\r\n２００点を超える得点が入り、カウントも有効です。\r\n\r\n例\r\n１９９点差で勝っていて、トリプル２０に\r\n命中した場合、有効カウント３で\r\n得点は６０入り、合計スコアは２５９となります。",
+    "ru": "Если разница не превышает 199 очков, засчитываются и попадания, и очки сверх лимита.\r\n\r\nНапример, при отрыве в 199 очков тройной сектор 20 даёт три попадания и 60 очков. Отрыв станет 259.",
+    "en": "Note that if the score gap is 199 or less, points exceeding 200 are awarded, and the hit count is also valid.\r\n\r\nExample) You are winning by 199 points, and you hit triple 20: Your hit count is three, and you get 60 points, raising your point total to 259.",
+    "ids": [
+      "00830698:2484"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "ダーツをプレイする",
+    "ru": "Играть в дартс",
+    "en": "Play Darts",
+    "ids": [
+      "00830698:2496"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "ルールを確認する",
+    "ru": "Прочитать правила",
+    "en": "Read the Rules",
+    "ids": [
+      "00830698:2508"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "カードを交換したい",
+    "ru": "Заменить карту",
+    "en": "Start a New Card",
+    "ids": [
+      "00830698:2520"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "やめる",
+    "ru": "Отмена",
+    "en": "Never mind.",
+    "ids": [
+      "00830698:2532"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "波多野コウタ（初級）と対戦",
+    "ru": "Играть с Котой Хатано (новичок)",
+    "en": "Play Kota Hatano (Beginner)",
+    "ids": [
+      "00830698:2544",
+      "00830698:2628"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "平井和宏（中級）と対戦",
+    "ru": "Играть с Кадзухиро Хираи (средний)",
+    "en": "Play Kazuhiro Hirai (Intermediate)",
+    "ids": [
+      "00830698:2556",
+      "00830698:2640"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "本間滋（上級）と対戦",
+    "ru": "Играть с Сигэру Хоммой (опытный)",
+    "en": "Play Shigeru Honma (Advanced)",
+    "ids": [
+      "00830698:2568",
+      "00830698:2652"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "土屋美佳を誘う",
+    "ru": "Пригласить Мику Цутию",
+    "en": "Invite Mika Tsuchiya",
+    "ids": [
+      "00830698:2580",
+      "00830699:1296"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "金城奈緒を誘う",
+    "ru": "Пригласить Нао Канэсиро",
+    "en": "Invite Nao Kaneshiro",
+    "ids": [
+      "00830698:2592"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "一人で遊ぶ",
+    "ru": "Играть одному",
+    "en": "Play Alone",
+    "ids": [
+      "00830698:2604",
+      "00830698:2664",
+      "00830699:1320",
+      "00830699:1392"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "やめる",
+    "ru": "Не играть",
+    "en": "Don't Play",
+    "ids": [
+      "00830698:2616",
+      "00830698:2676",
+      "00830699:1332",
+      "00830699:1404"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "はい",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "00830698:2688",
+      "00830699:1416"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "いいえ",
+    "ru": "Не играть",
+    "en": "Don't Play",
+    "ids": [
+      "00830698:2700",
+      "00830699:1428"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "０１ゲーム",
+    "ru": "Игра «01»",
+    "en": "'01 Game",
+    "ids": [
+      "00830698:2712",
+      "00830698:3168"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "クリケット",
+    "ru": "Крикет",
+    "en": "Cricket",
+    "ids": [
+      "00830698:2724",
+      "00830698:3180"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "カウントアップ",
+    "ru": "Набор очков",
+    "en": "Count-Up",
+    "ids": [
+      "00830698:2736",
+      "00830698:3192"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "やめる",
+    "ru": "Отмена",
+    "en": "Cancel",
+    "ids": [
+      "00830698:2748",
+      "00830698:2784",
+      "00830698:2820",
+      "00830698:2856",
+      "00830698:2916",
+      "00830698:3204"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "３０１",
+    "ru": "301",
+    "en": "301",
+    "ids": [
+      "00830698:2760",
+      "00830698:2868"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "５０１",
+    "ru": "501",
+    "en": "501",
+    "ids": [
+      "00830698:2772",
+      "00830698:2796",
+      "00830698:2880"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "７０１",
+    "ru": "701",
+    "en": "701",
+    "ids": [
+      "00830698:2808",
+      "00830698:2832",
+      "00830698:2892"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "９０１",
+    "ru": "901",
+    "en": "901",
+    "ids": [
+      "00830698:2844",
+      "00830698:2904"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "いいえ",
+    "ru": "Отмена",
+    "en": "Cancel",
+    "ids": [
+      "00830698:2928",
+      "00830698:2952",
+      "00830698:2976",
+      "00830698:3000",
+      "00830698:3024",
+      "00830698:3048",
+      "00830698:3072",
+      "00830698:3096",
+      "00830698:3120",
+      "00830698:3144"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "はい",
+    "ru": "Заменить карту",
+    "en": "Replace Card",
+    "ids": [
+      "00830698:2940",
+      "00830698:2964",
+      "00830698:2988",
+      "00830698:3012",
+      "00830698:3036",
+      "00830698:3060",
+      "00830698:3084",
+      "00830698:3108",
+      "00830698:3132",
+      "00830698:3156"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "ビリヤードでしたら、\r\n１プレイ８００円でお楽しみいただけますよ。",
+    "ru": "Одна партия в бильярд стоит 800 иен.",
+    "en": "One game of pool costs 800 yen.",
+    "ids": [
+      "00830699:516"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "おじさん、ナインボールで\r\nコンビネーションショットを決めてよ～！",
+    "ru": "Дядя Кадзу, попробуй сделать комбинационный удар в девятке!",
+    "en": "Uncle Kaz, try and get a combination shot in nine-ball!",
+    "ids": [
+      "00830699:540"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "お嬢さんよくご存知ですね！\r\nコンビネーションショットというのは……",
+    "ru": "Юная леди отлично разбирается в игре! Комбинационный удар ⑬ это...",
+    "en": "The young lady is quite knowledgeable! Do you know what a combination shot is, sir?",
+    "ids": [
+      "00830699:552"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "手球を狙うべき的球に当てて、\r\nその的球によって別の的球をポケットする\r\nショットのことですね。",
+    "ru": "Это удар, при котором биток ударяет по одному прицельному шару, тот ⑬ по другому, и последний падает в лузу.",
+    "en": "It's using the cue ball to hit an object ball, which in turn hits another object ball, causing it to go into a pocket.",
+    "ids": [
+      "00830699:564"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "（ナインボールでコンビネーションショットか……\r\n　挑戦してみようか……）",
+    "ru": "(Комбинационный удар в девятке... Попробовать?)",
+    "en": "(A combination shot in nine-ball, eh...? Should I try it?)",
+    "ids": [
+      "00830699:576"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "お手持ちが足りないようですね。\r\n申し訳ありませんがまたお越しください。",
+    "ru": "У вас недостаточно денег.\nИзвините, заходите ещё.",
+    "en": "I'm afraid you don't have enough money. Please feel free to come again later.",
+    "ids": [
+      "00830699:600",
+      "00830699:720"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "ビリヤード、やってほしかったな……",
+    "ru": "Но я хотела, чтобы ты сыграл в бильярд...",
+    "en": "But I wanted you to play pool...",
+    "ids": [
+      "00830699:612",
+      "00830699:672",
+      "00830699:732",
+      "00830699:792"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "かしこまりました、お一人ですね。\r\nではごゆっくりどうぞ。",
+    "ru": "Вы играете один. Приятной игры!",
+    "en": "Very good, sir. Enjoy yourself.",
+    "ids": [
+      "00830699:624",
+      "00830699:744"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "おじさん、頑張ってね！",
+    "ru": "Удачи, дядя Кадзу!",
+    "en": "Good luck, Uncle Kaz!",
+    "ids": [
+      "00830699:636",
+      "00830699:756"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "おじさん、ナインボールを\r\nファールしないでクリアしてよ～！",
+    "ru": "Дядя Кадзу, выиграй партию в девятку без единого фола!",
+    "en": "Uncle Kaz, clear a nine-ball game without making a foul!",
+    "ids": [
+      "00830699:684"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "（ナインボールでファールせずにクリアか……\r\n　挑戦してみようか……？）",
+    "ru": "(Победить в девятке без фолов... Попробовать?)",
+    "en": "(Clear a nine-ball game without fouling, eh...? Should I try it?)",
+    "ids": [
+      "00830699:696"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "ビリヤードなら\r\n１プレイ８００円でお楽しみいただけますよ。",
+    "ru": "Вы можете сыграть в бильярд за 800 иен.",
+    "en": "You can enjoy a game of pool for 800 yen.",
+    "ids": [
+      "00830699:816"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "（……だいぶ飲んでクラクラする……\r\n　今ビリヤードをしたらかなりキツそうだな……）",
+    "ru": "(Порядком выпил, голова кружится. В бильярд сейчас будет тяжело)",
+    "en": "(All this booze is starting to make the room spin. Might be hard to play pool like this.)",
+    "ids": [
+      "00830699:876"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "当店のスタッフがお相手しますよ。\r\nそれともお一人でプレイされますか？",
+    "ru": "При желании вы можете сыграть с одним из наших сотрудников. Или предпочтёте играть один?",
+    "en": "You can play one of our employees if you'd like. Or would you rather play by yourself?",
+    "ids": [
+      "00830699:912"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "（運天沙耶を誘ってみようか……）",
+    "ru": "(Пожалуй, сыграю с Саей)",
+    "en": "(I think I'll give Saya a try.)",
+    "ids": [
+      "00830699:948"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "当店スタッフ以外の方と対戦されますか？\r\nそれでしたら料金がお２人分の１６００円に\r\nなってしまうのですが、よろしいでしょうか？",
+    "ru": "Хотите сыграть не с нашим сотрудником?\nВ таком случае игра для двоих\nбудет стоить 1600 иен. Согласны?",
+    "en": "You want to play someone besides one of our employees? In that case, that will be 1,600 yen for two players. Do you still want to play?",
+    "ids": [
+      "00830699:960"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "かしこまりました。\r\nゲームのルールはスタッフとご相談ください。",
+    "ru": "Хорошо. Уточните правила игры у сотрудников.",
+    "en": "All right, then. Please ask the staff about the game rules.",
+    "ids": [
+      "00830699:1032",
+      "00830699:1056",
+      "00830699:1080",
+      "00830699:1104"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "かしこまりました。　お一人でしたら\r\nナインボールでお楽しみください。\r\nではごゆっくりどうぞ。",
+    "ru": "Хорошо. Если играете один, попробуйте девятку. Приятной игры.",
+    "en": "All right, then. Try Nine-ball if you're playing alone. Enjoy your game.",
+    "ids": [
+      "00830699:1128"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "挑戦する",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "00830699:1176",
+      "00830699:1200"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "やらない",
+    "ru": "Не играть",
+    "en": "Don't Play",
+    "ids": [
+      "00830699:1188",
+      "00830699:1212",
+      "00830699:1236"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "やる",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "00830699:1224"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "叶マコト（初級）と対戦",
+    "ru": "Играть с Макото Кано (новичок)",
+    "en": "Play Makoto Kano (Beginner)",
+    "ids": [
+      "00830699:1248",
+      "00830699:1344"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "新浜俊一（中級）と対戦",
+    "ru": "Играть с Сюнъити Арахамой (средний)",
+    "en": "Play Shunichi Arahama (Intermediate)",
+    "ids": [
+      "00830699:1260",
+      "00830699:1356"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "平川紀子（上級）と対戦",
+    "ru": "Играть с Кико Хиракавой (опытная)",
+    "en": "Play Kiko Hirakawa (Advanced)",
+    "ids": [
+      "00830699:1272",
+      "00830699:1368"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "仲里精治（特級）と対戦",
+    "ru": "Играть с Сэйдзи Накадзато (мастер)",
+    "en": "Play Seiji Nakazato (Expert)",
+    "ids": [
+      "00830699:1284",
+      "00830699:1380"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "運天沙耶を誘う",
+    "ru": "Пригласить Саю Унтэн",
+    "en": "Invite Saya Unten",
+    "ids": [
+      "00830699:1308"
+    ]
+  }
+]

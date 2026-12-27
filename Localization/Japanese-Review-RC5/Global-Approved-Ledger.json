@@ -1,0 +1,1286 @@
+{
+  "approved": [
+    {
+      "scene": "c01_0030",
+      "member": "./C01_0030.csv",
+      "cue_index": 32,
+      "start_tick": "5074",
+      "end_tick": "5310",
+      "status": "EXACT_UNIQUE",
+      "en": "I need to make sure nobody thinks they can\\nagree to this Okinawa deal behind my back.",
+      "ru": "Надо пресечь любые попытки\\nпровернуть сделку за моей спиной.",
+      "jp": "それより今は 沖縄の土地買収を勝手に進めるような\n連中が出ないよう 組織を固める方が先決だ ",
+      "alternatives": [
+        {
+          "id": 39,
+          "en_pool_index": 33,
+          "en_pool_pointer": 206132,
+          "en_text": "I need to make sure nobody thinks they can\nagree to this Okinawa deal behind my back.",
+          "jp_pool_index": 34,
+          "jp_pool_pointer": 215272,
+          "jp_text": "それより今は 沖縄の土地買収を勝手に進めるような\n連中が出ないよう 組織を固める方が先決だ "
+        }
+      ],
+      "proposed_ru": "Сейчас важнее сплотить клан, чтобы никто\\nсамовольно не скупал землю на Окинаве.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Prioritize securing organization, not personal disobedience",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 40,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c01_0060",
+      "member": "./C01_0060.csv",
+      "cue_index": 12,
+      "start_tick": "1343",
+      "end_tick": "1482",
+      "status": "EXACT_UNIQUE",
+      "en": "Guy came in, shot him right in the stomach.",
+      "ru": "Кто-то вошёл и выстрелил ему в живот.",
+      "jp": "親父は腹に数発食らったみたいで……",
+      "alternatives": [
+        {
+          "id": 13,
+          "en_pool_index": 12,
+          "en_pool_pointer": 213232,
+          "en_text": "Guy came in, shot him right in the stomach.",
+          "jp_pool_index": 12,
+          "jp_pool_pointer": 222880,
+          "jp_text": "親父は腹に数発食らったみたいで……"
+        }
+      ],
+      "proposed_ru": "В босса, похоже, несколько раз\\nвыстрелили в живот…",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "数発 multiple shots not single",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 30,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c01_0140",
+      "member": "./C01_0140.csv",
+      "cue_index": 18,
+      "start_tick": "2794",
+      "end_tick": "2872",
+      "status": "EXACT_UNIQUE",
+      "en": "Gonna rule the fuckin' world!",
+      "ru": "Подомнёт под себя весь чёртов мир!",
+      "jp": "⑬⑬いっちょやったろやないか！",
+      "alternatives": [
+        {
+          "id": 18,
+          "en_pool_index": 15,
+          "en_pool_pointer": 231052,
+          "en_text": "Gonna rule the fuckin' world!",
+          "jp_pool_index": 15,
+          "jp_pool_pointer": 241292,
+          "jp_text": "⑬⑬いっちょやったろやないか！"
+        }
+      ],
+      "proposed_ru": "Ну что, за дело!",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "いっちょやったろやないか no world domination",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 16,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c01_0140",
+      "member": "./C01_0140.csv",
+      "cue_index": 20,
+      "start_tick": "2999",
+      "end_tick": "3202",
+      "status": "EXACT_UNIQUE",
+      "en": "But hey, Kiryu-chan beat me fair n' square.\\nGuess I gotta go full throttle!",
+      "ru": "Но Кирю-тян победил меня честно.\\nПридётся выложиться на полную!",
+      "jp": "せやけど 桐生ちゃんとの約束やし しゃーないなぁ",
+      "alternatives": [
+        {
+          "id": 20,
+          "en_pool_index": 17,
+          "en_pool_pointer": 231060,
+          "en_text": "But hey, Kiryu-chan beat me fair n' square.\nGuess I gotta go full throttle!",
+          "jp_pool_index": 17,
+          "jp_pool_pointer": 241300,
+          "jp_text": "せやけど 桐生ちゃんとの約束やし しゃーないなぁ"
+        }
+      ],
+      "proposed_ru": "Но я обещал Кирю-тян.\\nНичего не поделаешь.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Promise not match outcome",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 21,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c02_0010",
+      "member": "./C02_0010.csv",
+      "cue_index": 0,
+      "start_tick": "668",
+      "end_tick": "761",
+      "status": "EXACT_UNIQUE",
+      "en": "Uncle Kaz! I thought curry\\nwas supposed to be easy!",
+      "ru": "Дядя Кадзу! Я думал,\\nкарри готовить легко!",
+      "jp": "おじさん！ ご飯まだ～！？",
+      "alternatives": [
+        {
+          "id": 1,
+          "en_pool_index": 1,
+          "en_pool_pointer": 232436,
+          "en_text": "Uncle Kaz! I thought curry\nwas supposed to be easy!",
+          "jp_pool_index": 1,
+          "jp_pool_pointer": 242676,
+          "jp_text": "おじさん！ ご飯まだ～！？"
+        }
+      ],
+      "proposed_ru": "Дядя Кадзу! Еда ещё не готова?!",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "ご飯 meal, not comment about curry ease; meal type not explicit",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 31,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c02_0090",
+      "member": "./C02_0090.csv",
+      "cue_index": 16,
+      "start_tick": "2242",
+      "end_tick": "2326",
+      "status": "EXACT_UNIQUE",
+      "en": "I might be an old Okinawan fart...",
+      "ru": "Может, я и старый окинавский хрыч…",
+      "jp": "沖縄で生まれて六十年……",
+      "alternatives": [
+        {
+          "id": 16,
+          "en_pool_index": 14,
+          "en_pool_pointer": 251528,
+          "en_text": "I might be an old Okinawan fart...",
+          "jp_pool_index": 14,
+          "jp_pool_pointer": 262664,
+          "jp_text": "沖縄で生まれて六十年……"
+        }
+      ],
+      "proposed_ru": "Я родился на Окинаве шестьдесят лет назад…",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Specific age and birthplace, not self insult",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 42,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c03_0080",
+      "member": "./C03_0080.csv",
+      "cue_index": 15,
+      "start_tick": "1770",
+      "end_tick": "1949",
+      "status": "EXACT_UNIQUE",
+      "en": "C'mon, just let it slide!\\nI respect your strength, that's all!",
+      "ru": "Да брось! Я просто уважаю твою силу!",
+      "jp": "別にいいじゃないですか！\n俺は兄貴の強さと男気に惚れたんです！",
+      "alternatives": [
+        {
+          "id": 24,
+          "en_pool_index": 18,
+          "en_pool_pointer": 265800,
+          "en_text": "C'mon, just let it slide!\nI respect your strength, that's all!",
+          "jp_pool_index": 18,
+          "jp_pool_pointer": 277304,
+          "jp_text": "別にいいじゃないですか！\n俺は兄貴の強さと男気に惚れたんです！"
+        }
+      ],
+      "proposed_ru": "Да брось! Я восхищаюсь твоей силой и честью!",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "男気 courage/manly spirit/character, not strength alone",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 44,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c03_0130",
+      "member": "./C03_0130.csv",
+      "cue_index": 12,
+      "start_tick": "2474",
+      "end_tick": "2540",
+      "status": "EXACT_UNIQUE",
+      "en": "I don't want her.",
+      "ru": "Она мне не нужна.",
+      "jp": "なにが娘よ……",
+      "alternatives": [
+        {
+          "id": 13,
+          "en_pool_index": 12,
+          "en_pool_pointer": 278864,
+          "en_text": "I don't want her.",
+          "jp_pool_index": 12,
+          "jp_pool_pointer": 290976,
+          "jp_text": "なにが娘よ……"
+        }
+      ],
+      "proposed_ru": "Какая ещё дочь…",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Dismissal of relationship label",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 15,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c03_0130",
+      "member": "./C03_0130.csv",
+      "cue_index": 13,
+      "start_tick": "2542",
+      "end_tick": "2610",
+      "status": "EXACT_UNIQUE",
+      "en": "Just like she doesn't want me.",
+      "ru": "Как и я ей.",
+      "jp": "なにが母親よ……",
+      "alternatives": [
+        {
+          "id": 14,
+          "en_pool_index": 13,
+          "en_pool_pointer": 278868,
+          "en_text": "Just like she doesn't want me.",
+          "jp_pool_index": 13,
+          "jp_pool_pointer": 290980,
+          "jp_text": "なにが母親よ……"
+        }
+      ],
+      "proposed_ru": "Какая ещё мать…",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Not invented mutual feeling",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 15,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c03_0130",
+      "member": "./C03_0130.csv",
+      "cue_index": 17,
+      "start_tick": "2947",
+      "end_tick": "3063",
+      "status": "EXACT_UNIQUE",
+      "en": "From the moment she was born,\\neverything was about her!",
+      "ru": "Как она родилась, так всё вокруг неё и крутилось!",
+      "jp": "産まれた時から いっつも邪魔だった！",
+      "alternatives": [
+        {
+          "id": 18,
+          "en_pool_index": 17,
+          "en_pool_pointer": 278884,
+          "en_text": "From the moment she was born,\neverything was about her!",
+          "jp_pool_index": 17,
+          "jp_pool_pointer": 290996,
+          "jp_text": "産まれた時から いっつも邪魔だった！"
+        }
+      ],
+      "proposed_ru": "Она мне мешала с самого рождения!",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "邪魔だった explicit obstruction",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 33,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c04_0050",
+      "member": "./C04_0050.csv",
+      "cue_index": 9,
+      "start_tick": "1539",
+      "end_tick": "1650",
+      "status": "EXACT_UNIQUE",
+      "en": "She's been through a lot,\\nso she has some trouble talking.",
+      "ru": "Она многое пережила,\\nпоэтому ей трудно говорить.",
+      "jp": "訳あって 話をすることができない",
+      "alternatives": [
+        {
+          "id": 10,
+          "en_pool_index": 8,
+          "en_pool_pointer": 292816,
+          "en_text": "She's been through a lot,\nso she has some trouble talking.",
+          "jp_pool_index": 8,
+          "jp_pool_pointer": 305408,
+          "jp_text": "訳あって 話をすることができない"
+        }
+      ],
+      "proposed_ru": "По ряду причин она сейчас не может говорить.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Inability, not difficulty; uses notebook actual G4 E143 #860–868",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 44,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c05_0060",
+      "member": "./C05_0060.csv",
+      "cue_index": 41,
+      "start_tick": "4723",
+      "end_tick": "4974",
+      "status": "EXACT_UNIQUE",
+      "en": "If we fail to recruit Kiryu-san at this vital moment,\\nwe risk the entire organization crumbling to pieces.",
+      "ru": "Если сейчас не привлечь Кирю-сана,\\nвесь клан рискует развалиться.",
+      "jp": "直系９９団体 桐生さんを代行に立てて\n一枚岩になっていかないと 組織は崩壊してしまう",
+      "alternatives": [
+        {
+          "id": 88,
+          "en_pool_index": 76,
+          "en_pool_pointer": 328784,
+          "en_text": "If we fail to recruit Kiryu-san at this vital moment,\nwe risk the entire organization crumbling to pieces.",
+          "jp_pool_index": 77,
+          "jp_pool_pointer": 342964,
+          "jp_text": "直系９９団体 桐生さんを代行に立てて\n一枚岩になっていかないと 組織は崩壊してしまう"
+        }
+      ],
+      "proposed_ru": "Если 99 прямых семей не сплотить вокруг\\nи. о. главы Кирю-сана, клан распадётся.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "99 direct affiliates and acting position are explicit, need fit",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 39,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c09_0070",
+      "member": "./C09_0070.csv",
+      "cue_index": 26,
+      "start_tick": "3840",
+      "end_tick": "4002",
+      "status": "EXACT_UNIQUE",
+      "en": "And besides. Kazama-san's brother and I\\nhave some unfinished business.",
+      "ru": "К тому же у нас с братом Кадзамы-сана\\nесть незавершённое дело.",
+      "jp": "親っさんの弟には 返さなきゃならない借りもあるからな",
+      "alternatives": [
+        {
+          "id": 27,
+          "en_pool_index": 22,
+          "en_pool_pointer": 412536,
+          "en_text": "And besides. Kazama-san's brother and I\nhave some unfinished business.",
+          "jp_pool_index": 22,
+          "jp_pool_pointer": 430024,
+          "jp_text": "親っさんの弟には 返さなきゃならない借りもあるからな"
+        }
+      ],
+      "proposed_ru": "К тому же у меня долг перед\\nбратом Кадзамы-сана.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "返さなきゃならない借り obligation to repay, not unsettled dispute",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 27,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 2,
+      "start_tick": "267.71",
+      "end_tick": "276.62",
+      "status": "NO_EXACT_MATCH",
+      "en": "Hey, dad!",
+      "ru": "О, пап!",
+      "jp": null,
+      "alternatives": [],
+      "proposed_ru": "О, дядя!",
+      "proof": "CONTEXT_EXPLICIT_REVIEW",
+      "reason": "EN exact cue Hey,dad! not in ARMP; adjacent spoken exchange and same table row2 おじさん！ plus all Dad variants and C12_0060 orphan self-description",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 8,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 6,
+      "start_tick": "498",
+      "end_tick": "685",
+      "status": "EXACT_UNIQUE",
+      "en": "Oh, that's all it was?\\nAnd here I was worrying you'd run away.",
+      "ru": "Вот оно что. А я уж боялся, что ты сбежал.",
+      "jp": "なんだ そうだったのかぁ\n帰りが遅いから心配したんだぞ！",
+      "alternatives": [
+        {
+          "id": 35,
+          "en_pool_index": 29,
+          "en_pool_pointer": 419748,
+          "en_text": "Oh, that's all it was?\nAnd here I was worrying you'd run away.",
+          "jp_pool_index": 30,
+          "jp_pool_pointer": 437848,
+          "jp_text": "なんだ そうだったのかぁ\n帰りが遅いから心配したんだぞ！"
+        }
+      ],
+      "proposed_ru": "Вот оно что. Ты так поздно вернулся,\\nя уж волновался!",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Late returning, not fleeing",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 36,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 7,
+      "start_tick": "686",
+      "end_tick": "839",
+      "status": "EXACT_UNIQUE",
+      "en": "Hey, and listen to this! I got the best\\ngrade in my class on our test today!",
+      "ru": "А ещё я сегодня лучше всех\\nв классе написал контрольную!",
+      "jp": "それより おじさん聞いてよ！\n今日のテスト 俺一番だったんだよ！",
+      "alternatives": [
+        {
+          "id": 36,
+          "en_pool_index": 30,
+          "en_pool_pointer": 419752,
+          "en_text": "Hey, and listen to this! I got the best\ngrade in my class on our test today!",
+          "jp_pool_index": 31,
+          "jp_pool_pointer": 437852,
+          "jp_text": "それより おじさん聞いてよ！\n今日のテスト 俺一番だったんだよ！"
+        }
+      ],
+      "proposed_ru": "Дядя, слушай! Сегодня я лучше всех\\nнаписал контрольную!",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Explicit address and highest test",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 34,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 11,
+      "start_tick": "1282",
+      "end_tick": "1391",
+      "status": "EXACT_UNIQUE",
+      "en": "There's no room in our game for poor orphanage trash!",
+      "ru": "Нищим сиротам в нашей команде не место!",
+      "jp": "俺ら 貧乏人とは遊べねぇんだよ！",
+      "alternatives": [
+        {
+          "id": 11,
+          "en_pool_index": 8,
+          "en_pool_pointer": 419664,
+          "en_text": "There's no room in our game for poor orphanage trash!",
+          "jp_pool_index": 8,
+          "jp_pool_pointer": 437760,
+          "jp_text": "俺ら 貧乏人とは遊べねぇんだよ！"
+        }
+      ],
+      "proposed_ru": "Мы с нищими не играем!",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "貧乏人 poor people, no orphan-specific insult",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 22,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 12,
+      "start_tick": "1557",
+      "end_tick": "1605",
+      "status": "AMBIGUOUS_OR_EMPTY_JP",
+      "en": "Dad!",
+      "ru": "Папа!",
+      "jp": null,
+      "alternatives": [
+        {
+          "id": 2,
+          "en_pool_index": 2,
+          "en_pool_pointer": 419640,
+          "en_text": "Dad!",
+          "jp_pool_index": 2,
+          "jp_pool_pointer": 437736,
+          "jp_text": "おじさん！"
+        },
+        {
+          "id": 12,
+          "en_pool_index": 2,
+          "en_pool_pointer": 419640,
+          "en_text": "Dad!",
+          "jp_pool_index": 9,
+          "jp_pool_pointer": 437764,
+          "jp_text": "おじさん……！"
+        }
+      ],
+      "proposed_ru": "Дядя!",
+      "proof": "AMBIGUOUS_VARIANTS_SAME_MEANING",
+      "reason": "Both candidate ARMP rows おじさん variants",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 5,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 13,
+      "start_tick": "1606",
+      "end_tick": "1687",
+      "status": "EXACT_UNIQUE",
+      "en": "Get up, please!",
+      "ru": "Встань, пожалуйста!",
+      "jp": "ねえ 起きてよ！\n死なないでよ！",
+      "alternatives": [
+        {
+          "id": 38,
+          "en_pool_index": 32,
+          "en_pool_pointer": 419760,
+          "en_text": "Get up, please!",
+          "jp_pool_index": 33,
+          "jp_pool_pointer": 437860,
+          "jp_text": "ねえ 起きてよ！\n死なないでよ！"
+        }
+      ],
+      "proposed_ru": "Ну же, встань! Не умирай!",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Both clauses present",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 25,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 15,
+      "start_tick": "1747",
+      "end_tick": "1794",
+      "status": "AMBIGUOUS_OR_EMPTY_JP",
+      "en": "Dad!",
+      "ru": "Папа!",
+      "jp": null,
+      "alternatives": [
+        {
+          "id": 2,
+          "en_pool_index": 2,
+          "en_pool_pointer": 419640,
+          "en_text": "Dad!",
+          "jp_pool_index": 2,
+          "jp_pool_pointer": 437736,
+          "jp_text": "おじさん！"
+        },
+        {
+          "id": 12,
+          "en_pool_index": 2,
+          "en_pool_pointer": 419640,
+          "en_text": "Dad!",
+          "jp_pool_index": 9,
+          "jp_pool_pointer": 437764,
+          "jp_text": "おじさん……！"
+        }
+      ],
+      "proposed_ru": "Дядя!",
+      "proof": "AMBIGUOUS_VARIANTS_SAME_MEANING",
+      "reason": "Both candidate ARMP rows おじさん variants",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 5,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 19,
+      "start_tick": "2156",
+      "end_tick": "2226",
+      "status": "EXACT_UNIQUE",
+      "en": "Don't put that brain to waste.",
+      "ru": "Не загуби свой талант.",
+      "jp": "たくさん勉強して⑬⑬",
+      "alternatives": [
+        {
+          "id": 17,
+          "en_pool_index": 12,
+          "en_pool_pointer": 419680,
+          "en_text": "Don't put that brain to waste.",
+          "jp_pool_index": 13,
+          "jp_pool_pointer": 437780,
+          "jp_text": "たくさん勉強して⑬⑬"
+        }
+      ],
+      "proposed_ru": "Учись как следует.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "たくさん勉強して study hard, next line unchanged",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 18,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 21,
+      "start_tick": "2345",
+      "end_tick": "2405",
+      "status": "EXACT_UNIQUE",
+      "en": "Dad...",
+      "ru": "Папа...",
+      "jp": "おじさん",
+      "alternatives": [
+        {
+          "id": 19,
+          "en_pool_index": 14,
+          "en_pool_pointer": 419688,
+          "en_text": "Dad...",
+          "jp_pool_index": 15,
+          "jp_pool_pointer": 437788,
+          "jp_text": "おじさん"
+        }
+      ],
+      "proposed_ru": "Дядя…",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Exact おじさん, no biological claim",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 5,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 23,
+      "start_tick": "2595",
+      "end_tick": "2725",
+      "status": "EXACT_UNIQUE",
+      "en": "I can't... be there for you...",
+      "ru": "Я больше... не смогу быть рядом...",
+      "jp": "守ってやれなくて……",
+      "alternatives": [
+        {
+          "id": 21,
+          "en_pool_index": 16,
+          "en_pool_pointer": 419696,
+          "en_text": "I can't... be there for you...",
+          "jp_pool_index": 17,
+          "jp_pool_pointer": 437796,
+          "jp_text": "守ってやれなくて……"
+        }
+      ],
+      "proposed_ru": "Что не смог тебя защитить…",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "守ってやれなくて follow previous apology",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 26,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c10_0010",
+      "member": "./C10_0010.csv",
+      "cue_index": 24,
+      "start_tick": "2760",
+      "end_tick": "2820",
+      "status": "AMBIGUOUS_OR_EMPTY_JP",
+      "en": "Dad!",
+      "ru": "Папа!",
+      "jp": null,
+      "alternatives": [
+        {
+          "id": 2,
+          "en_pool_index": 2,
+          "en_pool_pointer": 419640,
+          "en_text": "Dad!",
+          "jp_pool_index": 2,
+          "jp_pool_pointer": 437736,
+          "jp_text": "おじさん！"
+        },
+        {
+          "id": 12,
+          "en_pool_index": 2,
+          "en_pool_pointer": 419640,
+          "en_text": "Dad!",
+          "jp_pool_index": 9,
+          "jp_pool_pointer": 437764,
+          "jp_text": "おじさん……！"
+        }
+      ],
+      "proposed_ru": "Дядя!",
+      "proof": "AMBIGUOUS_VARIANTS_SAME_MEANING",
+      "reason": "Both candidate ARMP rows おじさん variants",
+      "project_status": "STAGED_NO_PACKAGE",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 5,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c11_0060",
+      "member": "./C11_0060.csv",
+      "cue_index": 13,
+      "start_tick": "1624",
+      "end_tick": "1794",
+      "status": "EXACT_UNIQUE",
+      "en": "They'll be at the bullring\\nright outside downtown Ryukyu, right?",
+      "ru": "Они на арене боёв быков за городом, да?",
+      "jp": "確か 琉球街の外れの 闘牛場だったな？",
+      "alternatives": [
+        {
+          "id": 14,
+          "en_pool_index": 14,
+          "en_pool_pointer": 445704,
+          "en_text": "They'll be at the bullring\nright outside downtown Ryukyu, right?",
+          "jp_pool_index": 14,
+          "jp_pool_pointer": 464744,
+          "jp_text": "確か 琉球街の外れの 闘牛場だったな？"
+        }
+      ],
+      "proposed_ru": "На арене для боёв быков\\nна окраине Рюкю, верно?",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Exact place",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 23,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c11_0060",
+      "member": "./C11_0060.csv",
+      "cue_index": 14,
+      "start_tick": "1795",
+      "end_tick": "1972",
+      "status": "EXACT_UNIQUE",
+      "en": "Yup. Tamashiro's been usin' it\\nas a hideout for a year or so now.",
+      "ru": "Ага. Тамасиро там уже около года\\nпрячется.",
+      "jp": "はい 一年前から 玉城組が\nアジト代わりに使ってる場所です",
+      "alternatives": [
+        {
+          "id": 36,
+          "en_pool_index": 32,
+          "en_pool_pointer": 445776,
+          "en_text": "Yup. Tamashiro's been usin' it\nas a hideout for a year or so now.",
+          "jp_pool_index": 32,
+          "jp_pool_pointer": 464816,
+          "jp_text": "はい 一年前から 玉城組が\nアジト代わりに使ってる場所です"
+        }
+      ],
+      "proposed_ru": "Да. Уже год семья Тамасиро\\nиспользует её как свою базу.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Organization base not personal hiding place",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 28,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c11_0080",
+      "member": "./C11_0080.csv",
+      "cue_index": 45,
+      "start_tick": "9337",
+      "end_tick": "9404",
+      "status": "EXACT_UNIQUE",
+      "en": "Just don't go!",
+      "ru": "Только не уходи!",
+      "jp": "分かったから 死ぬな……",
+      "alternatives": [
+        {
+          "id": 43,
+          "en_pool_index": 40,
+          "en_pool_pointer": 457600,
+          "en_text": "Just don't go!",
+          "jp_pool_index": 41,
+          "jp_pool_pointer": 477348,
+          "jp_text": "分かったから 死ぬな……"
+        }
+      ],
+      "proposed_ru": "Понял, только не умирай…",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Acknowledgement and death explicit",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 24,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c11_0080",
+      "member": "./C11_0080.csv",
+      "cue_index": 46,
+      "start_tick": "9405",
+      "end_tick": "9477",
+      "status": "EXACT_UNIQUE",
+      "en": "Please, Rikiya!",
+      "ru": "Пожалуйста, Рикия!",
+      "jp": "死ぬな 力也！",
+      "alternatives": [
+        {
+          "id": 44,
+          "en_pool_index": 41,
+          "en_pool_pointer": 457604,
+          "en_text": "Please, Rikiya!",
+          "jp_pool_index": 42,
+          "jp_pool_pointer": 477352,
+          "jp_text": "死ぬな 力也！"
+        }
+      ],
+      "proposed_ru": "Не умирай, Рикия!",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Death imperative repeated emotional beat",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 17,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c12_0060",
+      "member": "./C12_0060.csv",
+      "cue_index": 12,
+      "start_tick": "2409",
+      "end_tick": "2497",
+      "status": "EXACT_UNIQUE",
+      "en": "My entire life, nobody believed in me.",
+      "ru": "За всю мою жизнь никто в меня не верил.",
+      "jp": "この人は 俺の人生で唯一……",
+      "alternatives": [
+        {
+          "id": 13,
+          "en_pool_index": 7,
+          "en_pool_pointer": 488380,
+          "en_text": "My entire life, nobody believed in me.",
+          "jp_pool_index": 7,
+          "jp_pool_pointer": 510364,
+          "jp_text": "この人は 俺の人生で唯一……"
+        }
+      ],
+      "proposed_ru": "Он — единственный в моей жизни,",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Pair with row13",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 31,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c12_0060",
+      "member": "./C12_0060.csv",
+      "cue_index": 13,
+      "start_tick": "2506",
+      "end_tick": "2648",
+      "status": "EXACT_UNIQUE",
+      "en": "Not until the sixth chairman came along, that is.",
+      "ru": "Пока не появился шестой глава.",
+      "jp": "俺を “一人の男”として信じてくれた人なんですよ",
+      "alternatives": [
+        {
+          "id": 14,
+          "en_pool_index": 8,
+          "en_pool_pointer": 488384,
+          "en_text": "Not until the sixth chairman came along, that is.",
+          "jp_pool_index": 8,
+          "jp_pool_pointer": 510368,
+          "jp_text": "俺を “一人の男”として信じてくれた人なんですよ"
+        }
+      ],
+      "proposed_ru": "кто поверил в меня как в человека.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Pair with row12; trust as a man/person",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 34,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c12_0060",
+      "member": "./C12_0060.csv",
+      "cue_index": 59,
+      "start_tick": "9422",
+      "end_tick": "9614",
+      "status": "EXACT_UNIQUE",
+      "en": "If Daigo-san were still alive right now,\\nI never would have gotten involved.",
+      "ru": "Будь Дайго-сан сейчас жив,\\nя бы ни во что не ввязался.",
+      "jp": "今回の一件 もし大吾さんが“生きていたら”\n無条件に手を引いてたんですよ",
+      "alternatives": [
+        {
+          "id": 131,
+          "en_pool_index": 95,
+          "en_pool_pointer": 488732,
+          "en_text": "If Daigo-san were still alive right now,\nI never would have gotten involved.",
+          "jp_pool_index": 95,
+          "jp_pool_pointer": 510716,
+          "jp_text": "今回の一件 もし大吾さんが“生きていたら”\n無条件に手を引いてたんですよ"
+        }
+      ],
+      "proposed_ru": "Будь Дайго-сан «жив», я бы\\nбез всяких условий отступил.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Unconditional withdrawal, quote alive in JP",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 28,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c12_0060",
+      "member": "./C12_0060.csv",
+      "cue_index": 68,
+      "start_tick": "10843",
+      "end_tick": "10942",
+      "status": "EXACT_UNIQUE",
+      "en": "He's nothing more than a tangle of tubes now.",
+      "ru": "От него остались одни трубки.",
+      "jp": "こんなチュ―ブを付けて生かされているのは⑬⑬",
+      "alternatives": [
+        {
+          "id": 67,
+          "en_pool_index": 43,
+          "en_pool_pointer": 488524,
+          "en_text": "He's nothing more than a tangle of tubes now.",
+          "jp_pool_index": 43,
+          "jp_pool_pointer": 510508,
+          "jp_text": "こんなチュ―ブを付けて生かされているのは⑬⑬"
+        }
+      ],
+      "proposed_ru": "Тот, чью жизнь поддерживают эти трубки…",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Pair with row69",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 39,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c12_0060",
+      "member": "./C12_0060.csv",
+      "cue_index": 69,
+      "start_tick": "11007",
+      "end_tick": "11064",
+      "status": "EXACT_UNIQUE",
+      "en": "That's not a life worth living.",
+      "ru": "Разве это жизнь?",
+      "jp": "⑬⑬人間じゃない",
+      "alternatives": [
+        {
+          "id": 68,
+          "en_pool_index": 44,
+          "en_pool_pointer": 488528,
+          "en_text": "That's not a life worth living.",
+          "jp_pool_index": 44,
+          "jp_pool_pointer": 510512,
+          "jp_text": "⑬⑬人間じゃない"
+        }
+      ],
+      "proposed_ru": "…уже не человек.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Not human, not rhetorical quality-of-life question",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 16,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c12_0060",
+      "member": "./C12_0060.csv",
+      "cue_index": 101,
+      "start_tick": "15711",
+      "end_tick": "15797",
+      "status": "EXACT_UNIQUE",
+      "en": "That's why you've always been alone.",
+      "ru": "Вот почему ты всегда был один.",
+      "jp": "だから人から愛されないんだ",
+      "alternatives": [
+        {
+          "id": 99,
+          "en_pool_index": 66,
+          "en_pool_pointer": 488616,
+          "en_text": "That's why you've always been alone.",
+          "jp_pool_index": 66,
+          "jp_pool_pointer": 510600,
+          "jp_text": "だから人から愛されないんだ"
+        }
+      ],
+      "proposed_ru": "Вот почему тебя никто не любит.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Love motif exact",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 31,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c12_0060",
+      "member": "./C12_0060.csv",
+      "cue_index": 103,
+      "start_tick": "15846",
+      "end_tick": "16021",
+      "status": "EXACT_UNIQUE",
+      "en": "Even so, Daigo always viewed you as his equal.",
+      "ru": "А Дайго всё равно всегда\\nсчитал тебя равным себе.",
+      "jp": "お前を迎え入れた時\n大吾は人としてお前を信じたはずだ",
+      "alternatives": [
+        {
+          "id": 145,
+          "en_pool_index": 109,
+          "en_pool_pointer": 488788,
+          "en_text": "Even so, Daigo always viewed you as his equal.",
+          "jp_pool_index": 109,
+          "jp_pool_pointer": 510772,
+          "jp_text": "お前を迎え入れた時\n大吾は人としてお前を信じたはずだ"
+        }
+      ],
+      "proposed_ru": "Приняв тебя, Дайго поверил в тебя\\nкак в человека.",
+      "proof": "SOURCE_CONFIRMED",
+      "reason": "Parallel with row12–13",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 33,
+        "pass": true
+      }
+    },
+    {
+      "member": "./C03_0010.csv",
+      "scene": "c03_0010",
+      "cue_index": 22,
+      "start_tick": "3929",
+      "end_tick": "4183",
+      "table": "middle_file/auth/event/c03_0010",
+      "status": "EXACT_UNIQUE",
+      "raw_exact": false,
+      "en": "The unannounced nature of the two ministers' visits\\nhas fueled speculation that both men will attempt to...",
+      "ru": "Визиты министров не были объявлены заранее,\\nчто вызвало предположения:",
+      "jp": "突然の両大臣の沖縄訪問に 野党からは\n鈴木氏の沖縄リゾート開発に田宮氏が便乗する形で⑬⑬",
+      "alternatives": [
+        {
+          "id": 54,
+          "en_pool_index": 30,
+          "en_pool_pointer": 260712,
+          "en_text": "The unannounced nature of the two ministers' visits\nhas fueled speculation that both men will attempt to...",
+          "jp_pool_index": 31,
+          "jp_pool_pointer": 271932,
+          "jp_text": "突然の両大臣の沖縄訪問に 野党からは\n鈴木氏の沖縄リゾート開発に田宮氏が便乗する形で⑬⑬"
+        }
+      ],
+      "proposed_ru": "Из-за внезапного визита оппозиция считает,\\nчто Тамия использует проект Судзуки…",
+      "proof": "SOURCE_AND_ACTUAL_VISUAL_CONFIRMED",
+      "reason": "User-authorized E73 block. Same TV narrator anchors EN453/454 RU487/488/489; woman interview RU491 (neutral translation), exact stock JP table. Original EN timing and cue boundaries preserved.",
+      "project_status": "APPROVED_SOURCE_ONLY_NO_INSTALL"
+    },
+    {
+      "member": "./C03_0010.csv",
+      "scene": "c03_0010",
+      "cue_index": 23,
+      "start_tick": "4184",
+      "end_tick": "4384",
+      "table": "middle_file/auth/event/c03_0010",
+      "status": "EXACT_UNIQUE",
+      "raw_exact": false,
+      "en": "Push their respective proposals through the National Diet\\nat some point in the coming weeks and months.",
+      "ru": "оба попытаются провести проекты через парламент\\nв ближайшие недели или месяцы.",
+      "jp": "強引に米軍基地拡大法案を進めようとしているのではないか\nと疑問の声が揚がっています",
+      "alternatives": [
+        {
+          "id": 55,
+          "en_pool_index": 31,
+          "en_pool_pointer": 260716,
+          "en_text": "Push their respective proposals through the National Diet\nat some point in the coming weeks and months.",
+          "jp_pool_index": 32,
+          "jp_pool_pointer": 271936,
+          "jp_text": "強引に米軍基地拡大法案を進めようとしているのではないか\nと疑問の声が揚がっています"
+        }
+      ],
+      "proposed_ru": "…чтобы силой протолкнуть закон\\nо расширении американских баз.",
+      "proof": "SOURCE_AND_ACTUAL_VISUAL_CONFIRMED",
+      "reason": "User-authorized E73 block. Same TV narrator anchors EN453/454 RU487/488/489; woman interview RU491 (neutral translation), exact stock JP table. Original EN timing and cue boundaries preserved.",
+      "project_status": "APPROVED_SOURCE_ONLY_NO_INSTALL"
+    },
+    {
+      "member": "./C03_0010.csv",
+      "scene": "c03_0010",
+      "cue_index": 26,
+      "start_tick": "4594",
+      "end_tick": "4707",
+      "table": "middle_file/auth/event/c03_0010",
+      "status": "EXACT_UNIQUE",
+      "raw_exact": false,
+      "en": "But a resort? Now that's something\\nI might be able to get behind.",
+      "ru": "А вот курорт? Такое я бы поддержал.",
+      "jp": "リゾートで沖縄が潤うんだったら まぁいいのかな",
+      "alternatives": [
+        {
+          "id": 27,
+          "en_pool_index": 5,
+          "en_pool_pointer": 260612,
+          "en_text": "But a resort? Now that's something\nI might be able to get behind.",
+          "jp_pool_index": 5,
+          "jp_pool_pointer": 271828,
+          "jp_text": "リゾートで沖縄が潤うんだったら まぁいいのかな"
+        }
+      ],
+      "proposed_ru": "Если курорт принесёт Окинаве достаток,\\nпочему бы и нет?",
+      "proof": "SOURCE_AND_ACTUAL_VISUAL_CONFIRMED",
+      "reason": "User-authorized E73 block. Same TV narrator anchors EN453/454 RU487/488/489; woman interview RU491 (neutral translation), exact stock JP table. Original EN timing and cue boundaries preserved.",
+      "project_status": "APPROVED_SOURCE_ONLY_NO_INSTALL"
+    }
+  ],
+  "held": [
+    {
+      "scene": "c04_0020",
+      "member": "./C04_0020.csv",
+      "cue_index": 1,
+      "start_tick": "154",
+      "end_tick": "329",
+      "status": "EXACT_UNIQUE",
+      "en": "From the sounds of it...",
+      "ru": "Судя по тому, что мне сказали...",
+      "jp": "どうやら 東京でも⑬⑬",
+      "alternatives": [
+        {
+          "id": 2,
+          "en_pool_index": 2,
+          "en_pool_pointer": 288504,
+          "en_text": "From the sounds of it...",
+          "jp_pool_index": 2,
+          "jp_pool_pointer": 300904,
+          "jp_text": "どうやら 東京でも⑬⑬"
+        }
+      ],
+      "proposed_ru": "Похоже, в Токио тоже...",
+      "proof": "NEEDS_TIMING_CONTEXT",
+      "reason": "Concurrent overlapping next cue; localization text omitted Tokyo",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 1,
+        "max_char_count": 23,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c12_0060",
+      "member": "./C12_0060.csv",
+      "cue_index": 52,
+      "start_tick": "8460",
+      "end_tick": "8689",
+      "status": "EXACT_UNIQUE",
+      "en": "Daigo-san, despite my lack of yakuza experience...\\ndespite my lack of human experience...",
+      "ru": "Дайго-сан знал, что я ничего не смыслю\\nв жизни якудза… да и вообще в людях.",
+      "jp": "大吾さんは 極道として経験のない俺を\nいや 中身の無い人間だった俺を⑬⑬",
+      "alternatives": [
+        {
+          "id": 128,
+          "en_pool_index": 92,
+          "en_pool_pointer": 488720,
+          "en_text": "Daigo-san, despite my lack of yakuza experience...\ndespite my lack of human experience...",
+          "jp_pool_index": 92,
+          "jp_pool_pointer": 510704,
+          "jp_text": "大吾さんは 極道として経験のない俺を\nいや 中身の無い人間だった俺を⑬⑬"
+        }
+      ],
+      "proposed_ru": "Дайго-сан принял меня, неопытного якудза,\\nнет, человека, пустого внутри…",
+      "proof": "NEEDS_ADJACENT_REFLOW",
+      "reason": "Next row 53 currently «И всё же принял меня…». Avoid duplicate verb by revising block 52–53, preserve meaning",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 41,
+        "pass": true
+      }
+    },
+    {
+      "scene": "c12_0060",
+      "member": "./C12_0060.csv",
+      "cue_index": 86,
+      "start_tick": "13591",
+      "end_tick": "13751",
+      "status": "EXACT_UNIQUE",
+      "en": "The first is finally ending Daigo-san's\\npathetic wreck of an existence.",
+      "ru": "Сначала покончу с жалкой жизнью Дайго-сана.",
+      "jp": "俺の目標だった大吾さんを 俺の手で最後の幕引きをして⑬⑬",
+      "alternatives": [
+        {
+          "id": 85,
+          "en_pool_index": 56,
+          "en_pool_pointer": 488576,
+          "en_text": "The first is finally ending Daigo-san's\npathetic wreck of an existence.",
+          "jp_pool_index": 56,
+          "jp_pool_pointer": 510560,
+          "jp_text": "俺の目標だった大吾さんを 俺の手で最後の幕引きをして⑬⑬"
+        }
+      ],
+      "proposed_ru": "Я сам поставлю точку в жизни Дайго-сана,\\nкоторый был моим идеалом.",
+      "proof": "NEEDS_ADJACENT_CONTEXT",
+      "reason": "No contempt «жалкой»; next EN cues not exact matching JP. Preserve connection to list two goals",
+      "project_status": "PROPOSED_SOURCE_AUDIT_NO_PATCH",
+      "legacy_layout_guard": {
+        "lines": 2,
+        "max_char_count": 40,
+        "pass": true
+      }
+    }
+  ],
+  "scope": "35 prior approved risk rows + 9 exact prior Katase R2 + 3 E73 source/real-visual confirmed; 3 HOLD excluded; exact RC5 source only; no full installer."
+}

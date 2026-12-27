@@ -1,0 +1,2783 @@
+[
+  {
+    "i": 0,
+    "ja": "み、見事じゃ！　愛弟子よ！\r\n良くぞ古牧流・王龍の極みを繰り出した！",
+    "ru": "В-великолепно, ученик! Ты выполнил\r\nвысшую технику ⑬\r\n«Приём царя драконов Комаки»!",
+    "en": "Amazing! Well done, my prized pupil! You executed a perfect Komaki Dragon King Essence!",
+    "ids": [
+      "002009cc:852"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "はぁはぁ……\r\nできたのか……？",
+    "ru": "Уф… Уф…\r\nПолучилось?",
+    "en": "Whew... I did?",
+    "ids": [
+      "002009cc:864"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "うむ。　完璧であったぞ。\r\nおぬしの動き……\r\n若いころのワシにそっくりじゃったわい！",
+    "ru": "Да, безупречно.\r\nТвои движения...\r\nВылитый я в молодости!",
+    "en": "Indeed! Why, it was just like looking into a mirror. You moved as fluidly as I did at your young age!",
+    "ids": [
+      "002009cc:876"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "ふ……　じいさんとそっくりか。\r\nそれなら、悪い気はしないな。",
+    "ru": "Хех... Похож на тебя, старик?\r\nПриятно слышать.",
+    "en": "Really? That's quite the compliment. Thank you.",
+    "ids": [
+      "002009cc:888"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "「<Color:9>古牧流・王龍の極み<Color:Default>」を会得しました！",
+    "ru": "Освоен <Color:9>«Приём царя драконов Комаки»<Color:Default>!",
+    "en": "You learned <Color:9>Komaki Dragon King Essence<Color:Default>!",
+    "ids": [
+      "002009cc:900"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "これで古牧流の秘伝書に書かれている三つの奥義。\r\nおぬしは会得したことになる。\r\nワシが教えることはもうない。",
+    "ru": "Ты освоил все три тайных приёма\r\nиз трактата школы Комаки.\r\nБольше мне нечему тебя учить.",
+    "en": "With this, you have learned all of the techniques in the book. I have nothing more to teach you, my dearest disciple.",
+    "ids": [
+      "002009cc:948"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "おぬしに立ちはだかるような相手じゃ。\r\n恐らくチンケな相手ではあるまい。",
+    "ru": "Те, кто смогут встать на твоём пути, наверняка будут достойными противниками.",
+    "en": "You will find it difficult to seek opponents who will truly challenge you now.",
+    "ids": [
+      "002009cc:960"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "だがこの古牧流の奥義を会得したのじゃ！\r\n負けるなどということは許さんからな！",
+    "ru": "Но раз ты освоил тайные приёмы школы Комаки, проигрывать не позволено!",
+    "en": "But if you do, you must not lose! Remember this, my favorite student, as you are now the successor of the Komaki school!",
+    "ids": [
+      "002009cc:972"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "ああ、負けないさ。\r\n感謝するぜ、じいさん。",
+    "ru": "Ага, не проиграю.\r\nБлагодарю, старик.",
+    "en": "Don't worry, I won't. Thank you for everything, old man.",
+    "ids": [
+      "002009cc:984"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "うむ。",
+    "ru": "Да.",
+    "en": "It was my pleasure.",
+    "ids": [
+      "002009cc:996"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "じゃあな、俺はそろそろいくぜ。\r\n世話になったな。",
+    "ru": "Ну, я, пожалуй, пойду.\r\nСпасибо за всё.",
+    "en": "I should probably get going. Thanks for all the help.",
+    "ids": [
+      "002009cc:1008"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "普段はここにおる。\r\n己の道に迷ったらいつでも来るがよい。",
+    "ru": "Обычно я здесь. Если собьёшься со\r\nсвоего пути, приходи в любое время.",
+    "en": "I spend most of my time here, in the dojo. You may come see me any time you feel your skills need polishing.",
+    "ids": [
+      "002009cc:1020"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "とはいえ、この強者が集まる神室町じゃ。\r\nおぬしとは別の場所で\r\n相まみえることになるかもしれぬがな。",
+    "ru": "Но Камурочо полон сильных бойцов.\r\nМожет, ещё встретимся с тобой в другом месте.",
+    "en": "But of course, Kamurocho is a very small town. We may very well run into one another somewhere. Who knows?",
+    "ids": [
+      "002009cc:1032"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "ふ、元気なじいさんだ。\r\nそれじゃあな。",
+    "ru": "Хех, старик, ты всё так же бодр. До встречи.",
+    "en": "Glad to see you're still keeping active, old man. See you later.",
+    "ids": [
+      "002009cc:1044"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "いよいよ秘中の秘、「天」の奥義を伝授するぞ。",
+    "ru": "Пора передать тебе сокровенную технику ⑬\r\nприём «Небо».",
+    "en": "Now then, it's time for you to learn the Heaven technique.",
+    "ids": [
+      "002009cc:1056"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "ああ、いよいよだな。",
+    "ru": "Ага, наконец-то.",
+    "en": "All right. Been looking forward to this one.",
+    "ids": [
+      "002009cc:1068"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "名は「<Color:9>古牧流・王龍の極み<Color:Default>」と言う。\r\n最初に言ったとおりこの奥義は伝承者にしか\r\n見せることはできん。",
+    "ru": "Он зовётся <Color:9>«Приём царя драконов Комаки»<Color:Default>.\r\nКак я говорил, его можно показать\r\nтолько наследнику школы.",
+    "en": "It's called <Color:9>Komaki Dragon King Essence<Color:Default>. As I said before, this can only be passed on from a master to his chosen pupil.",
+    "ids": [
+      "002009cc:1080"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "弟子たちにも人払いをしてもらっておる。",
+    "ru": "Поэтому я попросил учеников оставить нас одних.",
+    "en": "As such, I've asked my pupils to leave us alone.",
+    "ids": [
+      "002009cc:1104"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "この王龍の極みは<Color:7>古牧流・受け流しからの連携<Color:Default>で行われる。\r\n古牧流・受け流しで相手を気絶させれば準備完了じゃ。",
+    "ru": "Этот приём проводится сразу после\r\n<Color:7>«Парирования Комаки»<Color:Default>.\r\nОглушишь им противника ⑬ и всё готово.",
+    "en": "Komaki Dragon King Essence must be performed after using <Color:7>Komaki Parry<Color:Default> to render your opponent unconscious.",
+    "ids": [
+      "002009cc:1116"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "<Color:7>古牧流・受け流し<Color:Default>か。\r\n確か相手の攻撃にあわせれば\r\n出すことができたな。",
+    "ru": "Парирование Комаки? Это когда\r\nподлавливаешь противника\r\nв момент атаки, да?",
+    "en": "Komaki Parry? That's the move you can perform just as the opponent throws a punch, right?",
+    "ids": [
+      "002009cc:1128"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "最後ももちろん実戦形式で行おうと思うが……\r\n先ほども言ったとおり、弟子は人払いして\r\nもらっておるゆえ、ここには誰もおらん。",
+    "ru": "И последнее испытание будет в бою.\r\nНо как я говорил, ученики ушли,\r\nздесь никого нет.",
+    "en": "I want you practice using this move in combat for this last lesson. However, as I said, I've asked my pupils to step out...",
+    "ids": [
+      "002009cc:1140"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "ふ……",
+    "ru": "Хм…",
+    "en": "Heh...",
+    "ids": [
+      "002009cc:1152"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "じいさんが相手って訳か。",
+    "ru": "Значит, противником будешь ты, старик?",
+    "en": "So, I'll be facing you, huh?",
+    "ids": [
+      "002009cc:1164"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "カッカッカ！　鋭いのう！！\r\nそうじゃ！　最後はこのワシ自ら\r\nおぬしに稽古をつけてやろう！",
+    "ru": "Ха-ха-ха! Догадливый!\r\nТак и есть! В последний раз сам\r\nбуду тренировать тебя!",
+    "en": "Hahaha! Precisely! Your final opponent will be none other than me!",
+    "ids": [
+      "002009cc:1176"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "無論手加減はせぬゆえ、全力でこねば\r\n勝ち目はないぞ。　わしの動きを見切って\r\n<Color:7>古牧流・王龍の極み<Color:Default>を決めてみせい！",
+    "ru": "Поддаваться не буду. Не выложишься ⑬\r\nне победишь. Следи за моими движениями\r\nи проведи <Color:7>«Приём царя драконов Комаки»<Color:Default>!",
+    "en": "But know that I am not going to hold back. You will not be able to beat me unless you come at me with all of your might. Now, let me see you perfect the <Color:7>Komaki Dragon King Essence<Color:Default>!",
+    "ids": [
+      "002009cc:1236"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "<Action:Battle_Fight_Stance@Combat>で構え中に、古牧のパンチ攻撃に\r\nタイミングよく<Action:Battle_Drop_Weapon@Combat>ボタンを押して\r\n<Color:7>古牧流・受け流し<Color:Default>を決めてください。",
+    "ru": "Примите стойку, удерживая <Action:Battle_Fight_Stance@Combat>.\r\nВ момент удара кулаком нажмите\r\n<Action:Battle_Drop_Weapon@Combat>, чтобы выполнить <Color:7>«Парирование Комаки»<Color:Default>.",
+    "en": "Hold <Action:Battle_Fight_Stance@Combat> to enter a fighting stance, then press <Action:Battle_Drop_Weapon@Combat> when an enemy attacks with a bare fist to perform a <Color:7>Komaki Parry<Color:Default>.",
+    "ids": [
+      "002009cc:1248"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "その後、古牧流・受け流しで気絶した相手に近づき\r\n<Action:Battle_Heavy_Attack@Combat>ボタンを押すと<Color:7>古牧流・王龍の極み<Color:Default>が発動します。",
+    "ru": "Подойдите к оглушённому парированием врагу.\r\nНажмите <Action:Battle_Heavy_Attack@Combat>, чтобы выполнить\r\n<Color:7>«Приём царя драконов Комаки»<Color:Default>.",
+    "en": "Afterwards, approach the unconscious enemy and press\r\n<Action:Battle_Heavy_Attack@Combat> to perform a <Color:7>Komaki Dragon King Essence<Color:Default>.",
+    "ids": [
+      "002009cc:1260"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "準備はよいか？\r\nではゆくぞ！",
+    "ru": "Готов?\r\nТогда начнём!",
+    "en": "Are you prepared? Then let us begin!",
+    "ids": [
+      "002009cc:1272"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "では修行の続きを行うが準備はよいか？",
+    "ru": "Готов продолжать тренировку, ученик?",
+    "en": "Are you ready to continue your training, my pupil?",
+    "ids": [
+      "002009cc:1296",
+      "002009cc:1812"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "桐生よ、お主と共に戦う者がおっては\r\n新しい奥義を授けることはできん。",
+    "ru": "Кирю, не могу обучать новым секретным приёмам,\r\nесли с тобой есть товарищи.",
+    "en": "I cannot teach you new techniques when someone is fighting alongside you.",
+    "ids": [
+      "002009cc:1332",
+      "002009cc:1584",
+      "002009cc:1848",
+      "002009cc:2028",
+      "002009cc:2148",
+      "002009cc:2904",
+      "002009cc:3648"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "古牧流と関係が無い者に見せるわけには\r\nいかんからのう！",
+    "ru": "Нельзя показывать их тем, кто\r\nне имеет отношения к школе Комаки!",
+    "en": "These techniques cannot be allowed into the hands of outsiders!",
+    "ids": [
+      "002009cc:1344",
+      "002009cc:1596",
+      "002009cc:1860",
+      "002009cc:2040",
+      "002009cc:2160",
+      "002009cc:2916",
+      "002009cc:3660",
+      "002009cc:4080"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "カッカッカ！\r\n桐生よ、また一人の時に尋ねて来い。\r\n待っておるぞ。",
+    "ru": "Ха-ха-ха!\r\nКирю, приходи, когда будешь один.\r\nБуду ждать.",
+    "en": "Tsk, tsk, tsk! Come back to see me when you're alone. I'll be waiting for you, my pupil!",
+    "ids": [
+      "002009cc:1356",
+      "002009cc:1608",
+      "002009cc:1872",
+      "002009cc:2052",
+      "002009cc:2172"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "では次なる修行を行うぞ。",
+    "ru": "Тогда приступим к следующей тренировке.",
+    "en": "Let us move on to your next lesson.",
+    "ids": [
+      "002009cc:1368"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "では準備ができたら声をかけるがよい。",
+    "ru": "Хорошо. Будешь готов ⑬ зови.",
+    "en": "Very well. Let me know when you are ready.",
+    "ids": [
+      "002009cc:1380",
+      "002009cc:1536",
+      "002009cc:1896",
+      "002009cc:1980"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "見事じゃ！",
+    "ru": "Великолепно!",
+    "en": "Astounding!",
+    "ids": [
+      "002009cc:1392",
+      "002009cc:1908"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "それこそが「<Color:9>古牧流奥義・鉢崩し<Color:Default>」！\r\n相手の頭を強く叩きつければ\r\n立っておれる者も少なかろう。",
+    "ru": "Это и есть <Color:9>«Сокрушение о выступ Комаки»<Color:Default>!\r\nМало кто устоит после такого\r\nудара головой о выступ.",
+    "en": "That was the perfect <Color:9>Komaki Bowl Crusher<Color:Default>! Few people can remain standing after taking a hard hit like that to the head!",
+    "ids": [
+      "002009cc:1404"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "鉢崩しか。",
+    "ru": "Сокрушение о выступ…",
+    "en": "Bowl Crusher? Fitting name.",
+    "ids": [
+      "002009cc:1416"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "これなら今までよりも手ごわい敵が出てきても\r\nなんとかなりそうだな。",
+    "ru": "С этим приёмом даже против более сильных врагов\r\nкак-нибудь справлюсь.",
+    "en": "I bet I could handle even tougher enemies with this move in my repertoire.",
+    "ids": [
+      "002009cc:1428"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "「<Color:9>古牧流奥義・鉢崩し<Color:Default>」が使えるようになりました！",
+    "ru": "Доступно:\r\n<Color:9>«Сокрушение о выступ Комаки»<Color:Default>!",
+    "en": "You can now use <Color:9>Komaki Bowl Crusher<Color:Default>.",
+    "ids": [
+      "002009cc:1440"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "これで天地人の三つの奥義のうち二つを\r\n会得できたわけじゃが。",
+    "ru": "Вот ты и освоил два приёма из трёх:\r\n«Небо», «Земля» и «Человек».",
+    "en": "You have now mastered two of the three secret techniques.",
+    "ids": [
+      "002009cc:1452"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "さすがじゃな、あっという間に会得してしまうとは。",
+    "ru": "Молодец! Вмиг освоил!",
+    "en": "I never thought you would learn so fast.",
+    "ids": [
+      "002009cc:1464"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "じいさんと弟子のおかげさ。\r\n俺だけじゃ会得できなかっただろうしな。",
+    "ru": "Благодаря тебе и ученику.\r\nСам бы не смог.",
+    "en": "It's all thanks to you and your pupils. I would never have been able to do it by myself.",
+    "ids": [
+      "002009cc:1476"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "まあ確かに、ワシの教え方が\r\n素晴らしいというのもあるだろうがな！",
+    "ru": "Что ж, конечно, моё превосходное преподавание\r\nтоже сыграло роль!",
+    "en": "I suppose you're right... I am quite the impressive teacher, after all!",
+    "ids": [
+      "002009cc:1488"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "やれやれ、ちょっと褒めたら\r\nすぐ調子に乗るのはよくないぜ。",
+    "ru": "Ну и дела. Чуть похвалил,\r\nа ты сразу занёсся.",
+    "en": "And you're modest, too...",
+    "ids": [
+      "002009cc:1500"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "これ！　師匠はもっと労わらんかい！",
+    "ru": "Эй! Проявляй побольше уважения к учителю!",
+    "en": "Hey! That's no way to talk to your master!",
+    "ids": [
+      "002009cc:1512"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "まあよい。\r\nさて最後、天の奥義じゃが……\r\n少し休憩するか？",
+    "ru": "Ладно. Последний секретный приём ⑬ «Небо»... Может, немного отдохнёшь?",
+    "en": "In any case, only one remains: the Heaven technique. Perhaps you'd like to rest a bit before you attempt to master it?",
+    "ids": [
+      "002009cc:1524"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "では更なる修行に移りたいところじゃが……",
+    "ru": "Теперь хотелось бы перейти\nк дальнейшему обучению...",
+    "en": "I'd like to continue with your training, but...",
+    "ids": [
+      "002009cc:1572",
+      "002009cc:2016"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "では次なる修行に移るぞ。",
+    "ru": "Тогда приступим к следующей тренировке.",
+    "en": "Let us move on to your next lesson.",
+    "ids": [
+      "002009cc:1620",
+      "002009cc:2064"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "次は「地」の奥義じゃ。\r\nこの奥義は相手を掴み、高き場所から頭を落としつける\r\n強力な奥義じゃ。",
+    "ru": "Следующая тайная техника ⑬ «Земля».\r\nХватаешь врага и с силой бьёшь его\r\nголовой о выступ.",
+    "en": "Next is the technique of Earth. To execute this technique, you must grab hold of your opponent, then drop him on his head from a height.",
+    "ids": [
+      "002009cc:1632"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "この技は叩きつける土台がなければ\r\n十分なダメージを与えることができん。",
+    "ru": "Но без подходящей поверхности не получится нанести достаточный урон.",
+    "en": "But this technique won't do much damage without a proper object to land on.",
+    "ids": [
+      "002009cc:1644"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "最も効果的なのは膝くらいの高さじゃ。\r\nそういったものの付近であれば\r\nこの奥義を最も効果的に繰り出せるじゃろう。",
+    "ru": "Идеальный выступ высотой примерно до колена.\r\nРядом с таким приём особенно силён.",
+    "en": "Try dropping them onto something around knee height for maximum effectiveness.",
+    "ids": [
+      "002009cc:1656"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "叩きつける、か……",
+    "ru": "Ударить об неё, значит...",
+    "en": "Drop them down onto a short object... Got it.",
+    "ids": [
+      "002009cc:1668"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "（あそこなんかはちょうどいい高さかもしれないな。）",
+    "ru": "(Вон там, пожалуй, подходящая высота)",
+    "en": "(That looks to be about the right height.)",
+    "ids": [
+      "002009cc:1692"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "この道場では使うことができる場所は限られておる。\r\nこの奥義は見極めが重要じゃ。",
+    "ru": "В додзё выбор ограничен. Главное в этом приёме ⑬ правильно определить подходящее место.",
+    "en": "There are limited options here in the dojo. Finding the best place to perform this technique is a critical part of the learning process.",
+    "ids": [
+      "002009cc:1704"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "先ほどと同じく弟子に実戦形式で試してみよ。",
+    "ru": "Как и раньше, попробуй его\nв бою против моего ученика.",
+    "en": "Now try it against my pupil, as before.",
+    "ids": [
+      "002009cc:1716"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "わかった。",
+    "ru": "Ладно.",
+    "en": "All right.",
+    "ids": [
+      "002009cc:1728",
+      "002009cc:2292"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "相手を掴み、ヒートゲージが溜まっている状態で\r\n<Color:7>膝程度の高さがある物<Color:Default>の付近に\r\n近づいてください。\r\nその状態で <Action:Battle_Heavy_Attack@Combat>ボタンを押すと発動します。",
+    "ru": "Наполните шкалу пыла и схватите врага.\r\nПодойдите к выступу высотой <Color:7>до колена<Color:Default>\r\nи нажмите <Action:Battle_Heavy_Attack@Combat>.",
+    "en": "Grab your opponent with your Heat Gauge full, and approach an object that is around <Color:7>knee height<Color:Default>. Then, press <Action:Battle_Heavy_Attack@Combat> to use this technique.",
+    "ids": [
+      "002009cc:1764"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "それでは、準備はよいか？",
+    "ru": "Ну, готов?",
+    "en": "Are you ready?",
+    "ids": [
+      "002009cc:1776",
+      "002009cc:2352"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "では！　はじめ！",
+    "ru": "Тогда начинай!",
+    "en": "Now... begin!",
+    "ids": [
+      "002009cc:1788",
+      "002009cc:2364",
+      "002009cc:3756",
+      "002009cc:4368"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "では続きを行うぞ。",
+    "ru": "Продолжим тренировку.",
+    "en": "Now, then. Let's continue your training.",
+    "ids": [
+      "002009cc:1884"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "それこそが「<Color:9>古牧流奥義・無刀転生<Color:Default>」。\r\nこれを使えば相手が刀剣をもっておっても\r\n逆転することができるわい！",
+    "ru": "Это и есть <Color:9>«Возрождение без меча Комаки»<Color:Default>!\r\nДаже если у врага клинок,\r\nты переломишь ход боя!",
+    "en": "Yes, that was indeed a <Color:9>Komaki Swordless Rebirth<Color:Default>.\r\nUse this technique on a sword-wielding opponent to quickly turn the tables on him!",
+    "ids": [
+      "002009cc:1920"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "無刀転生か……",
+    "ru": "Возрождение без меча…",
+    "en": "Swordless Rebirth...",
+    "ids": [
+      "002009cc:1932"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "相手が何を持ち出してくるか分からないことだし\r\nこれからの役に立てることができそうだ。",
+    "ru": "Не знаешь, что враг может вытащить, так что этот приём пригодится.",
+    "en": "This could be pretty useful. You never know what kinds of weapons guys are walking around with nowadays.",
+    "ids": [
+      "002009cc:1944"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "「<Color:9>古牧流奥義・無刀転生<Color:Default>」が使えるようになりました。",
+    "ru": "Теперь доступно\r\n<Color:9>«Возрождение без меча Комаки»<Color:Default>!",
+    "en": "You can now use <Color:9>Komaki Swordless Rebirth<Color:Default>.",
+    "ids": [
+      "002009cc:1956"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "うむ。\r\nでは次なる奥義を教えようと思うが……\r\n少し休憩するか？",
+    "ru": "Хм... Пора учить следующий приём.\nМожет, сначала немного отдохнёшь?",
+    "en": "Hmm... I'd like to go on to the next technique, but perhaps you would like to rest a while before resuming your training.",
+    "ids": [
+      "002009cc:1968"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "じいさん、秘伝書だ。\r\n持って来たぜ。",
+    "ru": "Старик, я принёс секретный трактат.",
+    "en": "Hey, I found that book you wanted. Here you go.",
+    "ids": [
+      "002009cc:2076"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "おお、さすがは我が愛弟子！\r\nこんなに早く見つけてくるとはのう。",
+    "ru": "О, мой ученик не подвёл!\r\nТак быстро его нашёл!",
+    "en": "Well done, my favorite pupil! I didn't expect you to be able to find it so quickly!",
+    "ids": [
+      "002009cc:2088"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "ではさっそく修行を行うぞ！",
+    "ru": "Тогда приступим к тренировкам!",
+    "en": "Let's get right to it then, and continue your training!",
+    "ids": [
+      "002009cc:2100"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "と、言いたいところじゃが。",
+    "ru": "...Хочется так сказать, но...",
+    "en": "However, as much as I would like to do just that...",
+    "ids": [
+      "002009cc:2136"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "ああ、いつでもいいぜ。",
+    "ru": "Ага, готов в любое время.",
+    "en": "Sure, I'm ready.",
+    "ids": [
+      "002009cc:2184"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "この秘伝書は天、地、人の三つの奥義から\r\n成り立っておる。",
+    "ru": "В секретном трактате три приёма: «Небо», «Земля» и «Человек».",
+    "en": "There are three skills to learn from this book: the techniques of Heaven, Earth, and Man.",
+    "ids": [
+      "002009cc:2196"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "この内の天の奥義は秘中の秘。\r\nゆえ伝承者にしか見せることはできん。",
+    "ru": "Приём «Небо» ⑬ секрет из секретов. Поэтому можно показать лишь наследнику.",
+    "en": "Of particular note is the Heaven technique, the most secretive of all, that a master must only convey upon his chosen pupil.",
+    "ids": [
+      "002009cc:2208"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "修行は「人」と「地」……\r\nこの二つの奥義の取得から始めようぞ。\r\nまずは「人」からじゃ。",
+    "ru": "Начнём с двух приёмов: «Человек» и «Земля». Сперва «Человек».",
+    "en": "Before Heaven, we must learn the Man and Earth techniques. First, let's begin with Man.",
+    "ids": [
+      "002009cc:2220"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "ああ、分かった。",
+    "ru": "Понял.",
+    "en": "Sounds good.",
+    "ids": [
+      "002009cc:2232",
+      "002009cc:4656"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "天地人のうち「人」の奥義は、相手が刀剣を\r\n使用しておるのが条件じゃ。",
+    "ru": "Для приёма «Человек» нужно, чтобы противник был вооружён клинком.",
+    "en": "To use the Man technique, your opponent must be armed with a bladed weapon.",
+    "ids": [
+      "002009cc:2244"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "相手が刀剣を持っている……\r\nそんな状態から繰り出すのか。",
+    "ru": "Так, значит, противник должен быть с клинком…",
+    "en": "So I can only use it when someone's coming at me with a sword or something?",
+    "ids": [
+      "002009cc:2256"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "うむ。\r\nだがこの奥義を繰り出すことができれば\r\n一発逆転も可能じゃぞ。",
+    "ru": "Да. Если проведёшь приём, можно одним движением переломить ход боя.",
+    "en": "Just so. If you are able to use it successfully, however, you may be able to turn the tables on your opponent.",
+    "ids": [
+      "002009cc:2268"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "そこにおる弟子に実戦形式で試してみよ。",
+    "ru": "Попробуй в бою против моего ученика вон там.",
+    "en": "Try it on my pupil over there.",
+    "ids": [
+      "002009cc:2280"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "桐生さんお手柔らかにお願いしますよ。",
+    "ru": "Кирю-сан, полегче со мной, ладно?",
+    "en": "Hi, Kiryu-san. Please take it easy on me.",
+    "ids": [
+      "002009cc:2328"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "<Color:7>相手が刀剣を持っている<Color:Default>ことが条件です。\r\nヒートゲージが溜まっている状態で\r\n相手の攻撃にあわせ<Action:Battle_Heavy_Attack@Combat>ボタンを押すと発動します。",
+    "ru": "Враг должен быть с клинком. Заполните шкалу\r\nпыла и в момент атаки врага нажмите\r\n<Action:Battle_Heavy_Attack@Combat>.",
+    "en": "Your opponent must be holding a sword. With the Heat Gauge full, press <Action:Battle_Heavy_Attack@Combat> at the same time the enemy attacks you.",
+    "ids": [
+      "002009cc:2340"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "おお、桐生。\r\nまだ秘伝書を見つけておらんようじゃな。",
+    "ru": "О, Кирю! Похоже, секретный\nтрактат ты ещё не нашёл.",
+    "en": "Oho, if it isn't Kiryu. You still haven't found that book, I see.",
+    "ids": [
+      "002009cc:2388"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "亀吉は神室町のどこかの公園におるはずじゃ。",
+    "ru": "Камэкити должен быть\nв одном из парков Камурочо.",
+    "en": "Kamekichi should be in a park somewhere in Kamurocho.",
+    "ids": [
+      "002009cc:2424"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "亀吉は賭場に出入りしておるそうじゃ。",
+    "ru": "Говорят, Камэкити заходит в игорные залы.",
+    "en": "Kamekichi sometimes stops by the gambling halls.",
+    "ids": [
+      "002009cc:2436"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "どこかの店に怪しい本が売られておったと\r\n弟子が言っておったがまさか……",
+    "ru": "Один из учеников говорил, что в каком-то магазине видели странную книгу. Неужто...",
+    "en": "One of my pupils did say they saw a strange-looking book being sold at a shop somewhere...",
+    "ids": [
+      "002009cc:2448"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "何か聞きたいことはあるかの？",
+    "ru": "Что хотел спросить, ученик?",
+    "en": "What would you like to know, my pupil?",
+    "ids": [
+      "002009cc:2460"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "お主……\r\nケンカの基本「バウンド」に気づいておるか？",
+    "ru": "Ты знаешь, что такое «отскок», основа драки?",
+    "en": "Kiryu... Do you know what the word \"bounding\" means?",
+    "ids": [
+      "002009cc:2472",
+      "002009cc:3228"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "バウンド？",
+    "ru": "Отскок?",
+    "en": "Bounding? Not sure I've heard of it.",
+    "ids": [
+      "002009cc:2484",
+      "002009cc:3240"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "左様……\r\n吹き飛ぶような攻撃で地面や壁に当たった際に\r\n跳ね返った状態じゃ。",
+    "ru": "Именно. Сильным ударом отбрасывают\r\nпротивника, и при столкновении с землёй\nили стеной он отскакивает от неё.",
+    "en": "It is the act of unleashing an attack that sends someone flying against the ground or wall, causing them to bounce, or \"bound.\"",
+    "ids": [
+      "002009cc:2496",
+      "002009cc:3252"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "この状態はケンカにおいて大きな隙になる。\r\nさらに攻撃を入れることができる状態なんじゃ。\r\n特に壁からのバウンドはケンカに広がりが出るぞ。",
+    "ru": "Пока враг отскакивает, он открыт для удара.\r\nА если отскочит от стены,\r\nможно продолжить атаку по-разному.",
+    "en": "Bounding can mean the difference between victory and defeat. If your timing is just right, you can sneak in an additional hit on your opponent. This is especially true for wall bounding.",
+    "ids": [
+      "002009cc:2508",
+      "002009cc:3264"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "吹き飛ばすような攻撃がヒットすると\r\n壁や地面で<Color:7>バウンド<Color:Default>します。\r\nバウンドしている時は追撃のチャンスです。\r\nただし、壁から遠い場合や、ダウン回避技を持って\r\nいる敵には発生しません。",
+    "ru": "Отбросьте врага ударом: он отскочит от стены\r\nили земли, и можно будет ударить снова.\r\nЕсли стена далеко или враг умеет избегать\r\nпадения, отскока не будет.",
+    "en": "If you hit an opponent with an attack that sends him flying, they will bound off the ground or a wall. Use that brief moment to strike once again. If you're too far from the wall, or the enemy cannot be downed, then you will not be able to hit them again.",
+    "ids": [
+      "002009cc:2520",
+      "002009cc:3276"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "武器攻撃でも、武器の種類や攻撃方法によって\r\nバウンドが出しやすいものがあるぞい。\r\n日々研究して精進するがよい。",
+    "ru": "Некоторые виды оружия и атак\nпозволяют легче добиться отскока.\nПродолжай изучать и совершенствоваться.",
+    "en": "Some types of weapon attacks can make it easier to perform a bounding attack. Continue to practice, and you will find yourself mastering the skill before long.",
+    "ids": [
+      "002009cc:2532",
+      "002009cc:3288"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "お主……\r\n相手がダウンした時に掴めるのは知っておるか？",
+    "ru": "Ты знаешь, что можно\nсхватить упавшего противника?",
+    "en": "Kiryu, my dear pupil... Do you know how to grab an opponent that has been downed?",
+    "ids": [
+      "002009cc:2544",
+      "002009cc:3300"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "掴めるのか？",
+    "ru": "И правда можно?",
+    "en": "Wait, you can do that?",
+    "ids": [
+      "002009cc:2556",
+      "002009cc:3312"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "何と！？　そのような事も知らずに、\r\nよく命を落とさなかったな。\r\n幸運であると喜ぶべき所じゃ。",
+    "ru": "Как?! Не знал даже этого и выжил до сих пор? Радуйся своему везению.",
+    "en": "What!? You don't!? I can't believe you've survived as long as you have without knowing such an essential skill. We'll have to chalk it up to your exceptional luck.",
+    "ids": [
+      "002009cc:2568",
+      "002009cc:3324"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "……\r\n大げさじゃないか？",
+    "ru": "...Не преувеличиваешь ли ты, старик?",
+    "en": "...I think you might be exaggerating a bit, old man.",
+    "ids": [
+      "002009cc:2580",
+      "002009cc:3336"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "まあな。よく聞け、愛弟子よ。\r\n敵がダウンした時に、足を掴むことと\r\n無理矢理引きずり立たせることができるんじゃ。",
+    "ru": "Ну да. Слушай, ученик. Упавшего врага\r\nможно схватить за ноги\r\nили силой поставить на ноги.",
+    "en": "Quiet! Listen, now. When your opponent is down, you can either grab him by the leg or force him to stand up.",
+    "ids": [
+      "002009cc:2592",
+      "002009cc:3348"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "ダウンしている相手の足元で掴めば足を掴める。\r\nこの状態から打撃や投げを打てるぞい。\r\nここから出せる技もあるようじゃ。",
+    "ru": "Схватишь лежащего врага со стороны ног ⑬\r\nвозьмёшь за ноги. Отсюда можно ударить,\r\nбросить и даже провести особый приём.",
+    "en": "Try grabbing a downed opponent near his feet. Then, you can either attack him or throw him. There are also some special moves you can only use on a downed opponent.",
+    "ids": [
+      "002009cc:2604",
+      "002009cc:3360"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "頭の上に立って掴めば引きずり起こせるぞい。\r\nこれは踏みつけ攻撃よりもコンビネーション攻撃を\r\nした方が効率がよく倒せる敵には有効じゃ。",
+    "ru": "Схватишь со стороны головы ⑬ поднимешь.\r\nПригодится, если врага проще добить\r\nсерией ударов, чем ударами по лежачему.",
+    "en": "If you grab him near his head, you can force him to stand up again. This is particularly useful against opponents who are vulnerable to combination attacks.",
+    "ids": [
+      "002009cc:2616",
+      "002009cc:3372"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "ダウンした敵の足側に立って掴むと「<Color:7>足掴み<Color:Default>」\r\n頭側で掴むと「<Color:7>引きずり立たせ<Color:Default>」になります。\r\n追討ち以外の選択肢として活用してください。",
+    "ru": "Вместо добивания упавшего противника можно схватить его за ногу, стоя у ног, или поднять, стоя у головы.",
+    "en": "Instead of simply attacking a downed opponent, you can grab them by the leg if you are by their feet, or force them to stand up if you are by their head.",
+    "ids": [
+      "002009cc:2628",
+      "002009cc:3384"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "しかと覚えておくがよいぞ。",
+    "ru": "Хорошенько запомни.",
+    "en": "Remember this skill, my pupil, as it may serve you well someday.",
+    "ids": [
+      "002009cc:2640",
+      "002009cc:3396"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "お主……\r\n相手がとある条件で「のた打ち回る」のは\r\n知っておるか？",
+    "ru": "Ты знаешь, при каких условиях противник корчится на земле?",
+    "en": "Kiryu, my dear pupil... Do you know why certain opponents will sometimes writhe about on the ground?",
+    "ids": [
+      "002009cc:2652",
+      "002009cc:3408"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "何だそれは？",
+    "ru": "Что это такое?",
+    "en": "I just figured they were in pain. Does it mean something special?",
+    "ids": [
+      "002009cc:2664",
+      "002009cc:3420"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "明らかに弱い敵が起こす状態の１つじゃ。\r\n敵の体力が半分以下の時にダウンをさせると\r\n頭や腹を抱えて「のた打ち回る」んじゃ。",
+    "ru": "Слабый враг, у которого осталось\r\nполздоровья или меньше, после падения\r\nкорчится, держась за живот или голову.",
+    "en": "Something special indeed. This behavior is only exhibited by weaker opponents. When they are downed with less than half their health remaining, they will writhe about on the ground.",
+    "ids": [
+      "002009cc:2676",
+      "002009cc:3432"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "各々の敵が一回だけ出す状態じゃ。\r\nしばらくは立ち上がれないのを見計らって\r\n思いっきり踏んでもよいし他の敵を叩くのもよし。",
+    "ru": "Каждый враг входит в это состояние только один раз. Пока он не может встать, можешь добивать его или переключиться на других врагов.",
+    "en": "Each opponent will only do this once. When you see him writhe about instead of getting up right away, you can choose to finish him off or face other enemies.",
+    "ids": [
+      "002009cc:2688",
+      "002009cc:3444"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "ただ、この状態の敵を無理矢理立ち上がらせると、\r\nその敵は気絶状態になるんじゃ。\r\n頭側に立って掴めば無理矢理立たせられるぞい。",
+    "ru": "Если враг корчится, схвати его\r\nсо стороны головы и заставь встать.\r\nТогда он будет оглушён.",
+    "en": "However, if you force an opponent in this state to stand up, he will fall unconscious. You can do this by standing near his head and grabbing him.",
+    "ids": [
+      "002009cc:2700",
+      "002009cc:3456"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "体力半分以下の敵がダウンすると\r\n一定時間のた打ち回ります。\r\nただし１人の敵は１回だけ起こす状態です。\r\nここで無理矢理立たせると、<Color:7>気絶状態<Color:Default>になります。",
+    "ru": "Если у врага осталось полздоровья\r\nили меньше, после падения он корчится.\r\nС каждым врагом это бывает раз.\r\nПоднимите его, и он будет оглушён.",
+    "en": "When an opponent goes down with less than half their health remaining, they will writhe about on the ground. This will only occur once per enemy. Force them to stand up to render them unconscious.",
+    "ids": [
+      "002009cc:2712",
+      "002009cc:3468"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "気絶状態のみ出せる技もあるようじゃな。\r\nそんな時には有効じゃろう。\r\n日々研究して精進するがよい。",
+    "ru": "Некоторые приёмы работают только\r\nна оглушённых врагах. Вот тут и пригодится.\r\nИзучай и совершенствуйся.",
+    "en": "This skill can be quite useful, as there are some moves you can only use on an unconscious opponent. Continue to practice, and you will master this skill before long.",
+    "ids": [
+      "002009cc:2724",
+      "002009cc:3480"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "お主……\r\n「残心」は知っておるか？",
+    "ru": "Слышал про стойку восстановления, «дзансин»?",
+    "en": "Kiryu, my dear pupil... Have you heard of the Recovery Stance?",
+    "ids": [
+      "002009cc:2736",
+      "002009cc:3492"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "何だそれは？",
+    "ru": "Что это такое?",
+    "en": "Don't think I have.",
+    "ids": [
+      "002009cc:2748",
+      "002009cc:3504"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "「残心」これは武道の用語じゃ。\r\n大雑把に言ってしまえば、倒れた敵にも油断しない\r\nそういう心構えじゃ。",
+    "ru": "«Дзансин» ⑬ термин из боевых искусств.\r\nПроще говоря: даже если враг упал,\r\nне теряй бдительности.",
+    "en": "The Recovery Stance is a term used in martial arts. When you are in Recovery Stance, you do not relax, even if your enemy is down on the ground.",
+    "ids": [
+      "002009cc:2760",
+      "002009cc:3516"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "……\r\nメンタル的な話なのか？",
+    "ru": "...То есть это особый настрой?",
+    "en": "...So it's some kind of special mental state, then?",
+    "ids": [
+      "002009cc:2772",
+      "002009cc:3528"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "いや、最後まで話を聞けい。\r\n別に心構えを説きたくて言い出したのではない。",
+    "ru": "Нет, дослушай. Не собираюсь читать тебе лекцию о настрое.",
+    "en": "Let me finish. This stance is not just a question of concentration or mental discipline. No, my dear pupil, it is far more than that.",
+    "ids": [
+      "002009cc:2784",
+      "002009cc:3540"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "特定の攻撃を当てた際に「残心」を\r\n行う事ができるんじゃ。\r\n残心をすれば闘気がみなぎるぞい。",
+    "ru": "После попадания некоторыми ударами\r\nприми стойку восстановления.\r\nТак наберёшь пыл.",
+    "en": "When you use certain attacks, you can fall into the Recovery Stance. Doing so will help to fill you with fighting spirit.",
+    "ids": [
+      "002009cc:2796",
+      "002009cc:3552"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "素手状態でのラッシュコンボ４撃目などで\r\n<Action:Battle_Heavy_Attack@Combat>ボタンをを入力し続けると「<Color:7>残心<Color:Default>」状態になります。",
+    "ru": "Удерживайте <Action:Battle_Heavy_Attack@Combat> после определённых\r\nударов, например четвёртого в быстрой серии\r\nбез оружия, чтобы войти в стойку восстановления.",
+    "en": "Enter Recovery Stance by holding down <Action:Battle_Heavy_Attack@Combat> when using certain attacks, such as the fourth hit in an unarmed combo.",
+    "ids": [
+      "002009cc:2808",
+      "002009cc:3564"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "この状態ではヒートが溜まりますが、\r\n動けないので、隙になります。\r\n使い所が大事なテクニックです。\r\n様々な攻撃で残心が可能です。試してみてください。",
+    "ru": "Стойка копит пыл, но вы не можете двигаться и уязвимы. Выбирайте момент и пробуйте войти в стойку после разных атак.",
+    "en": "This will let you build up Heat, but leave you unable to move and vulnerable to enemy attacks. Recovery Stance can be used with many different moves and skills⑬give it a try!",
+    "ids": [
+      "002009cc:2820",
+      "002009cc:3576"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "残心をバリバリとキメて闘気を溜めれば、\r\n奥義も出しやすかろう。\r\n日々研究して精進するがよい。",
+    "ru": "В стойке восстановления копится пыл,\r\nи особые приёмы становятся доступнее.\r\nПробуй и оттачивай навык.",
+    "en": "If you learn when and where to enter Recovery Stance, you can earn extra Heat, making it easier to execute critical blows. Continue to practice, and you will master it before long.",
+    "ids": [
+      "002009cc:2832",
+      "002009cc:3588"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "また気が向いたらいつでも来るがよい。",
+    "ru": "Захочешь ⑬ приходи в любое время.",
+    "en": "Come back to see me whenever you like, my prized pupil.",
+    "ids": [
+      "002009cc:2844",
+      "002009cc:3600"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "おお、愛弟子よ。\r\n今日は何のようじゃ？",
+    "ru": "О, ученик! Что тебя сегодня привело?",
+    "en": "Well, if it isn't my favorite pupil! What can I do for you today?",
+    "ids": [
+      "002009cc:2856"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "ふむ……",
+    "ru": "Хм...",
+    "en": "Hmm...",
+    "ids": [
+      "002009cc:2892",
+      "002009cc:4620"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "ああ、何か新しい技を覚えたいと思ってな。\r\nまた教えてくれないか？",
+    "ru": "Ага, хотел освоить новый приём. Не научишь?",
+    "en": "I was hoping you could teach me a new move or two.",
+    "ids": [
+      "002009cc:2940"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "まだまだお主に教えられる新しい奥義はない。",
+    "ru": "Пока у меня нет для тебя\nновых секретных приёмов.",
+    "en": "Your enthusiasm is admirable, but I don't have any new moves for you right now.",
+    "ids": [
+      "002009cc:2964"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "もっと経験を積んで「<Color:200,255,200,255>極<Color:Default>」を高めてくるのじゃ。",
+    "ru": "Наберись опыта и повысь уровень «Пыла».",
+    "en": "You need more practice and more experience.",
+    "ids": [
+      "002009cc:2976"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "（まだ教えてもらうことはできないようだ。\r\n　もっと「<Color:200,255,200,255>極<Color:Default>」を磨いてから来てみよう。）",
+    "ru": "(Пока он ничему новому меня не научит.\r\nПовыше подниму «Пыл» и вернусь…)",
+    "en": "(Guess he can't teach me anything new right now. I should work on getting more experience...)",
+    "ids": [
+      "002009cc:2988"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "ふむ、そうじゃのう……\r\nおぬしはもう相当な強さを持ち合わせておる。\r\nそんなおぬしに必要な技……",
+    "ru": "Хм... Ты уже обладаешь немалой силой. Какой же приём подойдёт тебе...",
+    "en": "Oho! You certainly do possess an impressive amount of strength. Now, what technique would be appropriate for a man like you...",
+    "ids": [
+      "002009cc:3000"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "……",
+    "ru": "Хм...",
+    "en": "Hmm...",
+    "ids": [
+      "002009cc:3012"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "…………",
+    "ru": "...",
+    "en": "Hrm...",
+    "ids": [
+      "002009cc:3024"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "よしわかった！\r\n江戸より伝わる秘伝中の秘伝とされた三つの\r\n古牧流奥義……おぬしにさずけよう！",
+    "ru": "Что ж, знаю! Три тайнейших приёма школы Комаки, дошедшие со времён Эдо, ⑬ передам их тебе!",
+    "en": "I've got it! There are three secret techniques that have been passed down from master to pupil for centuries. I can think of none more fitting for you, my dear pupil!",
+    "ids": [
+      "002009cc:3036"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "ではさっそく伝授する……\r\nといいたいところなのじゃが。",
+    "ru": "Хотел бы сразу передать их, но...",
+    "en": "How I wish I could teach them to you now...",
+    "ids": [
+      "002009cc:3048"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "ん……なんだ。\r\n何か問題でもあるのか？",
+    "ru": "Что такое? Есть проблема?",
+    "en": "What, you can't? Why not?",
+    "ids": [
+      "002009cc:3060"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "うむ……三つの奥義なんじゃがの。\r\n奥義の内容はワシの体に染み込ませておるゆえ\r\n教えるのに問題はない。",
+    "ru": "Хм… Три приёма знаю назубок. Могу научить.",
+    "en": "Teaching the techniques themselves is no problem⑬I know them like the back of my own hand. The problem lies in the tradition of teaching these techniques.",
+    "ids": [
+      "002009cc:3072"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "ただ「秘伝書」がなくなってしまっての。\r\nこの秘伝奥義は受け継いだ者に渡さねばならぬ\r\nしきたりになっておるのじゃが。",
+    "ru": "Но пропал секретный трактат.\nПо традиции его нужно передать тому,\nкто унаследовал секретные приёмы.",
+    "en": "The secret tome that describes these techniques is missing, and it must be passed on to whomever learns them.",
+    "ids": [
+      "002009cc:3084"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "秘伝書……か。\r\nそんな大層なもんどこでなくしちまったんだ？",
+    "ru": "Трактат, значит... Где же ты потерял такую важную вещь?",
+    "en": "A book? How did you manage to lose something that important?",
+    "ids": [
+      "002009cc:3096"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "この龍宮城の引越しの際のドサクサにまぎれて\r\nホームレスが持っていってしまっての。",
+    "ru": "В суматохе переезда во Дворец\nдракона его унёс бездомный.",
+    "en": "A homeless man ran off with it during the confusion of moving all of our materials into the Dragon Palace.",
+    "ids": [
+      "002009cc:3108"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "なにぶんバタバタしておって\r\nその時は取り押えられなかったんじゃ。",
+    "ru": "Мы суетились и тогда не смогли его задержать.",
+    "en": "We were all so preoccupied, we didn't realize what had happened until it was too late.",
+    "ids": [
+      "002009cc:3120"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "その秘伝書をワシの所へもってくれば\r\n新しい奥義を教えて進ぜよう。",
+    "ru": "Если принесёшь мне этот трактат, обучу новым секретным приёмам.",
+    "en": "If you can find the book and bring it to me, I can teach you those secret techniques.",
+    "ids": [
+      "002009cc:3132"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "やれやれ、またじいさんのおつかいか。",
+    "ru": "Ну вот, опять поручение старика.",
+    "en": "Another errand to add to the pile, I suppose.",
+    "ids": [
+      "002009cc:3144"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "こりゃ！　おつかいではない！\r\n修行のためじゃ！",
+    "ru": "Эй! Это не поручение! Часть твоей тренировки!",
+    "en": "It's not an errand! This is part of your training!",
+    "ids": [
+      "002009cc:3156"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "わかったよ。\r\nで、そのホームレスを探す手がかりは何かないのか？",
+    "ru": "Ладно. Есть хоть какая-то\nзацепка, где найти бездомного?",
+    "en": "All right, all right. Where can I find this homeless man?",
+    "ids": [
+      "002009cc:3168"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "うむ……",
+    "ru": "Хм...",
+    "en": "Hmm...",
+    "ids": [
+      "002009cc:3180"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "亀吉といっての。\r\nよく公園にいると聞いたことがある。\r\n神室町の公園はいくつかあるがどこかにいるはずじゃ。",
+    "ru": "Зовут его Камэкити. Слышал, он часто бывает в парке. В Камурочо есть несколько парков, должен быть в одном из них.",
+    "en": "His name is Kamekichi. From what I hear, he spends a lot of time in a park. There are several parks in Kamurocho, so you may need to take a look around.",
+    "ids": [
+      "002009cc:3192"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "わかった。\r\n探してこよう。",
+    "ru": "Понял. Поищу его.",
+    "en": "All right. I'll go see if I can find him.",
+    "ids": [
+      "002009cc:3204"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "うむ。　では頼んだぞ。\r\n秘伝書を見つけたらワシのところへもってくるのじゃ。",
+    "ru": "Хорошо, рассчитываю на тебя. Найдёшь трактат ⑬ принеси мне.",
+    "en": "Good luck. If you find that book, come back and see me!",
+    "ids": [
+      "002009cc:3216"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "おお、愛弟子よ。\r\n我が一番弟子ともう一度挑戦するのか？",
+    "ru": "О, ученик! Хочешь снова сразиться\r\nс моим лучшим учеником?",
+    "en": "Well, if it isn't my dearest disciple! Would you like to face my top pupil again?",
+    "ids": [
+      "002009cc:3612"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "何回やっても同じ結果かもしれませんが……\r\n挑戦からは逃げませんよ。",
+    "ru": "Может, сколько ни сражайся, результат будет одинаковым... Но от вызова не убегу.",
+    "en": "I don't think it'll end any different, no matter how many times we spar, but I never back down from a challenge!",
+    "ids": [
+      "002009cc:3732"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "うむ、準備はよいか？",
+    "ru": "Ну, готов?",
+    "en": "Are you ready?",
+    "ids": [
+      "002009cc:3744",
+      "002009cc:4356"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "なんじゃ。　やらんのか。\r\n気が変わったらいつでも来るがよい。",
+    "ru": "Не хочешь? Ну, передумаешь\n⑬ приходи в любое время.",
+    "en": "No? Well, let me know if you change your mind.",
+    "ids": [
+      "002009cc:3780"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "ま、参りました！",
+    "ru": "С-сдаюсь!",
+    "en": "You win!",
+    "ids": [
+      "002009cc:3792"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "なかなかいい筋だったぜ。\r\n俺も油断をしたら一気にいかれてたかもしれない。",
+    "ru": "Хорошо дерёшься.\r\nСтоило мне зазеваться, и ты бы меня уложил.",
+    "en": "You did well. If I hadn't been paying attention, you might've laid me out on the floor.",
+    "ids": [
+      "002009cc:3804"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "古牧流では俺が一番だと\r\n思っていましたが……\r\n次こそは勝って見せますよ！",
+    "ru": "Считал себя лучшим учеником школы Комаки...\r\nНо в следующий раз обязательно выиграю!",
+    "en": "Here I was thinking I was the best of Master Komaki's students... I'll train hard, so the next time we face each other, I'll come out on top!",
+    "ids": [
+      "002009cc:3816"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "ああ、いつでも挑戦は受けるぜ。\r\nアンタの実力……また試してやるよ。",
+    "ru": "Ага, всегда приму вызов.\r\nПроверю твои силы ещё раз.",
+    "en": "I'd be happy to fight you again, give you another chance to test your skills.",
+    "ids": [
+      "002009cc:3828"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "「<Color:9>古牧流・達磨避け<Color:Default>」が使えるようになりました。\r\nスウェイ中にさらに<Action:Battle_Dodge@Combat>を押すことで\r\n大きく避けることができます。",
+    "ru": "Доступен <Color:9>«Кувырок Дарумы Комаки»<Color:Default>.\r\nВо время уклонения нажмите\r\n<Action:Battle_Dodge@Combat> ещё раз, чтобы перекатиться.",
+    "en": "You can now use <Color:9>Komaki Daruma Tumbler<Color:Default>. Press <Action:Battle_Dodge@Combat> again while quickstepping to enhance your quickstep even further.",
+    "ids": [
+      "002009cc:3840"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "さすがじゃ！\r\nこれでおぬしの古牧流、再び完全に戻ったはずじゃ。",
+    "ru": "Молодец! Теперь ты снова в полной мере\r\nвладеешь школой Комаки.",
+    "en": "Well done! I do believe your Komaki techniques have once again been honed to perfection!",
+    "ids": [
+      "002009cc:3900"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "ああ。　昔の技を見ていると\r\nまたじいさんの修行をしたくなっちまうな。\r\nまた今度何か新しい技を教えてくれ。",
+    "ru": "Ага. Вспоминая старые приёмы,\r\nснова захотелось тренироваться с тобой.\r\nНаучи как-нибудь новым приёмам, старик.",
+    "en": "Practicing all these old techniques makes me want to train with you again. Maybe you can teach me some new moves next time, old man.",
+    "ids": [
+      "002009cc:3912"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "カッカッカ。　またいつでもくるがよい。\r\nおぬしが強くなるのは見ているだけで\r\n楽しくなるからの。",
+    "ru": "Ха-ха-ха! Приходи в любое время.\r\nМне приятно даже просто смотреть,\r\nкак ты становишься сильнее.",
+    "en": "Oho? Well, feel free to come back whenever you like! I very much enjoy watching you grow stronger, my dearest disciple.",
+    "ids": [
+      "002009cc:3924"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "フ……　俺はじいさんの道楽ってことか。",
+    "ru": "Хех… Я у тебя вместо хобби?",
+    "en": "Well, I'm glad I can at least provide you with some entertainment.",
+    "ids": [
+      "002009cc:3936"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "まあ、たまにはじいさんがボケないように\r\n道楽に付き合ってやるさ。",
+    "ru": "Ладно, буду иногда забегать,\r\nа то ещё заскучаешь и впадёшь в маразм.",
+    "en": "And if it keeps you from going senile, then it's well worth the pain.",
+    "ids": [
+      "002009cc:3948"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "コラ！　ワシを老人扱いするでない！\r\n生涯現役じゃ！",
+    "ru": "Эй! Не обращайся со мной как со стариком! Я в строю до конца жизни!",
+    "en": "Hey, now! I'm still young, you know! Show your master some respect!",
+    "ids": [
+      "002009cc:3960"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "ははは。　悪かったよ。\r\nそれじゃあな、またくるぜ。",
+    "ru": "Ха-ха-ха. Извини.\r\nНу, до встречи. Ещё приду.",
+    "en": "Heh, sorry to ruffle your feathers, old man. I'll see you later.",
+    "ids": [
+      "002009cc:3972"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "カッカッカ。\r\n桐生よ。おぬしもまだまだじゃな。",
+    "ru": "Ха-ха-ха!\r\nКирю, тебе ещё расти и расти.",
+    "en": "Hahaha! Looks like you need more practice, Kiryu!",
+    "ids": [
+      "002009cc:3984"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "（負けてしまった。また挑戦しよう）",
+    "ru": "(Проиграл... Попробую снова)",
+    "en": "(I lost... I'd better try again sometime.)",
+    "ids": [
+      "002009cc:3996"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "おお、愛弟子よ。",
+    "ru": "О, мой ученик!",
+    "en": "Well, if it isn't my favorite pupil!",
+    "ids": [
+      "002009cc:4032"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "じいさん、全ての弟子をだな……",
+    "ru": "Старик, я всех учеников одолел...",
+    "en": "I've defeated all of your former pupils.",
+    "ids": [
+      "002009cc:4044"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "話は聞いておるぞ。",
+    "ru": "Слышал.",
+    "en": "So I hear.",
+    "ids": [
+      "002009cc:4056"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "じゃが桐生よ、お主と共に戦う者がおっては\r\n新しい奥義を授けることはできん。",
+    "ru": "Но, Кирю, если с тобой есть товарищи,\r\nне могу учить тебя новым секретам.",
+    "en": "However, I cannot teach you new techniques when someone is fighting alongside you.",
+    "ids": [
+      "002009cc:4068"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "桐生よ、また一人の時に尋ねて来い。\r\n待っておるぞ。",
+    "ru": "Кирю, приходи снова, когда будешь один.\r\nБуду ждать.",
+    "en": "Come back when you're alone. I'll be waiting!",
+    "ids": [
+      "002009cc:4092"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "おお、愛弟子よ！　話は聞いておるぞ。\r\nもう３人とも倒してしまったようじゃな！",
+    "ru": "О, ученик! Слышал, ты уже одолел всех троих!",
+    "en": "Oho, if it isn't my dearest disciple! I heard you defeated all three of my former pupils!",
+    "ids": [
+      "002009cc:4104"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "さすがじゃ。\r\n腕は錆びついておらんかったようじゃの。",
+    "ru": "Молодец, не растерял хватку.",
+    "en": "I knew you could do it. Seems your skills are not as rusty as I once thought.",
+    "ids": [
+      "002009cc:4116"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "ああ。　だが３人ともなかなかの実力だった。",
+    "ru": "Ага. Но все трое весьма умелые бойцы.",
+    "en": "I suppose. They all put up a pretty good fight, though.",
+    "ids": [
+      "002009cc:4128"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "おかげでじいさんに教えてもらった奥義、\r\n体で思い出すことができたぜ。",
+    "ru": "В бою я вспомнил приёмы,\r\nкоторым ты меня учил.",
+    "en": "It definitely helped me remember all the techniques you taught me in the past.",
+    "ids": [
+      "002009cc:4140"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "うむ。\r\nそうじゃろうそうじゃろう。一度覚えた技じゃ。\r\n体はそう簡単に忘れはせんもんじゃて。",
+    "ru": "Да, верно. Раз выученный приём\r\nтело не так-то просто забудет.",
+    "en": "Excellent. Once you learn a technique, it stays with you, even when you think you have completely forgotten it.",
+    "ids": [
+      "002009cc:4152"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "ああ。　これでまた以前のように戦うことができる。\r\n感謝するよ。",
+    "ru": "Ага. Теперь снова могу сражаться как раньше.\r\nСпасибо.",
+    "en": "Yeah. Looks like I've got it all back now. Thanks for the help, old man.",
+    "ids": [
+      "002009cc:4164"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "技も思い出したことだし\r\nそろそろ新しい奥義を教えてくれないか？",
+    "ru": "Раз вспомнил прежние приёмы,\r\nможет, пора обучить новым?",
+    "en": "Now that I've got the old techniques back, can I start learning some new ones?",
+    "ids": [
+      "002009cc:4176"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "まてまて。\r\nいくら古牧流の教えを受けたとはいえ\r\nあやつ等は元古牧流。現役ではない。",
+    "ru": "Погоди. Да, я их учил,\r\nно это всё-таки бывшие ученики.\r\nСейчас они не занимаются в школе.",
+    "en": "Not so fast. The people you defeated are skilled fighters indeed, but they are former pupils, not current ones.",
+    "ids": [
+      "002009cc:4188"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "まだまだ体が思い出していないモノも\r\nあるんじゃないかの？",
+    "ru": "Наверное, тело ещё не всё вспомнило?",
+    "en": "I believe you still have more to remember, yes?",
+    "ids": [
+      "002009cc:4200"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "確かにな……\r\nあいつらは強かったが、もっと強いやつならば\r\nまだ何か思い出せそうな気がする。",
+    "ru": "Верно... Они были сильны,\r\nно если встречу кого-то ещё сильнее,\nнаверное, вспомню ещё что-нибудь.",
+    "en": "Yeah, you might be right... Those former pupils of yours were tough, but if I could spar against someone tougher, I might remember even more old techniques.",
+    "ids": [
+      "002009cc:4212"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "どうじゃ。\r\n久しぶりに現役の古牧流に立ち会ってみんか？",
+    "ru": "Хочешь для разнообразия сразиться\r\nс тем, кто до сих пор занимается\r\nв школе Комаки?",
+    "en": "Very well, then. Would you like to try facing an active Komaki master?",
+    "ids": [
+      "002009cc:4224"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "何……じいさんが立ち会うのか？",
+    "ru": "Что... Ты сам будешь противником?",
+    "en": "You mean you?",
+    "ids": [
+      "002009cc:4236"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "立ち会うのはこの隣にいる一番弟子じゃ。\r\n強さはワシが太鼓判を押す。\r\nおぬしとて勝てるかどうか保障はないぞ。",
+    "ru": "Сразишься с моим лучшим учеником,\r\nвон он. Я за его силу ручаюсь.\r\nДаже тебе победа не гарантирована.",
+    "en": "No, no. You will be facing my top pupil. I can vouch for his strength. You may not be able to beat him.",
+    "ids": [
+      "002009cc:4248"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "ふ……　俺だって今までを怠惰に\r\n生きてきたわけじゃない。",
+    "ru": "Хех... Я ведь тоже всё\nэто время не бездельничал.",
+    "en": "Really? Well, it's not like I'm completely out of practice. We'll see how tough this guy is.",
+    "ids": [
+      "002009cc:4260"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "いいだろう、かかってきな。",
+    "ru": "Ладно, начнём.",
+    "en": "All right, let's do this.",
+    "ids": [
+      "002009cc:4284"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "俺がラスボスってわけですか。\r\n桐生さん、俺だって毎日修行に励んでるんです。\r\nそう簡単には行きませんよ。",
+    "ru": "Значит, я последний босс?\nКирю-сан, я каждый день усердно\nтренируюсь. Лёгкой победы не будет.",
+    "en": "Guess I'm the \"final boss\" for you, huh, Kiryu-san? I do train for hours every single day. I think you'll find me a difficult opponent to beat.",
+    "ids": [
+      "002009cc:4296"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "おお、愛弟子よ。\r\nまだ３人の弟子を倒せていないようじゃな。\r\nもう一度場所の特徴を言うか？",
+    "ru": "О, ученик! Ты ещё не победил всех троих.\r\nПодсказать, где их искать?",
+    "en": "You haven't defeated all three of my former pupils yet. Would you like me to tell you about them again?",
+    "ids": [
+      "002009cc:4392"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "うむ。\r\nではそれぞれの場所についての特徴を言うぞい。\r\nしかと覚えるんじゃぞ。",
+    "ru": "Хорошо.\r\nРасскажу о каждом месте.\r\nХорошенько запоминай.",
+    "en": "I'll tell you where to find them, so listen carefully.",
+    "ids": [
+      "002009cc:4404"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "１人目は……\r\n寿司屋で働いておると言っておったわ。\r\n寿司職人の夢を捨てきれなかったと話しておった。",
+    "ru": "Первый работает в суши-ресторане.\r\nГоворил, что не смог отказаться\r\nот мечты готовить суши.",
+    "en": "The first pupil of mine works at a sushi restaurant. He quit his training to pursue his dream of being a sushi chef.",
+    "ids": [
+      "002009cc:4416",
+      "002009cc:4788"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "２人目は……\r\n食べ物屋で働いておるといっておったの。\r\nスマイルがなんとかと言っておったな。",
+    "ru": "Второй тоже работает в общепите.\r\nГоворил что-то про «Смайл».",
+    "en": "The second one also works at some kind of restaurant. I don't remember the name, but it had something to do with smiling...",
+    "ids": [
+      "002009cc:4428",
+      "002009cc:4800"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "３人目は……\r\n七福通りで呼び込みをやっておる\r\nと言っておったわい。",
+    "ru": "Третий работает зазывалой\r\nна улице Ситифуку.",
+    "en": "The third one works as a barker on Shichifuku Street. I believe he works for some sort of club.",
+    "ids": [
+      "002009cc:4440",
+      "002009cc:4812"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "ただし戦う時はおぬし一人の時だけじゃぞ！",
+    "ru": "Только сражаться с ними нужно одному!",
+    "en": "Remember, you can only fight them when you are alone!",
+    "ids": [
+      "002009cc:4476"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "お主と共に戦う者がおるときは\r\n修行にはならんからな。\r\nあやつらも会ってはくれんじゃろうな。",
+    "ru": "Если кто-то сражается вместе с тобой,\r\nэто уже не тренировка.\r\nОни и встречаться с тобой не захотят.",
+    "en": "You will learn nothing if others aid you in battle. My pupils will not agree to take you on if they see you've brought someone with you.",
+    "ids": [
+      "002009cc:4488"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "以上じゃ。　もう一度きくか？",
+    "ru": "Вот и всё. Повторить?",
+    "en": "Would you like to hear my explanation once more?",
+    "ids": [
+      "002009cc:4500",
+      "002009cc:4872"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "よし。\r\nでは３人を探し出し倒すことができたら\r\nまたここに来るがよい。",
+    "ru": "Хорошо.\r\nНайдёшь и одолеешь всех троих ⑬\r\nприходи снова.",
+    "en": "Very well. Come to see me once you've located and defeated all of my pupils.",
+    "ids": [
+      "002009cc:4512",
+      "002009cc:4884"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "おお、愛弟子！\r\n久しぶりじゃの！　よくぞきた。",
+    "ru": "О, ученик! Давно не виделись.\r\nХорошо, что пришёл.",
+    "en": "Well, if it isn't my favorite pupil! It has been far too long since our last meeting. I'm pleased you have come to see me.",
+    "ids": [
+      "002009cc:4524"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "久しぶりだな、じいさん。\r\n元気にしてたか？",
+    "ru": "Давно не виделись, старик. Как поживаешь?",
+    "en": "It's good to see you, too. Doing well, I assume?",
+    "ids": [
+      "002009cc:4536"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "あたりまえじゃ！　この古牧道場を開いてからというもの\r\n稽古をつける人間には事かかんわい！",
+    "ru": "Конечно, хорошо! С тех пор как\nоткрыл додзё Комаки, нет отбоя\nот тех, кого нужно тренировать!",
+    "en": "Of course! I have more pupils than I know what to do with, ever since I opened this dojo.",
+    "ids": [
+      "002009cc:4548"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "それはそうと桐生よ。\r\nおぬしが神室町を離れてから時間も\r\nずいぶんとたったが……",
+    "ru": "Кстати, Кирю. С тех пор, как ты покинул Камурочо, немало времени прошло...",
+    "en": "It's been quite a while since you left Kamurocho, Kiryu.",
+    "ids": [
+      "002009cc:4560"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "ワシが伝授した古牧流、錆び付いてはおらんか？",
+    "ru": "Не заржавели ли навыки школы Комаки, которые я тебе передал?",
+    "en": "Have you retained the skills I taught you, or have they grown rusty in the time that has passed?",
+    "ids": [
+      "002009cc:4572"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "沖縄では命のやり取りをする争いごとに無縁でな……\r\nあまり古牧流を使う機会はなかった。",
+    "ru": "На Окинаве не приходится сражаться не на жизнь,\r\nа на смерть... Редко применял стиль Комаки.",
+    "en": "Well, I haven't been fighting for my life as much, ever since I moved to Okinawa. I suppose I haven't really had many chances to use your moves in combat.",
+    "ids": [
+      "002009cc:4584"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "以前教えてもらった技も満足に使いこなせるかどうか。",
+    "ru": "Не уверен, что ещё могу как следует\r\nпроводить твои приёмы.",
+    "en": "To be honest, I'm not even sure if I remember them all anymore.",
+    "ids": [
+      "002009cc:4596"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "だが周りの大切なものを\r\n守るために古牧流が必要となるかもしれない。\r\n古牧流の極意、また教えてくれないか。",
+    "ru": "Но чтобы защитить близких,\r\nмне могут пригодиться приёмы Комаки.\r\nНе научишь снова?",
+    "en": "Still, I might need to use your techniques to protect the ones I love. Would you mind teaching them to me again?",
+    "ids": [
+      "002009cc:4608"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "うむ、それは構わんのじゃが。\r\nそうじゃな……",
+    "ru": "Да, не против.\r\nТак, посмотрим...",
+    "en": "Very well. Let us revisit your training once more.",
+    "ids": [
+      "002009cc:4632"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "まずは以前教えた奥義を思い出さんことには\r\n新しい奥義も満足に使えまい。\r\nまずは以前の奥義を取り戻す、それからじゃな。",
+    "ru": "Пока не вспомнишь старые секреты,\r\nновые как следует не применишь. Сначала\nвосстановим прежние, потом остальное.",
+    "en": "First, we must review what you've already learned. I can't teach you new techniques if you cannot remember the simplest basics. Let's see what you still remember.",
+    "ids": [
+      "002009cc:4644"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "さて、どうするかの……",
+    "ru": "Хм, как поступить...",
+    "en": "Hmmm...",
+    "ids": [
+      "002009cc:4668"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "002009cc:4680",
+      "002009cc:4692"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "よし！　決めたぞ！\r\n神室町にワシの元弟子が３人働いとる。\r\nそやつらを探し出して戦うのじゃ！",
+    "ru": "Так, решил! В Камурочо работают трое моих бывших учеников. Найди их и сразись!",
+    "en": "Oho! I've got it! Three of my former pupils work here in Kamurocho. Find them and challenge them to a fight!",
+    "ids": [
+      "002009cc:4704"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "何？　元弟子と……どういうことだ？\r\nじいさんが教えてくれるんじゃないのか。",
+    "ru": "Что? С бывшими учениками? А не ты меня будешь учить, старик?",
+    "en": "Wait, what? I thought you were going to teach me again, not some of your pupils.",
+    "ids": [
+      "002009cc:4716"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "物事には順序も重要じゃ。　あせるでない。\r\n我が流派を使うものを倒すことで、おぬしの体に\r\n染み込ませた古牧流を呼び覚ますのじゃ。",
+    "ru": "Не торопись, всему свой черёд.\r\nВ бою с учениками тело само вспомнит\r\nприёмы школы Комаки.",
+    "en": "Everything must be done in the proper order. Defeating fighters who are skilled in my techniques should help you remember the moves you have forgotten.",
+    "ids": [
+      "002009cc:4728"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "あやつ等はおぬしを除けば、ワシが指導した中で\r\n五本の指に入る実力者たちじゃ。\r\nおぬしとてそう簡単には勝つことはできんぞ。",
+    "ru": "Не считая тебя, они входят в пятёрку лучших бойцов, которых я обучал. Даже тебе будет нелегко победить.",
+    "en": "These pupils of mine are some of the finest fighters I've ever taught. You won't have an easy time of it, believe me.",
+    "ids": [
+      "002009cc:4740"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "なるほど、戦うことで古牧流を呼び覚ます……か。",
+    "ru": "Ясно. В бою тело вспомнит приёмы Комаки…",
+    "en": "I believe you. I'm more than a little rusty.",
+    "ids": [
+      "002009cc:4752"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "わかった。\r\nその３人の弟子ってのはどこにいるんだ？",
+    "ru": "Понял.\r\nГде эти трое учеников?",
+    "en": "All right. Where can I find these pupils of yours?",
+    "ids": [
+      "002009cc:4764"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "うむ。\r\nではそれぞれの場所についての特徴を言うぞい。\r\nしかと覚えるんじゃぞ。",
+    "ru": "Хорошо.\r\nРасскажу о каждом месте.\r\nХорошенько запоминай.",
+    "en": "I will tell you where you can find them. Listen carefully, now.",
+    "ids": [
+      "002009cc:4776"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "ただし戦う時はおぬし一人の時だけじゃぞ！",
+    "ru": "Только сражаться с ними нужно одному!",
+    "en": "Now, you can only fight them when you are alone!",
+    "ids": [
+      "002009cc:4848"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "そこの者のような共に戦う者がおるときは\r\n修行にはならんからな。\r\nあやつらも会ってはくれんじゃろうな。",
+    "ru": "Если с тобой кто-то вроде него,\r\nэто уже не тренировка.\r\nМои ученики не станут с тобой драться.",
+    "en": "You will learn nothing if others aid you in battle. My pupils will not agree to take you on if they see you've brought someone with you.",
+    "ids": [
+      "002009cc:4860"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "ああ、やるぜ",
+    "ru": "Ага, давай",
+    "en": "Yes. Let's do it.",
+    "ids": [
+      "002009cc:4896",
+      "002009cc:4944"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "いや、もう少し休んでから",
+    "ru": "Нет, ещё немного отдохну",
+    "en": "No, I need to rest a little longer.",
+    "ids": [
+      "002009cc:4908",
+      "002009cc:4956"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "ああ、少し休む",
+    "ru": "Ага, немного передохну",
+    "en": "Yes, I think I'll take a little break.",
+    "ids": [
+      "002009cc:4920",
+      "002009cc:4968"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "いや、このまま続けてくれ",
+    "ru": "Нет, продолжай",
+    "en": "No, I can keep going.",
+    "ids": [
+      "002009cc:4932",
+      "002009cc:4980"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "バトルのポイント１　バウンド",
+    "ru": "В бою: отскок",
+    "en": "Battle Point 1: Bounding",
+    "ids": [
+      "002009cc:4992",
+      "002009cc:5064"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "バトルのポイント２　ダウン時に掴む",
+    "ru": "В бою: захват лежащего врага",
+    "en": "Battle Point 2: Grabbing Downed Enemies",
+    "ids": [
+      "002009cc:5004",
+      "002009cc:5076"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "バトルのポイント３　のた打ち回る敵",
+    "ru": "В бою: враг корчится",
+    "en": "Battle Point 3: Writhing Enemies",
+    "ids": [
+      "002009cc:5016",
+      "002009cc:5088"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "バトルのポイント４　残心",
+    "ru": "В бою: стойка восстановления",
+    "en": "Battle Point 4: Recovery Stance",
+    "ids": [
+      "002009cc:5028",
+      "002009cc:5100"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "いや特に用はない",
+    "ru": "Ничего",
+    "en": "Never Mind",
+    "ids": [
+      "002009cc:5040",
+      "002009cc:5112"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "何か新しい奥義を教えてくれないか",
+    "ru": "Освоить новый приём",
+    "en": "Learn a New Move",
+    "ids": [
+      "002009cc:5052"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "はい",
+    "ru": "Да",
+    "en": "Yes",
+    "ids": [
+      "002009cc:5124",
+      "002009cc:5148",
+      "002009cc:5172",
+      "002009cc:5196"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "いいえ",
+    "ru": "Нет",
+    "en": "No",
+    "ids": [
+      "002009cc:5136",
+      "002009cc:5160",
+      "002009cc:5184",
+      "002009cc:5208"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "参りました！　さすがにお強い。",
+    "ru": "Сдаюсь! Вы и правда сильны.",
+    "en": "You win! You're as strong as I thought you were.",
+    "ids": [
+      "002009cd:92"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "いや。　アンタもなかなかのモンだったぜ。",
+    "ru": "Нет, ты тоже неплохо сражался.",
+    "en": "You're quite the impressive fighter yourself.",
+    "ids": [
+      "002009cd:104"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "ははは……　負けたとはいえ\r\n桐生さんにそういわれると悪い気はしませんね。",
+    "ru": "Ха-ха... Хоть и проиграл,\r\nприятно слышать это от вас.",
+    "en": "Hahaha... Hearing that from you makes the sting of defeat a little less painful.",
+    "ids": [
+      "002009cd:116"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "……私のしてきた修行も\r\n無駄ではなかったってことですかね。",
+    "ru": "...Значит, мои тренировки\nвсё-таки не были напрасны.",
+    "en": "I guess my training didn't go to waste after all.",
+    "ids": [
+      "002009cd:128"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "今のアンタに拳は必要ないさ。\r\n最高の寿司で店を守るんだろ？\r\nアンタならきっとやれるさ。",
+    "ru": "Тебе сейчас кулаки не нужны. Будешь\r\nзащищать ресторан вкуснейшими суши,\r\nверно? У тебя точно получится.",
+    "en": "You don't need your fists anymore. Your sushi should be enough to protect your father's restaurant. You'll be all right.",
+    "ids": [
+      "002009cd:140"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "フフ、ありがとうございます。\r\n少し勇気がもててきましたよ。",
+    "ru": "Хе-хе, спасибо.\r\nЯ стал увереннее.",
+    "en": "Heh, thanks. You've got a way with words, you know. I feel a little better now, thanks to you.",
+    "ids": [
+      "002009cd:152"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "おっと、そろそろ仕事に戻らないと。",
+    "ru": "Ой, пора возвращаться к работе.",
+    "en": "Guess I'd better get back to work.",
+    "ids": [
+      "002009cd:164"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "ではここらで失礼します。",
+    "ru": "Ну, тогда извините, мне пора.",
+    "en": "If you'll excuse me...",
+    "ids": [
+      "002009cd:176"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "今の戦いで以前習得していた\r\n古牧流を思い出せそうだ……",
+    "ru": "Кажется, в этом бою я вспомнил один\r\nиз старых приёмов Комаки...",
+    "en": "Fighting him dredged up memories of one of the Komaki techniques I used to know...",
+    "ids": [
+      "002009cd:212"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "「<Color:9>古牧流・弾き返し<Color:Default>」が使えるようになりました。\r\n敵の攻撃にあわせて<Action:Battle_Guard@Combat>でガードし<Action:Battle_Heavy_Attack@Combat>ボタンを\r\n押すことで、相手の攻撃を弾くことができます。",
+    "ru": "Доступен приём <Color:9>«Отбив Комаки»<Color:Default>.\r\nПоставьте блок в момент атаки врага и сразу\r\nнажмите <Action:Battle_Heavy_Attack@Combat>, чтобы отбить удар.",
+    "en": "You can now use <Color:9>Komaki Knock Back<Color:Default>. Guard as the enemy attacks, and immediately press <Action:Battle_Heavy_Attack@Combat> to parry the attack.",
+    "ids": [
+      "002009cd:224"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "さて、次へ行くか。",
+    "ru": "Ну, пойду дальше.",
+    "en": "Well, I'd better find the next student.",
+    "ids": [
+      "002009cd:260",
+      "002009ce:336",
+      "00200a47:248"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "これで全ての元弟子を倒したな。\r\n古牧道場へ戻ろう。",
+    "ru": "Всех бывших учеников одолел. Пора вернуться в додзё Комаки.",
+    "en": "I've defeated all of the old man's pupils. I'd better get back to the Komaki Dojo.",
+    "ids": [
+      "002009cd:272",
+      "002009ce:348",
+      "00200a47:260"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "ふう、どうやら私の勝ちのようですね。\r\nまたいつでも来てください。\r\n何度来ても勝たせて頂きますがね。",
+    "ru": "Фух, похоже, я победил. Приходите ещё в любое время. Хотя сколько ни придёте, я всё равно буду побеждать.",
+    "en": "Well, it looks like I won that one. Feel free to come back at any time. I'll take you on whenever you like.",
+    "ids": [
+      "002009cd:284"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "（負けてしまった。 また挑戦しよう）",
+    "ru": "(Проиграл. Надо попробовать ещё раз)",
+    "en": "(I lost. I should try fighting him again sometime.)",
+    "ids": [
+      "002009cd:296"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "ここならいいでしょう。\r\nさ、いつでもどうぞ。",
+    "ru": "Здесь подойдёт.\r\nМожете начинать.",
+    "en": "Here should be good enough. Right then, let's get started.",
+    "ids": [
+      "002009cd:368"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "……なあアンタ。\r\nなぜ古牧道場をやめちまったんだ？",
+    "ru": "...Слушай.\r\nПочему ты бросил додзё Комаки?",
+    "en": "Why did you quit Komaki's dojo?",
+    "ids": [
+      "002009cd:380"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "……",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "002009cd:392"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "地方の寿司屋の息子が借金から店を守るために\r\n東京の店に修行に出て来て壁にぶつかる……",
+    "ru": "Я сын владельца провинциальной сушичной.\r\nПриехал учиться в Токио, чтобы спасти\r\nнаш ресторан от долгов. Но не справился...",
+    "en": "I came to train in a Tokyo sushi restaurant to help my father get out of debt.",
+    "ids": [
+      "002009cd:404"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "まあありふれた話ですよ。",
+    "ru": "Обычная история.",
+    "en": "But you know how things can be in a city like this...",
+    "ids": [
+      "002009cd:416"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "こんな街です。　この手が寿司を握る代わりに\r\nこぶしを握り、人を殴る。　そんなことが\r\n多くなっていったのも自然の成り行きでした。",
+    "ru": "Город такой. Вместо того чтобы лепить суши,\r\nвсё чаще сжимал кулаки и бил людей.\r\nКак-то само собой так вышло.",
+    "en": "You have to do whatever you can to survive. In the end, my hands were most often used to hurt people, not to make delicious sushi...",
+    "ids": [
+      "002009cd:428"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "賭場で古牧流のことを知ってからは\r\n寿司の修行のことなんか忘れちまって\r\n強さだけを追っていましたよ。",
+    "ru": "Узнав в игорном зале о стиле Комаки,\r\nзабыл об обучении и гнался только за силой.",
+    "en": "I heard about Komaki style fighting at the gambling hall. The moment I did, I forgot all about my training as a sushi chef.",
+    "ids": [
+      "002009cd:440"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "でも今働いている店の親父さんに会ってから\r\n昔の気持ちを思い出しましてね。",
+    "ru": "Но, встретив хозяина ресторана, где сейчас\r\nработаю, вспомнил свою прежнюю мечту.",
+    "en": "But when I met the owner of the place I'm working at now, I remembered how I used to feel about everything... about sushi.",
+    "ids": [
+      "002009cd:452"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "最高の寿司を握って\r\n実家の親父に食べさせてやりたい。\r\nそして店を守りたい。",
+    "ru": "Хочу приготовить лучшие суши,\r\nугостить отца и спасти его ресторан.",
+    "en": "I want to make the best sushi in the world and help my father keep his restaurant afloat.",
+    "ids": [
+      "002009cd:464"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "これが古牧道場を辞めた理由です。",
+    "ru": "Вот почему я ушёл из додзё Комаки.",
+    "en": "That's why I quit Master Komaki's dojo.",
+    "ids": [
+      "002009cd:476"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "なるほどな……",
+    "ru": "Понятно...",
+    "en": "I see...",
+    "ids": [
+      "002009cd:488"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "でも強さを追い求めていた古牧道場も\r\n嫌いじゃなかったです。\r\nやはり強さは憧れですしね。",
+    "ru": "Но додзё Комаки, где я стремился к силе, мне тоже нравилось. Сила всегда была моей мечтой.",
+    "en": "Still, I liked that dojo. I knew I could get stronger there. I've always wanted to be strong.",
+    "ids": [
+      "002009cd:500"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "さ、古牧道場での修業の成果！\r\n桐生さん！　あなたを相手に試させてもらいます！\r\nでは一本、お手合わせ願います！",
+    "ru": "Кирю-сан! Дайте испытать на вас то,\r\nчему я научился в додзё Комаки.\r\nПрошу, сразитесь со мной!",
+    "en": "All right, then, Kiryu-san. Let's see how my Komaki training fares against a real opponent! Are you ready?",
+    "ids": [
+      "002009cd:512"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "う、うひゃあ……参ったっす！\r\nまさかこんなに強いなんて……\r\n計算違いっす。",
+    "ru": "У-уф... Сдаюсь! Не ожидал,\nчто вы так сильны... Просчитался.",
+    "en": "No! I can't believe I lost! How can you be this strong!? I underestimated you...",
+    "ids": [
+      "002009ce:168"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "いい筋はしているが\r\n鍛錬が足らなかったようだな。",
+    "ru": "Задатки хорошие,\r\nно тренировок тебе не хватало.",
+    "en": "You did pretty well, but you're clearly out of practice.",
+    "ids": [
+      "002009ce:180"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "うっす！　ナマいってすいませんした！\r\nこんなんじゃ彼女もできないっすよね……\r\nこれからはもっと日々の鍛錬に精をだすっす。",
+    "ru": "Да! Простите за наглость! Так мне и девушку не найти... Буду больше тренироваться каждый день.",
+    "en": "You're right! I'm sorry for not taking this more seriously! I'm never gonna get a girl like this... I need to get back to my training, huh.",
+    "ids": [
+      "002009ce:192"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "バイトもいいが女を持ちたかったら\r\n強さを磨くだけじゃなく男も磨くことだ。",
+    "ru": "Подработка ⑬ это хорошо. Но если хочешь\r\nнайти девушку, работай не только над силой,\r\nно и над собой.",
+    "en": "There's nothing wrong with wanting to be strong or have money, but you need more than that if you want a woman. You've got to be a real man.",
+    "ids": [
+      "002009ce:204"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "そんなしけたツラしてちゃ\r\nできるもんもできなくなるぜ。",
+    "ru": "С такой унылой физиономией\r\nточно никого не очаруешь.",
+    "en": "And you're never going to find a woman if you keep wearing that frown wherever you go.",
+    "ids": [
+      "002009ce:216"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "そうですよね……　わかりました！\r\nどうもっす！",
+    "ru": "Да, верно... Понял!\r\nСпасибо!",
+    "en": "You're right... Thanks for the tips!",
+    "ids": [
+      "002009ce:228"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "バイトしてる場合じゃねえぞぉ！",
+    "ru": "Не время на подработке сидеть!",
+    "en": "I shouldn't be wasting my time working here!",
+    "ids": [
+      "002009ce:240"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "男を磨くんだぁ！",
+    "ru": "Буду работать над собой!",
+    "en": "I've gotta work on myself instead!",
+    "ids": [
+      "002009ce:252"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "今の戦いで以前習得していた\r\n古牧流を思い出せそうだ。",
+    "ru": "Кажется, в этом бою я вспомнил один\r\nиз старых приёмов Комаки...",
+    "en": "Fighting him dredged up memories of one of the Komaki techniques I used to know...",
+    "ids": [
+      "002009ce:288",
+      "00200a47:200"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "「<Color:9>古牧流・受け流し<Color:Default>」が使えるようになりました。\r\n<Action:Battle_Fight_Stance@Combat>で構えながら相手のパンチ系攻撃に合わせて\r\n<Action:Battle_Drop_Weapon@Combat>ボタンを押すことで発動できます。",
+    "ru": "Доступен приём <Color:9>«Парирование Комаки»<Color:Default>.\r\nУдерживайте <Action:Battle_Fight_Stance@Combat> и нажмите\r\n<Action:Battle_Drop_Weapon@Combat> в момент удара врага кулаком.",
+    "en": "You can now use <Color:9>Komaki Parry<Color:Default>. Hold <Action:Battle_Fight_Stance@Combat> to enter a fighting stance, then press <Action:Battle_Drop_Weapon@Combat> when an enemy attacks with a bare fist to activate this technique.",
+    "ids": [
+      "002009ce:300"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "……ンフフ、桐生さん。\r\nおれっちの勝ちっす！　まだまだっすね！\r\n挑戦ならいつでも受けるっすよ！",
+    "ru": "Хе-хе, Кирю-сан, я победил! Вам ещё расти! В любое время приму вызов!",
+    "en": "Heh. Looks like I won that one, Kiryu-san! You've got a little more training to do yourself, huh? Come back and face me anytime!",
+    "ids": [
+      "002009ce:360"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "（くそッ！　負けてしまった。また挑戦しよう）",
+    "ru": "(Чёрт! Проиграл. Надо попробовать снова)",
+    "en": "(Damn, I lost... I should try fighting him again sometime.)",
+    "ids": [
+      "002009ce:372"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "お、桐生さんじゃないっすか。\r\nまた挑戦するんすか？",
+    "ru": "О, Кирю-сан!\r\nСнова хотите сразиться?",
+    "en": "Oh, hello, Mr. Kiryu. Looking for a rematch?",
+    "ids": [
+      "002009ce:432"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "……ンフフ、また勝っちゃうっすよ。\r\nそれじゃいくっすよ！",
+    "ru": "Хе-хе... Опять у вас выиграю.\r\nТогда начнём!",
+    "en": "Heh... You got it. I don't mind gettin' another victory under my belt. Let's do this!",
+    "ids": [
+      "002009ce:456"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "いつでも挑戦は受けるっすよ。",
+    "ru": "В любой момент приму вызов.",
+    "en": "No worries. Come back anytime. I'm always ready to take you on.",
+    "ids": [
+      "002009ce:480"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "お、そこのダンナ！　キャバクラどうすか！\r\nいい子が揃ってますよ！",
+    "ru": "О, господин! Как насчёт хостес-клуба?\r\nДевушки у нас прекрасные!",
+    "en": "Hey, you! Why don't you take a load off at our hostess club? Our girls are as cute as they come!",
+    "ids": [
+      "002009ce:492"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "いや、いまはいい。\r\nそれよりもお前、じいさんの弟子か？",
+    "ru": "Нет, пока не нужно.\r\nЛучше скажи, ты ученик старика?",
+    "en": "Not right now. I've got business with you, actually. Are you one of Komaki's students?",
+    "ids": [
+      "002009ce:504"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "……！\r\nもしかして桐生さん……っすか？",
+    "ru": "...! Вы случайно не Кирю-сан?",
+    "en": "Wha... By any chance, are you Kazuma Kiryu?",
+    "ids": [
+      "002009ce:516"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "ああ。",
+    "ru": "Да, это я.",
+    "en": "Yeah, that's me.",
+    "ids": [
+      "002009ce:528"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "そうっすか、あなたが……",
+    "ru": "Значит, это вы...",
+    "en": "So you're the famous Kiryu...",
+    "ids": [
+      "002009ce:540"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "ンフフ……　師匠さんから話は聞いてるっす。\r\nなんでもかつての奥義を取り戻すために\r\n僕と戦うとか……",
+    "ru": "Хе-хе... Учитель рассказал.\r\nХотите сразиться со мной, чтобы вспомнить\r\nстарые секретные приёмы?",
+    "en": "Heh. Master Komaki told me all about you. He wants you to fight his former pupils so you can remember the moves he taught you in the past, right?",
+    "ids": [
+      "002009ce:552"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "ンフフ……　桐生さん。\r\nこの神室町で女の子にモテるには\r\nどうしたらいいと思います？",
+    "ru": "Хе-хе, Кирю-сан.\r\nКак, по-вашему, добиться успеха\r\nу девушек Камурочо?",
+    "en": "Kiryu-san... If a man wants to be popular with women in Kamurocho, what is the one thing he needs?",
+    "ids": [
+      "002009ce:564"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "何？\r\nどういう意味だ。",
+    "ru": "Что?\r\nО чём ты?",
+    "en": "Huh? You asking for my advice or something?",
+    "ids": [
+      "002009ce:576"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "ンフフ……　桐生さん。\r\n僕の出した計算ではですね。　ここで女の子にモテる\r\nためには強さだけじゃ足りなかったんす。",
+    "ru": "Хе-хе... Кирю-сан. Я подсчитал:\r\nчтобы нравиться здешним девушкам,\r\nодной силы мало.",
+    "en": "You see, Kiryu-san, I've seen a lot of people in my time here, and I've determined that strength isn't the only thing you need to be drowning in women.",
+    "ids": [
+      "002009ce:588"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "お金！　これが重要だったんす！",
+    "ru": "Деньги! Вот что важно!",
+    "en": "You have to be swimming in cash! That's what's really important!",
+    "ids": [
+      "002009ce:600"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "古牧流を続けるよりも\r\n一年間バイトをした方がモテモテになれる！\r\nそういう計算結果っす！",
+    "ru": "По моим подсчётам, год подработки вместо\r\nизучения стиля Комаки обеспечит мне\r\nуспех у девушек!",
+    "en": "I realized I'd have a better chance with women if I worked hard and saved up money for a year instead of wasting my time training with Komaki.",
+    "ids": [
+      "002009ce:612"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "だから今は古牧流よりもバイトなんす！",
+    "ru": "Поэтому сейчас подработка важнее стиля Комаки!",
+    "en": "That's why I'm working here now!",
+    "ids": [
+      "002009ce:624"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "桐生さんを倒せたらお小遣いくれないっすかね？\r\nあははは！　なんてね！",
+    "ru": "Кирю-сан, если я вас одолею,\nдадите карманных денег? Ха-ха! Шучу!",
+    "en": "Hey, if I beat you, will you give me a little extra cash? Hahaha, just kidding!",
+    "ids": [
+      "002009ce:636"
+    ]
+  },
+  {
+    "i": 278,
+    "ja": "……確かに世の中には金で解決できることもあるが\r\nそれだけじゃ片付かないこともたくさんある。",
+    "ru": "Деньги помогают решать многие проблемы.\r\nНо есть и такие, которых ими не решишь.",
+    "en": "Having money can definitely make life easier, but it can't buy you everything.",
+    "ids": [
+      "002009ce:648"
+    ]
+  },
+  {
+    "i": 279,
+    "ja": "お前はそんな理由で古牧道場をやめちまったのか？",
+    "ru": "По такой причине ты бросил додзё Комаки?",
+    "en": "Did you really quit training with Komaki to make a bit more money?",
+    "ids": [
+      "002009ce:660"
+    ]
+  },
+  {
+    "i": 280,
+    "ja": "まあ修行はそれなりに楽しかったし\r\n強くなるのも楽しかったっす。\r\nでも強いだけじゃ女の子にはモテないし……",
+    "ru": "Тренироваться и становиться сильнее\r\nбыло весело. Но одной силой\r\nдевушку не привлечёшь...",
+    "en": "I mean, I liked training, and getting stronger, too, but I know it takes more than sheer strength to impress women...",
+    "ids": [
+      "002009ce:672"
+    ]
+  },
+  {
+    "i": 281,
+    "ja": "何より僕はもう十分強くなっちゃったっす！\r\n強いだけじゃ男はやっていけないっすからね！",
+    "ru": "К тому же я и так достаточно сильный!\r\nОдной силой мужчина не проживёт!",
+    "en": "Besides, I'm already pretty strong! It's time for me to work on something else!",
+    "ids": [
+      "002009ce:684"
+    ]
+  },
+  {
+    "i": 282,
+    "ja": "フ……強いだけじゃ、か。",
+    "ru": "Хм... Одной силой, значит.",
+    "en": "Hmm... Strength isn't everything, huh?",
+    "ids": [
+      "002009ce:696"
+    ]
+  },
+  {
+    "i": 283,
+    "ja": "じゃあお前がどの程度の強さなのか。\r\n俺が見てやるよ。　こい！",
+    "ru": "Тогда посмотрю, насколько ты силён.\r\nДавай!",
+    "en": "Well, why don't you show me just how strong you really are. Let's do this.",
+    "ids": [
+      "002009ce:708"
+    ]
+  },
+  {
+    "i": 284,
+    "ja": "ああ、今度は勝つぜ",
+    "ru": "На этот раз выиграю",
+    "en": "Yeah, you're going down.",
+    "ids": [
+      "002009ce:744"
+    ]
+  },
+  {
+    "i": 285,
+    "ja": "いや、また今度にしておく",
+    "ru": "В другой раз",
+    "en": "No, maybe later.",
+    "ids": [
+      "002009ce:756"
+    ]
+  },
+  {
+    "i": 286,
+    "ja": "ま、まいった……！\r\nさすがは師匠が認めただけのことはある。\r\n俺の完敗だ。",
+    "ru": "С-сдаюсь...! Учитель не зря вас признал.\r\nЯ проиграл.",
+    "en": "I can't believe it! The master was right about you... You won, fair and square.",
+    "ids": [
+      "00200a47:92"
+    ]
+  },
+  {
+    "i": 287,
+    "ja": "古牧流……ずいぶんと修行したと\r\n思ったんだが、俺もまだまだ使いこなせて\r\nいなかったようだな。",
+    "ru": "Долго я изучал школу Комаки. Думал, что\nосвоил её, но мне ещё многому учиться.",
+    "en": "I thought I had studied the Komaki style longer than almost anyone, but I know now that I've still got a lot to learn.",
+    "ids": [
+      "00200a47:104"
+    ]
+  },
+  {
+    "i": 288,
+    "ja": "それと、忘れてたようだ。\r\n実戦ってのを。",
+    "ru": "И похоже, я забыл, каково это ⑬ настоящий бой.",
+    "en": "Looks like I'd forgotten what it's like to be in a real fight.",
+    "ids": [
+      "00200a47:116"
+    ]
+  },
+  {
+    "i": 289,
+    "ja": "ふ……　俺もアンタのおかげで\r\nいい運動ができたよ。",
+    "ru": "Хм... Благодаря тебе я хорошо размялся.",
+    "en": "Heh... That was a good workout, though. Thanks for that.",
+    "ids": [
+      "00200a47:128"
+    ]
+  },
+  {
+    "i": 290,
+    "ja": "一度は引退した身だがアンタと戦って\r\nまた血が騒いだよ！\r\nもう一度現役に復帰してみたくなったぜ。",
+    "ru": "Я уже отошёл от дел, но в бою с тобой\r\nкровь снова закипела!\r\nХочу снова вернуться в строй.",
+    "en": "Fighting you has really gotten my blood pumping! It makes me want to come out of retirement!",
+    "ids": [
+      "00200a47:140"
+    ]
+  },
+  {
+    "i": 291,
+    "ja": "フ……\r\nアンタならまたすぐに勘を取り戻せるさ。",
+    "ru": "Хех...\r\nТы быстро вернёшь былую форму.",
+    "en": "I'm sure you could go right back into training if you wanted to.",
+    "ids": [
+      "00200a47:152"
+    ]
+  },
+  {
+    "i": 292,
+    "ja": "ありがとうよ！\r\nおっとそろそろ店の方に戻らなきゃな。\r\nまた来てくれ！　今度は客としてな！",
+    "ru": "Спасибо! Ой, пора в заведение.\r\nЗаходи ещё! В следующий раз как клиент!",
+    "en": "Thank you for everything! Oops! I'd better get back inside. My boss is gonna be pissed... But feel free to come back to visit⑬as a customer next time!",
+    "ids": [
+      "00200a47:164"
+    ]
+  },
+  {
+    "i": 293,
+    "ja": "ああ、アンタもがんばってくれ。",
+    "ru": "Ага, удачи тебе.",
+    "en": "I will. Good luck.",
+    "ids": [
+      "00200a47:176"
+    ]
+  },
+  {
+    "i": 294,
+    "ja": "「<Color:9>古牧流・虎落とし<Color:Default>」が使えるようになりました。\r\n<Action:Battle_Fight_Stance@Combat>で構えながら敵の攻撃にあわせて<Action:Battle_Heavy_Attack@Combat>ボタンを\r\n押すことで発動することができます。",
+    "ru": "Теперь доступно <Color:9>«Падение тигра Комаки»<Color:Default>. Удерживайте <Action:Battle_Fight_Stance@Combat>, чтобы принять стойку, затем нажмите <Action:Battle_Heavy_Attack@Combat> в момент атаки врага.",
+    "en": "You can now use <Color:9>Komaki Tiger Drop<Color:Default>. Hold <Action:Battle_Fight_Stance@Combat> to go into a fighting stance, then press <Action:Battle_Heavy_Attack@Combat> as an enemy attacks to unleash it.",
+    "ids": [
+      "00200a47:212"
+    ]
+  },
+  {
+    "i": 295,
+    "ja": "どうやら俺の勝ちの様だな。\r\nアンタもずいぶんなまっていたようだな。\r\nまたいつでも挑戦は受けるぜ。",
+    "ru": "Похоже, я победил.\r\nТы и правда растерял форму.\r\nВ любое время приму вызов снова.",
+    "en": "It looks like I win this one. Maybe you are a little rusty after all, heh! Come back anytime. I'll take you on whenever you want.",
+    "ids": [
+      "00200a47:272"
+    ]
+  },
+  {
+    "i": 296,
+    "ja": "（負けてしまった。また挑戦しよう）",
+    "ru": "(Проиграл. Надо попробовать ещё раз)",
+    "en": "(I lost. I should try fighting him again sometime.)",
+    "ids": [
+      "00200a47:284"
+    ]
+  },
+  {
+    "i": 297,
+    "ja": "ここならいいだろう。",
+    "ru": "Здесь подойдёт.",
+    "en": "Here should work.",
+    "ids": [
+      "00200a47:356"
+    ]
+  },
+  {
+    "i": 298,
+    "ja": "さあ、思いっきりいくぜ！",
+    "ru": "Ну, выложусь на полную!",
+    "en": "I'm not gonna hold back! Let's do this!",
+    "ids": [
+      "00200a47:368"
+    ]
+  }
+]

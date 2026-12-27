@@ -1,0 +1,1 @@
+Actual Atomic DLL native test: 396 Cyrillic glyph routes (66x6), exact 6-byte IAT calls/returns, scoped popup vtable, mixed input, confirm, bounds, stale generation, fallback, CAS failure and protection failure PASS

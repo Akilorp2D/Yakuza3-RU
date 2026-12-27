@@ -1,0 +1,4676 @@
+[
+  {
+    "ids": [
+      0
+    ],
+    "en": "Don't Order Anything",
+    "ja": "やめる"
+  },
+  {
+    "ids": [
+      1
+    ],
+    "en": "Check Out",
+    "ja": "会計"
+  },
+  {
+    "ids": [
+      2
+    ],
+    "en": "Order",
+    "ja": "注文"
+  },
+  {
+    "ids": [
+      3
+    ],
+    "en": "(I'm short on cash.)",
+    "ja": "（手持ちが足りないようだな…。）"
+  },
+  {
+    "ids": [
+      4
+    ],
+    "en": "(I can't carry any more stuff.)",
+    "ja": "（持ち物が一杯だな…。）"
+  },
+  {
+    "ids": [
+      5
+    ],
+    "en": "(I can't handle any more turtles.)",
+    "ja": "（これ以上亀は飼えないな…。）"
+  },
+  {
+    "ids": [
+      6
+    ],
+    "en": "(I didn't choose anything.)",
+    "ja": "（何も選んでいない…。）"
+  },
+  {
+    "ids": [
+      7
+    ],
+    "en": "(They're sold out.)",
+    "ja": "（売り切れのようだ…。）"
+  },
+  {
+    "ids": [
+      8
+    ],
+    "en": "That comes to %s.",
+    "ja": "はい、おおきに。%sになります。"
+  },
+  {
+    "ids": [
+      9
+    ],
+    "en": "This is Temp 1. Its unique sweet flavor sets it apart from Temp 2.",
+    "ja": "仮１だ。独特の甘みがあって 仮２とは違った風味を楽しめる。"
+  },
+  {
+    "ids": [
+      10
+    ],
+    "en": "Temp 2 is a popular product of Settsu province, made traditionally with their famous water.",
+    "ja": "摂津の国の名産の仮２だ。 名水と伝統の製法が作り出した 一級品の仮２だ。"
+  },
+  {
+    "ids": [
+      11
+    ],
+    "en": "This strong Temp 3 was made from Satsuma's famous sweet potatoes.",
+    "ja": "南方の薩摩の国で作られた仮３だ。 芋から作られたという強い仮３だ。"
+  },
+  {
+    "ids": [
+      12
+    ],
+    "en": "Are you ready to order?",
+    "ja": "ご注文お決まりですか？"
+  },
+  {
+    "ids": [
+      13
+    ],
+    "en": "Made with the best vanilla beans around.",
+    "ja": "バニラです。"
+  },
+  {
+    "ids": [
+      14
+    ],
+    "en": "A chocolate-lover's treat!",
+    "ja": "チョコレートです。"
+  },
+  {
+    "ids": [
+      15
+    ],
+    "en": "Get ready to tango with this fruity mango.",
+    "ja": "マンゴタンゴです。"
+  },
+  {
+    "ids": [
+      16
+    ],
+    "en": "Don't knock this bitter melon ice cream 'til you try it!",
+    "ja": "ゴーヤーです。"
+  },
+  {
+    "ids": [
+      17
+    ],
+    "en": "Nothing better than matcha ice cream.",
+    "ja": "抹茶です。"
+  },
+  {
+    "ids": [
+      18
+    ],
+    "en": "A single-malt whisky aged in sherry barrels for a balanced flavor.",
+    "ja": "山崎２５年です。"
+  },
+  {
+    "ids": [
+      19
+    ],
+    "en": "A Yamazaki whisky made with carefully-selected, mature malts for a flavorful, smooth finish.",
+    "ja": "山崎１２年です。"
+  },
+  {
+    "ids": [
+      20
+    ],
+    "en": "A whisky made in the Southern Alps of Japan. Has a fruity flavor with smoky accents.",
+    "ja": "白州１２年です。"
+  },
+  {
+    "ids": [
+      21
+    ],
+    "en": "The champion of single-malt whiskies.",
+    "ja": "ザ・マッカラン１９４６です。"
+  },
+  {
+    "ids": [
+      22
+    ],
+    "en": "Okay. That comes to %s.",
+    "ja": "ありがとうございます。%sになります。"
+  },
+  {
+    "ids": [
+      23
+    ],
+    "en": "This should help increase your Heat when you're feeling down.",
+    "ja": "タウリナーです。 少しだけヒートを増やしてくれます。"
+  },
+  {
+    "ids": [
+      24,
+      78,
+      84
+    ],
+    "en": "This will give you a bigger Heat boost than the regular Tauriner.",
+    "ja": "タウリナー＋（プラス）です。 そこそこヒートを増加してくれます。"
+  },
+  {
+    "ids": [
+      25
+    ],
+    "en": "This tonkotsu ramen is 1.5 times bigger than the Super Cup! Pork-based broth combined with plenty of fat for a rich flavor.",
+    "ja": "スーパーカップ１.５倍のとんこつラーメンです。 ポークエキスをベースに豚脂をたっぷり配合した 濃厚感のあるスープのとんこつラーメンです。"
+  },
+  {
+    "ids": [
+      26
+    ],
+    "en": "I think you'll agree that our tan tan noodles are a cut above the rest. They're made with roasted sesame seeds, and rich sesame paste.",
+    "ja": "こだわりの逸品 担担麺です。 豊富な胡麻を使用し、芝麻醤のコクが光る 味わい深いスープが特長の担担麺です。"
+  },
+  {
+    "ids": [
+      27
+    ],
+    "en": "The green onions and backfat really set this special tonkotsu ramen apart. My mouth is watering just thinking about it.",
+    "ja": "こだわりの逸品 ねぎ盛り背脂とんこつラーメンです。 濃厚な背脂の旨みが特長の 博多風とんこつスープのラーメンです。"
+  },
+  {
+    "ids": [
+      28
+    ],
+    "en": "The tender wakame seaweed in this ramen always reminds me of the ocean.",
+    "ja": "わかめラーメンです。 たっぷりのふんわりわかめが特長の 海産物の旨みが香ばしいラーメンです。"
+  },
+  {
+    "ids": [
+      29
+    ],
+    "en": "Great for warming you up on cold days. We pack more food into it than you might think.",
+    "ja": "冬といったらこのおでん盛り合わせです。 意外とボリュームもあって楽しめますよ。"
+  },
+  {
+    "ids": [
+      30
+    ],
+    "en": "Filled with seaweed boiled in soy sauce. Simple but delicious.",
+    "ja": "昆布おにぎりです。 佃煮にした昆布が具に入っています。"
+  },
+  {
+    "ids": [
+      31
+    ],
+    "en": "Filled to the brim with tuna and mayonnaise.",
+    "ja": "ツナおにぎりです。 マヨネーズであえたツナが具に入っています。"
+  },
+  {
+    "ids": [
+      32
+    ],
+    "en": "An old standby, and one of our most popular items.",
+    "ja": "鮭おにぎりです。 おにぎりの定番ですね。"
+  },
+  {
+    "ids": [
+      33
+    ],
+    "en": "I haven't met a customer who didn't love this maku-no-uchi lunch set.",
+    "ja": "幕の内弁当です。 どなたにも満足頂けるお弁当です。"
+  },
+  {
+    "ids": [
+      34
+    ],
+    "en": "Our club sandwich is sure to fill you up. It's even good cold.",
+    "ja": "クラブハウスサンドです。 たくさんの具で、きっと満足頂けますよ。"
+  },
+  {
+    "ids": [
+      35
+    ],
+    "en": "Egg salad with tuna on white bread. An old standby.",
+    "ja": "たまごツナサンドです。 マヨ卵と、ツナを具として挟んだ サンドウィッチです。"
+  },
+  {
+    "ids": [
+      36
+    ],
+    "en": "This is our special yakisoba. Mmm, smell that savory sauce.",
+    "ja": "特製焼そばです。 香ばしいソースの香りが最高ですよ。"
+  },
+  {
+    "ids": [
+      37
+    ],
+    "en": "This tasty bun is piping hot. Eat it before it cools down!",
+    "ja": "肉まんです。 蒸かしたてのホカホカですよ。"
+  },
+  {
+    "ids": [
+      38
+    ],
+    "en": "Nothing like a hot red bean paste bun on a cold day.",
+    "ja": "あんまんです。 あまくて暖まりますよ。"
+  },
+  {
+    "ids": [
+      39
+    ],
+    "en": "Heat up this sake to really bring out its flavor. That's the only way to drink it if you ask me.",
+    "ja": "一升瓶入りの日本酒です。 暖まるにはいいですよ。"
+  },
+  {
+    "ids": [
+      40
+    ],
+    "en": "Dogs love this brand of dog food. Careful you don't get mobbed by dogs when opening the bag.",
+    "ja": "ドッグフードです。あまりのいい匂いに 犬も塀を乗り越えて来る美味しさですよ。"
+  },
+  {
+    "ids": [
+      41
+    ],
+    "en": "This box of nigiri has a lot of food for a low price. It's tasty, too.",
+    "ja": "厳選されたにぎり寿司を折り詰めにしたものです。 お値段分の価値はありますよ。"
+  },
+  {
+    "ids": [
+      42,
+      60,
+      205
+    ],
+    "en": "Suntory Oolong Tea is popular for its roasted scent and rich, refreshing aftertaste.",
+    "ja": "サントリーウーロン茶の５００mlペットです。 香ばしい香りと濃く深い味わい、 さっぱりとした後味で人気の高いウーロン茶です。"
+  },
+  {
+    "ids": [
+      43
+    ],
+    "en": "Lemon soda packed with 70 lemons worth of vitamin C and juice squeezed from real lemons. It's both refreshing and healthy.",
+    "ja": "C.C.レモンの５００mlペットです。 レモン７０個分のビタミンCと、まる搾りの レモンが入った、健康微炭酸飲料です。"
+  },
+  {
+    "ids": [
+      44,
+      204
+    ],
+    "en": "BOSS Black coffee is bitter, but it's smoother than you'd expect. A real adult taste.",
+    "ja": "ボスの無糖ブラック缶コーヒーです。 低温ドリップとエスプレッソによって より飲みやすく進化した缶コーヒーです。"
+  },
+  {
+    "ids": [
+      45
+    ],
+    "en": "A half liter of Suntory's Iyemon green tea, brewed in the purest spring water.",
+    "ja": "伊右衛門の５００mlペットです。 京都の老舗茶舗「福寿園」の茶匠が厳選した 茶葉を天然水で煎れたお茶です。"
+  },
+  {
+    "ids": [
+      46
+    ],
+    "en": "A half liter of Suntory Mineral Water from the Minami Alps. I hear it's runoff from Mount Kai-Komagatake.",
+    "ja": "サントリー天然水（南アルプス）の５００mlペットです。 南アルプスは甲斐駒ヶ岳の雪どけ水を汲みあげた、 すっきりとした味わいのミネラルウォーターです。"
+  },
+  {
+    "ids": [
+      47
+    ],
+    "en": "Shonen Five is a comic magazine popular with young boys.",
+    "ja": "コミック雑誌、少年ファイブです。"
+  },
+  {
+    "ids": [
+      48
+    ],
+    "en": "A fine choice for a fine man.",
+    "ja": "紳士傘です。 少し高級感がある傘です。"
+  },
+  {
+    "ids": [
+      49,
+      73
+    ],
+    "en": "This heavy-duty tack can stick to any wall with enough force.",
+    "ja": "万能画鋲です。 どんな壁にも貼れると評判ですよ。"
+  },
+  {
+    "ids": [
+      50
+    ],
+    "en": "This pepper is a special blend of black and white varieties.",
+    "ja": "コショウです。 ブラックとホワイトの配合が絶妙らしいです。"
+  },
+  {
+    "ids": [
+      51
+    ],
+    "en": "We keep balloons in stock for the kids.",
+    "ja": "ゴム風船です。 たまに小学生の子が買い求めに来るので 置いてあります。"
+  },
+  {
+    "ids": [
+      52
+    ],
+    "en": "Cats go crazy for this, guaranteed.",
+    "ja": "またたびスティックです。 どんなネコちゃんでも大喜びするおやつですよ。"
+  },
+  {
+    "ids": [
+      53
+    ],
+    "en": "You can find this cooking oil at all of our stores.",
+    "ja": "サラダ油です。 当チェーン定番商品です。"
+  },
+  {
+    "ids": [
+      54,
+      76
+    ],
+    "en": "Sold pretty much everywhere.",
+    "ja": "ライターオイルです。 定番商品ですね。"
+  },
+  {
+    "ids": [
+      55
+    ],
+    "en": "If your batteries die on you, we've got your back. We're open 24 hours for all your power emergencies.",
+    "ja": "電池です。 不意な電池切れでも２４時間営業のコンビニにある という安心の代表商品です。"
+  },
+  {
+    "ids": [
+      56
+    ],
+    "en": "A Super Cup of squid yakisoba. Its flavor is enhanced with fresh, tasty squid.",
+    "ja": "スーパーカップの大盛りいか焼そばです。 シャキシャキ食感と風味のいいイカの入った キレのよいしっかりした旨みの焼そばです。"
+  },
+  {
+    "ids": [
+      57
+    ],
+    "en": "This miso ramen is 1.5 times bigger than the Super Cup! Your mouth will water just thinking about the miso, pork broth, and savory herbs.",
+    "ja": "スーパーカップ１.５倍のみそラーメンです。 みそとポークの旨みと香辛野菜の風味が豊かな スープが特長のみそラーメンです。"
+  },
+  {
+    "ids": [
+      58
+    ],
+    "en": "Snow cabbage, minced chicken, sesame oil, soaked in chicken broth.",
+    "ja": "スープはるさめの鶏だし中華です。 チンゲン菜と大きめ鶏肉そぼろが特長の ごま油と鶏ガラスープが風味高いカップはるさめです。"
+  },
+  {
+    "ids": [
+      59,
+      215
+    ],
+    "en": "Minced chicken, burdock root, cabbage, and three types of miso.",
+    "ja": "スープはるさめの鶏ごぼう味噌です。 大きめの鶏そぼろとキャベツが味わい深い 三種の味噌味が食欲をそそるカップはるさめです。"
+  },
+  {
+    "ids": [
+      61
+    ],
+    "en": "A piece of flint commonly found in lighters.",
+    "ja": "フリントストーンです。 ライターの石ですね。"
+  },
+  {
+    "ids": [
+      62
+    ],
+    "en": "This sturdy and convenient hanger was invented by a clever housewife.",
+    "ja": "特許ハンガーです。 主婦の知恵から生まれた商品らしいです。 丈夫で使いやすいと評判ですよ。"
+  },
+  {
+    "ids": [
+      63
+    ],
+    "en": "A little bit goes a very long way. Use it sparingly.",
+    "ja": "唐辛子の瓶です。 激辛なので、使用量はご注意ください。"
+  },
+  {
+    "ids": [
+      64
+    ],
+    "en": "This shoyu ramen is 1.5 times bigger than the Super Cup! Chicken and pork-based broth with spices and soy sauce create the perfect flavor.",
+    "ja": "スーパーカップ１.５倍のしょうゆラーメンです。 チキンとポークをベースに、香辛料としょうゆを 合わせた旨みが豊かなスープのラーメンです。"
+  },
+  {
+    "ids": [
+      65
+    ],
+    "en": "Includes mouth-watering wontons and soy sauce for a rich, flavorful soup.",
+    "ja": "スープはるさめのワンタンです。 味わい豊かなワンタンが入った コクのある醤油味のカップはるさめです。"
+  },
+  {
+    "ids": [
+      66
+    ],
+    "en": "Includes fluffy eggs, seafood, and seaweed extract. Especially delicious.",
+    "ja": "スープはるさめのかきたまです。 ふんわりと食感のいい卵が入った 魚介と昆布エキスの旨みのカップはるさめです。"
+  },
+  {
+    "ids": [
+      67
+    ],
+    "en": "Found often around Kamurocho's restaurants.",
+    "ja": "ゴムホースです。 飲食店が多い神室町ならではの商品です。"
+  },
+  {
+    "ids": [
+      68
+    ],
+    "en": "This shio ramen is 1.5 times bigger than the Super Cup! A salty, chicken-based broth with seafood, vegetables, and spices included.",
+    "ja": "スーパーカップ１.５倍のしおラーメンです。 チキンベースに魚介と野菜の旨みを加え 香辛料で味を引き締めたスープのしおラーメンです。"
+  },
+  {
+    "ids": [
+      69
+    ],
+    "en": "A perfect marriage between curry and udon with plenty of simmered beef and vegetables.",
+    "ja": "こだわりの逸品 深鍋仕込みルゥ カレーうどんです。 大きめカットの具材と、牛肉や野菜の旨みを 詰め込んだ特製ルゥが特長のうどんです。"
+  },
+  {
+    "ids": [
+      70
+    ],
+    "en": "A lunch set full of Satsuma black pork. Very filling.",
+    "ja": "とんかつ弁当です。 薩摩の黒豚を使ったというリッチな とんかつ弁当です。"
+  },
+  {
+    "ids": [
+      71
+    ],
+    "en": "A bun with yakisoba noodles in the center. The sauce smells so good, doesn't it?",
+    "ja": "焼そばまんです。 ソースの香りがたまらないですよ。"
+  },
+  {
+    "ids": [
+      72
+    ],
+    "en": "This black umbrella is a godsend when caught in sudden showers. Don't swing it around, please.",
+    "ja": "コウモリ傘です。 突然の雨が来てもいいように置いてあります。 振り回さないでくださいよ。"
+  },
+  {
+    "ids": [
+      74
+    ],
+    "en": "Gonna cook something up tonight?",
+    "ja": "小麦粉です。 今晩のおかず用ですか？"
+  },
+  {
+    "ids": [
+      75
+    ],
+    "en": "People ask for balloons every now and then, so we keep them in stock.",
+    "ja": "ゴム風船です。 たまに置いていないか聞かれるので、扱っています。"
+  },
+  {
+    "ids": [
+      77
+    ],
+    "en": "If your batteries die on you, M Store's got your back. Open 24 hours for all your battery emergencies.",
+    "ja": "電池です。 不意な電池切れでも２４時間営業のＭストアにある という安心の代表商品です。"
+  },
+  {
+    "ids": [
+      79
+    ],
+    "en": "Offers cabbage, seaweed, corn, and other veggies for a rich and hearty cup of soup.",
+    "ja": "スープはるさめの野菜とわかめです。 キャベツ、わかめ、コーンなど、野菜が豊富に入った 厚みのある白湯塩スープのカップはるさめです。"
+  },
+  {
+    "ids": [
+      80
+    ],
+    "en": "Even a small amount is enough to let you experience the deep and powerful bouquet of this highly potent awamori.",
+    "ja": "残波 １４度のワンカップ、１８０mlです。 少量でも力強く濃厚な香りを醸し出す 飲みきりタイプの泡盛です。"
+  },
+  {
+    "ids": [
+      81
+    ],
+    "en": "30 proof Zampa in a 360 mL bottle. It's known for its smooth and mellow aroma. An awamori that goes down easily.",
+    "ja": "残波 ３０度の２合瓶、３６０ml入りです。 さわやかで芳醇な香りが特徴です。 すっきり飲みやすく、気軽に楽しめる泡盛です。"
+  },
+  {
+    "ids": [
+      82
+    ],
+    "en": "A carton of plain milk, pasteurized for extra flavor.",
+    "ja": "成分無調整の牛乳、５００mlです 低温殺菌でおいしさアップです。"
+  },
+  {
+    "ids": [
+      83
+    ],
+    "en": "A big seller. I think we're the only chain in Okinawa who carries it.",
+    "ja": "トニックシャンプーです。 ロングセールスのシャンプーです。 沖縄では当チェーンでしか扱っていないようです。"
+  },
+  {
+    "ids": [
+      85
+    ],
+    "en": "Includes fish sauce, garlic, and hot peppers. A spicy, Korean-style soup.",
+    "ja": "スープはるさめのチゲです。 魚醤やガーリック、唐辛子の風味がクセになる チゲ風スープのカップはるさめです。"
+  },
+  {
+    "ids": [
+      86
+    ],
+    "en": "Includes tasty fish roe, tofu, and Awaguchi soy sauce. It's a savory, delicious cup of soup.",
+    "ja": "スープはるさめのとろみたらこです。 風味の良いたらこと、豆腐が入った 淡口醤油であっさり味のカップはるさめです。"
+  },
+  {
+    "ids": [
+      87
+    ],
+    "en": "A carton of plain milk, pasteurized for extra flavor.",
+    "ja": "成分無調整の牛乳、５００mlです。 低温殺菌でおいしさアップです。"
+  },
+  {
+    "ids": [
+      88
+    ],
+    "en": "This is a large blow-up doll. I won't ask what you're going to use it for.",
+    "ja": "巨大ビニール人形です。"
+  },
+  {
+    "ids": [
+      89
+    ],
+    "en": "As advertised, this meal comes with succulent, tender beef and miso soup.",
+    "ja": "当店の看板メニュー、牛めしの並盛りです。 さらにふっくら、やわらかく、美味しさを極めた 自信作です。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      90
+    ],
+    "en": "As advertised, this large meal comes with succulent, tender beef and miso soup.",
+    "ja": "当店の看板メニュー、牛めしの大盛りです。 さらにふっくら、やわらかく、美味しさを極めた 自信作です。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      91,
+      675
+    ],
+    "en": "A new menu item, but we make sure to keep that classic pork flavor. Comes with miso soup.",
+    "ja": "当店の新定番、豚めしの並盛りです。 豚肉本来の美味しさにこだわりました。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      92
+    ],
+    "en": "A new menu item, but we make sure to keep that classic pork flavor. Comes with miso soup.",
+    "ja": "当店の新定番、豚めしの大盛りです。 豚肉本来の美味しさにこだわりました。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      93
+    ],
+    "en": "A bowl of spicy bibimbap. Comes with a salty sweet Korean sauce called gochujang and miso soup on the side.",
+    "ja": "辛みがクセになる、ビビン丼の並盛りです。 コチジャンの風味が効いた、甘辛タレが 決め手のメニューです。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      94
+    ],
+    "en": "A large bowl of spicy bibimbap. Comes with a salty sweet Korean sauce called gochujang and miso soup on the side.",
+    "ja": "辛みがクセになる、ビビン丼の大盛りです。 コチジャンの風味が効いた、甘辛タレが 決め手のメニューです。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      95
+    ],
+    "en": "As advertised, this meal is made with substantial chunks of tasty meat with miso soup on the side.",
+    "ja": "当店の自慢の一品、オリジナルカレーの並です。 具だくさんで、いっそう美味しくなったカレーです。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      96
+    ],
+    "en": "As advertised, this large meal is made with substantial chunks of tasty meat with miso soup on the side.",
+    "ja": "当店の自慢の一品、オリジナルカレーの大盛りです。 具だくさんで、いっそう美味しくなったカレーです。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      97
+    ],
+    "en": "A popular menu item, with tender chunks of beef and curry on one plate. Comes with miso soup.",
+    "ja": "当店の人気メニュー、カレギュウです。 牛めしとカレーが一皿で楽しめます。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      98
+    ],
+    "en": "An especially popular choice. Juicy BBQ Kalbi beef topped with kimchi on rice. Comes with miso soup.",
+    "ja": "伝説の人気メニュー、キムカル丼の並盛りです。 カルビ焼き肉にキムチをのせた丼です。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      99
+    ],
+    "en": "This is an extra large helping of our popular Kimchi & Kalbi set. Juicy BBQ Kalbi beef topped with kimchi on rice. Comes with miso soup.",
+    "ja": "伝説の人気メニュー、キムカル丼の大盛りです。 カルビ焼き肉にキムチをのせた丼です。 みそ汁つきになります。"
+  },
+  {
+    "ids": [
+      100
+    ],
+    "en": "A refreshing bowl of yam paste over tuna. Comes with miso soup.",
+    "ja": "さっぱりとした食感が嬉しい山かけ漬け鮪丼の 並盛りです。 味をしみこませたまぐろと、 とろろをのせた丼です。 みそ汁付きになります。"
+  },
+  {
+    "ids": [
+      101
+    ],
+    "en": "A large, refreshing bowl of yam paste over tuna. Comes with miso soup.",
+    "ja": "さっぱりとした食感が嬉しい山かけ漬け鮪丼の 大盛りです。 味をしみこませたまぐろと、 とろろをのせた丼です。 みそ汁付きになります。"
+  },
+  {
+    "ids": [
+      102
+    ],
+    "en": "One of our popular standard entrees on the menu. Juicy BBQ beef with rice, miso soup, and vegetables.",
+    "ja": "大人気の定番メニュー、牛焼肉定食です。 こんがりジューシーな牛焼肉が好評です。 ごはん、みそ汁、生野菜つきです。"
+  },
+  {
+    "ids": [
+      103
+    ],
+    "en": "This popular set is made with juicy BBQ rib meat and tasty sauce. Comes with rice, miso soup, and vegetables.",
+    "ja": "こちらも人気の定番メニュー、カルビ焼肉定食です。 ジューシーなカルビの焼肉に相性抜群のタレでどうぞ。 ごはん、みそ汁、生野菜つきです。"
+  },
+  {
+    "ids": [
+      104
+    ],
+    "en": "A hot, juicy hamburg steak topped with egg and sweet demiglace sauce. Served with rice, miso soup, and vegetables.",
+    "ja": "あつあつジューシーなデミたまハンバーグ定食です。 とろける玉子と旨味のデミグラスソースが自慢の 一品です。 ごはん、みそ汁、生野菜つきです。"
+  },
+  {
+    "ids": [
+      105
+    ],
+    "en": "Stuffed with great-tasting pork for high stamina. Includes rice, miso soup, fresh vegetables, and grated daikon.",
+    "ja": "豚肉の味にこだわった豚焼肉定食です。 豚肉はスタミナアップに効果的です。 ごはん、みそ汁、生野菜に大根おろしがつきます。"
+  },
+  {
+    "ids": [
+      106
+    ],
+    "en": "Comes with plenty of succulent pork, white rice, miso soup, and vegetables.",
+    "ja": "ボリュームたっぷりの豚生姜焼定食です。 生姜のさっぱりとした風味で食が進みますよ。 ごはん、みそ汁、生野菜つきです。"
+  },
+  {
+    "ids": [
+      107
+    ],
+    "en": "A blend of Mandheling and Brazilian beans with a Colombian base.",
+    "ja": "コロンビアベースにマンデリン、ブラジルで ブレンドしています。"
+  },
+  {
+    "ids": [
+      108
+    ],
+    "en": "This is the ultimate cup of coffee, made with rich, top-grade coffee beans.",
+    "ja": "最高級の豆を使った、まさにコーヒーの 王様と呼べる一杯です。"
+  },
+  {
+    "ids": [
+      109
+    ],
+    "en": "A lot of coffee drinkers love mocha for its bitter, rich flavor.",
+    "ja": "コクのある苦みで知られる豆です。 その特徴的な風味で多くのファンを持ちます。"
+  },
+  {
+    "ids": [
+      110
+    ],
+    "en": "Bergamot-scented and brewed with Sri Lankan tea leaves from a farm under exclusive contract.",
+    "ja": "スリランカの独占契約農場の茶葉を使用していま す。 ベルガモットの香りをお楽しみください。"
+  },
+  {
+    "ids": [
+      111
+    ],
+    "en": "Assam tea leaves from a tea farm under our exclusive contract has been carefully brewed with creamy pasteurized milk from Hokkaido.",
+    "ja": "当店独占契約農場のアッサム茶葉のお茶に 北海道原産の低温殺菌のミルクを加えてます。"
+  },
+  {
+    "ids": [
+      112
+    ],
+    "en": "This juice is made from 100％ healthy, organic tomatoes.",
+    "ja": "有機栽培で育てた健康なトマトを１００％ 使用しています。"
+  },
+  {
+    "ids": [
+      113
+    ],
+    "en": "Richly scented tea from the hills of Nuwara Eliya in Sri Lanka combined with organic lemon.",
+    "ja": "スリランカ、ヌワラエリヤ産の香り豊かな紅茶に 有機栽培で育てた健康なレモンを添えています。"
+  },
+  {
+    "ids": [
+      114
+    ],
+    "en": "A creamy parfait loaded with fresh strawberries.",
+    "ja": "新鮮なイチゴをふんだんに使った ボリュームたっぷりのパフェです。"
+  },
+  {
+    "ids": [
+      115
+    ],
+    "en": "A sizable parfait loaded with rich, delicious chocolate.",
+    "ja": "風味豊かなチョコレートをたっぷり使った ボリュームいっぱいのパフェです。"
+  },
+  {
+    "ids": [
+      116
+    ],
+    "en": "A popular float made with Uji green tea and creamy vanilla ice cream.",
+    "ja": "宇治の抹茶を使ったシェイクに バニラアイスを浮かべた人気商品です。"
+  },
+  {
+    "ids": [
+      117
+    ],
+    "en": "Our special shortcake and a drink.",
+    "ja": "当店自慢のショートケーキと ドリンクのセットになります。"
+  },
+  {
+    "ids": [
+      118
+    ],
+    "en": "A fried egg, bacon, toast, and your choice of coffee or tea.",
+    "ja": "目玉焼き、ベーコン、トースト、ブレンドまたは 紅茶のセットです。"
+  },
+  {
+    "ids": [
+      119
+    ],
+    "en": "This set features a bacon, egg, and lettuce sandwich on white bread.",
+    "ja": "玉子、ベーコン、レタス等を挟んだ 定番のサンドウィッチのセットです。"
+  },
+  {
+    "ids": [
+      120
+    ],
+    "en": "Tuna and cream pasta with a drink.",
+    "ja": "ツナクリームのパスタです。 ドリンクとのセットです。"
+  },
+  {
+    "ids": [
+      121
+    ],
+    "en": "This beef curry is our special house recipe.",
+    "ja": "ビーフカレーです。ルーは当店独自のものを 使用しています。"
+  },
+  {
+    "ids": [
+      122
+    ],
+    "en": "Will that be all for you?",
+    "ja": "これを注文しますか？"
+  },
+  {
+    "ids": [
+      123
+    ],
+    "en": "The king of champagnes. Sure to turn heads.",
+    "ja": "シャンパン・ゴールドです。"
+  },
+  {
+    "ids": [
+      124
+    ],
+    "en": "Classy champagne for a classy man.",
+    "ja": "シャンパン・ブラックです。"
+  },
+  {
+    "ids": [
+      125
+    ],
+    "en": "A slightly more premium champagne for the discerning customer.",
+    "ja": "シャンパン・ロゼです。"
+  },
+  {
+    "ids": [
+      126
+    ],
+    "en": "A middle-of-the-road champagne. Not bad, but nothing too special.",
+    "ja": "シャンパン・白です。"
+  },
+  {
+    "ids": [
+      127
+    ],
+    "en": "Perilla leaf shochu made in Asahikawa, Hokkaido.",
+    "ja": "鍛高譚（たんたかたん）です。"
+  },
+  {
+    "ids": [
+      128
+    ],
+    "en": "A simple draft beer with a nice head of foam.",
+    "ja": "ビールです。"
+  },
+  {
+    "ids": [
+      129
+    ],
+    "en": "This is a cocktail of crème de cassis liqueur and orange juice.",
+    "ja": "カシスオレンジです。"
+  },
+  {
+    "ids": [
+      130
+    ],
+    "en": "Plain old orange juice, pulp and all.",
+    "ja": "オレンジジュースです。"
+  },
+  {
+    "ids": [
+      131,
+      575
+    ],
+    "en": "A clean spring-water soju made with premier Korean barley.",
+    "ja": "鏡月グリーンです。"
+  },
+  {
+    "ids": [
+      132,
+      139
+    ],
+    "en": "This gorgeous platter is overflowing with fresh fruits.",
+    "ja": "新鮮なフルーツを豪華にあしらった フルーツ盛りです。"
+  },
+  {
+    "ids": [
+      133
+    ],
+    "en": "A basket of deep-fried chicken thigh meat.",
+    "ja": "骨付きもも肉を高温の油で揚げた チキンバスケットです。"
+  },
+  {
+    "ids": [
+      134
+    ],
+    "en": "These vegetable sticks are made only from the freshest organic vegetables.",
+    "ja": "新鮮な有機野菜のみ使用した 野菜スティックです。"
+  },
+  {
+    "ids": [
+      135
+    ],
+    "en": "We lightly grill this fresh ray fin over coals to give it that sweet, roasted flavor.",
+    "ja": "炭火で軽く炙り、甘さと香ばしさが 自慢の肉厚のエイヒレです。"
+  },
+  {
+    "ids": [
+      136
+    ],
+    "en": "This high-grade chocolate was made by a renowned European patissier.",
+    "ja": "ヨーロッパの有名パティシエが手がけた 高級チョコレートです。"
+  },
+  {
+    "ids": [
+      137
+    ],
+    "en": "These fresh vegetables have been marinated in salt and flavored with seaweed broth.",
+    "ja": "新鮮な野菜を丁寧に塩もみし、 昆布だしで味付けされたおしんこです。"
+  },
+  {
+    "ids": [
+      138
+    ],
+    "en": "A fruity awamori known for its mild aroma and clean, refreshing flavor. Enjoyed by everyone, but especially popular among young women.",
+    "ja": "残波 白です。"
+  },
+  {
+    "ids": [
+      140
+    ],
+    "en": "Our classic burger set, with a Smile Burger, fries, and a drink.",
+    "ja": "当店のスタンダード、スマイルバーガーと ポテト、ドリンクのセットです。"
+  },
+  {
+    "ids": [
+      141
+    ],
+    "en": "This set includes a Smile Cheeseburger, fries, and a drink.",
+    "ja": "とろけるチーズの美味しさ、スマイルチーズバーガーと ポテト、ドリンクのセットです。"
+  },
+  {
+    "ids": [
+      142
+    ],
+    "en": "This set includes a Teriyaki Smile Burger with special sauce, fries, and a drink.",
+    "ja": "自慢のソース、てりやきスマイルバーガーと ポテト、ドリンクのセットです。"
+  },
+  {
+    "ids": [
+      143
+    ],
+    "en": "As advertised, this set comes with a King Smile Burger, fries, and a drink.",
+    "ja": "当店の看板メニュー、キングスマイルバーガーと ポテト、ドリンクのセットです。"
+  },
+  {
+    "ids": [
+      144
+    ],
+    "en": "A tasty Tuna Burger with a unique texture. Fries and a drink come with this set.",
+    "ja": "変わった食感がおいしいマグロバーガーと ポテト、ドリンクのセットです。"
+  },
+  {
+    "ids": [
+      145
+    ],
+    "en": "A tender, stewed pork burger with fries and a drink.",
+    "ja": "よく煮込んだ絶品の豚肉を挟み込んだ 角煮バーガーとポテト、ドリンクのセットです。"
+  },
+  {
+    "ids": [
+      146
+    ],
+    "en": "A Smile Shake made with fresh milk. Sure to put a smile on anyone's face.",
+    "ja": "スマイルシェイク単品です。 新鮮なミルクをふんだんにつかっています。"
+  },
+  {
+    "ids": [
+      147
+    ],
+    "en": "The golden-fried standard of french fries. Served with a smile.",
+    "ja": "スマイルポテトです。 カリカリに揚げた、あつあつのポテトです。"
+  },
+  {
+    "ids": [
+      148
+    ],
+    "en": "Eight beef patties on a single burger. This is our finest item.",
+    "ja": "ビーフパティを８枚重ねにした、 当店自慢のメニューです。"
+  },
+  {
+    "ids": [
+      149
+    ],
+    "en": "A distinctly Okinawan Goya Burger Set. The slight bitterness is addictive. Comes with fries and a drink.",
+    "ja": "ほのかな苦みが病みつきになる ゴーヤーバーガーと、ポテト、ドリンクのセットです。"
+  },
+  {
+    "ids": [
+      150
+    ],
+    "en": "A distinctly Okinawan Soki Burger Set. The tender pork ribs transform this burger into something amazing. Comes with fries and a drink.",
+    "ja": "トロトロに煮込んだ豚肉がたまらない ソーキバーガーと、ポテト、ドリンクのセットです。"
+  },
+  {
+    "ids": [
+      151
+    ],
+    "en": "A Pig's Feet Burger set containing top-quality gelatin. Comes with fries and a drink.",
+    "ja": "豚足のゼラチン質が絶妙な食感の テビチバーガーと、ポテト、ドリンクのセットです。"
+  },
+  {
+    "ids": [
+      152
+    ],
+    "en": "The sea grapes pop in your mouth, making a unique and flavorful experience.",
+    "ja": "海ぶどうのプチプチした喉ごしがクセになる 海ぶどうシェイクです。"
+  },
+  {
+    "ids": [
+      153
+    ],
+    "en": "A sweet potato shake made with real Okinawan sweet potatoes.",
+    "ja": "沖縄名産の紅芋をふんだんに使った 紅芋シェイクです。"
+  },
+  {
+    "ids": [
+      154
+    ],
+    "en": "Thinly sliced, crispy-fried pig's ears.",
+    "ja": "豚の耳の細切りをカラっと揚げた フライドミミガーです。"
+  },
+  {
+    "ids": [
+      155
+    ],
+    "en": "This should help you get back on your feet when you're low on health and Heat.",
+    "ja": "スタミナンＸです。 体力とヒートを少し回復してくれます。"
+  },
+  {
+    "ids": [
+      156
+    ],
+    "en": "More effective at revitalizing your health and Heat than the regular Staminan.",
+    "ja": "スタミナンＸＸです。 ヒート増加と体力回復に効果的です。"
+  },
+  {
+    "ids": [
+      157
+    ],
+    "en": "One of the most potent energy drinks on the market. It'll dramatically restore your health and Heat.",
+    "ja": "スタミナンロイヤルです。 体力とヒートを大きく回復してくれますよ。"
+  },
+  {
+    "ids": [
+      158
+    ],
+    "en": "This should help increase your Heat when you're feeling down.",
+    "ja": "タウリナーです。 少しだけヒートを増やしてくれますよ。"
+  },
+  {
+    "ids": [
+      159
+    ],
+    "en": "Will give you a bigger Heat boost than the regular Tauriner.",
+    "ja": "タウリナー＋（プラス）です。 そこそこヒートを増加してくれますよ。"
+  },
+  {
+    "ids": [
+      160
+    ],
+    "en": "This thing is no joke. It'll significantly boost your Heat.",
+    "ja": "タウリナー＋＋（ダブルプラス）です。 かなりヒートを増加してくれますよ。"
+  },
+  {
+    "ids": [
+      161,
+      676
+    ],
+    "en": "Has all the nutrients you need to restore your health dramatically.",
+    "ja": "タフネスＺです。 ちょっとした体力補給に役立ちますよ。"
+  },
+  {
+    "ids": [
+      162
+    ],
+    "en": "Packed with even more nutrients for a larger health boost.",
+    "ja": "タフネスＺＺです。 体力を大きく回復してくれますよ。"
+  },
+  {
+    "ids": [
+      163
+    ],
+    "en": "Has enough nutrients and supplements to revive an elephant.",
+    "ja": "タフネスエンペラーです。 体力回復に非常に効果的ですよ。"
+  },
+  {
+    "ids": [
+      164
+    ],
+    "en": "Excuse me, sir. You don't look like someone who needs contact lenses.",
+    "ja": "コンタクトレンズですよ。 お客さんには特に必要はないものですよね。"
+  },
+  {
+    "ids": [
+      165
+    ],
+    "en": "Useful for patching yourself up. Are you injured, sir?",
+    "ja": "絆創膏ですね。 ちょっとした切り傷を塞ぐことはできます。"
+  },
+  {
+    "ids": [
+      166
+    ],
+    "en": "A one-stop hangover cure. It's full of natural ingredients like turmeric.",
+    "ja": "「琉球 酒豪伝説」というサプリです。 各種ウコンなど天然素材を配合し 二日酔い対策に効果を発揮します。"
+  },
+  {
+    "ids": [
+      167
+    ],
+    "en": "This'll make you popular with the ladies, I guarantee it.",
+    "ja": "モテモテ腕輪と呼ばれる、女性を惹き付ける 力をもつという腕輪ですよ。"
+  },
+  {
+    "ids": [
+      168
+    ],
+    "en": "Rumored to bring good luck to its wearer. I vouch for it myself.",
+    "ja": "ラッキーブレスと呼ばれる、幸運を招くという ウワサのあるブレスレットですね。"
+  },
+  {
+    "ids": [
+      169
+    ],
+    "en": "Someone who was desperate for cash brought this thing in. Please just take it off my hands.",
+    "ja": "御守りです。 どうにもカネに困って質草に持ってきた感じです。 安くしておきますよ。"
+  },
+  {
+    "ids": [
+      170
+    ],
+    "en": "This belt is authentic tiger skin, not some imitation. Its protective qualities are the real deal, too.",
+    "ja": "虎革のベルトだね。本物を使ってるんだよ。 護りのご利益があるらしいよ。"
+  },
+  {
+    "ids": [
+      171
+    ],
+    "en": "They say equipping three Sacred Tree items at once will help protect you from bullets.",
+    "ja": "神樹の籠手ですね。 ３種の「神樹」を使った防具などを身に付けると 銃弾からの加護を得られるらしいですよ。"
+  },
+  {
+    "ids": [
+      172
+    ],
+    "en": "This chain mail is very lightweight compared to Western versions. You'll find that it's quite effective against bladed weapons.",
+    "ja": "鎖かたびらですね。 西洋のものとは異なり、軽い造りになってますよ。 なかなか刃物を通さない丈夫さみたいですよ。"
+  },
+  {
+    "ids": [
+      173
+    ],
+    "en": "This chain mail dates back to Japan's Sengoku period. It still provides solid protection against bladed weapons.",
+    "ja": "戦国鎖かたびらですね。 骨董品レベルの逸品です。 刃物用防具としても今でも充分通用しますね。"
+  },
+  {
+    "ids": [
+      174
+    ],
+    "en": "This ancient Chinese inkstone dates back 300 years. The poem engraved on it is in honor of a war god.",
+    "ja": "骨董（こっとう）の硯（すずり）ですね。 ３００年前の中国で作られたものです。 武の神を称える漢詩が彫られてます。"
+  },
+  {
+    "ids": [
+      175
+    ],
+    "en": "This small kettle is the perfect size for a bachelor like yourself. Its unusual thickness might work especially well for someone like you.",
+    "ja": "小さなやかんですね。 １人暮らしでちょっと沸かすのにいいですよ。 異常なまでに地金が厚いところが面白い品物です。"
+  },
+  {
+    "ids": [
+      176
+    ],
+    "en": "Just a regular block of brass. Great for making statues.",
+    "ja": "真鍮（しんちゅう）のカタマリですね。 特に変わったものではないです。 彫像とかを創る予定なら是非お買い上げ下さい。"
+  },
+  {
+    "ids": [
+      177
+    ],
+    "en": "The irregular shape of this pearl makes it less valuable than round ones, but some people prefer them.",
+    "ja": "ゆがんだ真珠です。黒真珠ですね。 球のものよりも値は落ちますが 球体よりもこっちの方が好きな人もいますね。"
+  },
+  {
+    "ids": [
+      178
+    ],
+    "en": "This vegetable grater was made by a famous artisan exclusively for grating white radish. It certainly gets the job done.",
+    "ja": "匠の大根おろしです。おろし金ですよ。 工芸の名人が大根おろし用に作ったおろし金です。 いい大根おろしができますよ。"
+  },
+  {
+    "ids": [
+      179
+    ],
+    "en": "This black shaft is a top-quality brand of club. It's sure to get your foes airborne... Not that I'd recommend using it for that.",
+    "ja": "ブラックシャフトですね。 某有名ブランドの代名詞的なクラブです。 かっ飛ばすならブラックシャフトですよ。"
+  },
+  {
+    "ids": [
+      180
+    ],
+    "en": "Ah, the bat. I sell bats as a hobby, you know. This one's great for sandlot games.",
+    "ja": "バットですね。 私の趣味で置いてあるものです。 草野球にでもどうですか？"
+  },
+  {
+    "ids": [
+      181
+    ],
+    "en": "Even though this short sword lacks a maker's mark, it'll cut better than any factory-made one.",
+    "ja": "無銘の小太刀ですね。 銘は無いですが大量生産品より格段に上質です。"
+  },
+  {
+    "ids": [
+      182
+    ],
+    "en": "The Kogarasu Maru. If it's genuine, it would be a national treasure, but I haven't gotten it appraised. Either way, it's razor-sharp.",
+    "ja": "小烏丸です。本物ならば国宝級の名品です。 鑑定に自信がないので国宝級にしては 安くしてはありますが斬れ味は抜群です。"
+  },
+  {
+    "ids": [
+      183
+    ],
+    "en": "Even though this katana lacks a maker's mark, it'll cut better than any factory-made one.",
+    "ja": "無銘の刀です。 銘は無いですが大量生産品より格段に上質です。"
+  },
+  {
+    "ids": [
+      184
+    ],
+    "en": "This ornate blade is etched with a beautiful and intricate carp pattern. Its craftsmanship is of the highest quality.",
+    "ja": "錦流しです。 錦鯉をイメージした拵が美しいですね。 間違いなく名刀です。"
+  },
+  {
+    "ids": [
+      185
+    ],
+    "en": "This ancient Unarmed Gion Style Tome is from the Edo Period and was written by Sozaemon Komaki.",
+    "ja": "祗園無手流秘伝の古文書ですね。 江戸時代の書物ですね。ずいぶん古いものです。 古牧宋佐衛門という人が著したものらしいですよ。"
+  },
+  {
+    "ids": [
+      186
+    ],
+    "en": "I got this from a guy with money problems for next to nothing, so I'll sell it for cheap.",
+    "ja": "御守りです。 どうにもカネに困って質草に持ってきた感じです。 二束三文で引き取ったので安くしておきますよ。"
+  },
+  {
+    "ids": [
+      187
+    ],
+    "en": "This is a tiger skin belt. It's real tiger leather, and some say it provides mystical protection.",
+    "ja": "虎革のベルトですね。本物を使ってるんだよ。 護りのご利益があるらしいよ。"
+  },
+  {
+    "ids": [
+      188
+    ],
+    "en": "A demon's hideous face is drawn on this stone. It has something to do with a guardian faith.",
+    "ja": "鬼面石です。 鬼の凄まじい形相が描かれた石ころです。 道祖神信仰に関係するものらしいです。"
+  },
+  {
+    "ids": [
+      189
+    ],
+    "en": "This small kettle's got a charming retro look, and it's quite practical to boot.",
+    "ja": "小さなやかんですね。 レトロな感じがたまらない一品だね。 実用性も高いですよ。"
+  },
+  {
+    "ids": [
+      190
+    ],
+    "en": "You like this 9-iron? It's not part of a set, but it's still good for swinging around.",
+    "ja": "アイアンですね。 アイアンだけの販売なので打ちっぱなし用にどうぞ。"
+  },
+  {
+    "ids": [
+      191
+    ],
+    "en": "Ah, the bat. You'd be surprised how many foreigners bring those in. Great for sandlot games.",
+    "ja": "バットですね。 土地柄かもしれませんが外国人の方がしょっちゅう 持ってくるんです。草野球にでもどうですか？"
+  },
+  {
+    "ids": [
+      192
+    ],
+    "en": "This Chinese broadsword is a legendary weapon from China. It's light, but don't go swinging it around here!",
+    "ja": "青龍刀ですね。 中国武術の代表的な武器ですね。 軽いからと言って振り回さないでくださいよ。"
+  },
+  {
+    "ids": [
+      193
+    ],
+    "en": "This is an heirloom from the Lotus Clan, a famed Chinese warrior family.",
+    "ja": "蓮家の青龍刀ですね。 中国武術の名家と言われる蓮家の家宝のようです。"
+  },
+  {
+    "ids": [
+      194
+    ],
+    "en": "Made from wood even harder than red oak. I'm sure getting hit with it would hurt, so be careful with it.",
+    "ja": "紫黒樹の木刀です。 赤樫よりも密度が高い樹で作られた木刀です。 ずっしりしてますよ。"
+  },
+  {
+    "ids": [
+      195
+    ],
+    "en": "This was apparently forged in the Edo Period. It's quite distinctive, especially for an old blade.",
+    "ja": "赤獅子のドスですね。 江戸時代に作られた小太刀です ドスに仕立てても、その風格は失われてません。"
+  },
+  {
+    "ids": [
+      196
+    ],
+    "en": "They say a water spirit inhabits this sword.",
+    "ja": "霊泉の小太刀ですね。 水神が宿ると言われている由緒ある小太刀です。"
+  },
+  {
+    "ids": [
+      197
+    ],
+    "en": "If authentic, this thing would be a national treasure, but I haven't gotten it appraised. Either way, it's razor-sharp.",
+    "ja": "名物新藤五です。本物ならば国宝級の名品です。 鑑定に自信がないので国宝級にしては 安くしてはありますが斬れ味は抜群です。"
+  },
+  {
+    "ids": [
+      198
+    ],
+    "en": "This quality steel blade is an unmarked old sword but was forged with top-quality steel. That's worth more than any maker's mark.",
+    "ja": "極上玉鋼の太刀です。 無銘の古刀ですが上質な鋼を使っています。 その分無銘よりも値が張ります。"
+  },
+  {
+    "ids": [
+      199
+    ],
+    "en": "The best sword I've got. It's said to pass through its victims like a shadow.",
+    "ja": "影法師です。当店で扱う最高の名刀ですね。 影のように捉え所が無い太刀筋から この銘が付いたらしいですよ。"
+  },
+  {
+    "ids": [
+      200
+    ],
+    "en": "One of my absolute favorites. It's about a spy codenamed Dragon who uses funky tools to get out of tight spots.",
+    "ja": "ＤＶＤ「ドラゴン一触即発」です。私の趣味で置いてます。 ドラゴンてコードネームのスパイ物映画ですよ。 奇妙な道具を駆使して危機を脱するのが見所です。"
+  },
+  {
+    "ids": [
+      201
+    ],
+    "en": "The new twist-cap design makes it easier than ever to smell charming.",
+    "ja": "甘くセクシーな香りで男の魅力を高めてくれます。 豪快にスプレーすれば、全身からほのかにいい香りが。"
+  },
+  {
+    "ids": [
+      202
+    ],
+    "en": "A delicious blend of Guatemalan coffee beans, a little milk, and a hint of sugar.",
+    "ja": "ボスのレインボーマウンテン缶コーヒーです。 高級なグアテマラ産の豆を使い うまみを引き出す製法で作られた缶コーヒーです。"
+  },
+  {
+    "ids": [
+      203
+    ],
+    "en": "Only contains the finest coffee beans for a rich, luxurious flavor.",
+    "ja": "ボスの贅沢微糖缶コーヒーです。 いい豆のいいところだけを使い 贅沢を極めた味わいの缶コーヒーです。"
+  },
+  {
+    "ids": [
+      206
+    ],
+    "en": "Pairs with anything and helps you lose weight.",
+    "ja": "サントリー黒烏龍茶の３５０mlペットです。 重合ポリフェノールが食事の脂肪吸収を抑えてくれて どんな料理にもあうウーロン茶です。"
+  },
+  {
+    "ids": [
+      207
+    ],
+    "en": "A half liter of Suntory's Iyemon Rich green tea, brewed in the purest spring water for an extra bold flavor.",
+    "ja": "伊右衛門濃いめの５００mlペットです。 京都の老舗茶舗「福寿園」の茶匠が厳選した 茶葉を深く濃い味わいで煎れたお茶です。"
+  },
+  {
+    "ids": [
+      208
+    ],
+    "en": "Sesame-wheat tea is great for lowering blood pressure.",
+    "ja": "胡麻麦茶の３５０mlペットです。 胡麻ペプチドの働きで、血圧降下を 期待できるブレンド茶です。"
+  },
+  {
+    "ids": [
+      209
+    ],
+    "en": "Calorie free, so it'll keep you as slim and sexy as the bottle it comes in.",
+    "ja": "ペプシネックスの５００mlペットです。 「ゼロカロリーでおいしい」を徹底追求した コーラです。 スリムなボトルが特長です。"
+  },
+  {
+    "ids": [
+      210
+    ],
+    "en": "This premium beer was specially brewed to maximize the rich, refreshing taste of hops and barley.",
+    "ja": "ザ・プレミアム・モルツの３５０ml缶です。 ホップと麦汁のうまみを最大限に引き出す製法で 贅沢な味わいを実現したプレミアムビールです。"
+  },
+  {
+    "ids": [
+      211
+    ],
+    "en": "Delicious malt and two types of hops were joined in a special brewing process for this rich, great-tasting beer.",
+    "ja": "金麦の３５０ml缶です。 旨味麦芽を使用し２種類のホップと特殊な製法で 高い味わいを実現した発泡酒です。"
+  },
+  {
+    "ids": [
+      212
+    ],
+    "en": "A canned, lemon-flavored alcoholic beverage. It's short for \"shochu highball.\"",
+    "ja": "チューハイ-196℃糖質ゼロの３５０ml缶です。 レモンをまるごと瞬間凍結させて、瑞々しさを 閉じ込める製法で作られたチューハイです。"
+  },
+  {
+    "ids": [
+      213
+    ],
+    "en": "Offers minced meat, sesame paste, miso, and noodles. The soup is exquisite.",
+    "ja": "スープはるさめの担担麺タイプです。 肉そぼろをたっぷり入れ、練りごまと味噌で仕上げた 担担麺スープのカップはるさめです。"
+  },
+  {
+    "ids": [
+      214
+    ],
+    "en": "Includes eggs, mushrooms, hot spices, and vinegar, giving it a unique, hot and sour flavor.",
+    "ja": "スープはるさめの黒酢酸辣湯です。 ふんわりかきたまとキクラゲが入った 辛みと酸味が特長のスープのカップはるさめです。"
+  },
+  {
+    "ids": [
+      216
+    ],
+    "en": "A fuzzy and soft stuffed cat toy. Squeeze its belly, and it'll meow for you.",
+    "ja": "ネコのぬいぐるみです。 ふにゃふにゃな触り心地が人気のぬいぐるみです。 お腹を押すと「にゃぁ」と鳴きますよ。"
+  },
+  {
+    "ids": [
+      217
+    ],
+    "en": "This flexible hose is covered in a mesh of woven stainless steel. It's very durable.",
+    "ja": "極太蛇腹ホースです。 ステンレス製の蛇腹のホースです。 非常に太いつくりですよ。"
+  },
+  {
+    "ids": [
+      218
+    ],
+    "en": "You've probably seen the commercial using this super glue to hold that huge rocket together. It's pretty strong stuff.",
+    "ja": "スーパー接着剤です。 ロケットを接合して飛ばしても大丈夫なＣＭが評判 の接着剤です。強力な粘着力ですよ。"
+  },
+  {
+    "ids": [
+      219
+    ],
+    "en": "Cold packs are great for keeping food cold or bringing down a fever.",
+    "ja": "冷却材です。 保冷や熱さましなど、様々な用途に使える 冷却材です。冷凍庫で凍らせられますよ。"
+  },
+  {
+    "ids": [
+      220
+    ],
+    "en": "This bag is highly flame-resistant and can withstand very high temperatures.",
+    "ja": "耐火袋です。 防災グッズの袋です。 数千度の炎にも耐えられますよ。"
+  },
+  {
+    "ids": [
+      221
+    ],
+    "en": "All the top athletes use this gear to stay in shape.",
+    "ja": "フィットネス・ギアです。 最近話題の肉体改造器具です。 トップアスリートも愛用していますよ。"
+  },
+  {
+    "ids": [
+      222
+    ],
+    "en": "Sells well because it stimulates the scalp and helps hair stay healthy.",
+    "ja": "トニックシャンプーです。 髪の地肌がスキッとする、ロングセラーの シャンプーです。"
+  },
+  {
+    "ids": [
+      223
+    ],
+    "en": "This regular plastic bag can be used for all sorts of things. It's a patented design, believe it or not.",
+    "ja": "ビニール袋です。 様々な用途に使える定番商品です。 実はこの製品だけの特許があるんですよ。"
+  },
+  {
+    "ids": [
+      224
+    ],
+    "en": "This silver ring is adorned with rose quartz. It's sure to please any woman.",
+    "ja": "ローズクォーツシルバーリングです。 バラ色の水晶をあしらったリングです。 女性へのプレゼントに喜ばれますよ。"
+  },
+  {
+    "ids": [
+      225
+    ],
+    "en": "The heart-shaped cubic zirconia set in this ring is quite charming. It's a popular gift for women.",
+    "ja": "ハート型のジルコニアキュービックが 魅力のリングですね。 女性へのプレゼントに人気がありますよ。"
+  },
+  {
+    "ids": [
+      226
+    ],
+    "en": "The cross on this ring is inlaid with cubic zirconia. It makes a great gift with its unique beauty.",
+    "ja": "細かくクロスにあしらわれた ジルコニアキュービックが美しいリングです。 気になる方へのプレゼントに如何でしょう。"
+  },
+  {
+    "ids": [
+      227
+    ],
+    "en": "A ring with a heart made of white cubic zirconia. It's a real piece of art. Any woman would be happy to receive this.",
+    "ja": "ホワイトジルコニアキュービックハートリングです。 ラインアートがキレイなリングですね。 女の子へのプレゼントにどうでしょうか？"
+  },
+  {
+    "ids": [
+      228
+    ],
+    "en": "This ring is studded with a row of high-quality rubies. The perfect gift for that special someone in your life.",
+    "ja": "ルビーのシルバーリングです。 連なったルビーが高級感を高めていますね。 女性へのプレゼントにどうでしょう？"
+  },
+  {
+    "ids": [
+      229
+    ],
+    "en": "Real white diamonds adorn this impressive bracelet. It would make a fine gift.",
+    "ja": "ダイヤモンドを使ったブレスです。 ホワイトダイヤをあしらったブレスレットです。 プレゼントすると喜ばれますよ。"
+  },
+  {
+    "ids": [
+      230
+    ],
+    "en": "Inlaid with onyx, quartz, and agate. It's a beautiful gift item.",
+    "ja": "パワーストーンブレスレットです。 オニキスと水晶、瑪瑙のブレスレットです。 贈り物に適してますよ。"
+  },
+  {
+    "ids": [
+      231
+    ],
+    "en": "The pink opal in this power stone bracelet is supposed to bring out the wearer's inner beauty.",
+    "ja": "パワーストーンブレスレットです。 ピンクオパールは内面の美を引き出すそうです。 女性へのプレゼントとして人気です。"
+  },
+  {
+    "ids": [
+      232
+    ],
+    "en": "This is a power stone bracelet inlaid with Inca rose, which is said to bring good luck. Do you have a lady in your life who'd like this?",
+    "ja": "パワーストーンブレスレットです。 インカローズは幸運を招くと言われてますね。 女性へのプレゼントにどうでしょうか？"
+  },
+  {
+    "ids": [
+      233
+    ],
+    "en": "A top-seller due to its colorful design. I'm sure it would make some girl very happy.",
+    "ja": "ハートモチーフのブレスレットです。 カラフルでメタリックなデザインが人気です。 女の子へのプレゼントに如何でしょう？"
+  },
+  {
+    "ids": [
+      234
+    ],
+    "en": "These ruby earrings are adorned with elegant, high-quality rubies. A fine gift for a woman.",
+    "ja": "ルビーピアスです。 ルビーをあしらったエレガントなピアスです。 プレゼントすると喜ばれますよ。"
+  },
+  {
+    "ids": [
+      235
+    ],
+    "en": "Cute, heart-shaped earrings made of rose quartz. They should go with any outfit.",
+    "ja": "ダブルハートピアスです。 ハート型のローズクォーツが可愛いピアスです。 女性へのプレゼントに人気です。"
+  },
+  {
+    "ids": [
+      236
+    ],
+    "en": "A deep red necklace of garnet. When the light hits it just right, it appears to be burning inside. Popular among women.",
+    "ja": "ガーネットネックレスです。 燃える様な赤が映える、ガーネットのネックレスです。 女性に人気があるのでプレゼントにどうでしょう？"
+  },
+  {
+    "ids": [
+      237
+    ],
+    "en": "They say the Inca rose on this birdcage strap can heal emotional scars. It would make a nice gift for someone in need.",
+    "ja": "鳥かごストラップです。 インカローズは心の傷を癒すと言われてますね。 気になる方へのプレゼントに如何でしょう？"
+  },
+  {
+    "ids": [
+      238
+    ],
+    "en": "A chic crown pin made of black cubic zirconia and bearing the Black Label emblem.",
+    "ja": "ＢＬＡＣＫ ＬＡＢＥＬのクラウンピンズです。 ブラックジルコニアキュービックをちりばめた 王冠がおしゃれなピンズです。"
+  },
+  {
+    "ids": [
+      239
+    ],
+    "en": "A pendant made of black cubic zirconia and bearing the Black Label emblem. Adds a little extra masculinity to any man wearing it.",
+    "ja": "ＢＬＡＣＫ ＬＡＢＥＬのエンブレムペンダントです。 ブラックジルコニアキュービックをちりばめた存在感 あるペンダントです。 男性の魅力を引き立てますよ。"
+  },
+  {
+    "ids": [
+      240
+    ],
+    "en": "Has real diamonds embedded in the dragon. It's sure to make any man wearing it that much more suave.",
+    "ja": "ダイヤモンドドラゴンネックレスです。 ダイヤを埋め込んだ龍が印象的なネックレスです。 男性の魅力が大いにアップしますよ。"
+  },
+  {
+    "ids": [
+      241
+    ],
+    "en": "A heart-shaped necklace inlaid with power stones. Look at that Rhodolite garnet sparkle. This would make a fine gift for a woman.",
+    "ja": "ハートカットのパワーストーントップの ネックレスです。 ロードライト・ガーネットが 映えますね。 女の子へのプレゼントに如何でしょう。"
+  },
+  {
+    "ids": [
+      242
+    ],
+    "en": "Cool! That'll be %s!",
+    "ja": "おう！ありがとうな！%sもらうぜ！"
+  },
+  {
+    "ids": [
+      243
+    ],
+    "en": "A popular after-work drink. It charges up your Heat and health a little.",
+    "ja": "現場のアフター５で大人気のスタミナンＸだ。 体力とヒートを少し回復してくれるぜ。"
+  },
+  {
+    "ids": [
+      244
+    ],
+    "en": "One of our most popular products. It'll charge up your Heat a bit.",
+    "ja": "現場で大人気のタウリナーだ。 少しだけヒートを増やしてくれるぜ。"
+  },
+  {
+    "ids": [
+      245
+    ],
+    "en": "You like that black umbrella? You could probably use it for a weapon. Hell, my pops was a beast with one.",
+    "ja": "コウモリ傘だな。 まあ、武器に使えるかもな。 うちのオヤジも昔は振り回してたな。"
+  },
+  {
+    "ids": [
+      246
+    ],
+    "en": "This smells so bad, it might save your ass in a fight. Just leave it behind when you go to the club!",
+    "ja": "ボロボロのマフラーだ。 臭いがきつくてケンカで役立つかもな。 絶対にキャバクラとかに付けてくなよ！"
+  },
+  {
+    "ids": [
+      247
+    ],
+    "en": "I thought this bloody cloth might come in handy for something, so I set it aside. Kinda gross though, isn't it...?",
+    "ja": "血染めの布だな。 何かの役に立つかと思って置いてあるぜ。 まあ、ちょっと気持ち悪いけどな。"
+  },
+  {
+    "ids": [
+      248
+    ],
+    "en": "Not sure what this tiny suspension is for.",
+    "ja": "小型油圧式サスペンションだな。 使い所が今の所無いんだよ。これが。"
+  },
+  {
+    "ids": [
+      249
+    ],
+    "en": "Someone from my clan brought this stuff in, but the bigger mystery is how he got it.",
+    "ja": "謎の液体だな。 うちの組のヤツが仕入れてきたんだ。 まあ、何が謎って入手ルートが一番謎だよ。"
+  },
+  {
+    "ids": [
+      250
+    ],
+    "en": "An old, rusty bell. Its melancholy sound brings people down a little when it rings.",
+    "ja": "古びた鈴だな。 ちょっと寂しい音が鳴るぜ。"
+  },
+  {
+    "ids": [
+      251
+    ],
+    "en": "Not much to say about this worn-out pillow, except that it makes a pretty good cushion.",
+    "ja": "使い古しの枕だ。 まあ、そのままだね。 良いクッション使ってるらしいけどな。"
+  },
+  {
+    "ids": [
+      252
+    ],
+    "en": "Ah, the Rage Sack. Push the button, and it'll scream obscenities. Great for parties.",
+    "ja": "怒り袋か。 ボタン押すと怒鳴り声がするってやつだ。 飲み会のネタに買ってみたらどうだい？"
+  },
+  {
+    "ids": [
+      253
+    ],
+    "en": "Kind of an odd looking blow-up doll. I'm sure you know what it's for...",
+    "ja": "巨大ビニール人形か。 膨らませると分かるけど奇妙な人形だよ。"
+  },
+  {
+    "ids": [
+      254
+    ],
+    "en": "Might be able to use this thing if I can get it fixed. The circuit board it uses is hard to come by.",
+    "ja": "壊れたラジオだな。 直せば使えるかもな。 結構珍しい基盤らしいぜ。"
+  },
+  {
+    "ids": [
+      255
+    ],
+    "en": "This small kettle's only good for boiling a little water at a time. Some married man brought it in. Said it used to be his lucky charm.",
+    "ja": "小さなやかんだ。 ちょっとだけ湯を沸かすにはいいぜ。 所帯もったヤツが置いてったっていう縁起物よ。"
+  },
+  {
+    "ids": [
+      256
+    ],
+    "en": "A weird-looking, blue fluorescent bulb. Probably not something you'd use for most lights.",
+    "ja": "蛍光灯か。 青い色の変わったやつだ。 まあ、普通の家では使わねぇな。"
+  },
+  {
+    "ids": [
+      257
+    ],
+    "en": "That old magazine? You wanna read the comics or something? Take it.",
+    "ja": "古雑誌か。 読み損ねたマンガとか読みたければ持って行きな。"
+  },
+  {
+    "ids": [
+      258
+    ],
+    "en": "This resin can be used for a lot of things, but I have no clue where it came from. It hasn't killed anyone yet, though, so it's probably safe.",
+    "ja": "謎の樹脂だ。 色々使えるんだけど、成分が謎なんだよな。 使ってて死なないから危険じゃねぇよ。"
+  },
+  {
+    "ids": [
+      259
+    ],
+    "en": "This special alloy wire can be used for a number of things... in construction, at least.",
+    "ja": "特殊合金の針金だ。 これも色々な場面で活躍するぜ。 まあ、工事現場限定だけどな。"
+  },
+  {
+    "ids": [
+      260
+    ],
+    "en": "This chunk of metal has some serious magnetic pull. Maybe you can use it for something.",
+    "ja": "帯磁した金属片だ。 磁石代わりで何かに使えるかもな。"
+  },
+  {
+    "ids": [
+      261
+    ],
+    "en": "It's a dropper. What else can I say?",
+    "ja": "スポイトだ。 ……特に言う事は無いね。"
+  },
+  {
+    "ids": [
+      262
+    ],
+    "en": "This is an artificial bouquet. I tried to give it to a woman, but she hated it. I guess it's no substitute for real flowers.",
+    "ja": "造花の花束だ。 まあ……俺がネェちゃんにあげようとして 嫌われたんだけどよ。やっぱ普通は生花だよな。"
+  },
+  {
+    "ids": [
+      263
+    ],
+    "en": "This is an old suspension we ripped out of a car. It's old, but it's still pretty damn nice.",
+    "ja": "古びたサスペンションだ。 車の解体したときのやつだ。 このサスは地味に良い素材らしいぜ。"
+  },
+  {
+    "ids": [
+      264
+    ],
+    "en": "This shard of tempered glass came from a car. It's actually bulletproof. Good luck blocking anything with it, though.",
+    "ja": "強化ガラスの破片だ。 まあ、どっかの車のガラスなんだけどな。 防弾仕様だったってわけよ。"
+  },
+  {
+    "ids": [
+      265
+    ],
+    "en": "This alloy spring is a good product. Great for fixing upholstery.",
+    "ja": "合金スプリングだな。 これは良い品だぜ。 椅子とかを修理したければ買っていくといいぜ。"
+  },
+  {
+    "ids": [
+      266
+    ],
+    "en": "I thought this Super Resilient Resin would sell well to counter all that \"low-resilience\" crap you see everywhere. Boy was I wrong...",
+    "ja": "超高反発樹脂だ。 低反発の反対があれば売れるかと思ったんだけどな。 サッパリだったわけよ、これが。"
+  },
+  {
+    "ids": [
+      267
+    ],
+    "en": "Shines with all seven colors of the rainbow. Nice, right? I'll sell it for cheap.",
+    "ja": "七色の合金だな。 なぜか七色なんだよな……キレイだろ？ ヘヘ……安く売るぜ。"
+  },
+  {
+    "ids": [
+      268
+    ],
+    "en": "What's so \"super\" about it, you ask? Well, use it and you'll find out.",
+    "ja": "スーパー樹脂だ。 何がスーパーかっていうのは…… まあ、何か作ろうとした時に分かるってもんだ。"
+  },
+  {
+    "ids": [
+      269
+    ],
+    "en": "Oh, the rubber hose. That dumbass Nishida thought we needed it to clean up, but now it's just sitting there rotting.",
+    "ja": "ゴムホースだな。 西田のバカが現場の掃除用に必要以上に買っちまって しょうがねぇから置いてんだ。"
+  },
+  {
+    "ids": [
+      270
+    ],
+    "en": "An old woman left this peculiar White Lotus Comb behind years ago. I've never seen another like it.",
+    "ja": "白蓮の櫛だね。ちょっと不気味なんだが、 数年前に婆さんが置いてったんだ。 １つ限定の品だぜ。"
+  },
+  {
+    "ids": [
+      271
+    ],
+    "en": "That driver's got a colorful history, but it ain't for hittin' golf balls. Only got one of these.",
+    "ja": "これは…いわくつきのドライバーだ。ゴルフには 使えないぜ。1本限定販売だぜ。"
+  },
+  {
+    "ids": [
+      272
+    ],
+    "en": "This brooch has the Yin dragon on it. Usually, you can only get these at the Coliseum, so let's keep this between you and me.",
+    "ja": "陰龍のブローチだな。 「陰」を司る龍が彫り込まれたブローチだよ。 普通は闘技場でしか手に入らないぜ。ナイショな。"
+  },
+  {
+    "ids": [
+      273
+    ],
+    "en": "This brooch has the Yang dragon on it. Usually, you can only get these at the Coliseum, so let's keep this between you and me.",
+    "ja": "陽龍のブローチだよ。 「陽」を司る龍が彫り込まれたブローチだな。 普通は闘技場でしか手に入らないぜ。ナイショな。"
+  },
+  {
+    "ids": [
+      274
+    ],
+    "en": "This brooch has a dragon engraved in red stone. Usually, you can only score something like this at the Coliseum, so keep quiet about it.",
+    "ja": "赤龍のブローチだね。 赤い石に龍の文様が描かれているブローチだな。 普通は闘技場でしか手に入らないぜ。ナイショな。"
+  },
+  {
+    "ids": [
+      275
+    ],
+    "en": "This brooch has a rising dragon engraved on it. Usually, you can only score something like this at the Coliseum, so keep quiet about it.",
+    "ja": "昇龍のブローチだよ。 昇り龍が彫り込まれたブローチだな。 普通は闘技場でしか手に入らないぜ。ナイショな。"
+  },
+  {
+    "ids": [
+      276
+    ],
+    "en": "A powerful dragon is engraved on this brooch. Usually, you can only get these at the Coliseum, so let's keep this between you and me.",
+    "ja": "応龍のブローチだな。 描かれてるのはすごい「格」の高い龍らしいね。 普通は闘技場でしか手に入らないぜ。ナイショな。"
+  },
+  {
+    "ids": [
+      277
+    ],
+    "en": "Ah, the monogrammed bag? It should make a fabulous gift.",
+    "ja": "フランス製のモノグラムのバッグですね。 プレゼントで喜ばれると思いますよ。"
+  },
+  {
+    "ids": [
+      278
+    ],
+    "en": "This French cologne is popular for its alluring fragrance.",
+    "ja": "フランス製の男性用香水ですね。 繊細な香りで人気です。"
+  },
+  {
+    "ids": [
+      279
+    ],
+    "en": "This French perfume is a popular item. Take in that flowery scent.",
+    "ja": "フランス製の女性用香水ですね。 まるで花のような繊細な香りが人気です。"
+  },
+  {
+    "ids": [
+      280
+    ],
+    "en": "Fine Italian cologne with a sensual aroma.",
+    "ja": "イタリア製の男性用香水ですね。 官能的な香りです。"
+  },
+  {
+    "ids": [
+      281
+    ],
+    "en": "Fine Italian perfume with a sensual aroma.",
+    "ja": "イタリアらしく、官能的な香りの香水ですね。"
+  },
+  {
+    "ids": [
+      282
+    ],
+    "en": "This French cashmere scarf is a popular gift item.",
+    "ja": "フランス製のカシミアマフラーです。 プレゼント用に人気です。"
+  },
+  {
+    "ids": [
+      283
+    ],
+    "en": "This French, luxury brand wallet is a popular gift item.",
+    "ja": "フランス製の高級ブランド財布です。 プレゼント用に人気がありますよ。"
+  },
+  {
+    "ids": [
+      284
+    ],
+    "en": "This Italian, luxury brand scarf is sure to please whichever lucky woman you give this to.",
+    "ja": "イタリア製高級ブランドマフラーですね。 プレゼントすると喜ばれますよ。"
+  },
+  {
+    "ids": [
+      285
+    ],
+    "en": "This Italian, luxury brand wallet is a popular gift item.",
+    "ja": "イタリア製の高級ブランド財布です。 プレゼント用に人気があります。"
+  },
+  {
+    "ids": [
+      286
+    ],
+    "en": "This French handbag is a popular gift item.",
+    "ja": "フランス製のハンドバッグです。 プレゼント用に人気があります。"
+  },
+  {
+    "ids": [
+      287
+    ],
+    "en": "This Italian, luxury brand shoulder bag would make the perfect gift for your perfect woman.",
+    "ja": "イタリア製のブランドショルダーバッグです。 プレゼントに最適ですね。"
+  },
+  {
+    "ids": [
+      288
+    ],
+    "en": "This Swiss watch was hand-crafted by a skilled watchmaker.",
+    "ja": "スイス製高級腕時計です。 職人の手で作り上げられた逸品です。"
+  },
+  {
+    "ids": [
+      289
+    ],
+    "en": "This Asian digital watch is very practical but still pairs well with the latest fashions.",
+    "ja": "アジア製のデジタル時計です。 最新の機能で実用性が高いですよ。"
+  },
+  {
+    "ids": [
+      290
+    ],
+    "en": "The perfect watch for any diver. It can survive depths of up to 200 meters.",
+    "ja": "国産のダイバーズウォッチです。 ２００ｍの水深に耐えられる本格派です。"
+  },
+  {
+    "ids": [
+      291
+    ],
+    "en": "I hear this French Haute Couture Dress is all the rage in Paris right now.",
+    "ja": "フランス製のオートクチュールドレスです。 パリの最先端モードですよ。"
+  },
+  {
+    "ids": [
+      292
+    ],
+    "en": "The French, ready-made Pret-a-Porter Dress is a popular gift item for women.",
+    "ja": "フランス製のプレタポルテドレスです。 女性に大変人気のある既製服です。"
+  },
+  {
+    "ids": [
+      293
+    ],
+    "en": "This company who makes this Italian women's suit is known for their clever usage of color in their designs.",
+    "ja": "イタリア製の女性用スーツです。 色使いが特徴的な高級ブランド品ですね。"
+  },
+  {
+    "ids": [
+      294
+    ],
+    "en": "This high-end Italian women's watch is sure to turn heads and make a wonderful gift.",
+    "ja": "イタリア製婦人用腕時計です。 贈られると嬉しい高級品ですよ。"
+  },
+  {
+    "ids": [
+      295
+    ],
+    "en": "This beautiful Italian necklace is the perfect gift for any woman.",
+    "ja": "イタリアの高級ブランドネックレスです。 女性向けプレゼントにどうでしょう。"
+  },
+  {
+    "ids": [
+      296
+    ],
+    "en": "This caviar leather bag (that's a type of calf skin) was imported from France. It would make for a wonderful gift.",
+    "ja": "フランス製キャビアスキンのバッグです。 女性向けのプレゼントに最適ですね。"
+  },
+  {
+    "ids": [
+      297
+    ],
+    "en": "This sleek, Italian-made ring would make a fine gift for your special someone.",
+    "ja": "イタリアの高級ブランドリングです。 女性向けプレゼントに向いていますね。"
+  },
+  {
+    "ids": [
+      298
+    ],
+    "en": "A high-end Italian necklace for men. Crafted of silver and very distinguished.",
+    "ja": "イタリアの高級ブランドの男性用ネックレスです。 シルバーでまとめられた気品ある品です。"
+  },
+  {
+    "ids": [
+      299
+    ],
+    "en": "Luxury brand women's coat from Britain. A gift like this would make any girl's day.",
+    "ja": "イギリス製の女性用高級ブランドコートです。 女性へのプレゼントにいいですね。"
+  },
+  {
+    "ids": [
+      300
+    ],
+    "en": "Spaghetti made with eggplant, tomato sauce, and savory bacon imported from Denmark.",
+    "ja": "ナスとベーコンのトマトスパゲティです。 デンマーク産のベーコンを使った 素材の味が際立つパスタです。"
+  },
+  {
+    "ids": [
+      301
+    ],
+    "en": "Made with succulent mini shrimp and rich tomato cream sauce. A delightful and savory delicacy.",
+    "ja": "小海老のトマトクリームスパゲティです。 風味豊かな海老を使い、濃厚なトマトクリーム ソースと絡めた人気のパスタです。"
+  },
+  {
+    "ids": [
+      302
+    ],
+    "en": "Carefully simmered, rich meat sauce on our specially prepared spaghetti noodles.",
+    "ja": "ミートソーススパゲティです。 よく煮込まれた、コクのあるミートソースが自慢の 定番のパスタです。"
+  },
+  {
+    "ids": [
+      303
+    ],
+    "en": "This delicious spaghetti dish is made with authentic spicy cod roe from Hakata.",
+    "ja": "博多 明太子スパゲティです。 本場博多の明太子を使用した本物ならではの しっかりした風味が味わえるパスタです。"
+  },
+  {
+    "ids": [
+      304
+    ],
+    "en": "This is our Rich Egg Carbonara, with a tasty soft-boiled egg on top and creamy sauce.",
+    "ja": "半熟卵の濃厚カルボナーラです。 とろ～り卵をのせた、濃厚でクリーミーなソースを ふんだんに使った定番パスタです。"
+  },
+  {
+    "ids": [
+      305
+    ],
+    "en": "Nothing like a swig of grapefruit juice to cool you down. Tangy, refreshing, and full of vitamins.",
+    "ja": "グレープフルーツジュースです。 爽やかな酸味と、豊富なビタミンが 体を癒してくれます。"
+  },
+  {
+    "ids": [
+      306
+    ],
+    "en": "Refreshing mango juice with that bittersweet goodness that only mangos can offer.",
+    "ja": "マンゴードリンクです。 強い甘みとほどよい酸味の マンゴーならではの味わいを是非お試し下さい。"
+  },
+  {
+    "ids": [
+      307
+    ],
+    "en": "This hot coffee is made with 100％ Brazilian coffee beans for a rich, authentic flavor.",
+    "ja": "ホットコーヒーです。 １００％ブラジル産の豆を使った 本物の風味をお楽しみ下さい。"
+  },
+  {
+    "ids": [
+      308
+    ],
+    "en": "Made with 100％ Brazilian coffee beans. Watered down to alleviate the bitterness.",
+    "ja": "アメリカンコーヒーです。 １００％ブラジル豆を使用し 飲みやすくしたコーヒーです。"
+  },
+  {
+    "ids": [
+      309
+    ],
+    "en": "A perfect marriage of rich milk and Brazilian coffee beans. Truly a match made in heaven.",
+    "ja": "カフェラテです。 ミルクのコクと、ブラジル豆との 風味のベストマッチをお楽しみ下さい。"
+  },
+  {
+    "ids": [
+      310
+    ],
+    "en": "An classic blend of rich espresso and frothy milk.",
+    "ja": "カプチーノです。 エスプレッソの濃厚なコクと泡立てたミルクの 風味をお楽しみ下さい。"
+  },
+  {
+    "ids": [
+      311
+    ],
+    "en": "A popular drink made with espresso, chocolate, and cocoa. Smooth and chocolatey.",
+    "ja": "カフェモカです。 エスプレッソにチョコレートソースと ココアを混ぜた人気商品です。"
+  },
+  {
+    "ids": [
+      312
+    ],
+    "en": "A rich, refreshing beverage made with fresh milk. Posesses a soothing aroma.",
+    "ja": "ロイヤルミルクティーです。 新鮮なミルクをふんだんに使った 香りとコクをお楽しみ下さい。"
+  },
+  {
+    "ids": [
+      313
+    ],
+    "en": "Nothing like a refreshing, highly-nutritious glass of milk.",
+    "ja": "ミルクです。 新鮮な牛乳を、そのままどうぞ。 栄養価の高さは説明不要ですね。"
+  },
+  {
+    "ids": [
+      314
+    ],
+    "en": "Rich, tasty cocoa brewed with specially-selected cacao beans.",
+    "ja": "ココアです。 厳選したカカオ豆を使った 濃厚な味わいをどうぞ。"
+  },
+  {
+    "ids": [
+      315
+    ],
+    "en": "These boiled soybeans were raised in the great outdoors of Hokkaido and are full of protein.",
+    "ja": "北海道の枝豆です。 北海道の大自然で育まれた栄養豊富な 豆の風味をどうぞ。"
+  },
+  {
+    "ids": [
+      316
+    ],
+    "en": "This octopus carpaccio is made with soft Hokkaido octopus and zesty ponzu sauce.",
+    "ja": "生タコのカルパッチョです。 北海道産のやわらかダコを ポン酢と合わせました。"
+  },
+  {
+    "ids": [
+      317
+    ],
+    "en": "Our Jamon Iberico ham is from choice, full-flavored Iberico pork that was aged for 24 months.",
+    "ja": "ハモンイベリコ（極上生ハム）です。 濃厚な味と香りが特徴のイベリコ豚を ２４ヶ月熟成した逸品です。"
+  },
+  {
+    "ids": [
+      318
+    ],
+    "en": "Salad with fresh, zesty tomatoes, mozzarella, and homemade dressing for a healthy treat.",
+    "ja": "トマトとモッツァレラのサラダです。 フレッシュなトマトとモッツァレラを 自家製ドレッシングでさっぱりとお楽しみ下さい。"
+  },
+  {
+    "ids": [
+      319
+    ],
+    "en": "This Roman pizza is basic Margherita-style with fresh tomato sauce and basil.",
+    "ja": "ローマ風ピザマルゲリータです。 フレッシュなトマトソースとバジルの ベーシックなピザです。"
+  },
+  {
+    "ids": [
+      320
+    ],
+    "en": "This gin-based cocktail is mixed with ginger ale and a squeeze of lime.",
+    "ja": "ジンバックです。 ジンベースのカクテルで、ライムを搾り、 ジンジャーエールで割ったものです。"
+  },
+  {
+    "ids": [
+      321
+    ],
+    "en": "A Tequila Rickey is tequila mixed with soda and plenty of lime.",
+    "ja": "ライムたっぷりテキーラリッキーです。 ふんだんにライムを使った テキーラとソーダのカクテルです。"
+  },
+  {
+    "ids": [
+      322
+    ],
+    "en": "This cocktail is a mixture of tequila with bittersweet blood orange juice.",
+    "ja": "テキーラブラッドオレンジです。 テキーラを酸味の強いブラッドオレンジの ジュースで割ったカクテルです。"
+  },
+  {
+    "ids": [
+      323
+    ],
+    "en": "Campari & soda is loved the world over for its bittersweet magic.",
+    "ja": "カンパリソーダです。 カンパリのほろ苦い風味を存分に楽しめる 世界中で愛されているカクテルです。"
+  },
+  {
+    "ids": [
+      324
+    ],
+    "en": "A mixture of Kahlua liqueur and milk for everyone's favorite cocktail.",
+    "ja": "カルーアミルクです。 カルーアコーヒーリキュールをミルクで割った お馴染みのカクテルですね。"
+  },
+  {
+    "ids": [
+      325
+    ],
+    "en": "This is Yamazaki 12 Years. Carefully selected, mature malts were used to produce this smooth, rich flavor acknowledged the world over.",
+    "ja": "山崎１２年です。 吟味・厳選した円熟モルトを用いた、そのまろやかで 重厚な味わいは世界中で定評があります。"
+  },
+  {
+    "ids": [
+      326
+    ],
+    "en": "This is Bowmore 12 Years. It's aged in sherry barrels, giving it a ripe aroma and floral taste. Standard fare for Bowmore whisky.",
+    "ja": "ボウモア１２年です。 シェリー樽由来の熟成香とフローラルの味わいが 絶妙な、ボウモアのスタンダードモデルです。"
+  },
+  {
+    "ids": [
+      327
+    ],
+    "en": "This is Laphroaig 10 Years, known for its smoky and dry, yet smooth flavor.",
+    "ja": "ラフロイグ１０年です。 強烈なスモーキーフレーバーと、ドライで なめらかな味わいが特徴です。"
+  },
+  {
+    "ids": [
+      328
+    ],
+    "en": "Suntory Old Whisky is an old favorite in Japan, affectionately called \"Daruma\" for the bottle's Daruma doll shape.",
+    "ja": "サントリーウイスキー オールドです。 「ダルマ」の愛称でお馴染みの 日本を代表するウイスキーですね。"
+  },
+  {
+    "ids": [
+      329
+    ],
+    "en": "Early Times first hit the market in 1860. At 150 years old, it's truly the face of bourbon.",
+    "ja": "アーリータイムズです。 １８６０年に誕生してから約１５０年間愛されている まさにバーボンの代名詞といえる存在です。"
+  },
+  {
+    "ids": [
+      330
+    ],
+    "en": "Let's see. That comes to %s.",
+    "ja": "ありがとうございます。 %sになります。"
+  },
+  {
+    "ids": [
+      331
+    ],
+    "en": "A single scoop of our popular vanilla gelato made with real vanilla beans.",
+    "ja": "バニラシングルです。 バニラビーンズを豊富に使った 香り高い人気定番商品です。"
+  },
+  {
+    "ids": [
+      332
+    ],
+    "en": "Strawberry gelato is especially popular with girls for its uniquely sweet and tangy flavor.",
+    "ja": "ストロベリーシングルです。 甘酸っぱい独特の風味で 特に女の子に人気です。"
+  },
+  {
+    "ids": [
+      333
+    ],
+    "en": "A single scoop of chocolate gelato. Its slightly bitter taste is popular with adults.",
+    "ja": "チョコシングルです。 少しビターで大人の味わいの定番商品です。"
+  },
+  {
+    "ids": [
+      334
+    ],
+    "en": "Popular gelato made with sweet azuki beans. Loved by all ages.",
+    "ja": "あずきシングルです。 あずきの風味を存分に楽しめる 幅広い層に人気の商品です。"
+  },
+  {
+    "ids": [
+      335
+    ],
+    "en": "Who doesn't enjoy the sweet, sugary taste of caramel gelato?",
+    "ja": "キャラメルシングルです。 キャラメルの香ばしさをそのままに アイスにした人気商品ですね。"
+  },
+  {
+    "ids": [
+      336
+    ],
+    "en": "A single scoop of coffee gelato made with high-quality mocha bean extract.",
+    "ja": "コーヒーシングルです。 厳選したモカの豆から抽出された風味を 存分にお楽しみください。"
+  },
+  {
+    "ids": [
+      337
+    ],
+    "en": "Can't decide on one flavor? Get two with a double scoop!",
+    "ja": "ダブルです。 ２種類のフレーバーが楽しめる ちょっとリッチな商品です。"
+  },
+  {
+    "ids": [
+      338
+    ],
+    "en": "Three flavors at once? Someone's feeling adventurous.",
+    "ja": "トリプルです。 ３種類のフレーバーを楽しめる 贅沢な逸品です。"
+  },
+  {
+    "ids": [
+      339
+    ],
+    "en": "Four types of gelato piled high for a limited edition treat.",
+    "ja": "４種のジェラートを重ねた ボリュームたっぷりの限定メニューです。"
+  },
+  {
+    "ids": [
+      340
+    ],
+    "en": "Vanilla. The gold standard of ice cream, and with good reason. Easily our most popular flavor.",
+    "ja": "バニラです。 説明不要の定番フレーバーですね。 もちろん人気もNo.1です。"
+  },
+  {
+    "ids": [
+      341
+    ],
+    "en": "Chocolate ice cream made with natural, bittersweet cocoa. Loved by chocoholics the world over.",
+    "ja": "チョコレートです。 天然カカオのほろ苦さが、お口で冷たく とろけますよ。"
+  },
+  {
+    "ids": [
+      342
+    ],
+    "en": "This popular mango flavor lightly tinged with vanilla offers a truly tropical delight.",
+    "ja": "マンゴタンゴです。 人気のトロピカルマンゴーをバニラがやさしく 包みます。 すっきりと後味もいいですよ。"
+  },
+  {
+    "ids": [
+      343,
+      681
+    ],
+    "en": "The Okinawan-grown bitter melon in this ice cream gives it a consistency more akin to yogurt.",
+    "ja": "ゴーヤーです。 沖縄特産のゴーヤーの苦みを生かした ヨーグルト風味のデザートです。"
+  },
+  {
+    "ids": [
+      344
+    ],
+    "en": "Someone had the bright idea of putting green tea in ice cream. Truly a match(a) made in heaven.",
+    "ja": "抹茶です。 抹茶独特の爽やかで、少しほろ苦い フレーバーです。"
+  },
+  {
+    "ids": [
+      345
+    ],
+    "en": "Flavored with Okinawan sugar cane, which is used to make brown sugar. Surprisingly healthy.",
+    "ja": "サトウキビです。 黒糖をつかった、オキナワンヘルシー フレーバーです。"
+  },
+  {
+    "ids": [
+      346
+    ],
+    "en": "This sweet potato ice cream is made from real Okinawan sweet potatoes. Its smooth, rich flavor makes it especially popular.",
+    "ja": "紅イモです。 沖縄特産の紅芋を使った素朴な味わいです。 コクとまろやかさで飽きの来ない人気商品です。"
+  },
+  {
+    "ids": [
+      347
+    ],
+    "en": "Roasted sweet yams made into ice cream. Like nothing you've ever tasted.",
+    "ja": "美らイモです。 ホクホク美味しい焼芋がまるごとアイスに。 ひんやり焼芋はいかがでしょう？"
+  },
+  {
+    "ids": [
+      348
+    ],
+    "en": "Banapaco ice cream has banana, pineapple, and coconut flavors all rolled into one.",
+    "ja": "バナパコです。 バナナ、パイン、ココナッツの３種の果物を 一度に楽しめるフレーバーです。"
+  },
+  {
+    "ids": [
+      349
+    ],
+    "en": "This pineapple ice cream contains real pineapple pulp and juice for a rich, tropical flavor.",
+    "ja": "パイナップルアイスです。 パイナップル果肉と果汁入りです。 トロピカルで贅沢な味わいが楽しめます。"
+  },
+  {
+    "ids": [
+      350
+    ],
+    "en": "A delicious tropical vegetable known for its shiny, purple color.",
+    "ja": "ウベです。 ベニヤマイモの紫色が鮮やかな トロピカルなおいしさです。"
+  },
+  {
+    "ids": [
+      351
+    ],
+    "en": "Refreshing pineapple ice cream swirled with blue soda sherbert. As soothing as a nap on the beach.",
+    "ja": "ブルーウェーブです。 パイナップルアイスに爽やかなブルーの ソーダシャーベットをスワールしました。"
+  },
+  {
+    "ids": [
+      352,
+      682
+    ],
+    "en": "A best seller. People can't get enough of our boba!",
+    "ja": "パールミルクティーです。 タピオカたっぷりの当店 人気ナンバーワンメニューですね。"
+  },
+  {
+    "ids": [
+      353
+    ],
+    "en": "Did you know the scent of jasmine can stimulate your appetite? There's tons of boba at the bottom.",
+    "ja": "ジャスミンミルクティーです。 ジャスミンの香りが食欲をそそります。 もちろんタピオカたっぷりですよ。"
+  },
+  {
+    "ids": [
+      354
+    ],
+    "en": "That classic, rich matcha flavor and chewy boba makes for the perfect combination.",
+    "ja": "抹茶ミルクです。 和風のフレーバーとタピオカの歯ごたえが 絶妙の組み合わせですよ。"
+  },
+  {
+    "ids": [
+      355,
+      683
+    ],
+    "en": "Chocolate and boba: two great tastes that go even better together.",
+    "ja": "チョコレートココアです。 定番のフレーバーは タピオカとの相性もバッチリです。"
+  },
+  {
+    "ids": [
+      356
+    ],
+    "en": "Black tea goes great with boba, and drinking one a day will keep you healthy and slim!",
+    "ja": "パール紅茶です。 高品質の茶葉の香りがタピオカの食感を 引き立てます。毎日の健康維持にもおすすめですね。"
+  },
+  {
+    "ids": [
+      357
+    ],
+    "en": "Freshly squeezed peach juice goes great with boba. Pile on the pearls!",
+    "ja": "ピーチジュースです。 ピーチの甘さがたっぷりのジュースです。 タピオカのトッピングで更に美味しく頂けます。"
+  },
+  {
+    "ids": [
+      358
+    ],
+    "en": "This refreshing, tropical passion fruit juice is perfect for hot days. Add some boba for a truly revitalizing experience.",
+    "ja": "パッションジュースです。 南国フルーツのフレーバーは暑い日にこそぜひ。 タピオカたっぷりで疲れも吹き飛びますよ。"
+  },
+  {
+    "ids": [
+      359
+    ],
+    "en": "Our original sweet potato smoothie, paired perfectly with a mountain of boba.",
+    "ja": "紅芋シェイクです。 当店独自のさっぱりした甘さが人気です。 もちろんお好みでタピオカをトッピングできますよ。"
+  },
+  {
+    "ids": [
+      360
+    ],
+    "en": "A tasty blend of yogurt and fresh peaches. It's even better once you add boba.",
+    "ja": "２色シェイクピーチです。 ヨーグルトとピーチの組み合わせが格別です。 タピオカを加えると更においしいですよ。"
+  },
+  {
+    "ids": [
+      361
+    ],
+    "en": "The sour yogurt and sweet mango are a match made in heaven. Added boba is the perfect finisher.",
+    "ja": "２色シェイクマンゴーです。 ヨーグルトの酸味とマンゴーの甘みが互いを 引き立てます。タピオカをたっぷりのせてどうぞ。"
+  },
+  {
+    "ids": [
+      362
+    ],
+    "en": "A healthy, nutty drink that goes great with boba.",
+    "ja": "ピーナッツ豆乳です。 健康が気になる方には特におすすめです。 なめらかな風味にタピオカがよく合いますよ。"
+  },
+  {
+    "ids": [
+      363
+    ],
+    "en": "The lychee scent will blow you away, and it only gets better once you add boba!",
+    "ja": "ライチプリンです。 ライチの上品な香りがたまりません。 こちらにもタピオカをトッピングできますよ。"
+  },
+  {
+    "ids": [
+      364
+    ],
+    "en": "A 30-year-old whisky with rich sherry notes and profound sweetness.",
+    "ja": "ザ・マッカラン３０年です。"
+  },
+  {
+    "ids": [
+      365
+    ],
+    "en": "A cheaper, yet still tasty, alternative to some of the pricier Macallan whiskies.",
+    "ja": "ザ・マッカラン１２年です。"
+  },
+  {
+    "ids": [
+      366,
+      576
+    ],
+    "en": "Characterized by an intensely smoky flavor and a smooth, dry body.",
+    "ja": "ラフロイグ１０年です。"
+  },
+  {
+    "ids": [
+      367
+    ],
+    "en": "A 12-year-old Scotch whisky with ripe, floral overtones.",
+    "ja": "ボウモア１２年です。"
+  },
+  {
+    "ids": [
+      368
+    ],
+    "en": "A unique bottle of whisky. Truly the peak of the Glenfiddich line.",
+    "ja": "グレンフィディック３０年です。"
+  },
+  {
+    "ids": [
+      369
+    ],
+    "en": "The best-selling single-malt whisky in the world, known for its light and fresh flavor.",
+    "ja": "グレンフィディック１２年です。"
+  },
+  {
+    "ids": [
+      370
+    ],
+    "en": "A rare Japanese whisky with a robust body.",
+    "ja": "響３０年です。"
+  },
+  {
+    "ids": [
+      371
+    ],
+    "en": "One of Japan's premium brands, known internationally for its mellow flavor.",
+    "ja": "響１７年です。"
+  },
+  {
+    "ids": [
+      372
+    ],
+    "en": "The best scotch available, hands down.",
+    "ja": "バランタイン３０年です。"
+  },
+  {
+    "ids": [
+      373
+    ],
+    "en": "The crown jewel of the Ballantine's brand, crafted from a combination of over forty single malts.",
+    "ja": "バランタイン１７年です。"
+  },
+  {
+    "ids": [
+      374
+    ],
+    "en": "Standard Ballantine's scotch. Not too heavy, not too light, but just right.",
+    "ja": "バランタイン ファイネストです。"
+  },
+  {
+    "ids": [
+      375
+    ],
+    "en": "The biggest brand in American whiskey with a simple, clear flavor.",
+    "ja": "ジャックダニエルです。"
+  },
+  {
+    "ids": [
+      376
+    ],
+    "en": "A silky whisky with a sharp, clean finish.",
+    "ja": "アーリータイムズです。"
+  },
+  {
+    "ids": [
+      377
+    ],
+    "en": "One of Japan's top brandies, famous for its fruity aroma and smooth flavor.",
+    "ja": "Ｖ．Ｓ．Ｏ．Ｐです。"
+  },
+  {
+    "ids": [
+      378
+    ],
+    "en": "A remarkable specimen made by pairing the finest grapes with Borderies spirits.",
+    "ja": "クルボアジェＸＯです。"
+  },
+  {
+    "ids": [
+      379
+    ],
+    "en": "A premium Japanese beer made with only the finest malts.",
+    "ja": "ザ・プレミアム・モルツです。"
+  },
+  {
+    "ids": [
+      380
+    ],
+    "en": "One of the world's favorite beers, enjoyed by people in 140 countries around the globe.",
+    "ja": "カールスバーグです。"
+  },
+  {
+    "ids": [
+      381
+    ],
+    "en": "One of the most popular gins in the world, giving you that smooth juniper flavor with every sip.",
+    "ja": "ビーフィーターです。"
+  },
+  {
+    "ids": [
+      382
+    ],
+    "en": "A balanced medium-grade golden rum.",
+    "ja": "レモンハート デメララです。"
+  },
+  {
+    "ids": [
+      383
+    ],
+    "en": "A smooth tequila made with nothing but the finest blue agave.",
+    "ja": "エラドゥーラ シルバーです。"
+  },
+  {
+    "ids": [
+      384
+    ],
+    "en": "An American vodka quickly rising in popularity due to its pure flavor and elegant design.",
+    "ja": "スカイ ウオツカです。"
+  },
+  {
+    "ids": [
+      385
+    ],
+    "en": "Laphroaig's finest whisky, with a rich, full-bodied flavor profile.",
+    "ja": "ラフロイグ３０年です。"
+  },
+  {
+    "ids": [
+      386
+    ],
+    "en": "A carefully-distilled spirit with a bright aroma and sweet fullness.",
+    "ja": "サントリーウイスキー オールドです。"
+  },
+  {
+    "ids": [
+      387
+    ],
+    "en": "A fruity brandy that's incredibly easy to drink.",
+    "ja": "Ｖ．Ｏです。"
+  },
+  {
+    "ids": [
+      388
+    ],
+    "en": "A strong awamori reminiscent of ocean waves.",
+    "ja": "残波 海の彩 ３０度です。"
+  },
+  {
+    "ids": [
+      389
+    ],
+    "en": "Okay. That'll be %s.",
+    "ja": "ありがとう。%sになるよ。"
+  },
+  {
+    "ids": [
+      390
+    ],
+    "en": "This is a blunt weapon designed for self-defense, but I wouldn't try using it in a brawl.",
+    "ja": "スラッパーだね。 非刃物武器としては一般的な護身具だよ。 ケンカではあまり役に立たないかもね。"
+  },
+  {
+    "ids": [
+      391
+    ],
+    "en": "Not a very powerful weapon, but it's compact and easy to hide.",
+    "ja": "特殊警棒だよ。 武器としては貧弱だが コンパクトに収納できるのが魅力だね。"
+  },
+  {
+    "ids": [
+      392
+    ],
+    "en": "A knife used by military personnel. Its blade is extremely sharp, so don't cut yourself!",
+    "ja": "アーミーナイフだよ。 某軍御用達の一本だね。 いい切れ味してるよ。"
+  },
+  {
+    "ids": [
+      393
+    ],
+    "en": "I'm sure you know all about this handy little weapon.",
+    "ja": "ジャックナイフだよ。 説明不要だね。いい仕事してる一品だよ。"
+  },
+  {
+    "ids": [
+      394
+    ],
+    "en": "I don't need to explain how this works, do I? It's designed for self-defense.",
+    "ja": "催涙スプレーだよ……説明不要でしょ？ 一般的な護身道具だね。"
+  },
+  {
+    "ids": [
+      395
+    ],
+    "en": "These are normally used for kendo practice, but they still pack a punch.",
+    "ja": "樫の小太刀だよ。本来は剣道の練習用だよ。 威力はそれなりに高いけどね。"
+  },
+  {
+    "ids": [
+      396
+    ],
+    "en": "The next generation in self-defense technology.",
+    "ja": "スタンガンだね。 護身具としてはハイテクな部類だね。"
+  },
+  {
+    "ids": [
+      397
+    ],
+    "en": "Has more of a kick than the normal stun gun.",
+    "ja": "パワースタンガンだね。 通常のスタンガンより威力が増しているよ。"
+  },
+  {
+    "ids": [
+      398
+    ],
+    "en": "The street brawler's weapons of choice. Put them on your fists to increase the power of your punches.",
+    "ja": "メリケンサックだね。 両拳にはめてパンチのダメージを 増大させる普通のケンカ武器だよ。"
+  },
+  {
+    "ids": [
+      399
+    ],
+    "en": "Collapsible and easy to store in a purse or jacket pocket. It's good for blocking low attacks, too.",
+    "ja": "仕込み棒だね。 コンパクトに収納できる棒武器だよ。 この系統の武器は足元攻撃もガードできるよ。"
+  },
+  {
+    "ids": [
+      400
+    ],
+    "en": "The tips are Kamiyama Works extensions. Some customers like the weight distributed this way.",
+    "ja": "ロングヌンチャクです。 ワークス上山特製の先が少し長いヌンチャクだね。 こちらの重心の方が好みだって人もいるらしいね。"
+  },
+  {
+    "ids": [
+      401
+    ],
+    "en": "Supposed to be construction materials, not weapons, but they can mess someone up all the same.",
+    "ja": "ダブル角材だね。 ちゃんとした武器ではないですが 威力はそれなりにありますよ。"
+  },
+  {
+    "ids": [
+      402
+    ],
+    "en": "This blade is unmarked, but it's a tried-and-true sword made of quality steel. It won't do you wrong.",
+    "ja": "極上玉鋼の太刀だね。 無銘だけどいい鋼を使った古刀だよ。"
+  },
+  {
+    "ids": [
+      403
+    ],
+    "en": "That's a double action revolver. That means pulling the trigger both cocks the hammer and fires the gun. Well worth the price.",
+    "ja": "ダブルアクションリボルバーだね。 ちょっと値が張るけど物はいいよ。"
+  },
+  {
+    "ids": [
+      404
+    ],
+    "en": "Pretty much your garden-variety shotgun.",
+    "ja": "BROKEN M1985だね まあ……ショットガンだよ。"
+  },
+  {
+    "ids": [
+      405
+    ],
+    "en": "Can protect you against some lighter attacks.",
+    "ja": "サラシだね。 まあ、ちょっとした攻撃ならば防げるよ。"
+  },
+  {
+    "ids": [
+      406
+    ],
+    "en": "Will really help psych you up before a fight.",
+    "ja": "喧嘩サラシだね。 殴りこむ際の気合を表す物だね。 厚手で普通のよりは良いかもね。"
+  },
+  {
+    "ids": [
+      407
+    ],
+    "en": "Only for those who truly understand the dangers of the business.",
+    "ja": "侠（おとこ）のサラシだね。 任侠を理解した者が巻くという代物だよ。"
+  },
+  {
+    "ids": [
+      408
+    ],
+    "en": "Actually just an iron grill pounded into this shape. It's heavy as hell, but it'll stop bullets.",
+    "ja": "鉄板胸当てだね。銃弾に有効な防具だよ。 鉄板を打ち出して胸当てにした無骨な防具さ。"
+  },
+  {
+    "ids": [
+      409
+    ],
+    "en": "This light-weight breastplate protects against bullets and can be worn under a suit.",
+    "ja": "防弾胸当てだね。銃弾に有効な防具だ。 スーツの下に付けてもあまり目立たない形状さ。"
+  },
+  {
+    "ids": [
+      410
+    ],
+    "en": "These metallic gauntlets can be used to block bladed weapons, giving you some protection from them.",
+    "ja": "ガントレット……つまり金属製の小手だね。 装備すれば刃物がガードできるよ。"
+  },
+  {
+    "ids": [
+      411
+    ],
+    "en": "So new, it doesn't even have an official name. It's strong enough to stop even high-calibur bullets.",
+    "ja": "新素材No.XXだね。 最近うちの業界で流行りの布さ。 大口径の銃弾も通さないって言われてるよ。"
+  },
+  {
+    "ids": [
+      412
+    ],
+    "en": "This resin is extremely strong and can be used as sealant for a variety of applications, especially weapon modification.",
+    "ja": "スーパー樹脂だね。 密閉材とか様々な用途に使われている樹脂だよ。 武器補強にもよく使うね。"
+  },
+  {
+    "ids": [
+      413
+    ],
+    "en": "This spring is made of a special alloy that gives it superb durability. It's very springy, too!",
+    "ja": "合金スプリングだよ。 絶妙な金属配合バランスで高次元の丈夫さと 反発性能を兼ね備えてるよ。"
+  },
+  {
+    "ids": [
+      414
+    ],
+    "en": "This is an old suspension. It's old but made of strong metal. My business associate at Kamiyama Works brought it over.",
+    "ja": "古びたサスペンションだよ。 錆びてるけど良い金属使ってるらしいよ。 取引先のワークス上山さんが持ってきたんだ。"
+  },
+  {
+    "ids": [
+      415
+    ],
+    "en": "Basically a mini flamethrower handcrafted by Kamiyama Works.",
+    "ja": "改造ライターだね。 ワークス上山が卸してる小型火炎放射器だよ。"
+  },
+  {
+    "ids": [
+      416
+    ],
+    "en": "These are normally used for kendo practice, but they still pack a punch.",
+    "ja": "樫の木刀だね。本来は剣道の練習用だよ。 威力はそれなりに高いけどね。"
+  },
+  {
+    "ids": [
+      417
+    ],
+    "en": "A good nunchaku set for beginners to start out with.",
+    "ja": "木製ヌンチャクだね。 ごくベーシックなヌンチャクだね。 初心者はここから使うべきだね。"
+  },
+  {
+    "ids": [
+      418
+    ],
+    "en": "The street brawler's weapons of choice. Put them on your fists to increase the power of your punches.",
+    "ja": "メリケンサックだね。 両拳にはめてパンチのダメージを 増大させる普通のなケンカ武器だよ。"
+  },
+  {
+    "ids": [
+      419
+    ],
+    "en": "It's a shotgun. What more do you want?",
+    "ja": "EXPULSION S-12だね。 まあ……ショットガンだよ。"
+  },
+  {
+    "ids": [
+      420
+    ],
+    "en": "A cheap replica of a standard military issue weapon.",
+    "ja": "9ミリオートだね。 どっかの軍の制式銃の安い模造品だね。"
+  },
+  {
+    "ids": [
+      421
+    ],
+    "en": "Better against bladed weapons than a bulletproof vest.",
+    "ja": "鎖かたびらだね。 刃物に対しては防弾チョッキとかよりいいよ。"
+  },
+  {
+    "ids": [
+      422
+    ],
+    "en": "Historically worn by gamblers and is stronger than regular chain mail.",
+    "ja": "喧嘩かたびらだね。 博徒が出入りの際に身に付けたものらしいよ。 普通の鎖帷子より丈夫な物さ。"
+  },
+  {
+    "ids": [
+      423
+    ],
+    "en": "Stronger than iron, as I'm sure you know.",
+    "ja": "鋼のかたびら。 まあ鉄よりも強靭だね。あたりまえか。"
+  },
+  {
+    "ids": [
+      424
+    ],
+    "en": "Standard issue for Special Weapons and Tactics units. It holds up well against bullets.",
+    "ja": "WAT仕様アーマーだね。 某国の特殊部隊の制式品だぜ。 銃弾に対して相当の防御力があるよ。"
+  },
+  {
+    "ids": [
+      425
+    ],
+    "en": "Kamiyama told me to stock this rubber hose 'cause it's a \"guaranteed sale.\"",
+    "ja": "ゴムホースです。 ……いや、あのね、上山さんがね 「絶対売れるから置け」って言うんだよ。"
+  },
+  {
+    "ids": [
+      426
+    ],
+    "en": "All right. That comes to %s.",
+    "ja": "あ、ありがとうです…。%sです。はい。"
+  },
+  {
+    "ids": [
+      427
+    ],
+    "en": "Thoroughly covers the materials you need for making sweet defensive items and accessories.",
+    "ja": "ワ、ワークス上山の公式カタログ１巻です。 防具や装飾品を作る材料も細かく記載されてます。"
+  },
+  {
+    "ids": [
+      428
+    ],
+    "en": "Covers the materials needed for making more defensive items and accessories. People just wanted more.",
+    "ja": "ワ、ワークス上山の公式カタログ２巻です。 防具や装飾品を作る材料も細かく記載されてます。 とある業界で好評だったので第２弾作りました。"
+  },
+  {
+    "ids": [
+      429
+    ],
+    "en": "Covers the materials needed for making even more defensive items and accessories. This one's full of trade secrets.",
+    "ja": "ワ、ワークス上山の公式カタログ３巻です。 防具や装飾品を作る材料も細かく記載されてます。 うちのノウハウが丸分かりだけど作っちゃった。"
+  },
+  {
+    "ids": [
+      430
+    ],
+    "en": "Covers the materials needed for making still more defensive items and accessories. This should be my last volume.",
+    "ja": "ワ、ワークス上山の公式カタログ４巻です。 防具や装飾品を作る材料も細かく記載されてます。 今の所これでおわりにするつもり……です。"
+  },
+  {
+    "ids": [
+      431
+    ],
+    "en": "Put these classic brawlers on both fists to increase your punching power. Press <Sign:0> to do some major damage with 'em.",
+    "ja": "メリケンサックです。 両拳にはめてパンチを強化する武器ですね。 <Sign:0>ですごい攻撃ができますよ。"
+  },
+  {
+    "ids": [
+      432
+    ],
+    "en": "Fit for a real ogre's fists. Press <Sign:0> to really do some damage.",
+    "ja": "オーガナックルです。 「鬼の拳」に相応しい重厚な拳武器ですね。 <Sign:0>ですごい攻撃ができますよ。"
+  },
+  {
+    "ids": [
+      433
+    ],
+    "en": "Basically a mini flamethrower. Try not to use it for anything but self-defense.",
+    "ja": "改造ライターです。 これはもう小型の火炎放射器だね。 びっくり護身具として武器屋さんにも卸して……ます。"
+  },
+  {
+    "ids": [
+      434
+    ],
+    "en": "You can order this in magazines. They're so popular that I'm shipping them all over Japan. Just don't use it too much or they'll break.",
+    "ja": "通販のトンファーです。雑誌通販でも買える武器です。 人気があって全国に発送してます。 あんまり本格的に使うと……壊れます。"
+  },
+  {
+    "ids": [
+      435
+    ],
+    "en": "Okay, yes, this iron tonfa is made of an iron pipe, but I used durable plastic to balance it perfectly.",
+    "ja": "鉄のトンファーです。 鉄パイプを切って作っただけに見えるけど違うよ。 鉄と強化プラスチックのバランスがポイントだね。"
+  },
+  {
+    "ids": [
+      436
+    ],
+    "en": "These are best for beginners just starting out.",
+    "ja": "木製ヌンチャクです。 すごくベーシックなヌンチャクだよ。 エントリーモデルってやつだね。"
+  },
+  {
+    "ids": [
+      437
+    ],
+    "en": "I started making these pro-level sticks after Yonashiro ordered them, yep. Oh, but you won't find them at Renta's.",
+    "ja": "ダブルスティックです。 与那城さんのオーダーで作ったプロ仕様です。はい。 沖縄の蓮太の所に売ってないのが優越感だね。"
+  },
+  {
+    "ids": [
+      438
+    ],
+    "en": "This is about a Japanese sword called the Nature Blade, and I've included my own notes. Get me the materials, and I'll make you one.",
+    "ja": "花鳥風月という銘の日本刀について書かれた物です。 ボ、ボクのメモも付けてあります。 素材持って来れば現代的なヤツを作るよ。"
+  },
+  {
+    "ids": [
+      439
+    ],
+    "en": "Ooh, the Blue Journal's full of top-secret intel. Let's just say they're the secrets of a very famous person. Heh!",
+    "ja": "青の書だね……中身はナイショ。 ある有名人の秘密が書かれてるよ。 むふっむふっむふふふふふ……"
+  },
+  {
+    "ids": [
+      440
+    ],
+    "en": "Ooh, the Black Journal's full of top-secret intel. Let's just say they're the secrets of a very famous person. Heh!",
+    "ja": "黒の書だね……中身はヒミツ。 ある有名人の秘密が書かれてるよ。 くふっくふっくひひひひひ……"
+  },
+  {
+    "ids": [
+      441
+    ],
+    "en": "All right. That comes to %s.",
+    "ja": "どうも…。%sだな。"
+  },
+  {
+    "ids": [
+      442
+    ],
+    "en": "Thoroughly covers the materials you need for making sweet defensive items and accessories.",
+    "ja": "ワ、ワークス上山の公式カタログ１巻だよ。 防具や装飾品を作る材料も細かく記載されてるね。"
+  },
+  {
+    "ids": [
+      443
+    ],
+    "en": "Covers the materials needed for making more defensive items and accessories. People just wanted more.",
+    "ja": "ワ、ワークス上山の公式カタログ２巻だよ。 防具や装飾品を作る材料も細かく記載されてるね。 とある業界で好評だったので第２弾作ったよ。"
+  },
+  {
+    "ids": [
+      444
+    ],
+    "en": "Covers the materials needed for making even more defensive items and accessories. This one's full of trade secrets.",
+    "ja": "ワ、ワークス上山の公式カタログ３巻だよ。 防具や装飾品を作る材料も細かく記載されてるね。 うちのノウハウが丸分かりだけど作っちゃった。"
+  },
+  {
+    "ids": [
+      445
+    ],
+    "en": "Covers the materials needed for making still more defensive items and accessories. This should be my last volume.",
+    "ja": "ワ、ワークス上山の公式カタログ４巻だよ。 防具や装飾品を作る材料も細かく記載されてるね。 今の所これでおわりにするつもりだよ。"
+  },
+  {
+    "ids": [
+      446
+    ],
+    "en": "A blunt weapon designed for self-defense, but I wouldn't try using it in a brawl.",
+    "ja": "スラッパーだね。 非刃物武器としては一般的な護身具だね。 ケンカでは役に立たないかもね。"
+  },
+  {
+    "ids": [
+      447
+    ],
+    "en": "We used to carry a weapon called the Iron Umbrella, which was similar to this, but that... didn't end well...",
+    "ja": "仕込み棒だな。少し前まで鉄傘という武器があったけど 不評なんでやめにしたよ。 同じように扱える棒タイプの武器だね。"
+  },
+  {
+    "ids": [
+      448
+    ],
+    "en": "One of my most popular products. People love it for its compact, easy-to-carry design.",
+    "ja": "折りたたみ大金槌だよ。 最近できた主力商品……です。 コンパクトにできて持ち運びが便利なんだね。"
+  },
+  {
+    "ids": [
+      449
+    ],
+    "en": "Put these classic brawlers on both fists to increase your punching power. Press <Sign:0> to do some major damage with 'em.",
+    "ja": "メリケンサックだな。 両拳にはめてパンチを強化する武器だね。 この系統の武器は<Sign:0>ですごい攻撃ができるよ。"
+  },
+  {
+    "ids": [
+      450
+    ],
+    "en": "These things are covered in metal. You gotta have strong arms to use 'em.",
+    "ja": "剛力の鉄拳だね。 金属をたっぷり使って作ったんだよ。 使う人の腕に剛力が必要だな……"
+  },
+  {
+    "ids": [
+      451
+    ],
+    "en": "You can order this in magazines. They're so popular that I'm shipping them all over Japan. Just don't use it too much or they'll break.",
+    "ja": "通販のトンファーだよ。雑誌通販でも買える武器だね。 人気があって全国に発送してるんだ。 あんまり本格的に使うと……壊れるよ。"
+  },
+  {
+    "ids": [
+      452
+    ],
+    "en": "This tonfa is made of steel and is really durable, but it's on the heavy side, so not many people buy it.",
+    "ja": "鋼のトンファーだね。 鋼鉄製でカッチカチのトンファーだよ。 すごく丈夫だけど重いからあまり売れないね。"
+  },
+  {
+    "ids": [
+      453
+    ],
+    "en": "I extended the ends to give them a bit more reach. Some customers like the weight distribution like this.",
+    "ja": "ロングヌンチャクだよ。 ちょっと先っぽを長くしてみたんだ。 こっちの方が重心が好みってお客もいるね。"
+  },
+  {
+    "ids": [
+      454
+    ],
+    "en": "These may look like an ordinary couple of slats, but the cores have been reinforced for extra durability.",
+    "ja": "ダブル角材だよ。 ただの角材２本セットに見えるけど 芯を仕込んでちょっとだけ丈夫にしてあるよ。"
+  },
+  {
+    "ids": [
+      455
+    ],
+    "en": "Contains a killer scene detailing the 6-Finger Method you really gotta check out. It's great for weapon mods.",
+    "ja": "ＤＶＤ「ザ・カンチョーマスター２ｎｄ」だね。 オレの心の１本で、「六指拳」が見どころだね。 武器のレシピとしても最高だ。"
+  },
+  {
+    "ids": [
+      456
+    ],
+    "en": "Ooh! A collection of quiz shows from TV. Quiz shows are the best, aren't they?",
+    "ja": "ＤＶＤ「クイズ！叩いてポン！」だね。 クイズバトル番組の総集編DVDだね。 この番組、大好きなんですよ、ウフッ…ウフフ……"
+  },
+  {
+    "ids": [
+      457
+    ],
+    "en": "It's about a dude traveling Japan with a loincloth and two taiko sticks. I don't really get the appeal, but it's got good ideas for weapon mods.",
+    "ja": "ＤＶＤ「全国太鼓行脚」だね。 フンドシ１丁とバチ２本で旅する男の話だよ。 正直全く理解できないけど、いいレシピになるよ。"
+  },
+  {
+    "ids": [
+      458
+    ],
+    "en": "I've never seen a clothes hanger used like that before! Should be good for weapon mods.",
+    "ja": "ＤＶＤ「えもんかけ入門」だね。 ハ、ハンガーの基礎知識を大公開してるよ。 これは武器のレシピになるね。"
+  },
+  {
+    "ids": [
+      459
+    ],
+    "en": "This is about a Japanese sword called the Nature Blade, and I've included my own notes. Get me the materials, and I'll make you one.",
+    "ja": "花鳥風月という銘の日本刀について書かれた物だよ。 オ、オレのメモも付けてあります。 素材持って来れば現代的なヤツを作るよ。"
+  },
+  {
+    "ids": [
+      460
+    ],
+    "en": "Ooh, the White Journal's full of top-secret intel. Let's just say they're the secrets of a very famous person. Heh!",
+    "ja": "白の書だね……中身はシークレット。 ある有名人の秘密が書かれてるよ。 ふふっふふっむふふふふふ……"
+  },
+  {
+    "ids": [
+      461
+    ],
+    "en": "Ooh, the Red Journal's full of top-secret intel. Let's just say they're the secrets of a very famous person. Heh!",
+    "ja": "赤の書だね……中身はナイショ。 ある有名人の秘密が書かれてるよ。 むふっむふっむふふふふふ……"
+  },
+  {
+    "ids": [
+      462
+    ],
+    "en": "That'll be %s, sir.",
+    "ja": "ありがとう。%sです。"
+  },
+  {
+    "ids": [
+      463
+    ],
+    "en": "This tuna's still got a ton of energy. Just look at it flop around. Okinawa's got some tasty fish in its waters.",
+    "ja": "ピチピチのマグロだよ。 沖縄じゃマグロもとれるんだよ。 説明不要の、うまい魚だよな。"
+  },
+  {
+    "ids": [
+      464
+    ],
+    "en": "Gurukun is a popular fish in Okinawa. Fry it up, bake it with a bit of salt, or eat it raw. Either way, you'll love it.",
+    "ja": "活きのいいグルクンだよ。 沖縄といえばこいつだね。 唐揚げ、塩焼き、刺身、なんでもうまいよ。"
+  },
+  {
+    "ids": [
+      465
+    ],
+    "en": "This is freshly-caught abasa, which is what we here call blowfish. Most folks like to fry it up.",
+    "ja": "とれたてのアバサーだよ。 見ての通り、ハリセンボンだね。 唐揚げがメジャーな食べ方かな。"
+  },
+  {
+    "ids": [
+      466
+    ],
+    "en": "Fresh mibai, also called grouper. You want my advice? Cook it up with garlic and butter. Now that's tasty!",
+    "ja": "新鮮なミーバイだよ。 ハタだね。 ニンニクとバターで焼くと うまいよ！"
+  },
+  {
+    "ids": [
+      467
+    ],
+    "en": "This is freshly-caught irabucha, which is what we call parrot fish. Just look at those tropical colors. Tastes great with vinegar miso sauce.",
+    "ja": "とれたてのイラブチャーだよ。 この色が、実に南国らしいだろ？ 酢味噌であえたりするとうまいよ。"
+  },
+  {
+    "ids": [
+      468
+    ],
+    "en": "This fresh turban is the largest of its kind. Cut it into thin strips of sashimi, and you'll find it's tasty and crunchy.",
+    "ja": "新鮮な夜光貝だよ。 サザエの仲間では最大の貝だね。 薄く切って刺身にすると、コリコリうまいよ。"
+  },
+  {
+    "ids": [
+      469
+    ],
+    "en": "Filleted horse mackerel is great for bait.",
+    "ja": "あじの切り身だよ。 釣りのえさにいいよ。"
+  },
+  {
+    "ids": [
+      470
+    ],
+    "en": "Filleted squid makes good bait.",
+    "ja": "いかの切り身だよ。 釣りのえさにいいよ。"
+  },
+  {
+    "ids": [
+      471
+    ],
+    "en": "This shrimp makes fine bait.",
+    "ja": "まあ、えびだね。 釣りのえさにいいね。"
+  },
+  {
+    "ids": [
+      472
+    ],
+    "en": "This pickled squid makes good fishing bait.",
+    "ja": "酢漬けにしたいかだよ。 釣りのえさにいいよ。"
+  },
+  {
+    "ids": [
+      473
+    ],
+    "en": "That's %s please.",
+    "ja": "ありがとうございます。%sです。"
+  },
+  {
+    "ids": [
+      474
+    ],
+    "en": "A popular 24-pack of assorted Okinawan chinsuko cookies. They come in plain, mango, sweet potato, brown sugar, coconut, and pineapple flavors.",
+    "ja": "おきなわ屋限定ちんすこう２４個入りです。 プレーン、マンゴー、紅芋、黒糖、ココナッツ、 パインと６種類の味が楽しめる、人気商品ですよ。"
+  },
+  {
+    "ids": [
+      475
+    ],
+    "en": "A 24-pack of plain Okinawan chinsuko cookies. I hear they make good souvenirs.",
+    "ja": "沖縄土産の定番、ちんすこうのプレーン味です。 ２４個入りで、誰にでも気軽に楽しめる ベーシックな味わいです。"
+  },
+  {
+    "ids": [
+      476
+    ],
+    "en": "100％ natural shikwasa fruit juice, found only here in Okinawa. It tastes a bit like lemon.",
+    "ja": "その秘めた力が話題の「シークヮーサー」。 その天然の恵みを丸ごと搾った１００％原液です。 もちろん県産の果実を１００％使用しています。"
+  },
+  {
+    "ids": [
+      477,
+      680
+    ],
+    "en": "Shikwasa candy is a refreshing citrus candy made with all-natural ingredients. No artificial coloring.",
+    "ja": "柑橘系のさっぱりとした味わいの シークヮーサーあめです。 無添加、無着色に こだわった、天然の味わいです。"
+  },
+  {
+    "ids": [
+      478
+    ],
+    "en": "This candy is made of turmeric. It's got a pretty mellow taste, but it's a natural stimulant. No artificial ingredients or coloring.",
+    "ja": "大地が生んだ元気の源、ウコンのキャンディです。 食べやすく、素朴な味わいで、もちろん 無添加、無着色で安心して味わえます。"
+  },
+  {
+    "ids": [
+      479
+    ],
+    "en": "Okinawa's famous goya in candy form with no artificial colors or additives.",
+    "ja": "苦みが自慢のゴーヤーをキャンディにしました。 沖縄に降り注ぐ太陽の恵みをしっかり受けた ゴーヤーを無添加、無着色で味わえます。"
+  },
+  {
+    "ids": [
+      480
+    ],
+    "en": "This soba's got four distinct flavors, and all of them are distinctly Okinawan.",
+    "ja": "本場の味わいをいつでもどこでも味わいたい、 そんな声に応えた商品です。 この沖縄の味を たっぷり４食味わえます。"
+  },
+  {
+    "ids": [
+      481
+    ],
+    "en": "Okinawan soba and tender pork rib meat. The ultimate local combination.",
+    "ja": "県民食と言っても過言ではない沖縄そばと しっかりと煮込まれたソーキをセットにして しっかり楽しめる味わいの商品にしました。"
+  },
+  {
+    "ids": [
+      482
+    ],
+    "en": "Now you can take authentic Okinawan soba with you on the go. I'm sure you'll enjoy the authentic noodles and broth.",
+    "ja": "沖縄のランチと言えば沖縄そばです。 その県民食を食べやすくパックにした製品です。 歯ごたえのある麺とだし汁で本場の味をどうぞ。"
+  },
+  {
+    "ids": [
+      483
+    ],
+    "en": "Everyone loves this Okinawan original.",
+    "ja": "注目を浴びている琉球ラーメン。 その中で誕生したおきなわ屋オリジナルの製品です。"
+  },
+  {
+    "ids": [
+      484
+    ],
+    "en": "This vinegar is a byproduct of awamori's production process. It's much less sour than other vinegars, and it's rich in citric and amino acids.",
+    "ja": "オリジナルもろみ酢です。 泡盛の製造時に出来るもろみを使い クエン酸やアミノ酸を豊富に含んだ食品です。"
+  },
+  {
+    "ids": [
+      485
+    ],
+    "en": "A 500 mL bottle of mineral water that's straight from Okinawa's natural springs.",
+    "ja": "おきなわ屋のおいしい水、５００mlＰＥＴです。 沖縄の雄大な自然から汲みあげた ミネラル豊富な水です。"
+  },
+  {
+    "ids": [
+      486
+    ],
+    "en": "Nothing quenches your thirst quite like a bottle of sanpin tea.",
+    "ja": "おきなわ屋のさんぴん茶、３５０mlＰＥＴです。 さんぴん茶は、さわやかな風味で のどを潤してくれます。"
+  },
+  {
+    "ids": [
+      487
+    ],
+    "en": "A 32-pack of cookies made with real shikwasa, a tropical citrus fruit found in Okinawa.",
+    "ja": "シークヮーサークッキー３２個入りです。 南国の果実「シークヮーサー」を使用し さわやかな果実の風味が楽しめるクッキーです。"
+  },
+  {
+    "ids": [
+      488
+    ],
+    "en": "A 10-pack of mini cheesecakes made with rich cheese and shikwasa, a tropical citrus fruit found in Okinawa.",
+    "ja": "シークヮーサーチーズケーキ１０個入りです。 南国の果実「シークヮーサー」を使用し 濃厚チーズと果実の風味を楽しめるケーキです。"
+  },
+  {
+    "ids": [
+      489
+    ],
+    "en": "This vintage awamori is a blend of Kamecho Awamori and spring water from Mt. Onnadake, giving it a muted, mellow flavor.",
+    "ja": "「老麹泡盛」古酒３０度 崎山です。 恩納岳からの天然水を使い、甕貯蔵の泡盛をブレンド して熟成。 芳醇でまろやかな味わいの泡盛です。"
+  },
+  {
+    "ids": [
+      490
+    ],
+    "en": "This 22 proof awamori boasts oak barrel aromatics, vintage sweetness, and a low alcohol content. It is mild and easy to drink.",
+    "ja": "「泡盛蔵」２２度 今帰仁です。 樫樽酒の香りと古酒の甘味を２２度の低い度数で表現。 マイルドな口当たりで飲みやすい泡盛です。"
+  },
+  {
+    "ids": [
+      491
+    ],
+    "en": "This awamori has been aged for 10 years, giving it a mellow flavor and aroma only found in vintage liquors.",
+    "ja": "十年古酒「泡盛」３８度です。 十年の長期熟成で、まろやかな味・香りといった 古酒ならではの深みを味わえます。"
+  },
+  {
+    "ids": [
+      492
+    ],
+    "en": "This 25 proof awamori is refreshing and gentle on the palate. Its delicate balance of sweet and bitter notes makes it a very popular liquor.",
+    "ja": "「おきなわの海」２５度です。 クセのない すっきりとした味わいで、甘味と辛味のバランスが 絶妙な、万人に愛される口あたりの泡盛です。"
+  },
+  {
+    "ids": [
+      493
+    ],
+    "en": "This awamori is made with the pure waters of Mt. Onnadake in the town of Kin, Okinawa. It's known for its deep, sweet richness.",
+    "ja": "「泡盛蔵」２２度 崎山です。 金武町の恩納岳の豊かな水で作られた 深い甘さとコクが特徴の泡盛です。"
+  },
+  {
+    "ids": [
+      494
+    ],
+    "en": "This aged, 22 proof awamori sake goes down easy due to its low alcohol content.",
+    "ja": "「泡盛古酒」２２度です。 芳醇な古酒を低アルコール度数で実現させた泡盛です。 飲みやすいのに古酒の深みが味わえます。"
+  },
+  {
+    "ids": [
+      495
+    ],
+    "en": "This 25 proof Zampa awamori is smooth, sweet, and refreshing.",
+    "ja": "残波 ２５度です。 すっきりさわやかな甘さが特徴で 爽快感が口の中に広がる軽快な風味の泡盛です。"
+  },
+  {
+    "ids": [
+      496
+    ],
+    "en": "This 30 proof Zampa awamori is known for its intoxicating aroma and rich, refreshing taste, thanks to the black koji fungus used to brew it.",
+    "ja": "残波 ３０度です。 黒麹本来のキリッとした厚みの味わいが特徴です。 芳醇な香りとコクが調和した飽きのこない泡盛です。"
+  },
+  {
+    "ids": [
+      497
+    ],
+    "en": "This well-aged Zampa vintage boasts a mellow aroma and subtle sweetness. It's quite bold.",
+    "ja": "残波 古酒です。 長い熟成期を経て、芳醇な香りとほのかな甘みを 備えた、重厚な風味の泡盛です。"
+  },
+  {
+    "ids": [
+      498
+    ],
+    "en": "Very well, sir. That comes to %s.",
+    "ja": "かしこまりました。%sいただきます。"
+  },
+  {
+    "ids": [
+      499
+    ],
+    "en": "The strongest supplement on the market. Will fully restore your health.",
+    "ja": "タフネスインフィニティでございます。 体力最大回復ドリンクでございます。"
+  },
+  {
+    "ids": [
+      500
+    ],
+    "en": "Will fill your Heat to its maximum level. You'll be a walking inferno!",
+    "ja": "タウリナーマキシマムでございます。 ヒート最大回復ドリンクでございます。"
+  },
+  {
+    "ids": [
+      501
+    ],
+    "en": "Will rejuvenate your body and soul. And it'll restore your health and Heat to their maximum levels!",
+    "ja": "スタミナンスパークでございます。 体力とヒートが最大回復でございます。"
+  },
+  {
+    "ids": [
+      502
+    ],
+    "en": "These plastic shin guards provide light protection. They're thin, so don't expect too much.",
+    "ja": "プラスチックレガースでございます。 ちょっとした身の守りになります。 薄いものなので足払い対策にはならないです。"
+  },
+  {
+    "ids": [
+      503
+    ],
+    "en": "This black belt is special, as they say the power of its late judo master resides within. It should give you extra throwing strength.",
+    "ja": "黒帯でございます。 今は亡き柔道の達人の力が宿ると言われています。 敵を投げた時に思わず力が入るそうです。"
+  },
+  {
+    "ids": [
+      504
+    ],
+    "en": "This towel brings a sense of peace to its user, lowering their Heat.",
+    "ja": "平常心の手ぬぐいでございます。 身に付けると冷静さが保たれて ヒートを抑え込む効果があるようです。"
+  },
+  {
+    "ids": [
+      505
+    ],
+    "en": "These are steel shin guards. They'll help protect your legs from attacks.",
+    "ja": "鋼鉄レガースでございます。 足払い攻撃対策にはうってつけです。"
+  },
+  {
+    "ids": [
+      506
+    ],
+    "en": "They say if you grab someone from behind while wearing these gloves, you'll steal some of their cash. Don't ask me how it works.",
+    "ja": "怪盗のグローブでございます。 背後から相手を掴むと相手のポケットの小銭を 得られるようです。不思議ですね。"
+  },
+  {
+    "ids": [
+      507
+    ],
+    "en": "This ring increases your physical strength more and more as you get injured.",
+    "ja": "倍返しのリングでございます。 自分が肉体的に追い込まれると攻撃力が増すようです。"
+  },
+  {
+    "ids": [
+      508
+    ],
+    "en": "Equip all three Rage items at once, and a berserker rage will overwhelm you, providing you with inhuman strength.",
+    "ja": "怒りのブレスレットでございます。 ３種の「怒り」装備が揃うと怒りの力が湧いて 不退転の肉体になるようです。"
+  },
+  {
+    "ids": [
+      509
+    ],
+    "en": "A mysterious power residing in this thing somehow strengthens left-handed attacks.",
+    "ja": "サウスポーブレスでございます。 左拳の攻撃が強くなるそうです。 謎の力が秘められていますね。"
+  },
+  {
+    "ids": [
+      510
+    ],
+    "en": "Put on this ring, and you'll have people coming at you in droves for a chance to defeat the Champ.",
+    "ja": "チャンピオンの指輪でございます。 これを身に付けるとケンカが荒れるようです。 王者を倒す為に相手が躍起になるのでしょう。"
+  },
+  {
+    "ids": [
+      511
+    ],
+    "en": "Will have a healing effect if you stand calmly during a fight.",
+    "ja": "トルマリンブレスでございます。 闘いの最中に静かに立っていると 癒しの時間が訪れるそうです。"
+  },
+  {
+    "ids": [
+      512
+    ],
+    "en": "This is a photo of an old and influential yakuza. They say just carrying it will awaken the bloodlust of the people around you.",
+    "ja": "カリスマの写真でございます。 身に付けると人を惹き付ける効果があるようです。 良い人を惹き付けるとは限りませんが……"
+  },
+  {
+    "ids": [
+      513
+    ],
+    "en": "Grab onto someone with these on, and they'll have a hard time escaping your iron grip.",
+    "ja": "剛力の軍手でございます。 相手を掴む力が増してほどかれにくくなるそうです。"
+  },
+  {
+    "ids": [
+      514
+    ],
+    "en": "Grab an enemy while wearing these to sap their strength and charge your Heat up.",
+    "ja": "気吸いの手袋でございます。 掴んだ時に相手から気を抜き取るそうです。 ヒートが溜まりやすくなりますね。"
+  },
+  {
+    "ids": [
+      515
+    ],
+    "en": "I've heard that wearing the three Sacred Tree items at once will make you bulletproof.",
+    "ja": "神樹のすね当てでございます。 ３種の「神樹」を使った装備品を 身に付ければ、銃弾からの加護を得られるらしい。"
+  },
+  {
+    "ids": [
+      516
+    ],
+    "en": "This is a pendant of a lion dog, also called a Shisa. Equip all 3 Shisa items to increase your defense.",
+    "ja": "シーサーのペンダントでございます。 ３種の「シーサー」装備を揃えて身に付けると ガードが強固になるようです。"
+  },
+  {
+    "ids": [
+      517
+    ],
+    "en": "There's something I really don't like about this bloody binding. Be careful when you use it...",
+    "ja": "血染めのサラシでございます。 妖しい雰囲気をまとうサラシです。 身に付ける時は細心の注意を払ってください。"
+  },
+  {
+    "ids": [
+      518
+    ],
+    "en": "This chain mail is said to confer upon its wearer the protection of a divine dragon... or something. It's really well-made, anyway.",
+    "ja": "龍のかたびらでございます。 龍神の護りが懸かっていると噂されてます。 極上の帷子（かたびら）でございます。"
+  },
+  {
+    "ids": [
+      519
+    ],
+    "en": "This flak vest is super resistant to bullets. It's extra durable due to its special creation process.",
+    "ja": "ドラゴンプロテクターでございます。 銃弾に有効な防具でございます。 謎の製法によって作られた最高の防具の１つです。"
+  },
+  {
+    "ids": [
+      520
+    ],
+    "en": "Equip all three Rage items at once, and a berserker rage will overwhelm you, providing you with inhuman strength.",
+    "ja": "怒りの鎧でございます。 ３種の「怒り」装備が揃うと怒りの力が湧いて 不退転の肉体になるようです。"
+  },
+  {
+    "ids": [
+      521
+    ],
+    "en": "This is a belly warmer decorated with a lion dog, also called a Shisa. Equip all 3 Shisa items to increase your defense.",
+    "ja": "シーサーの腹巻きでございます。 ３種の「シーサー」装備を揃えて身に付けると ガードが強固になるとの噂でございます。"
+  },
+  {
+    "ids": [
+      522
+    ],
+    "en": "Did you know this sword is actually mentioned in ancient literature? It's referred to as a phantom sword.",
+    "ja": "鉄砲斬兼光（てっぽうぎりかねみつ）でございます。 文献でわずかに存在が確認できる幻の名刀です。"
+  },
+  {
+    "ids": [
+      523
+    ],
+    "en": "Wristbands are good for absorbing sweat, but they're not very effective at defending you from attacks.",
+    "ja": "リストバンドでございます。 防具として身に付けることはできません。 くれぐれもご注意ください。"
+  },
+  {
+    "ids": [
+      524
+    ],
+    "en": "If you're wondering why we have a block of solid brass, a customer special ordered it. He left the business, though, so it's dead stock now.",
+    "ja": "真鍮のカタマリでございます。 とある方が所望されたので置いてありますが その方も引退なさったので在庫処分で置いてあります。"
+  },
+  {
+    "ids": [
+      525
+    ],
+    "en": "They used this steel in ancient times to forge katanas.",
+    "ja": "いにしえの玉鋼でございます。 大昔に刀の素材として作られたものです。 骨董品のようなものでございます。"
+  },
+  {
+    "ids": [
+      526
+    ],
+    "en": "It might just look like an ordinary gold ball, but it's actually a gem of immeasurable value.",
+    "ja": "金色の宝玉でございます。 こちら、ただの金の玉ではございません。 人によっては代えがたい至宝だそうでございます。"
+  },
+  {
+    "ids": [
+      527
+    ],
+    "en": "Only someone highly proficient in many weapons can own this gem as proof of their skill. Many of them were left throughout the world.",
+    "ja": "武器マスタァの珠でございます。 武器を極めた者にのみ所有が許される証だ…… と、あるお方が大量に置いて行かれました。"
+  },
+  {
+    "ids": [
+      528
+    ],
+    "en": "This brooch has the Yin dragon carved into it. It's quite unique.",
+    "ja": "陰龍のブローチでございます。 「陰」を司る龍が彫り込まれたブローチです。 かなりの古さと異様な雰囲気があります……"
+  },
+  {
+    "ids": [
+      529
+    ],
+    "en": "This brooch has the Yang dragon carved into it. Seems quite mystical.",
+    "ja": "陽龍のブローチでございます。 「陽」を司る龍が彫り込まれたブローチです。 かなりの古さと異様な雰囲気があります……"
+  },
+  {
+    "ids": [
+      530
+    ],
+    "en": "People say there used to be an underground coliseum that held brutal tournaments, and this comb was awarded to the best of its combatants.",
+    "ja": "白蓮の櫛でございます。 かつて別の場で地下闘技場が開催されており、 そこで武勇を馳せたと言われているお方の櫛です。"
+  },
+  {
+    "ids": [
+      531
+    ],
+    "en": "A red dragon is carved into this brooch. It may hold some ancient power.",
+    "ja": "赤龍のブローチでございます。 赤い石に龍の文様が描かれているブローチです。 かなりの古さと異様な雰囲気があります……"
+  },
+  {
+    "ids": [
+      532
+    ],
+    "en": "This brooch has a rising dragon engraved on it. Seems to be a rather valuable antique.",
+    "ja": "昇龍のブローチでございます。 昇り龍が彫り込まれたブローチでございます。 骨董的価値が見出せそうな古さがあります。"
+  },
+  {
+    "ids": [
+      533
+    ],
+    "en": "The dragon on this brooch is the same type that's tattooed on your back. It practically oozes power. It'd be perfect for you, sir.",
+    "ja": "応龍のブローチでございます。 桐生様の背中と同じ種類の龍が描かれております。 かなりの古さと異様な雰囲気がありますが……"
+  },
+  {
+    "ids": [
+      534
+    ],
+    "en": "That'll be %s.",
+    "ja": "ありがとう。%sだよ。"
+  },
+  {
+    "ids": [
+      535
+    ],
+    "en": "The Iron Fist of Legend DVD's about some dude who only fights with brass knuckles. I heard the star can kick ass in real life.",
+    "ja": "ＤＶＤ「鉄の拳伝説」だよ。 実はメリケンサックばっかり使って闘ってるね。 ただ、主役の俳優はリアルで硬い拳らしいぜ。"
+  },
+  {
+    "ids": [
+      536
+    ],
+    "en": "The Musashi Motomiya Story is a true story about the legendary swordsman himself. Motomiya enthusiasts love this.",
+    "ja": "ＤＶＤ「実録・本宮 武」だよ。 本宮武っていう現代の剣豪の自作ビデオだね。 まあ、ある種マニアックな一本さ。"
+  },
+  {
+    "ids": [
+      537
+    ],
+    "en": "Wong Fei Sung Story, huh? Ever heard of Wong Fei Sung? He's a kung fu master from ancient times, and the DVD's about his life.",
+    "ja": "ＤＶＤ「ラスト ヘン・ホイ・オン」だよ。 ホン・ヘイ・オン知ってる？ 大昔のクンフーの達人を題材にした映画さ。"
+  },
+  {
+    "ids": [
+      538
+    ],
+    "en": "Space Ninja V: Meteor Hell is the fifth Space Ninja movie. You'll see a lot of fucked up weapons in this DVD.",
+    "ja": "ＤＶＤ「スペースニンジャマン５隕石地獄」だよ。 宇宙忍者を名乗る主人公が活躍する５作目だ。 変な武器がいっぱい出てくる映画だね。"
+  },
+  {
+    "ids": [
+      539
+    ],
+    "en": "The Yakuza Ambush DVD's a movie that shows some dirty yakuza tricks in it. If you fight fair, this isn't for you.",
+    "ja": "ＤＶＤ「不意討ち極道」だよ。 まぁ主人公のやることがすげぇ汚ぇ映画だね。 正々堂々が好きな人にはオススメできないね。"
+  },
+  {
+    "ids": [
+      540
+    ],
+    "en": "The Hammer Place DVD is a surreal movie that I can't figure out. Kind of a tear jerker, though...",
+    "ja": "ＤＶＤ「ハンマープレイス」だよ。 正直理解できないシュールな話の映画さ。 ちょっと泣ける一本だけどな。"
+  },
+  {
+    "ids": [
+      541
+    ],
+    "en": "Taiko Tales has a dude traveling Japan with nothing but a loincloth and two drumsticks. Try it out yourself. You may be enlightned.",
+    "ja": "ＤＶＤ「全国太鼓行脚」だよ。 フンドシ１丁とバチ２本で旅する男の話さ。 真似したら絶対に職質されるぜ。"
+  },
+  {
+    "ids": [
+      542
+    ],
+    "en": "The Muscle Hustle II DVD's got a ripped action star that makes the movie. It's a \"get-ripped-quick\" collector's item.",
+    "ja": "ＤＶＤ「マキシマムマッスルⅡ」だよ。 まあ、筋肉自慢の俳優の出演がウリでね。 ひたすら筋肉を鍛えるって内容の珍品さ。"
+  },
+  {
+    "ids": [
+      543
+    ],
+    "en": "The High-Noon Limbo DVD is part limbo dancing, part Western. I'd recommend it for a good laugh.",
+    "ja": "ＤＶＤ「リンボー 炎と後背筋の果てに」だよ。 リンボーダンスとウェスタンが融合したって映画だ。 大笑いしたければ観るといいよ。"
+  },
+  {
+    "ids": [
+      544
+    ],
+    "en": "The Prof. Savage II DVD's about a former tribal chief who becomes a teacher, then goes postal. Typical romantic comedy...",
+    "ja": "ＤＶＤ「族ヘッド先生２ －旅立ち－」だよ。 元ゾクのヘッドが教師になって大暴れかまして ラブコメもあるって内容だ。割とありがちな話さ。"
+  },
+  {
+    "ids": [
+      545
+    ],
+    "en": "The Chicken Champs Collection is the complete DVD set of the popular TV show. It's not airing anymore so this one sells well.",
+    "ja": "ＤＶＤ「度胸試し大全」だよ。 度胸試しで対戦する番組の総集編だね。 もう放送されてない人気番組だから結構売れるね。"
+  },
+  {
+    "ids": [
+      546
+    ],
+    "en": "Volatile Dragon is a spy flick starring a guy codenamed Dragon. He uses all kinds of weird shit for tools.",
+    "ja": "ＤＶＤ「ドラゴン一触即発」だよ。 ドラゴンてコードネームのスパイ物さ。 ま、ヘンテコな道具ばっかり使う映画だね。"
+  },
+  {
+    "ids": [
+      547
+    ],
+    "en": "This Kancho Master II DVD is the sequel to a popular flick. They say the \"6-Finger Method\" is really effective, but I don't get it.",
+    "ja": "ＤＶＤ「ザ・カンチョーマスター２ｎｄ」だよ。 好評だったやつの続編だね。 指６本の技が見どころらしいけど理解不能だね。"
+  },
+  {
+    "ids": [
+      548
+    ],
+    "en": "The Quiz Freaks DVD's got a collection of quiz shows from TV. Not really popular nowadays...",
+    "ja": "ＤＶＤ「クイズ！叩いてポン！」だよ。 クイズバトル番組の総集編DVDだね。 まあ、あんまり売れてないよ。"
+  },
+  {
+    "ids": [
+      549
+    ],
+    "en": "The Clothes Hanger Fun DVD's got some basic hanger ideas in it. Pretty boring stuff if you ask me.",
+    "ja": "ＤＶＤ「えもんかけ入門」だよ。 ハンガーの基礎知識を披露をしているっていう まあ、無駄知識が詰まったＤＶＤだね。"
+  },
+  {
+    "ids": [
+      550
+    ],
+    "en": "%s please.",
+    "ja": "ありがとね。%sだよ。"
+  },
+  {
+    "ids": [
+      551
+    ],
+    "en": "This is a plate made of platinum. Pretty rare and worth a lot.",
+    "ja": "希少性の高いプラチナで作られた皿です。 かなりの金額で引き取って貰える様です。"
+  },
+  {
+    "ids": [
+      552
+    ],
+    "en": "This plate is made of gold. It's worth its weight in... Well, it's made of gold. Need I say more?",
+    "ja": "金で作られた皿です。 かなり価値のあるものですよ。"
+  },
+  {
+    "ids": [
+      553
+    ],
+    "en": "This plate is made of silver. Only worth a fraction of a gold plate, but valuable nonetheless.",
+    "ja": "銀で作られた皿です。 結構な価値のあるものです。"
+  },
+  {
+    "ids": [
+      554
+    ],
+    "en": "A plate made of bronze. Nothing special, but it could probably fetch some decent cash.",
+    "ja": "銅で作られた皿です。 あまり高価ではないですが、それなりの価値はありますね。"
+  },
+  {
+    "ids": [
+      555
+    ],
+    "en": "This plate is made of iron. Might be more useful for beating someone over the head, but it's still worth a fistful of yen.",
+    "ja": "鉄で作られた皿です。 価値は低いですが、売れば資金にはなりますよ。"
+  },
+  {
+    "ids": [
+      556
+    ],
+    "en": "This chunk of wood is from an incredibly old, sacred tree. Some keep these for good luck.",
+    "ja": "神樹の木切れです。 すごい樹齢の木の破片ですね。 御守りにする人もいます。"
+  },
+  {
+    "ids": [
+      557
+    ],
+    "en": "Tauriner Maximum is the ultimate energy drink.",
+    "ja": "タウリナーマキシマムですね。 超精力剤ですよ。"
+  },
+  {
+    "ids": [
+      558
+    ],
+    "en": "We've had this Gambler's Binding custom made, and you won't find it anywhere else. Pretty nice, huh?",
+    "ja": "博徒のサラシですね。 ここのオリジナル景品ですよ。 シブいでしょ？"
+  },
+  {
+    "ids": [
+      559
+    ],
+    "en": "This is the Goddess of Children Amulet. I don't have to tell you what this thing's for... do I?",
+    "ja": "鬼子母神の御守りですね。 ご利益は……知ってますね？"
+  },
+  {
+    "ids": [
+      560
+    ],
+    "en": "This Blue Dragon Brooch is an antique.",
+    "ja": "蒼龍のブローチです。 骨董級のブローチですよ。"
+  },
+  {
+    "ids": [
+      561
+    ],
+    "en": "This is a gold-plated condenser, a machine part you've probably never heard of.",
+    "ja": "金メッキのバリコンです。 バリコンって知ってます？ まあ、機械のパーツですよ。"
+  },
+  {
+    "ids": [
+      562
+    ],
+    "en": "Top-quality charcoal, pure in carbon and great for making high-quality yakiniku.",
+    "ja": "高級炭ですね。 景気付けで七輪の焼肉とかにいいですよ。 炭素の純度がすごいらしいです。"
+  },
+  {
+    "ids": [
+      563
+    ],
+    "en": "This is the Demon Stone, named for the hideous face carved on it. They say it has something to do with a deity who watches over travelers.",
+    "ja": "鬼面石ですね。 鬼の凄まじい形相が描かれた石ころです。 道祖神信仰に関係するものらしいです。"
+  },
+  {
+    "ids": [
+      564
+    ],
+    "en": "Let's see. That's %s.",
+    "ja": "ありがとです。%sだよ。"
+  },
+  {
+    "ids": [
+      565
+    ],
+    "en": "This is an elegant umbrella. A lot of people who leave home without one end up regretting it, especially around this time of year.",
+    "ja": "高級傘ですね。 出たら雨だったって時に困る人が多いんですよ。"
+  },
+  {
+    "ids": [
+      566
+    ],
+    "en": "Equip all three Rage items at once, and a berserker rage will overwhelm you, providing you with inhuman strength.",
+    "ja": "怒りの護符ですね。 これを３種揃えるといいことがあるらしいですよ。 あくまでもウワサですけどね。"
+  },
+  {
+    "ids": [
+      567
+    ],
+    "en": "This Blood Brooch was appraised as a ruby. It's not that valuable, but I like the color.",
+    "ja": "血のブローチですね。鑑定に出したらルビーみたいです。 それほど高くないらしいですが 良い色だと思いますよ。"
+  },
+  {
+    "ids": [
+      568
+    ],
+    "en": "Ah, the Azure Gem. I put it here because gems add a mystical feeling to the room. How'd you like to own one?",
+    "ja": "碧色の宝玉ですね。 宝玉って妖しい響きがあるので置いてみました。 おひとついかがですか？"
+  },
+  {
+    "ids": [
+      569
+    ],
+    "en": "The irregular shape of this Baroque Pearl makes it less valuable than round pearls, but it's still of fairly good quality.",
+    "ja": "ゆがんだ真珠ですね。 球体のものよりも値は下がりますが 質は悪くないみたいですよ。"
+  },
+  {
+    "ids": [
+      570
+    ],
+    "en": "This Kamaitachi Brand Cutter is a relatively practical prize with multiple uses.",
+    "ja": "かまいたち印のカッターです。 よく切れると評判ですよ。 ちょっとした景品として用意してあります。"
+  },
+  {
+    "ids": [
+      571
+    ],
+    "en": "This unusual stone refracts light in a unique way. It's meant to be a commemorative item.",
+    "ja": "謎の輝石ですね。 妖しいまでに乱反射する輝石（きせき）です。 記念品として用意しました。"
+  },
+  {
+    "ids": [
+      572
+    ],
+    "en": "The Divine Dragon Short Sword is a top-quality blade infused with the power of the dragon.",
+    "ja": "龍神のドスです。 これは最高級のドスですね。 龍の力が宿るドスらしいです。"
+  },
+  {
+    "ids": [
+      573
+    ],
+    "en": "A malt whisky good for experts and first-timers alike.",
+    "ja": "北杜１２年です。"
+  },
+  {
+    "ids": [
+      574
+    ],
+    "en": "The father of Japanese whisky, and possibly the most popular whisky in all of Japan.",
+    "ja": "角瓶です。"
+  },
+  {
+    "ids": [
+      577
+    ],
+    "en": "A mature grape brandy with a rich, dense flavor.",
+    "ja": "ＸＯ デラックスです。"
+  },
+  {
+    "ids": [
+      578
+    ],
+    "en": "An Okinawan spirit produced at the oldest surviving distillery on the island.",
+    "ja": "琉球泡盛 美ら島です。"
+  },
+  {
+    "ids": [
+      579
+    ],
+    "en": "An Okinawan spirit with a vanilla-like aroma and a full-bodied flavor.",
+    "ja": "琉球泡盛 天龍蔵です。"
+  },
+  {
+    "ids": [
+      580
+    ],
+    "en": "A standard menu item offering the authentic taste of Kyushu tonkatsu ramen.",
+    "ja": "当店のスタンダードなメニューになります。 とんこつラーメンの本場九州の味ですよ。"
+  },
+  {
+    "ids": [
+      581
+    ],
+    "en": "Our famous tonkatsu ramen topped with tender, juicy pork belly that'll melt in your mouth.",
+    "ja": "当店自慢のとんこつラーメンに じっくり煮込んだ豚の角煮をトッピングしました。"
+  },
+  {
+    "ids": [
+      582
+    ],
+    "en": "Tasty tonkotsu ramen topped with succulent, thin slices of roast pork.",
+    "ja": "やわらかく煮込んだチャーシューを 贅沢にトッピングしたとんこつラーメンです。"
+  },
+  {
+    "ids": [
+      583
+    ],
+    "en": "This tonkatsu ramen is topped with spicy roe imported straight from Kyushu.",
+    "ja": "九州直送の明太子をたっぷり載せた とんこつラーメンになります。"
+  },
+  {
+    "ids": [
+      584
+    ],
+    "en": "Delicious tonkotsu ramen topped with a soft-boiled egg.",
+    "ja": "とんこつラーメンに、トロトロの半熟玉子を トッピングしました。"
+  },
+  {
+    "ids": [
+      585
+    ],
+    "en": "This limited salt ramen is packed with all our toppings!",
+    "ja": "ウチの自慢の具を全部乗せた、塩味のラーメンだ。"
+  },
+  {
+    "ids": [
+      586
+    ],
+    "en": "This tongue meat is popular for its unique flavor.",
+    "ja": "牛の舌になります。 独特の食感で人気がありますね。"
+  },
+  {
+    "ids": [
+      587
+    ],
+    "en": "This tongue meat from carefully selected beef is soft and rich. Enjoy!",
+    "ja": "厳選された牛からとれたタンです。 柔らかく深い味をお楽しみ下さい。"
+  },
+  {
+    "ids": [
+      588
+    ],
+    "en": "Meat from the belly of the cow. Popular for its incredibly rich flavor.",
+    "ja": "牛のバラ肉と呼ばれる部分になります。 非常に味の深い部位で人気です。"
+  },
+  {
+    "ids": [
+      589
+    ],
+    "en": "Top-grade kalbi beef taken from the choicest parts of a single cow.",
+    "ja": "一頭の牛からわずかしかとれない 部位を使った最高のカルビになります。"
+  },
+  {
+    "ids": [
+      590
+    ],
+    "en": "Beef back strap with a mild flavor and relatively low in fat.",
+    "ja": "牛の背中の部分の肉になります。 比較的脂身が少なく、さっぱりした味わいです。"
+  },
+  {
+    "ids": [
+      591
+    ],
+    "en": "Choice sirloin taken from top-grade Japanese beef. The taste is incredible.",
+    "ja": "最高ランクの和牛からとれた 味、食感共にまさに最高のロースです。"
+  },
+  {
+    "ids": [
+      592
+    ],
+    "en": "This beef skirt steak is actually considered to be entrails, but it's very popular nonetheless.",
+    "ja": "牛の横隔膜の肉になります。 モツに分類されますが、人気の高い部位です。"
+  },
+  {
+    "ids": [
+      593
+    ],
+    "en": "Harami taken from top grade Japanese beef. An incredible treat for your tastebuds.",
+    "ja": "特上の和牛からとれたハラミです。 当店自慢の味をご堪能下さい。"
+  },
+  {
+    "ids": [
+      594
+    ],
+    "en": "Fresh liver cut up into raw strips with a delicious sesame-based sauce.",
+    "ja": "新鮮なレバーの刺身です。 ごま油ベースのたれでお楽しみ下さい。"
+  },
+  {
+    "ids": [
+      595
+    ],
+    "en": "Chopped up, juicy large intestine that's to die for.",
+    "ja": "テッチャンと呼ばれる、大腸にあたる部位です。 したたるほどの脂がやみつきになりますよ。"
+  },
+  {
+    "ids": [
+      596
+    ],
+    "en": "A serving of succulent seafood, such as shrimp, scallops, and squid.",
+    "ja": "海老やホタテ、イカなどの 海産物の盛り合わせになります。"
+  },
+  {
+    "ids": [
+      597
+    ],
+    "en": "Kimchi made from Chinese cabbage, cucumbers, daikon, and more in this tantalizing combo dish.",
+    "ja": "白菜のキムチやカクテキ、オイキムチなど あらゆるキムチの盛り合わせになります。"
+  },
+  {
+    "ids": [
+      598
+    ],
+    "en": "Eat it up with our salty sweet gochujang sauce. Delicious when roasted to a golden brown.",
+    "ja": "当店独自のコチジャンでお召し上がり下さい。 焦げ目の香ばしさがたまりませんよ。"
+  },
+  {
+    "ids": [
+      599
+    ],
+    "en": "Spicy beef soup and rice is one of our house specialties.",
+    "ja": "辛目の牛スープで作った雑炊になります。 当店自慢のスープで煮込んだ自信作です。"
+  },
+  {
+    "ids": [
+      600
+    ],
+    "en": "This is the most uncommon portion of sirloin you'll ever find.",
+    "ja": "ロースの中でも最も希少といわれる部位です。"
+  },
+  {
+    "ids": [
+      601,
+      677
+    ],
+    "en": "I take special pride in our egg sushi. It's simple, but they say you can determine the quality of an entire shop based only on how their egg is cooked!",
+    "ja": "玉子を食えば、その店の握りの味がわかるってなぁ。 もちろん玉子にもぬかりはねぇ。"
+  },
+  {
+    "ids": [
+      602
+    ],
+    "en": "This roll is filled with cucumbers, a favorite food of a mythical turtle-like creature called the Kappa. Hence, kappamaki!",
+    "ja": "なんでかっぱ巻きって言うかって？ 「きゅうり」がカッパの好物だからだ。"
+  },
+  {
+    "ids": [
+      603
+    ],
+    "en": "There's many kinds of tuna out there, but this happens to be my top-grade bluefin tuna.",
+    "ja": "マグロと言ってもその種類はいろいろあるんでぇ。 うちは最高級のクロマグロでぇ。"
+  },
+  {
+    "ids": [
+      604
+    ],
+    "en": "Unbelievably fresh! This tender, sweet shrimp will melt in your mouth.",
+    "ja": "鮮度抜群！ ぷりっぷりでとろりとした 最高の甘えびでぇ。"
+  },
+  {
+    "ids": [
+      605
+    ],
+    "en": "Greenland and arrowtooth halibut don't cut it. This is a special cut of olive flounder.",
+    "ja": "カラスガレイやアブラガレイは邪道だな。 えんがわと言えば平目だ。"
+  },
+  {
+    "ids": [
+      606
+    ],
+    "en": "My whelk has the best texture around! It's a summer delicacy but tastes great all year round.",
+    "ja": "うちのつぶ貝は歯ざわり最高でぇ！ 旬は夏だが今も美味い。磯の香りがたまらねぇ。"
+  },
+  {
+    "ids": [
+      607
+    ],
+    "en": "This octopus is from Akashi. The more you chew it, the better it tastes. That's proof of quality.",
+    "ja": "明石のタコでぇ。 歯ごたえも最高、ぷりぷりだ。 噛めば噛むほどに味がでるのは極上品の証拠だ。"
+  },
+  {
+    "ids": [
+      608
+    ],
+    "en": "Most amberjack comes from hatcheries these days, but mine is straight from the ocean.",
+    "ja": "最近は養殖がほとんどだが、うちは天然のかんぱち でぇ。身がキュッと締まっててうまい。"
+  },
+  {
+    "ids": [
+      609
+    ],
+    "en": "Yellowtail's in season, and ours is all-natural of course. Truly an oily masterpiece.",
+    "ja": "旬のネタでぇ。 もちろんうちは天然の寒ブリだ。 脂がしっかりとのった絶品でぇ。"
+  },
+  {
+    "ids": [
+      610
+    ],
+    "en": "Hirame, AKA olive flounder, is right in season. And ours is all-natural.",
+    "ja": "この季節、美味しい魚と言えば平目だろ。 もちろん天然だ。"
+  },
+  {
+    "ids": [
+      611
+    ],
+    "en": "The choicest of all horse mackerel, a summer fish best eaten as sashimi.",
+    "ja": "アジ類の王様、しまあじだ！ 旬は夏だが、すしか刺身で食うのが一番だ。"
+  },
+  {
+    "ids": [
+      612
+    ],
+    "en": "This golden-eye snapper was freshly caught early this morning. It's an oily masterpiece!",
+    "ja": "今が脂ものってて、もっとも旨い。 今朝獲れたてで新鮮だ。"
+  },
+  {
+    "ids": [
+      613
+    ],
+    "en": "Can you tell natural and artificial salmon roe apart? This here's the best in the industry.",
+    "ja": "あんた、天然と人工のいくらが見分けつくかぃ？ うちは沖獲りの最高級品だ。"
+  },
+  {
+    "ids": [
+      614
+    ],
+    "en": "Did you know that red clams have red blood? Oh, and apparently legends speak of a red clam goddess named Princess Kisagahi.",
+    "ja": "知ってるか？ 赤貝の血は赤いんだ。古事記には キサガヒヒメっていう赤貝の女神がいるんだぜ。"
+  },
+  {
+    "ids": [
+      615
+    ],
+    "en": "This is the richest meat from my top-grade bluefin tuna. It'll melt in your mouth.",
+    "ja": "最高級天然クロマグロの大トロだ。 文字通り、舌がとろけるぜ。"
+  },
+  {
+    "ids": [
+      616
+    ],
+    "en": "This is top-grade abalone right here. Discount hunters had best look elsewhere.",
+    "ja": "最高級のネタといえばこれだな。 貧乏人は手をだすんじゃねぇ。"
+  },
+  {
+    "ids": [
+      617
+    ],
+    "en": "Top-grade sea urchin straight from Numazu Port.",
+    "ja": "沼津港直送の極上物のうにだ。"
+  },
+  {
+    "ids": [
+      618
+    ],
+    "en": "This is a dish that workers never get tired of even if it's eaten every day.",
+    "ja": "俺たち職人が毎日食べても飽きない品でぇ。"
+  },
+  {
+    "ids": [
+      619
+    ],
+    "en": "My famous soba. It doesn't get any better than this.",
+    "ja": "うちの自慢のそばですよ。 このダシは他じゃ味わえないよ。"
+  },
+  {
+    "ids": [
+      620
+    ],
+    "en": "Made with pig's feet simmered for half a day. This goes great with Okinawan soba.",
+    "ja": "コトコト半日煮込んだ豚足入りだよ。 これが沖縄そばに合うんだ。 うん。"
+  },
+  {
+    "ids": [
+      621
+    ],
+    "en": "Tasty Okinawan noodles and tender pork ribs go great together.",
+    "ja": "ソーキってのは、豚のあばらの肉だね。 軟骨までトロトロの肉が、沖縄そばに合うんだ。"
+  },
+  {
+    "ids": [
+      622
+    ],
+    "en": "Okinawan soba noodles with rafute, cubes of glazed pork belly that melt in your mouth.",
+    "ja": "ラフテーってのは皮付きの豚バラ肉だよ。 とろける脂身が、沖縄そばに合うんだ。"
+  },
+  {
+    "ids": [
+      623
+    ],
+    "en": "Fresh shrimp glazed in spicy cocktail sauce and served over lettuce.",
+    "ja": "シュリンプ カクテルです。 レタスの上にのせた新鮮な海老を ピリッとしたカクテルソースでお召し上がり下さい。"
+  },
+  {
+    "ids": [
+      624
+    ],
+    "en": "A connoisseur's delight, with herb butter and fine white wine.",
+    "ja": "エスカルゴ ア ラ サムズです。 特製香草入りバターとワインで調理します。"
+  },
+  {
+    "ids": [
+      625
+    ],
+    "en": "A medium, juicy tenderloin.",
+    "ja": "テンダーロインステーキのサムズカットです。 当店定番のミディアムサイズのステーキです。"
+  },
+  {
+    "ids": [
+      626
+    ],
+    "en": "A large, juicy tenderloin grilled to perfection.",
+    "ja": "テンダーロインステーキのマウイカットです。 ボリューム満点のラージサイズのステーキです。"
+  },
+  {
+    "ids": [
+      627
+    ],
+    "en": "Teppan-yaki style lobster and tenderloin steak cooked right at your table. The sizzle and incredible smell will make your mouth water.",
+    "ja": "伊勢海老＆テンダーロインステーキです。 対面式の鉄板の上で調理するステーキとシーフードの 音と香りが、たまらなく食欲をそそります。"
+  },
+  {
+    "ids": [
+      628
+    ],
+    "en": "Fresh scallops and prawns cooked on a hot grill right at your table. The exciting sizzle and aroma is sure to make your mouth water.",
+    "ja": "新鮮なホタテ貝柱と車海老です。 対面式の鉄板の上で調理するシーフードの 音と香りが、たまらなく食欲をそそります。"
+  },
+  {
+    "ids": [
+      629
+    ],
+    "en": "Includes a tropical fruit dish, shrimp cocktail, and Sam's Cut sirloin steak.",
+    "ja": "デラックスコースディナーのコース１です。 トロピカルディッシュ、シュリンプ カクテル サーロイン ステーキサムズカットのコースです。"
+  },
+  {
+    "ids": [
+      630
+    ],
+    "en": "Includes a tropical fruit dish, shrimp cocktail, lobster, and tenderloin steak.",
+    "ja": "デラックスコースディナーのコース２です。 トロピカルディッシュ、シュリンプ カクテル 伊勢海老＆テンダーロインステーキのコースです。"
+  },
+  {
+    "ids": [
+      631
+    ],
+    "en": "A large, juicy tenderloin grilled to perfection.",
+    "ja": "テンダーロインステーキのアンカーカットです。 ボリューム満点のラージサイズのステーキです。"
+  },
+  {
+    "ids": [
+      632
+    ],
+    "en": "This stir-fry's made with goya, tofu, and eggs. We call it champloo, which means \"something mixed\" in the Okinawan language.",
+    "ja": "ゴーヤーチャンプルーですね。 沖縄のゴーヤー、豆腐と卵を炒めたものです。 チャンプルーとはごちゃ混ぜの意味です。"
+  },
+  {
+    "ids": [
+      633
+    ],
+    "en": "Pig's ears with a crunchy texture. These go great with awamori, the local spirit.",
+    "ja": "ミミガーですね。 豚の耳の肉です。 コリコリとした食感が 泡盛にとてもよくあいます。"
+  },
+  {
+    "ids": [
+      634
+    ],
+    "en": "Sea grapes are actually a type of seaweed found in Okinawan waters. They burst open in your mouth for a salty sea flavor.",
+    "ja": "海ぶどうですね。 沖縄の海に生息する海草です。 つぶが口のなかではじける食感はクセになります。"
+  },
+  {
+    "ids": [
+      635
+    ],
+    "en": "These pig's feet are thoroughly boiled and contain lots of collagen, making them quite the delicacy.",
+    "ja": "テビチですね。 豚足をこってり煮込んだ料理です。 もちろんコラーゲンたっぷりで、美容にいいですよ。"
+  },
+  {
+    "ids": [
+      636
+    ],
+    "en": "This delicious peanut tofu is sure to stimulate your appetite.",
+    "ja": "ジーマミー豆腐です。 ジーマミーとはピーナッツの事です。 その風味が実に食欲を刺激します。"
+  },
+  {
+    "ids": [
+      637
+    ],
+    "en": "These island scallions were grown in Okinawa and are similar to green onions. They go great with sake.",
+    "ja": "島らっきょうです。 沖縄特産のらっきょうで、風味がネギに近く 酒のつまみとして最高ですよ。"
+  },
+  {
+    "ids": [
+      638
+    ],
+    "en": "These glazed cubes of pork belly are called rafute by the locals and are considered an Okinawan delicacy.",
+    "ja": "ラフテーです。 豚の三枚肉を、トロトロになるまで煮込んだ 沖縄風の豚の角煮です。"
+  },
+  {
+    "ids": [
+      639
+    ],
+    "en": "Gurukun is the definitive fish of Okinawa and tastes great fried. Eat it while it's hot.",
+    "ja": "グルクンの唐揚げ 沖縄を代表する魚といえばグルクンですね。 揚げたてを冷めないうちにどうぞ。"
+  },
+  {
+    "ids": [
+      640
+    ],
+    "en": "Our sashimi platter is filled with tasty fish that are representative of Okinawa, such as turban, irabucha, and gurukun.",
+    "ja": "刺身盛り合わせです。 夜光貝、イラブチャー、グルクンなどの 沖縄を代表する魚介をお楽しみ下さい。"
+  },
+  {
+    "ids": [
+      641
+    ],
+    "en": "This is 30 proof Zampa vintage awamori with a rich, full-bodied flavor.",
+    "ja": "残波 海の彩 ３０度です。 しっかりした重量感があり、まろやかさ、コク、 旨みの３拍子揃った古酒です。"
+  },
+  {
+    "ids": [
+      642
+    ],
+    "en": "Refreshing, locally drawn water.",
+    "ja": "地元で採水したおいしい水だよ。"
+  },
+  {
+    "ids": [
+      643
+    ],
+    "en": "Tasty local salt.",
+    "ja": "地元でつくったおいしい塩だよ。"
+  },
+  {
+    "ids": [
+      644
+    ],
+    "en": "Tasty local sugar.",
+    "ja": "地元でつくったおいしい砂糖だよ。"
+  },
+  {
+    "ids": [
+      645
+    ],
+    "en": "Tasty local brown sugar.",
+    "ja": "地元でつくったおいしい黒砂糖だよ。"
+  },
+  {
+    "ids": [
+      646
+    ],
+    "en": "Tasty local sugar cane.",
+    "ja": "地元でとれたさとうきびだよ。"
+  },
+  {
+    "ids": [
+      647
+    ],
+    "en": "Fresh, locally grown bitter melon.",
+    "ja": "地元でとれた新鮮なにがうりだよ。"
+  },
+  {
+    "ids": [
+      648
+    ],
+    "en": "Delicious bananas imported from the Philippines.",
+    "ja": "フィリピン産のおいしいバナナだよ。"
+  },
+  {
+    "ids": [
+      649
+    ],
+    "en": "Freshly picked, local aloe.",
+    "ja": "地元でとれた新鮮なアロエだよ。"
+  },
+  {
+    "ids": [
+      650
+    ],
+    "en": "Fresh island carrots.",
+    "ja": "地元でとれた新鮮な島ニンジンだよ。"
+  },
+  {
+    "ids": [
+      651
+    ],
+    "en": "A fresh, locally produced egg.",
+    "ja": "地元でとれた新鮮な卵だよ。"
+  },
+  {
+    "ids": [
+      652
+    ],
+    "en": "Delicious peanuts from Chiba.",
+    "ja": "千葉県産のおいしい落花生だよ。"
+  },
+  {
+    "ids": [
+      653
+    ],
+    "en": "Hot peppers imported from China.",
+    "ja": "中国産のいい唐辛子だよ。"
+  },
+  {
+    "ids": [
+      654
+    ],
+    "en": "Our special shikwasa is pretty sour.",
+    "ja": "特産のす～っぱいシークヮーサーだよ。"
+  },
+  {
+    "ids": [
+      655
+    ],
+    "en": "These signature island bananas are nice and sweet.",
+    "ja": "特産の甘くてお～いしい島バナナだよ。"
+  },
+  {
+    "ids": [
+      656
+    ],
+    "en": "A locally grown, sour lemon.",
+    "ja": "地元でとれたすっぱいレモンだよ。"
+  },
+  {
+    "ids": [
+      657
+    ],
+    "en": "This set includes a regular Smile Burger, fries, and a drink. Made to go.",
+    "ja": "当店のスタンダード、スマイルバーガーと ポテト、ドリンクのセット、テイクアウト用です。"
+  },
+  {
+    "ids": [
+      658
+    ],
+    "en": "This set comes with a Smile Cheeseburger, fries, and a drink. Made to go.",
+    "ja": "とろけるチーズの美味しさ、スマイルチーズバーガーと ポテト、ドリンクのセット、テイクアウト用です。"
+  },
+  {
+    "ids": [
+      659
+    ],
+    "en": "A Teriyaki Smile Burger with special sauce, fries, and a drink. Made to go.",
+    "ja": "自慢のソース、てりやきスマイルバーガーと ポテト、ドリンクのセット、テイクアウト用です。"
+  },
+  {
+    "ids": [
+      660
+    ],
+    "en": "As advertised, a King Smile Burger, fries, and a drink come with this set. Made to go.",
+    "ja": "当店の看板メニュー、キングスマイルバーガーと ポテト、ドリンクのセット、テイクアウト用です。"
+  },
+  {
+    "ids": [
+      661
+    ],
+    "en": "A tasty Tuna Burger with a unique texture. Fries and a drink come with this set. Made to go.",
+    "ja": "変わった食感がおいしいマグロバーガーと ポテト、ドリンクのセット、テイクアウト用です。"
+  },
+  {
+    "ids": [
+      662
+    ],
+    "en": "A tender, stewed pork burger with fries and a drink. Made to go.",
+    "ja": "よく煮込んだ絶品の豚肉を挟み込んだ 角煮バーガーとポテト、ドリンクのセット、 テイクアウト用です。"
+  },
+  {
+    "ids": [
+      663
+    ],
+    "en": "A Smile Shake made with fresh milk. Sure to put a smile on anyone's face and ready to take anywhere.",
+    "ja": "スマイルシェイク単品、テイクアウト用です。 新鮮なミルクをふんだんにつかっています。"
+  },
+  {
+    "ids": [
+      664
+    ],
+    "en": "The golden-fried standard of french fries, served with a smile and ready to take anywhere.",
+    "ja": "スマイルポテト、テイクアウト用です。 カリカリに揚げた、あつあつのポテトです。"
+  },
+  {
+    "ids": [
+      665,
+      672
+    ],
+    "en": "Eight beef patties on a single burger to go. This is our finest item.",
+    "ja": "ビーフパティを８枚重ねにした、当店自慢のメニュー テイクアウト用です。"
+  },
+  {
+    "ids": [
+      666
+    ],
+    "en": "A distinctly Okinawan Goya Burger Set. The slight bitterness is addictive. Made to go.",
+    "ja": "ほのかな苦みが病みつきになる ゴーヤーバーガーと、ポテト、ドリンクのセット、 テイクアウト用です。"
+  },
+  {
+    "ids": [
+      667
+    ],
+    "en": "A distinctly Okinawan Soki Burger Set. The tender pork ribs transform this burger into something amazing. Made to go.",
+    "ja": "トロトロに煮込んだ豚肉がたまらない ソーキバーガーと、ポテト、ドリンクのセット、 テイクアウト用です。"
+  },
+  {
+    "ids": [
+      668
+    ],
+    "en": "A Pig's Feet Burger set containing top-quality gelatin. Made to go.",
+    "ja": "豚足のゼラチン質が絶妙な食感の テビチバーガーと、ポテト、ドリンクのセット、 テイクアウト用です。"
+  },
+  {
+    "ids": [
+      669
+    ],
+    "en": "The sea grapes pop in your mouth, making a unique and flavorful experience. Made to go.",
+    "ja": "海ぶどうのプチプチした喉ごしがクセになる 海ぶどうシェイク、テイクアウト用です。"
+  },
+  {
+    "ids": [
+      670
+    ],
+    "en": "A sweet potato shake made with real Okinawan sweet potatoes. Made to go.",
+    "ja": "沖縄名産の紅芋をふんだんに使った 紅芋シェイク、テイクアウト用です。"
+  },
+  {
+    "ids": [
+      671
+    ],
+    "en": "Thinly sliced, crispy-fried pig's ears. Made to go.",
+    "ja": "豚の耳の細切りをカラっと揚げた フライドミミガー、テイクアウト用です。"
+  },
+  {
+    "ids": [
+      673
+    ],
+    "en": "More women are starting to drink this lately.",
+    "ja": "タウリナーです。 最近は女の子も飲みますよ。"
+  },
+  {
+    "ids": [
+      674
+    ],
+    "en": "The seaweed rice ball's one of our regular products.",
+    "ja": "昆布おにぎりです。 おにぎりの定番ですね。"
+  },
+  {
+    "ids": [
+      678
+    ],
+    "en": "The colorful, metallic design of this heart bracelet is the main selling point. How about buying it as a gift for your woman?",
+    "ja": "ハートブレスレットです。 カラフルでメタリックなデザインが人気です。 女の子へのプレゼントに如何でしょう？"
+  },
+  {
+    "ids": [
+      679
+    ],
+    "en": "A great way to pep up when you're dog tired.",
+    "ja": "タウリナー＋です。 疲れたときにはこれがおすすめですよ。"
+  }
+]

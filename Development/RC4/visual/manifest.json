@@ -1,0 +1,288 @@
+{
+  "version": "RC4 visual working candidate — background rebuilt from originals, not release",
+  "exe": "8d0ff71602c497dbb07b007c136a2c3ac69e34d3f4bb6e9dbffd451e146bc00b",
+  "scope": "Фон стартовой рекомендации; 25 миниатюр меню просмотра сцен; одна подпись объекта. Реальная игра NOT TESTED.",
+  "targets": [
+    {
+      "path": "data/2d/first_load_picture_en.par",
+      "variants": [
+        {
+          "kind": "members",
+          "source_size": 15480832,
+          "before": "ee66fa77434c7383b9b5714f7997cdb12f37fe42aa51b85e4208eaa9e0543da6",
+          "after": "ea15282876ce8f8dd0026352b702a1c7cbf84d5b2761e99766fb2b3b675fdb32",
+          "members": [
+            {
+              "name": "./firstload_yakuza_pad.dds",
+              "before": "1befc1b1c8552db1688632303746e0ecdb3a98458036d21dae7d267d08312164",
+              "after": "1dfa09979f205f21dc1b1973cd7935333acd1e6ea1f6d824c10c789dcceb1986",
+              "flags": 0,
+              "length": 8388736,
+              "size": 8388736,
+              "payload": "payload/firstload_yakuza_pad.dds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "data/2d/cse_en.par",
+      "variants": [
+        {
+          "kind": "members",
+          "source_size": 478058496,
+          "before": "7938896f7b7dc114cc37e1f9114f5dda0e42a9c3ebb33687a939ec44248c2589",
+          "after": "798691fec18ad16724f65c8e63e8fc8cbc0fb1b9441b038b8b5cad61eabe577b",
+          "members": [
+            {
+              "name": "./movie/c40_0001.dds",
+              "before": "46aea90dd1079917d032947dfb71a2b5c0620812b3a1ac4f8ee048beb1f8311a",
+              "after": "85fef4d194de75d69a95f7c7d046b9d8a0c113c8e9101a5843481cafc0671bc8",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/c40_0001.dds"
+            },
+            {
+              "name": "./movie/c_40_0001.dds",
+              "before": "46aea90dd1079917d032947dfb71a2b5c0620812b3a1ac4f8ee048beb1f8311a",
+              "after": "85fef4d194de75d69a95f7c7d046b9d8a0c113c8e9101a5843481cafc0671bc8",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/c_40_0001.dds"
+            },
+            {
+              "name": "./movie/t00.dds",
+              "before": "e7c68f9bd6aca8c561428044eebcae360131046d750e1738043b8b3fceb615fc",
+              "after": "f960cf760fbf16ee23aeadc1a88f8bec931af3e803eb862cd11d2d22be52cdf7",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t00.dds"
+            },
+            {
+              "name": "./movie/t01.dds",
+              "before": "ac03b58a191c955670d8b9769e00c76d8c09c5f0c1829a19fc5331d8c81f275e",
+              "after": "1b16aa5ebacdf25ae8385b9899a4ab5cf25c417bea7601a4d98a56a0a62575b9",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t01.dds"
+            },
+            {
+              "name": "./movie/t02.dds",
+              "before": "c390193397d81d020c5271b3128be9f2689f6d816832fc87504a7af60b98ee9c",
+              "after": "80664e9600935cd3ac5e8a01ecb89311a21a207239483d7b981b6ec90e90312f",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t02.dds"
+            },
+            {
+              "name": "./movie/t03.dds",
+              "before": "a4d2f0a1237fcfb93cdd927a56731e616d8fefe83edd769c99a7dae66539c8ca",
+              "after": "5090c0be44dd105a23a782554edeba3f81b3cd9eb5a8cb91ef6450e0bb125fd4",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t03.dds"
+            },
+            {
+              "name": "./movie/t04.dds",
+              "before": "375f53347b387706575cc23eaee2df209ca3a0ab61dfd8ec902edd64139f914f",
+              "after": "e5406784b6d94cb1357e6b057c94bf84053433b8562c5af75b8f88cbee6fae36",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t04.dds"
+            },
+            {
+              "name": "./movie/t05.dds",
+              "before": "fb6d86ec818f602a3972e2d74b609c12aad070437a36b0a962a17dec0f6230aa",
+              "after": "ee4bd839b19812447341d172896d74f505c6fedd6a5584f438d27b288c63a0e4",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t05.dds"
+            },
+            {
+              "name": "./movie/t06.dds",
+              "before": "6d658a7e00dc9ed9a89c2a0ab66ceb20e4697b14db615db6869a30d56e5c2777",
+              "after": "37f10567f678efe8ac3452bc25fcc4501a97d0ee3338f1bcde4152bb83bb6228",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t06.dds"
+            },
+            {
+              "name": "./movie/t07.dds",
+              "before": "96cb523b884aa59a78a4d7fb4b9f60e702cfb0998d70b6adbc122b60977334f1",
+              "after": "b3951b14a03b2b1251faa5505e5a272177e8c3eb79357fa6206fcd701fdb2bd4",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t07.dds"
+            },
+            {
+              "name": "./movie/t08.dds",
+              "before": "3f7e4a87383ea7229e22005a6701492aa1f85736581a8fa6bd4cb400523a1d00",
+              "after": "8699378279f9afa0c207679eb9df82103b2719c0885d10f89de7aff72173eb9d",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t08.dds"
+            },
+            {
+              "name": "./movie/t09.dds",
+              "before": "ec0d0edd3c2a6d256e2bb94c27e490a4a64339c1af523983f17ff5d0a6b82361",
+              "after": "0234a1a30a91263ff6221f52ca83c4a0436cb3f6bff05a18aef0d00fcd8bfc5e",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t09.dds"
+            },
+            {
+              "name": "./movie/t10.dds",
+              "before": "ee30f97bc4882b836eb0b25e49ec154b54daf72e42906b0cfedbf2d7719e0bb4",
+              "after": "1ccd331ef86bc6aa1ae57ab033a9c03857bd06bd722bd70872bec83b411a2c1a",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t10.dds"
+            },
+            {
+              "name": "./movie/t11.dds",
+              "before": "0eff1955682e62b44279c02d1e55b0c1ddb8f1b9fda31c9d89de7acff04f8ced",
+              "after": "3ee693ef2a8d0e7d6abb10ea65e1ab0273249874ddad4db4d4c711b661f096f0",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t11.dds"
+            },
+            {
+              "name": "./movie/t12.dds",
+              "before": "f2418b35365cd95d5c2e90bd0804454bdd07f505b2de83c8ba151c22f822d1a8",
+              "after": "01b5f24d91660ea70129b562f0c5a2ad8fbc1d4a97eb6a1990d7cae7e6d86540",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t12.dds"
+            },
+            {
+              "name": "./movie/t20.dds",
+              "before": "2a3204dd454a9b459271b927ece91d422fc750dc0c235da27f0445a08e7b7c15",
+              "after": "77d95df4767f82eab19a53b91f9cf3e8612d7d9695db887a16fff1825edb4ea3",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t20.dds"
+            },
+            {
+              "name": "./movie/t21.dds",
+              "before": "d7180475c123c816d0c56c96a05338bf898248e55d1ba1b7a9259bf849197676",
+              "after": "9fd60d402cb0bc3ae51446b7f3c333f6fe283de6a1d632aaa600320d5df9e0ec",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t21.dds"
+            },
+            {
+              "name": "./movie/t22.dds",
+              "before": "19d81d11bf8478f93556da68cb48440e02a59fe2bb54b44fbcfdb54a1ee81225",
+              "after": "261a0b214374f6b528c5686c0b6ddbc9e2b3f6f434c285c15bd172b184401ed0",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t22.dds"
+            },
+            {
+              "name": "./movie/t23.dds",
+              "before": "757d77bb694234a0a80f3573d70832b1954f95a05c55fc9dae76a714e90d6870",
+              "after": "057af56060bf76264465c4adb5509e851b8630a54df96bd1615bee28576969dc",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t23.dds"
+            },
+            {
+              "name": "./movie/t24.dds",
+              "before": "001354a60c746a63b2dea212f04b22d9abf443a37fb0788d85b83744cd826894",
+              "after": "b02691d8cc4287a678c1dd88a17ab10984fb31e5b808ba7236c8c552300a26ee",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t24.dds"
+            },
+            {
+              "name": "./movie/t25.dds",
+              "before": "d9e30da1217cbcc4e7ed7474c1340e1be349740a6d65c5bf5395223413fe8f43",
+              "after": "b1a1bd7211bc3d3ad731b1b3f0063272d41f114b44c6277bfe7cce19d0a18abf",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t25.dds"
+            },
+            {
+              "name": "./movie/t26.dds",
+              "before": "446f05f39091a36f814608da984f1ffaf9db9bf5e9ccd1f7351ac8538adb0ac4",
+              "after": "f9ceabc3c647539e4d6453132e023cc00e0ba20be785b2888bc13ec6ca517029",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t26.dds"
+            },
+            {
+              "name": "./movie/t27.dds",
+              "before": "e9e4c728136f1e02aa578b7eb34b436eca7fc96a89338ffe39473960c8c6bcd2",
+              "after": "57fc13efe45ab7464e4b3f3d614d548a4df37052db8279d2583d72dc944b7357",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t27.dds"
+            },
+            {
+              "name": "./movie/t28.dds",
+              "before": "4862244f70ab9a319dab347cb5588879619089773feacdba2eaf10c8e29321f1",
+              "after": "57e35039a60044b7fb353e4a3d98c0e0b4d2d3a9da800c22fee1a99ccf2819f3",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t28.dds"
+            },
+            {
+              "name": "./movie/t40.dds",
+              "before": "46aea90dd1079917d032947dfb71a2b5c0620812b3a1ac4f8ee048beb1f8311a",
+              "after": "85fef4d194de75d69a95f7c7d046b9d8a0c113c8e9101a5843481cafc0671bc8",
+              "flags": 0,
+              "length": 16512,
+              "size": 16512,
+              "payload": "payload/t40.dds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "data/db.ogre3/en/middle_file_reactive_obj_name.bin",
+      "variants": [
+        {
+          "kind": "delta",
+          "before": "957bda85d1a481da699aa612ef0e39d65b5e6b775f911c97b4bc9c358774f6a7",
+          "after": "b7cf193cdd5e8badf7c51858cd4d88d2828d15428463cd9eb1774704e15927aa",
+          "source_size": 137929,
+          "target_size": 137955,
+          "payload": "payload/middle_file_reactive_obj_name.bin",
+          "literal_size": 137955,
+          "literal_sha": "b7cf193cdd5e8badf7c51858cd4d88d2828d15428463cd9eb1774704e15927aa",
+          "ops": [
+            [
+              "data",
+              137955
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

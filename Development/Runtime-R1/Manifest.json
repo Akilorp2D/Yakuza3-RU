@@ -1,0 +1,28 @@
+{
+  "version": "YuiRuntime R1",
+  "files": {
+    "Install-Yui-Yakuza3-Runtime.ps1": "2cfcba53eba8900966a402ffdd765f2352c47db76a6e489d2078b8bee8c42ce9",
+    "NAME_QA_RU.md": "17a0a608270f3e7fe952a6a071c36fee6445b0af16b89dafcb7c1fcc2bea00f7",
+    "README-RU.txt": "4e5b285d81d91d8752390ec732ac6783e5cb1366f03f446e5eee349177b23327",
+    "Runtime-Install.py": "52170157c6461437390cd5cb4f7c303b594aeffe89267afe81e47fecc3cdf6d3",
+    "Yakuza3_HUD_Layout_Research_R1.md": "15758397972c0bf87f51d1f43f97dbd0d5eed487a36b91412ae38e56f7315917",
+    "Yakuza3_Hostess_Input_Research_R1.md": "0c367889370a68d9654431e8d460533649df8d30772c9a82a97b5ca63d30ca65",
+    "payload/dinput8.dll": "50da808007d951a1a44283351f4211071dd9fdf3d6c571d92a8ed69bba1a1dd5",
+    "qa/BUILD-QA-RU.txt": "854a7616ba373b5093ac260098f28e12a7c9a472268f52e61eb0b3ddb2482e05",
+    "qa/YuiRuntime_Hook_QA.exe": "29c6bd1ee6cbf1e1221335fe22b94e1b794e8917c80e9a78f83996ef32f1d4cb",
+    "qa/YuiRuntime_Unicode_QA.exe": "43ef717ef86b45c201dfb574623060594519242b4e4465ffab6b3592dd88cec1",
+    "qa/test_installer.py": "f0badfc0814c64971171d31eb257e4d2abf3b53496157d08e3c5360ee3ff3b7b",
+    "src/hud_adaptive.c": "d786367f60dbbdba5fc0c8170ae3e8856e7f21806fae8c9f7939a4ce3694a032",
+    "src/loader.c": "9313e8b5d28467b5d2d329bbf2c39fbfc73d1c5629399e4d9cdabeca79cf9eba",
+    "src/qa_hooks.c": "0988416ab00c0ebdf4b25f793024ab590434d8ce5ce4e1828849c043fb6c9ee7",
+    "src/qa_hud_model.c": "2fbbad4878deb30e9bf30a142463358a84af315837d17aec2e8e02a4afc40039",
+    "src/stubs.c": "60b35949daeab9b5a41c2f683e2175e2f85fba164553e6356781fc6956e0a2d0",
+    "src/test-shim/windows.h": "437c9a7b7e5697bb2ccb92e5c9cfc546cc8133982b8e9b312d3248928121bb1f",
+    "src/unicode_queue_test.c": "34690902a0c703ac0bff5fbda20f4fc37bc2c73c1b272b045655552a68e39902",
+    "src/yui_common.h": "c45c666b4e22db4bbbf59ddbce30bf5eef07317496aa81adbddff006f1974fb9",
+    "src/yui_name.c": "2cf1c86cf8c63e2ab58a928863d8bc413287de786ed804d203c9b11cacbfde20",
+    "src/yui_name_mock_test.c": "6495cb869f43d23f44d8bbeeebc4ea6e17775107a8669ea5235bbe9146ec2d4b",
+    "src/yui_name_model.h": "cedb971f4a08257f977c8484c1aa216e8ce97e787180772563a2cedd0233e351",
+    "src/yui_name_model_test.c": "7434bda073b3096766bbf4f1051c2c3dfb20d372c3430f61a1a55cc12ad14262"
+  }
+}

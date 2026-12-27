@@ -1,0 +1,50 @@
+{
+  "file": "data/pausepar/pause_en.par",
+  "accepted": [
+    "9600af6d4f8ad2cfb68b777e3c771ae824e64fb41a7a1bb730acc109df916e77",
+    "ff4e451a517a256f02427095d3c23388b40688a9b176a7dc259962700e33e7f8"
+  ],
+  "after": "5447f97ea3e6dda5803a5c40234073570c04c08e3d7925b454a6b36b9534f85b",
+  "members": [
+    {
+      "name": "pause_en/correlation_diagram.bin",
+      "payload": "correlation_diagram.bin.payload",
+      "offset": 20692992,
+      "record": 78528,
+      "old_sizes": {
+        "9600af6d4f8ad2cfb68b777e3c771ae824e64fb41a7a1bb730acc109df916e77": 6834,
+        "ff4e451a517a256f02427095d3c23388b40688a9b176a7dc259962700e33e7f8": 6822
+      },
+      "old_hashes": {
+        "9600af6d4f8ad2cfb68b777e3c771ae824e64fb41a7a1bb730acc109df916e77": "2fa32d29dcb0202dd981cce7aaa25517fe10893905865e1544400efed5b48eca",
+        "ff4e451a517a256f02427095d3c23388b40688a9b176a7dc259962700e33e7f8": "bcbf275634ab771dbd65c995992be51de39f98d6c41ea66160749f31be3daf45"
+      },
+      "after_size": 6668,
+      "after_sha": "eddc0e668d81cb0092c87b8b1fb5f984c2dd40bb7026c5c219b875c34f469d37",
+      "capacity": 6834
+    },
+    {
+      "name": "pause_en/correlation_mm_diagram.bin",
+      "payload": "correlation_mm_diagram.bin.payload",
+      "offset": 20164608,
+      "record": 78592,
+      "old_sizes": {
+        "9600af6d4f8ad2cfb68b777e3c771ae824e64fb41a7a1bb730acc109df916e77": 1489,
+        "ff4e451a517a256f02427095d3c23388b40688a9b176a7dc259962700e33e7f8": 1489
+      },
+      "old_hashes": {
+        "9600af6d4f8ad2cfb68b777e3c771ae824e64fb41a7a1bb730acc109df916e77": "6f28776753b02b084fe719cbadd1a8684ca45dfed9e0af44b0cc790aeb6580c8",
+        "ff4e451a517a256f02427095d3c23388b40688a9b176a7dc259962700e33e7f8": "6f28776753b02b084fe719cbadd1a8684ca45dfed9e0af44b0cc790aeb6580c8"
+      },
+      "after_size": 1464,
+      "after_sha": "5dec8ea8e2b4585bbd3a9ced35b24b6fdddef63812c859350d81e9492bf6a4aa",
+      "capacity": 1489
+    }
+  ],
+  "same_size": 21307392,
+  "other_members_unchanged": 1210,
+  "relations_total": 63,
+  "corrected": 34,
+  "font_change": false,
+  "runtime": "NOT TESTED"
+}

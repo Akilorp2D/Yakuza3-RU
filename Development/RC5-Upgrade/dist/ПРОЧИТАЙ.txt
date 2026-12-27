@@ -1,0 +1,19 @@
+Yui — обновление точного RC4 до RC5 (Yakuza 3 Remastered).
+Пакет должен использоваться только после завершения A/B и подтверждения восстановления исходного RC4. Игра закрыта.
+Установщик проверяет 21 ресурс на точные SHA; изменяет только два дельта-ресурса (восемь надписей корневого меню и четыре строки субтитров). Остальные 19, EXE, сохранения и Steam Cloud не затрагиваются. Не подходит для оригинала EN или других версий. Полный RC5 установщик отдельный.
+
+Распакуйте в E:\SteamLibrary\Yui-Yakuza3-Test\Release-RC5-Upgrade. Двойной клик по Yakuza3_Yui_RC4_to_RC5.exe, режим install, путь игры. Или PowerShell:
+
+$dir = 'E:\SteamLibrary\Yui-Yakuza3-Test\Release-RC5-Upgrade'
+$game = 'E:\SteamLibrary\steamapps\common\Yakuza 3'
+$backup = 'E:\SteamLibrary\Yui-Yakuza3-Test\Release-RC5-Upgrade-Backup'
+$setup = Join-Path $dir 'Yakuza3_Yui_RC4_to_RC5.exe'
+& $setup -mode check -game $game -backup $backup
+if ($LASTEXITCODE -eq 0) { & $setup -mode install -game $game -backup $backup }
+if ($LASTEXITCODE -eq 0) { & $setup -mode test -game $game -backup $backup }
+
+Для отката к точному RC4 (не EN):
+& $setup -mode restore -game $game -backup $backup
+Не удаляйте одноразовую резервную папку; при повторной установке после отката используйте новую. Код 0 — успех; код 2 — блокировка/ошибка.
+
+Оба результирующих SHA идентичны полному RC5. Изолированная native Linux CLI проверка: установка, тест, повтор, откат, отказ при сторонней правке, отказ при активном A/B или EN. Windows PE x64 скомпилирован официальным Go 1.23.6. Windows и игра RC5: NOT TESTED.

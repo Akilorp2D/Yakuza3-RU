@@ -1,0 +1,618 @@
+[
+  {
+    "name": "map",
+    "init": "map_init",
+    "source": "../../fix_map_skip/map_geometry.c",
+    "unwind": [
+      {
+        "name": "node_ok",
+        "prologue": 15,
+        "prefix": "574489cf564489c65389d34883ec20",
+        "codes": [
+          [
+            1,
+            0,
+            7,
+            null
+          ],
+          [
+            5,
+            0,
+            6,
+            null
+          ],
+          [
+            9,
+            0,
+            3,
+            null
+          ],
+          [
+            15,
+            2,
+            3,
+            null
+          ]
+        ]
+      },
+      {
+        "name": "map_hook",
+        "prologue": 39,
+        "prefix": "4154554c89cd574489c75689d6534889cb4881ecb0000000488b05????????0f29b424a0000000",
+        "relocs": [
+          {
+            "displacement_offset": 27,
+            "target": "3a8d0"
+          }
+        ],
+        "codes": [
+          [
+            2,
+            0,
+            12,
+            null
+          ],
+          [
+            3,
+            0,
+            5,
+            null
+          ],
+          [
+            7,
+            0,
+            7,
+            null
+          ],
+          [
+            11,
+            0,
+            6,
+            null
+          ],
+          [
+            14,
+            0,
+            3,
+            null
+          ],
+          [
+            24,
+            1,
+            0,
+            22
+          ],
+          [
+            39,
+            8,
+            6,
+            10
+          ]
+        ]
+      },
+      {
+        "name": "map_init",
+        "prologue": 5,
+        "prefix": "534883ec30",
+        "codes": [
+          [
+            1,
+            0,
+            3,
+            null
+          ],
+          [
+            5,
+            2,
+            5,
+            null
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "skip",
+    "init": "skip_guarded_init",
+    "sources": [
+      "../../fix_map_skip/skip_geometry.c",
+      "skip_guard.s",
+      "asset_guard.c"
+    ],
+    "unwind": [
+      {
+        "name": "skip_layout.isra.0",
+        "prologue": 13,
+        "prefix": "534889cb4883ec300f29742420",
+        "codes": [
+          [
+            1,
+            0,
+            3,
+            null
+          ],
+          [
+            8,
+            2,
+            5,
+            null
+          ],
+          [
+            13,
+            8,
+            6,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "skip_cinematic",
+        "prologue": 15,
+        "prefix": "574c89c7564889ce5389d34883ec20",
+        "codes": [
+          [
+            1,
+            0,
+            7,
+            null
+          ],
+          [
+            5,
+            0,
+            6,
+            null
+          ],
+          [
+            9,
+            0,
+            3,
+            null
+          ],
+          [
+            15,
+            2,
+            3,
+            null
+          ]
+        ]
+      },
+      {
+        "name": "skip_camera",
+        "prologue": 15,
+        "prefix": "574889cf564c89c65389d34883ec20",
+        "codes": [
+          [
+            1,
+            0,
+            7,
+            null
+          ],
+          [
+            5,
+            0,
+            6,
+            null
+          ],
+          [
+            9,
+            0,
+            3,
+            null
+          ],
+          [
+            15,
+            2,
+            3,
+            null
+          ]
+        ]
+      },
+      {
+        "name": "skip_init",
+        "prologue": 10,
+        "prefix": "5756534889cb4883ec30",
+        "codes": [
+          [
+            1,
+            0,
+            7,
+            null
+          ],
+          [
+            2,
+            0,
+            6,
+            null
+          ],
+          [
+            3,
+            0,
+            3,
+            null
+          ],
+          [
+            10,
+            2,
+            5,
+            null
+          ]
+        ]
+      },
+      {
+        "name": "skip_guarded_init",
+        "prologue": 4,
+        "prefix": "4883ec28",
+        "codes": [
+          [
+            4,
+            2,
+            4,
+            null
+          ]
+        ]
+      },
+      {
+        "name": "verify_asset",
+        "prologue": 19,
+        "prefix": "57564c89c6534889d34889ca4881ec20040000",
+        "codes": [
+          [
+            1,
+            0,
+            7,
+            null
+          ],
+          [
+            2,
+            0,
+            6,
+            null
+          ],
+          [
+            6,
+            0,
+            3,
+            null
+          ],
+          [
+            19,
+            1,
+            0,
+            132
+          ]
+        ]
+      },
+      {
+        "name": "verify_par_member",
+        "prologue": 31,
+        "prefix": "4157415641554154554c89c5574889d74889ca564489ce534881ecf8040000",
+        "codes": [
+          [
+            2,
+            0,
+            15,
+            null
+          ],
+          [
+            4,
+            0,
+            14,
+            null
+          ],
+          [
+            6,
+            0,
+            13,
+            null
+          ],
+          [
+            8,
+            0,
+            12,
+            null
+          ],
+          [
+            9,
+            0,
+            5,
+            null
+          ],
+          [
+            13,
+            0,
+            7,
+            null
+          ],
+          [
+            20,
+            0,
+            6,
+            null
+          ],
+          [
+            24,
+            0,
+            3,
+            null
+          ],
+          [
+            31,
+            1,
+            0,
+            159
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "arcade",
+    "init": "arcade_init",
+    "sources": [
+      "arcade_dispatch.s",
+      "arcade_init.c"
+    ],
+    "unwind": [
+      {
+        "name": "fatal",
+        "prologue": 4,
+        "prefix": "4883ec28",
+        "codes": [
+          [
+            4,
+            2,
+            4,
+            null
+          ]
+        ]
+      },
+      {
+        "name": "arcade_init",
+        "prologue": 19,
+        "prefix": "4157415641554154555756534889cb4883ec58",
+        "codes": [
+          [
+            2,
+            0,
+            15,
+            null
+          ],
+          [
+            4,
+            0,
+            14,
+            null
+          ],
+          [
+            6,
+            0,
+            13,
+            null
+          ],
+          [
+            8,
+            0,
+            12,
+            null
+          ],
+          [
+            9,
+            0,
+            5,
+            null
+          ],
+          [
+            10,
+            0,
+            7,
+            null
+          ],
+          [
+            11,
+            0,
+            6,
+            null
+          ],
+          [
+            12,
+            0,
+            3,
+            null
+          ],
+          [
+            19,
+            2,
+            10,
+            null
+          ]
+        ]
+      },
+      {
+        "name": "arcade_rank_draw",
+        "prologue": 4,
+        "prefix": "4883ec48",
+        "codes": [
+          [
+            4,
+            2,
+            8,
+            null
+          ]
+        ]
+      },
+      {
+        "name": "arcade_lookup",
+        "prologue": 15,
+        "prefix": "574489c75689d6534889cb4883ec20",
+        "codes": [
+          [
+            1,
+            0,
+            7,
+            null
+          ],
+          [
+            5,
+            0,
+            6,
+            null
+          ],
+          [
+            8,
+            0,
+            3,
+            null
+          ],
+          [
+            15,
+            2,
+            3,
+            null
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Chase adaptive HUD",
+    "init": "chase_init",
+    "source": "chase_geometry.c",
+    "unwind": [
+      {
+        "name": "chase_measure",
+        "prologue": 17,
+        "prefix": "53660fefc04889d331c04881ecc0000000",
+        "codes": [
+          [
+            1,
+            0,
+            3,
+            null
+          ],
+          [
+            17,
+            1,
+            0,
+            24
+          ]
+        ]
+      },
+      {
+        "name": "chase_anchor_hook",
+        "prologue": 79,
+        "prefix": "4157415641554154555789d7564c89c6534889cb4881ec080100000f29b424a00000000f29bc24b0000000440f298424c0000000440f298c24d0000000440f299424e0000000440f299c24f0000000",
+        "codes": [
+          [
+            2,
+            0,
+            15,
+            null
+          ],
+          [
+            4,
+            0,
+            14,
+            null
+          ],
+          [
+            6,
+            0,
+            13,
+            null
+          ],
+          [
+            8,
+            0,
+            12,
+            null
+          ],
+          [
+            9,
+            0,
+            5,
+            null
+          ],
+          [
+            10,
+            0,
+            7,
+            null
+          ],
+          [
+            13,
+            0,
+            6,
+            null
+          ],
+          [
+            17,
+            0,
+            3,
+            null
+          ],
+          [
+            27,
+            1,
+            0,
+            33
+          ],
+          [
+            35,
+            8,
+            6,
+            10
+          ],
+          [
+            43,
+            8,
+            7,
+            11
+          ],
+          [
+            52,
+            8,
+            8,
+            12
+          ],
+          [
+            61,
+            8,
+            9,
+            13
+          ],
+          [
+            70,
+            8,
+            10,
+            14
+          ],
+          [
+            79,
+            8,
+            11,
+            15
+          ]
+        ]
+      },
+      {
+        "name": "chase_init",
+        "prologue": 5,
+        "prefix": "534883ec30",
+        "codes": [
+          [
+            1,
+            0,
+            3,
+            null
+          ],
+          [
+            5,
+            2,
+            5,
+            null
+          ]
+        ]
+      }
+    ]
+  }
+]

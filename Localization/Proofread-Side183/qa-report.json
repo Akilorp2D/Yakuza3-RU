@@ -1,0 +1,32 @@
+{
+  "timing": {
+    "status": "PASS",
+    "counts": {
+      "text_rows": 57402,
+      "encounter_rows": 1082,
+      "commands": 313972,
+      "neutralized_waits": 19908,
+      "active_waits": 94284,
+      "phrase_boundary_waits": 94284,
+      "mandatory_commands": 137054,
+      "scenario_rows": 54111,
+      "pac_rows": 2053,
+      "common_rows": 156
+    },
+    "problems": {},
+    "examples": {},
+    "runtime": "NOT TESTED"
+  },
+  "flow": {
+    "status": "MODEL_PASS",
+    "text_rows": 57402,
+    "corrected": 3087,
+    "remaining_model_candidates": 0,
+    "excluded_special": 90,
+    "width_chars": 47,
+    "issues": [],
+    "orphan_reflow": 2877,
+    "orphan_excluded_special": 71,
+    "runtime": "NOT TESTED"
+  }
+}

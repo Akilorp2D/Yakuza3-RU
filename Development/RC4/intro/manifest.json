@@ -1,0 +1,245 @@
+{
+  "version": "RC4 INTRO BRUSH — WORKING, not final release",
+  "exe": "8d0ff71602c497dbb07b007c136a2c3ac69e34d3f4bb6e9dbffd451e146bc00b",
+  "scope": "5 red introduction captions only; no gameplay or EXE changes; NOT TESTED in game",
+  "targets": [
+    {
+      "path": "data/effect.par",
+      "variants": [
+        {
+          "kind": "members",
+          "source_size": 25628672,
+          "before": "31a1edbd1d5877317e4201432593d24d6b97b3fc500932c6a1567598bbdca0ea",
+          "after": "ea7fbb63f0763e9675ce1eca1ce602d1e0734fb70db10b094c8e99510d73648c",
+          "members": [
+            {
+              "name": "./introduction_en/ifc_jimaku_hamasaki.dds",
+              "before": "6e783720af8699a0f74dec0023578672f4ba42a903d13329d69210d1056cb12b",
+              "after": "c0359a3b735b000e6f23e9d86e314ebdd0485195e602a9cf2a56920d1acdf2ae",
+              "flags": 0,
+              "length": 262272,
+              "size": 262272,
+              "payload": "payload/hamasaki.dds",
+              "lines": [
+                "ГО ХАМАДЗАКИ",
+                "ГЛАВА СЕМЬИ ХАМАДЗАКИ,",
+                "ВХОДЯЩЕЙ В КЛАН ТОДЗЁ"
+              ],
+              "bounds": [
+                111,
+                7,
+                913,
+                232
+              ],
+              "original_color": [
+                115,
+                16,
+                16
+              ],
+              "new_line_boxes": [
+                [
+                  177,
+                  10,
+                  846,
+                  99
+                ],
+                [
+                  113,
+                  119,
+                  911,
+                  170
+                ],
+                [
+                  194,
+                  179,
+                  829,
+                  230
+                ]
+              ]
+            },
+            {
+              "name": "./introduction_en/ifc_jimaku_kanda.dds",
+              "before": "665a2fc45f4b003c68abf13ae57d0c5864e2508ff9815558b3b65080f95cc7ae",
+              "after": "ed265195d6434dfbccbfabe6ef06ce392804fe53dd810f76b13810667fb60759",
+              "flags": 0,
+              "length": 262272,
+              "size": 262272,
+              "payload": "payload/kanda.dds",
+              "lines": [
+                "ЦУЁСИ КАНДА",
+                "ГЛАВА СЕМЬИ НИСИКИЯМЫ,",
+                "ВХОДЯЩЕЙ В КЛАН ТОДЗЁ"
+              ],
+              "bounds": [
+                90,
+                7,
+                934,
+                232
+              ],
+              "original_color": [
+                115,
+                16,
+                16
+              ],
+              "new_line_boxes": [
+                [
+                  194,
+                  10,
+                  830,
+                  99
+                ],
+                [
+                  92,
+                  119,
+                  932,
+                  170
+                ],
+                [
+                  194,
+                  179,
+                  829,
+                  230
+                ]
+              ]
+            },
+            {
+              "name": "./introduction_en/ifc_jimaku_kashiwagi.dds",
+              "before": "c9e808e46ed78de70abd4b0c58bdc6c856f6466d640a038002f0f8527ffa295d",
+              "after": "e7a22f64c39849f4098585cc5d2a32abdbb8d5b4419c16b7c52c9f9355f12ca1",
+              "flags": 0,
+              "length": 262272,
+              "size": 262272,
+              "payload": "payload/kashiwagi.dds",
+              "lines": [
+                "ОСАМУ КАСИВАГИ",
+                "КАПИТАН КЛАНА ТОДЗЁ,",
+                "ГЛАВА СЕМЬИ КАДЗАМЫ"
+              ],
+              "bounds": [
+                104,
+                7,
+                920,
+                232
+              ],
+              "original_color": [
+                115,
+                16,
+                16
+              ],
+              "new_line_boxes": [
+                [
+                  107,
+                  10,
+                  916,
+                  99
+                ],
+                [
+                  215,
+                  119,
+                  808,
+                  170
+                ],
+                [
+                  153,
+                  179,
+                  871,
+                  230
+                ]
+              ]
+            },
+            {
+              "name": "./introduction_en/ifc_jimaku_majima.dds",
+              "before": "9d57533a3400706e9a97ed02832df0178cf2df9660bd5ee013d5e219533c33f1",
+              "after": "c9727cc9d6f35e1fa57b34ebb23cf721fb1acae9e06107dd6584140f73fe0b80",
+              "flags": 0,
+              "length": 262272,
+              "size": 262272,
+              "payload": "payload/majima.dds",
+              "lines": [
+                "ГОРО МАДЗИМА",
+                "ГЛАВА СЕМЬИ МАДЗИМЫ,",
+                "ВХОДЯЩЕЙ В КЛАН ТОДЗЁ"
+              ],
+              "bounds": [
+                138,
+                7,
+                886,
+                232
+              ],
+              "original_color": [
+                115,
+                16,
+                16
+              ],
+              "new_line_boxes": [
+                [
+                  196,
+                  10,
+                  827,
+                  99
+                ],
+                [
+                  140,
+                  119,
+                  884,
+                  170
+                ],
+                [
+                  194,
+                  179,
+                  829,
+                  230
+                ]
+              ]
+            },
+            {
+              "name": "./introduction_en/ifc_jimaku_mine.dds",
+              "before": "f1e76dca1b6603e6eec524b08ccde7b350826820349781488def2a2ca5980063",
+              "after": "538dba0bbff70836645a9bb6da6825874ff634edcf562ec625f64f71ad32fd9a",
+              "flags": 0,
+              "length": 262272,
+              "size": 262272,
+              "payload": "payload/mine.dds",
+              "lines": [
+                "ЁСИТАКА МИНЭ",
+                "ГЛАВА СЕМЬИ ХАКУХО,",
+                "ВХОДЯЩЕЙ В КЛАН ТОДЗЁ"
+              ],
+              "bounds": [
+                146,
+                7,
+                878,
+                232
+              ],
+              "original_color": [
+                115,
+                16,
+                16
+              ],
+              "new_line_boxes": [
+                [
+                  149,
+                  10,
+                  875,
+                  99
+                ],
+                [
+                  163,
+                  119,
+                  860,
+                  170
+                ],
+                [
+                  192,
+                  179,
+                  832,
+                  230
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

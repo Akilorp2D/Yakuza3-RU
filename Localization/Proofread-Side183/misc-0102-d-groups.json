@@ -1,0 +1,724 @@
+[
+  {
+    "i": 0,
+    "ja": "（なにかが流れ着いているようだな）",
+    "ru": "(Похоже, что-то выбросило на берег)",
+    "en": "(Looks like something's washed ashore.)",
+    "ids": [
+      "010209de:120"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "箱が流れ着いています。\r\n拾いますか？",
+    "ru": "На берег вынесло деревянный ящик. Подобрать?",
+    "en": "A wooden box has washed ashore. Take the wooden box?",
+    "ids": [
+      "010209de:132"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "（やめておこう……）",
+    "ru": "(Пока оставлю...)",
+    "en": "(I'll just leave it here for now.)",
+    "ids": [
+      "010209de:144"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "木箱の中には「<Color:8>壊れたラジオ<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Сломанное радио<Color:Default>.",
+    "en": "There's a <Color:8>Broken Radio<Color:Default> in the box.",
+    "ids": [
+      "010209de:612"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "（もらっておくか……）",
+    "ru": "(Пожалуй, оставлю себе)",
+    "en": "(I guess I'll keep it.)",
+    "ids": [
+      "010209de:624",
+      "010209de:684",
+      "010209de:744",
+      "010209de:804",
+      "010209de:864",
+      "010209de:924",
+      "010209de:984",
+      "010209de:1044",
+      "010209de:1104",
+      "010209de:1164",
+      "010209de:1224",
+      "010209de:1284",
+      "010209de:1344",
+      "010209de:1404"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "「<Color:8>壊れたラジオ<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Сломанное радио<Color:Default>.",
+    "en": "You got a <Color:8>Broken Radio<Color:Default>.",
+    "ids": [
+      "010209de:636"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "木箱の中には「<Color:8>へなへなボール<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Мягкий мяч<Color:Default>.",
+    "en": "There's a <Color:8>Squishy Ball<Color:Default> in the box.",
+    "ids": [
+      "010209de:672"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "「<Color:8>へなへなボール<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Мягкий мяч<Color:Default>.",
+    "en": "You got a <Color:8>Squishy Ball<Color:Default>.",
+    "ids": [
+      "010209de:696"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "木箱の中には「<Color:8>古雑誌<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Старый журнал<Color:Default>.",
+    "en": "There's an <Color:8>Old Magazine<Color:Default> in the box.",
+    "ids": [
+      "010209de:732"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "「<Color:8>古雑誌<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Старый журнал<Color:Default>.",
+    "en": "You got an <Color:8>Old Magazine<Color:Default>.",
+    "ids": [
+      "010209de:756"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "木箱の中には「<Color:8>強化ガラスの破片<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Осколок закалённого стекла<Color:Default>.",
+    "en": "There's a <Color:8>Shard of Tempered Glass<Color:Default> in the box.",
+    "ids": [
+      "010209de:792"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "「<Color:8>強化ガラスの破片<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Осколок закалённого стекла<Color:Default>.",
+    "en": "You got a <Color:8>Shard of Tempered Glass<Color:Default>.",
+    "ids": [
+      "010209de:816"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "木箱の中には「<Color:8>七色の合金<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Радужный сплав<Color:Default>.",
+    "en": "There's a <Color:8>Rainbow Alloy<Color:Default> in the box.",
+    "ids": [
+      "010209de:852"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "「<Color:8>七色の合金<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Радужный сплав<Color:Default>.",
+    "en": "You got a <Color:8>Rainbow Alloy<Color:Default>.",
+    "ids": [
+      "010209de:876"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "木箱の中には「<Color:8>スポイト<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Пипетка<Color:Default>.",
+    "en": "There's a <Color:8>Dropper<Color:Default> in the box.",
+    "ids": [
+      "010209de:912"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "「<Color:8>スポイト<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Пипетка<Color:Default>.",
+    "en": "You got a <Color:8>Dropper<Color:Default>.",
+    "ids": [
+      "010209de:936"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "木箱の中には「<Color:8>ミミズ<Color:Default>」入っていました",
+    "ru": "В ящике: <Color:8>Червь<Color:Default>.",
+    "en": "There's a <Color:8>Worm<Color:Default> in the box.",
+    "ids": [
+      "010209de:972"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "「<Color:8>ミミズ<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Червь<Color:Default>.",
+    "en": "You got a <Color:8>Worm<Color:Default>.",
+    "ids": [
+      "010209de:996"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "木箱の中には「<Color:8>アサリ<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Манильский моллюск<Color:Default>.",
+    "en": "There's a <Color:8>Manila Clam<Color:Default> in the box.",
+    "ids": [
+      "010209de:1032"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "「<Color:8>アサリ<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Манильский моллюск<Color:Default>.",
+    "en": "You got a <Color:8>Manila Clam<Color:Default>.",
+    "ids": [
+      "010209de:1056"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "木箱の中には「<Color:8>シジミ<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Корбикула<Color:Default>.",
+    "en": "There's a <Color:8>Corbicula Clam<Color:Default> in the box.",
+    "ids": [
+      "010209de:1092"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "「<Color:8>シジミ<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Корбикула<Color:Default>.",
+    "en": "You got a <Color:8>Corbicula Clam<Color:Default>.",
+    "ids": [
+      "010209de:1116"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "木箱の中には「<Color:8>鬼面石<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Камень с ликом демона<Color:Default>.",
+    "en": "There's a <Color:8>Demon Stone<Color:Default> in the box.",
+    "ids": [
+      "010209de:1152"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "「<Color:8>鬼面石<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Камень с ликом демона<Color:Default>.",
+    "en": "You got a <Color:8>Demon Stone<Color:Default>.",
+    "ids": [
+      "010209de:1176"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "木箱の中には「<Color:8>車エビ<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Креветка<Color:Default>.",
+    "en": "There's a <Color:8>Prawn<Color:Default> in the box.",
+    "ids": [
+      "010209de:1212"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "「<Color:8>車エビ<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Креветка<Color:Default>.",
+    "en": "You got a <Color:8>Prawn<Color:Default>.",
+    "ids": [
+      "010209de:1236"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "木箱の中には「<Color:8>古びたサスペンション<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Старая подвеска<Color:Default>.",
+    "en": "There's an <Color:8>Old Suspension<Color:Default> in the box.",
+    "ids": [
+      "010209de:1272"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "「<Color:8>古びたサスペンション<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Старая подвеска<Color:Default>.",
+    "en": "You got an <Color:8>Old Suspension<Color:Default>.",
+    "ids": [
+      "010209de:1296"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "木箱の中には「<Color:8>伊勢エビ<Color:Default>」が入っていました",
+    "ru": "В ящике: <Color:8>Лангуст<Color:Default>.",
+    "en": "There's a <Color:8>Lobster<Color:Default> in the box.",
+    "ids": [
+      "010209de:1332"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "「<Color:8>伊勢エビ<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>Лангуст<Color:Default>.",
+    "en": "You got a <Color:8>Lobster<Color:Default>.",
+    "ids": [
+      "010209de:1356"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "木箱の中には「<Color:8>金の皿<Color:Default>」が入っていました",
+    "ru": "Там: <Color:8>Золотая пластинка<Color:Default>.",
+    "en": "There's a <Color:8>Gold Plate<Color:Default> in the box.",
+    "ids": [
+      "010209de:1392"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "「<Color:8>金の皿<Color:Default>」をもらった",
+    "ru": "Получена <Color:8>Золотая пластинка<Color:Default>",
+    "en": "You got a <Color:8>Gold Plate<Color:Default>.",
+    "ids": [
+      "010209de:1416"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "木箱の中には　なにも入っていませんでした",
+    "ru": "Ящик пуст.",
+    "en": "The box is empty.",
+    "ids": [
+      "010209de:1452"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "（ただの木箱か……\r\n　ゴミ置き場にまとめておくか）",
+    "ru": "(Просто ящик… Отнесу на свалку)",
+    "en": "(Just an empty box... I'll go throw it in the garbage.)",
+    "ids": [
+      "010209de:1464"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "（ん？　何か落ちているようだ。）",
+    "ru": "(Хм? На земле что-то лежит)",
+    "en": "(Hm? What's that on the ground?)",
+    "ids": [
+      "010209de:1524"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "（ゴミのようだな。\r\n　ゴミ置き場にまとめておこう）",
+    "ru": "(Похоже на мусор. Отнесу на свалку)",
+    "en": "(Just some junk... I'll go throw it in the garbage.)",
+    "ids": [
+      "010209de:1536"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "拾う",
+    "ru": "Подобрать",
+    "en": "Take It",
+    "ids": [
+      "010209de:1584"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "拾わない",
+    "ru": "Не подбирать",
+    "en": "Don't Take It",
+    "ids": [
+      "010209de:1596"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "（ん？　太一がいないな……）",
+    "ru": "(Хм? Тайти нет на месте...)",
+    "en": "(Wait, where's Taichi?)",
+    "ids": [
+      "01020a02:60"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "（とりあえず、アサガオに戻ってみるか……）",
+    "ru": "(Пока вернусь во «Вьюнок», проверю там...)",
+    "en": "(Guess I should check at home...)",
+    "ids": [
+      "01020a02:72"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "（三雄じゃないか。\r\n　こんなところで何やってるんだ？）",
+    "ru": "(Это же Мицуо. Что он здесь делает...?)",
+    "en": "(There he is. What's he doing over here...?)",
+    "ids": [
+      "01020a06:60"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "おい、みつ……",
+    "ru": "Эй, Мицу…",
+    "en": "Hey, Mit⑬",
+    "ids": [
+      "01020a06:72"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "ん……？",
+    "ru": "Хм...?",
+    "en": "Wait.",
+    "ids": [
+      "01020a06:84"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "（あれは……　理緒奈？\r\n　一緒にいるのは学校の友達か？）",
+    "ru": "(Это... Риона? А с ней,\nнаверное, школьные друзья)",
+    "en": "(That's... Riona. And those must be her friends from school.)",
+    "ids": [
+      "01020a06:96"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "ねぇー岡田くぅん。　どこいくぅ？\r\n岡田君の行きたいところが良いなぁぁぁ……",
+    "ru": "Куда пойдём, Окада-кун?\r\nКуда захочешь, туда и я!",
+    "en": "Where to next, Okada-kun? I'll go anywhere as long as\r\nyou're there with me!",
+    "ids": [
+      "01020a06:108"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "パパのやってるホテルが近くにあるんだ。\r\nそこに大きなプールがあるんだけど、\r\nそこに行ってみようか？",
+    "ru": "У папы тут поблизости отель. Там большущий\r\nбассейн. Может, сходим искупаться?",
+    "en": "My dad has a hotel pretty close to here with a biiiig pool!\r\nMaybe we can go for a swim?",
+    "ids": [
+      "01020a06:120"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "えーーー!?　すごぉぉぉい！　ホテルのプール!?\r\nいい!!　絶対イイ!!",
+    "ru": "Вау! Класс! Бассейн в отеле?!\r\nДа! Обязательно пойдём!",
+    "en": "Wow, that sounds amazing, Okada-kun!",
+    "ids": [
+      "01020a06:132"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "へーーー!!　すげー！　行ったことないや！",
+    "ru": "Ого! Круто! Ни разу не был в бассейне отеля!",
+    "en": "Heck yeah! I've never been in a hotel pool before!",
+    "ids": [
+      "01020a06:144"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "え……？",
+    "ru": "Эм...",
+    "en": "Um...",
+    "ids": [
+      "01020a06:156"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "どうしたの？　理緒奈ちゃん？",
+    "ru": "Что такое, Риона-тян?",
+    "en": "Something wrong, Riona-chan?",
+    "ids": [
+      "01020a06:168"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "あ。　いや、う、うん……",
+    "ru": "А... Нет, н-ничего.",
+    "en": "No, it's... It's nothing.",
+    "ids": [
+      "01020a06:180"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "あ!!　そっか。　そうだよね。\r\n理緒奈はやけどの跡があるモンねぇ。",
+    "ru": "А, ну да. У Рионы же шрам от ожога.",
+    "en": "Oh yeah! Riona has that gross burn on her arm!",
+    "ids": [
+      "01020a06:192"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "う……",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "01020a06:204"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "岡田君、理緒奈はやけどのおっきな跡があるから、\r\nプール行くのイヤみたい。",
+    "ru": "Окада-кун, у Рионы огромный шрам от ожога.\r\nНаверное, ей не хочется в бассейн.",
+    "en": "She's probably too much of a wimp to go in the pool 'cause\r\nthen everyone'd be able to see it.",
+    "ids": [
+      "01020a06:216"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "え？　マジで？　そんなにおっきな跡なの？\r\nどこ!?　見せて!!",
+    "ru": "А? Правда? Такой огромный шрам? Где? Покажи!",
+    "en": "Wait, is it really that gross? I wanna see! C'mon!",
+    "ids": [
+      "01020a06:228"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "や、やめて……",
+    "ru": "Н-не надо...",
+    "en": "Stop it! Please!",
+    "ids": [
+      "01020a06:240"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "（名嘉原たちが心配だ。\r\n　今は幹夫について行こう……）",
+    "ru": "(Волнуюсь за Накахару и остальных.\r\nПока пойду за Микио)",
+    "en": "(Nakahara's in danger. Gotta stick with Mikio for now.)",
+    "ids": [
+      "01020a0b:60",
+      "01020a0d:60",
+      "01020a0f:60",
+      "01020a42:60"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "ん？",
+    "ru": "Хм?",
+    "en": "Hmm?",
+    "ids": [
+      "01020a3b:60"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "なんだこれは？",
+    "ru": "Что это такое?",
+    "en": "What's this doing here?",
+    "ids": [
+      "01020a3b:72"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "おじさん、何してるの？",
+    "ru": "Что ты делаешь, дядя Кадзу?",
+    "en": "What're you doing, Uncle Kaz?",
+    "ids": [
+      "01020a3b:84"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "いや、何か漂流してきたみたいだ。",
+    "ru": "Похоже, что-то выбросило на берег.",
+    "en": "Looks like something washed up on the shore.",
+    "ids": [
+      "01020a3b:96"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "ホントだ。\r\nビンに入った……手紙？",
+    "ru": "Ой, точно! И в бутылке\nбудто что-то есть... Письмо?",
+    "en": "Hey, you're right! It looks like there's something in that bottle, too... a letter?",
+    "ids": [
+      "01020a3b:108"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "（読んでみるか……）",
+    "ru": "(Посмотрим, что там написано...)",
+    "en": "(Let's see what it says...)",
+    "ids": [
+      "01020a3b:120"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "……ヤスくんが漁に出てから、もう半年。\r\nまだ港には戻ってこないのね。",
+    "ru": "…Уже полгода, как ты ушёл на промысел,\r\nЯсу-кун. А в порт так и не вернулся.",
+    "en": "...It's been six months now, Yasu-kun. Six months since you went off for your fishing expedition and never came back.",
+    "ids": [
+      "01020a3b:192"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "結婚式、終わっちゃったよ。\r\n二人で選んだドレス……\r\nすごくキレイだったんだからね。",
+    "ru": "День свадьбы уже прошёл.\r\nА ведь такое красивое платье\r\nмы с тобой выбрали…",
+    "en": "The date for our wedding has come and gone. Every day, I stare up at that beautiful wedding gown I was supposed to wear, the one we picked out together...",
+    "ids": [
+      "01020a3b:204"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "もう、ダメだよ……\r\nヤスくんがいないと、がんばれない。",
+    "ru": "Я больше так не могу.\nНе могу без тебя, Ясу-кун.",
+    "en": "I can't go on like this. Not without you, Yasu-kun.",
+    "ids": [
+      "01020a3b:216"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "わたしもそっち行くね……\r\n二人で幸せになろうね。",
+    "ru": "Я тоже к тебе приду…\r\nИ будем мы с тобой счастливы.",
+    "en": "I'm coming to be with you. Soon, we'll have our happily ever after... even if it's not in this world.",
+    "ids": [
+      "01020a3b:228"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "…………",
+    "ru": "…",
+    "en": "(Oh no...)",
+    "ids": [
+      "01020a3b:240"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "これって……もしかして、遺書？",
+    "ru": "Погоди, это что... предсмертная записка?",
+    "en": "Wait, is this... a suicide letter?",
+    "ids": [
+      "01020a3b:252"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "そうかもしれないな。",
+    "ru": "Похоже на то.",
+    "en": "Reads like it, yeah.",
+    "ids": [
+      "01020a3b:264"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "おじさん、私このビン、\r\nかりゆしアーケードの角にあるお店で\r\n見たことがあるよ。",
+    "ru": "Дядя Кадзу, я видела такую бутылку\r\nв магазине на углу галереи «Кариюси».",
+    "en": "I think I've seen this bottle before.... Yeah, I saw one at a store on the corner of Kariyushi Arcade.",
+    "ids": [
+      "01020a3b:276"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "そうか……、もしかしたら、\r\n持ち主を見つけられるかもしれないな。",
+    "ru": "Правда? Тогда, может,\nполучится найти автора письма.",
+    "en": "You did? If so, I might be able to track down who wrote this letter.",
+    "ids": [
+      "01020a3b:288"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "おじさん、お願い！\r\nこの人を探して、自殺をとめてあげて。",
+    "ru": "Дядя Кадзу, пожалуйста, найди её!\r\nНе дай ей с собой покончить!",
+    "en": "Please, could you!? C'mon, you have to! You've got to find her and stop her from killing herself!",
+    "ids": [
+      "01020a3b:300"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "……わかった。\r\nかりゆしアーケードの角にある店だな。\r\nまずは、ビンについて聞いてみるか。",
+    "ru": "Ясно. Магазин на углу «Кариюси».\r\nСперва спрошу там про бутылку.",
+    "en": "You said the Kariyushi Arcade, right? I'll go there and ask them about the bottle.",
+    "ids": [
+      "01020a3b:312"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "（離れすぎだな……\r\n　このままだと、見失うかもしれん。）",
+    "ru": "(Он слишком далеко впереди. Такими темпами я его потеряю)",
+    "en": "(He's too far ahead of me. I'm gonna lose him at this rate.)",
+    "ids": [
+      "01020a4a:60",
+      "01020a4b:60"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "（………………）",
+    "ru": "(......)",
+    "en": "(......)",
+    "ids": [
+      "01020a4a:72",
+      "01020a4b:72"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "（しまった……\r\n　見失ったようだ……）",
+    "ru": "(Чёрт. Похоже, я его упустил)",
+    "en": "(Damn. Looks like I lost him.)",
+    "ids": [
+      "01020a4a:84",
+      "01020a4b:84"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "（一度、バンタムに戻ってみるか。）",
+    "ru": "(Похоже, пора обратно в «Бантам»)",
+    "en": "(Guess it's back to Bantam for me.)",
+    "ids": [
+      "01020a4a:96",
+      "01020a4b:96"
+    ]
+  }
+]

@@ -1,0 +1,3005 @@
+[
+  {
+    "i": 0,
+    "ja": "一枚絵を表示するよ",
+    "ru": "Показать картинку",
+    "en": "Show 1 picture",
+    "ids": [
+      "0003000b:60"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "一枚目　通常",
+    "ru": "Первое изображение ⑬ обычное",
+    "en": "first picture   normal",
+    "ids": [
+      "0003000b:72"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "消え",
+    "ru": "Скрыть",
+    "en": "Erase",
+    "ids": [
+      "0003000b:84",
+      "0003000b:108",
+      "0003000b:144"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "二枚目　全画面",
+    "ru": "Второе изображение ⑬ полный экран",
+    "en": "second picture   full screen",
+    "ids": [
+      "0003000b:96"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "三枚目　通常",
+    "ru": "Третье изображение ⑬ обычное",
+    "en": "third picture   normal",
+    "ids": [
+      "0003000b:120"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "四枚目　通常　クロスフェード！",
+    "ru": "4-е изображение ⑬ обычное, кроссфейд",
+    "en": "fourth picture   normal   crossfeed!",
+    "ids": [
+      "0003000b:132"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "終わりだよ",
+    "ru": "Конец",
+    "en": "That's the end",
+    "ids": [
+      "0003000b:156"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "キャッチセールス",
+    "ru": "Зазывала",
+    "en": "Catch sales.",
+    "ids": [
+      "0003000d:60"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "場所は？",
+    "ru": "Куда?",
+    "en": "Where?",
+    "ids": [
+      "00030020:120"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "神室町",
+    "ru": "Камурочо",
+    "en": "Kamurocho",
+    "ids": [
+      "00030020:180"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "琉球街",
+    "ru": "Центр Рюкю",
+    "en": "Downtown Ryukyu",
+    "ids": [
+      "00030020:192"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "琉球街・情報のみ",
+    "ru": "Центр Рюкю, только информация",
+    "en": "Downtown Ryukyu, info only",
+    "ids": [
+      "00030020:204"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "天啓ブログマン",
+    "ru": "Человек из блога об озарениях",
+    "en": "Enlightened blog man",
+    "ids": [
+      "00030022:60"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "ゲットだぜってか。",
+    "ru": "Есть, да?",
+    "en": "Y'got it, right?",
+    "ids": [
+      "00030023:60"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "はじめてみます",
+    "ru": "Начать просмотр",
+    "en": "Watch from the beginning",
+    "ids": [
+      "002a0006:60"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "システムメッセージテスト\r\nテスト表示\r\nテスト１表示",
+    "ru": "Проверка системного сообщения\r\nТест отображения\r\nОтображение теста 1",
+    "en": "System message test\r\nTest Display\r\nTest 1 Display",
+    "ids": [
+      "002a0006:72"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "終わり",
+    "ru": "Конец",
+    "en": "End",
+    "ids": [
+      "002a0006:84"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "事件の真相……",
+    "ru": "Правда о деле…",
+    "en": "The truth of the matter is...",
+    "ids": [
+      "002a000b:104"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "クッキー焼いてきました。",
+    "ru": "Я испекла печенье",
+    "en": "I baked cookies.",
+    "ids": [
+      "002a000b:164"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "ココアを。",
+    "ru": "Я приготовила какао",
+    "en": "I made cocoa.",
+    "ids": [
+      "002a000b:176"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "メールを強制的に表示できるようにします。\r\n再度表示するにはワンダラー部屋から抜けましょう。",
+    "ru": "Письмо будет отображено принудительно.\r\nЧтобы увидеть его снова, покиньте комнату WDR.",
+    "en": "Mail will now be forcibly displayed.\r\nTo display this message again, leave the Wanderer room.",
+    "ids": [
+      "002a000c:60"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "最初",
+    "ru": "Начало",
+    "en": "Beginning",
+    "ids": [
+      "002a0064:148",
+      "002a0064:292"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "１０１",
+    "ru": "101",
+    "en": "101",
+    "ids": [
+      "002a0064:160"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "１０２",
+    "ru": "102",
+    "en": "102",
+    "ids": [
+      "002a0064:172"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "１０３",
+    "ru": "103",
+    "en": "103",
+    "ids": [
+      "002a0064:184"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "１０４",
+    "ru": "104",
+    "en": "104",
+    "ids": [
+      "002a0064:196"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "１０５",
+    "ru": "105",
+    "en": "105",
+    "ids": [
+      "002a0064:208"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "１０６",
+    "ru": "106",
+    "en": "106",
+    "ids": [
+      "002a0064:220"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "１０７",
+    "ru": "107",
+    "en": "107",
+    "ids": [
+      "002a0064:232"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "１０８",
+    "ru": "108",
+    "en": "108",
+    "ids": [
+      "002a0064:244"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "１０９",
+    "ru": "109",
+    "en": "109",
+    "ids": [
+      "002a0064:256"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "１１０",
+    "ru": "110",
+    "en": "110",
+    "ids": [
+      "002a0064:268"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "終了",
+    "ru": "Конец",
+    "en": "End",
+    "ids": [
+      "002a0064:280",
+      "002a0064:460",
+      "002a0064:496",
+      "002a0064:556"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "２０１",
+    "ru": "201",
+    "en": "201",
+    "ids": [
+      "002a0064:304"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "２０２",
+    "ru": "202",
+    "en": "202",
+    "ids": [
+      "002a0064:316"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "２０３",
+    "ru": "203",
+    "en": "203",
+    "ids": [
+      "002a0064:328"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "２０４",
+    "ru": "204",
+    "en": "204",
+    "ids": [
+      "002a0064:340"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "２０５",
+    "ru": "205",
+    "en": "205",
+    "ids": [
+      "002a0064:352"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "２０６",
+    "ru": "206",
+    "en": "206",
+    "ids": [
+      "002a0064:364"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "２０７",
+    "ru": "207",
+    "en": "207",
+    "ids": [
+      "002a0064:376"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "２０８",
+    "ru": "208",
+    "en": "208",
+    "ids": [
+      "002a0064:388"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "２０９",
+    "ru": "209",
+    "en": "209",
+    "ids": [
+      "002a0064:400"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "２１０",
+    "ru": "210",
+    "en": "210",
+    "ids": [
+      "002a0064:412"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "２１１",
+    "ru": "211",
+    "en": "211",
+    "ids": [
+      "002a0064:424"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "２１２",
+    "ru": "212",
+    "en": "212",
+    "ids": [
+      "002a0064:436"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "２１３",
+    "ru": "213",
+    "en": "213",
+    "ids": [
+      "002a0064:448"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "説明１０１",
+    "ru": "Объяснение 101",
+    "en": "Explanation 101",
+    "ids": [
+      "002a0064:472"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "説明１０２",
+    "ru": "Объяснение 102",
+    "en": "Explanation 102",
+    "ids": [
+      "002a0064:484"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "説明２０１",
+    "ru": "Объяснение 201",
+    "en": "Explanation 201",
+    "ids": [
+      "002a0064:508"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "説明２０２",
+    "ru": "Объяснение 202",
+    "en": "Explanation 202",
+    "ids": [
+      "002a0064:520"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "説明２０３",
+    "ru": "Объяснение 203",
+    "en": "Explanation 203",
+    "ids": [
+      "002a0064:532"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "説明２０４",
+    "ru": "Объяснение 204",
+    "en": "Explanation 204",
+    "ids": [
+      "002a0064:544"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "オワタ",
+    "ru": "Конец",
+    "en": "Za Endo",
+    "ids": [
+      "002a0064:568"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "説明",
+    "ru": "Объяснение",
+    "en": "Explanation",
+    "ids": [
+      "002a0064:580"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "告白",
+    "ru": "Признание",
+    "en": "Confession",
+    "ids": [
+      "002a0064:592"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "指紋説明",
+    "ru": "Объяснение отпечатков пальцев",
+    "en": "Fingerprint Explanation",
+    "ids": [
+      "002a0064:604"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "指紋比較",
+    "ru": "Сравнение отпечатков пальцев",
+    "en": "Fingerprint Comparison",
+    "ids": [
+      "002a0064:616"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "そんなのねぇ！",
+    "ru": "Ничего подобного!",
+    "en": "There's nothin' like that!",
+    "ids": [
+      "003b0013:176"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "しるかっ！",
+    "ru": "Откуда мне знать!",
+    "en": "Like I'd tell you!",
+    "ids": [
+      "003b0013:200"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "相手を追いかけるコツを教えてくれ",
+    "ru": "Как преследовать противника?",
+    "en": "Tell me my opponent's skill.",
+    "ids": [
+      "003b0013:224"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "無駄な戦いを避ける方法を教えてくれ",
+    "ru": "Расскажи, как избегать лишних боёв",
+    "en": "Tell me how to avoid impossible battles.",
+    "ids": [
+      "003b0013:236"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "追っ手を振り切る方法を教えてくれ",
+    "ru": "Расскажи, как оторваться от преследователей",
+    "en": "Tell me how to lose my pursuers.",
+    "ids": [
+      "003b0013:248"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "相手を早く捕まえる方法を教えてくれ",
+    "ru": "Расскажи, как быстро догнать противника",
+    "en": "Tell me how to quickly catch my opponent.",
+    "ids": [
+      "003b0013:260"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "街の細道見つける方法を教えてくれ",
+    "ru": "Расскажи, как найти короткие пути в городе",
+    "en": "Tell me how to find shortcuts in town.",
+    "ids": [
+      "003b0013:272"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "ドンキ！",
+    "ru": "«Дон Кихот»!",
+    "en": "Don Qui!",
+    "ids": [
+      "00400008:60"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "号外、号外！",
+    "ru": "Экстренный выпуск! Экстренный выпуск!",
+    "en": "Extra! Extra!",
+    "ids": [
+      "00480006:60"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "６年前に神室町で起きた殺人事件で真犯人が自首！",
+    "ru": "Виновница убийства в Камурочо шестилетней\r\nдавности сдалась!",
+    "en": "Guilty criminal of six-year-old murder turns herself in!",
+    "ids": [
+      "00480006:72"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "これまで容疑者とされていた男性は、\r\n再審で無罪放免となる見込み！",
+    "ru": "Прежнего подозреваемого, скорее всего,\r\nоправдают на повторном процессе!",
+    "en": "The man originally accused of the crime now stands to\r\nbe acquitted at a new trial!",
+    "ids": [
+      "00480006:84"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "私……　これまでずっと、あなたのことを\r\n誤解していました。",
+    "ru": "Я… всё это время ошибалась насчёт вас.",
+    "en": "I was wrong about the media. I thought you just went from\r\none person to the next, looking for gossip.",
+    "ids": [
+      "00480006:96"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "マスコミなんて、次から次へと他人のゴシップばかり\r\n追いかけて、旬の去った事件のことなんてすぐに\r\n忘れてるものだと思ってたんです。",
+    "ru": "Думала, журналисты гоняются за сплетнями\r\nи забывают о делах, как только те перестают\r\nбыть сенсациями…",
+    "en": "I didn't think you cared about the people in your articles.\r\nI figured you just forgot about them the second they left\r\nyour pages...",
+    "ids": [
+      "00480006:108"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "…………",
+    "ru": "……",
+    "en": "......",
+    "ids": [
+      "00480006:120"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "でも、兄の事件のことをずっと気にかけてくれた上、\r\n６年越しに真実を明らかにしてくれたことで、\r\nそんな人ばかりじゃないんだってわかりました。",
+    "ru": "Но вы не забывали о деле брата и даже раскрыли\r\nправду спустя шесть лет. Теперь я поняла,\r\nчто не все журналисты <Italic>такие</Italic>.",
+    "en": "But you've been worrying about my brother this whole time.\r\nYou even proved his innocence. There <Italic>are</Italic> decent people in\r\nthe media.",
+    "ids": [
+      "00480006:132"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "本当にありがとうございました！",
+    "ru": "Большое спасибо!",
+    "en": "Thank you so much for helping him!",
+    "ids": [
+      "00480006:144"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "希さん……",
+    "ru": "Нодзоми-сан…",
+    "en": "Nozomi-san...",
+    "ids": [
+      "00480006:156"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "それで、ひどいこと言っちゃったお詫びも兼ねて、\r\n兄の再審請求に協力して頂いた謝礼を\r\nお二人にお渡ししたいのですが……",
+    "ru": "Хочу извиниться за резкие слова и вручить\r\nвам обоим вознаграждение за помощь\r\nв пересмотре дела брата…",
+    "en": "I also have to apologize for the way I treated you. I want\r\nto give you a reward for helping me get a retrial for my\r\nbrother.",
+    "ids": [
+      "00480006:168"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "いえ、そんな……\r\n悔しいけど、僕は何もしていませんよ。",
+    "ru": "Нет, что вы… Как ни обидно, я ничего не сделал.",
+    "en": "You don't owe me anything. As much as I hate to admit it,\r\nI didn't do anything on this one.",
+    "ids": [
+      "00480006:180"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "この無罪は、桐生さんのおかげで\r\n勝ち取れたようなものですから、\r\n僕には受け取る資格はありません……",
+    "ru": "Вашего брата оправдают благодаря Кирю-сану.\r\nЯ не вправе принять награду…",
+    "en": "Proving your brother's innocence was all the work of\r\nKiryu-san here. I certainly don't deserve any reward from\r\nyou.",
+    "ids": [
+      "00480006:192"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "何言ってんだ？\r\nお前はこうして、今お前がすべきことを\r\nちゃんとしてるじゃないか。",
+    "ru": "Что ты говоришь? Ты сделал то,\r\nчто должен был сделать.",
+    "en": "What are you talking about? You did what a real journalist\r\nis supposed to do.",
+    "ids": [
+      "00480006:204"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "えっ？",
+    "ru": "А?",
+    "en": "What do you mean?",
+    "ids": [
+      "00480006:216"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "かつて明智を犯人と決めつけ、名誉を傷つけるような\r\n報道をしたお前が、その名誉を回復するために\r\n必死に取材し、記事を書いた。",
+    "ru": "Ты назвал Акэти убийцей.\r\nА теперь написал статью,\r\nчтобы восстановить его честь.",
+    "en": "Sure, you wrote an article saying Akechi was a murderer...\r\nBut now you've written an article clearing his name.",
+    "ids": [
+      "00480006:228"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "それが新聞記者としてお前に出来る、\r\nケジメの付け方だろうが。",
+    "ru": "Разве не так журналист должен отвечать\r\nза свои ошибки?",
+    "en": "Isn't that the way a real journalist is supposed to resolve\r\nthings?",
+    "ids": [
+      "00480006:240"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "そうですね……\r\nでも、これで安心という訳にはいきません。",
+    "ru": "Да… Но теперь нельзя успокаиваться.",
+    "en": "Sure, but... But I won't let this be the end of it.",
+    "ids": [
+      "00480006:252"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "これからもずっと、真実だけを追い続けて\r\nいかなければならないんです。\r\nペンを置く、その日まで。",
+    "ru": "Буду искать лишь правду, пока не отложу перо.",
+    "en": "I'll continue to follow the truth until the day I put down\r\nmy pen.",
+    "ids": [
+      "00480006:264"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "それが新聞記者である僕の責任です！",
+    "ru": "Это мой долг как журналиста!",
+    "en": "That's my duty as a reporter.",
+    "ids": [
+      "00480006:276"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "応援してます。\r\n頑張ってください！",
+    "ru": "Я в вас верю! Удачи!",
+    "en": "And I'll be cheering you on!",
+    "ids": [
+      "00480006:288"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "「<Color:8>２０万円<Color:Default>」を謝礼として受け取った",
+    "ru": "Получено <Color:8>200 000 иен<Color:Default>.",
+    "en": "You got <Color:8>200,000 yen<Color:Default>.",
+    "ids": [
+      "00480006:360"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "経験値　２００００　を手に入れた。",
+    "ru": "Получено 20 000 очков опыта.",
+    "en": "You got 20,000 EXP.",
+    "ids": [
+      "00480006:384"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "兄さん、麻雀やりたいのかい？\r\nなら２万５０００点は持ってないとダメだよ。\r\n受付で点数買うてから来てくれ。",
+    "ru": "Хочешь сыграть в маджонг? Нужно иметь 25 000 очков. Купи их у стойки регистрации.",
+    "en": "You wanna play a game of mahjong, man? Gotta have 25,000 points on you. You can buy 'em over at the desk.",
+    "ids": [
+      "006e0029:116"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "よう、麻雀やっていかない？\r\n俺らはそれなりに手ごたえがあると思うぜ。",
+    "ru": "Эй, сыграем в маджонг?\nМы довольно сильные игроки.",
+    "en": "Yo, play some mahjong with us? We'll put up a pretty tough fight.",
+    "ids": [
+      "006e0029:128"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "ああ、やっていこう。",
+    "ru": "Да, сыграем.",
+    "en": "Yeah, I'm feeling lucky today.",
+    "ids": [
+      "006e0029:140"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "よっしゃ！\r\nそれじゃ、始めるか。",
+    "ru": "Хорошо, тогда начнём!",
+    "en": "Okay, let's get started, then!",
+    "ids": [
+      "006e0029:152"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "いや、やめておこう。",
+    "ru": "Не сейчас",
+    "en": "Not right now.",
+    "ids": [
+      "006e0029:176"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "しかたねぇな……\r\n気が向いたら、声かけてくれ。",
+    "ru": "Ладно. Захочешь ⑬ подходи.",
+    "en": "Aw, man... Well, come talk to me if you're feeling up to it later.",
+    "ids": [
+      "006e0029:188"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "やっていく",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "006e0029:200"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "やらない",
+    "ru": "Не сейчас",
+    "en": "Not Now",
+    "ids": [
+      "006e0029:212"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "test1",
+    "ru": "Тест 1",
+    "en": "test1",
+    "ids": [
+      "00cc0000:60"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "test2",
+    "ru": "Тест 2",
+    "en": "test2",
+    "ids": [
+      "00cc0000:72"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "test3",
+    "ru": "Тест 3",
+    "en": "test3",
+    "ids": [
+      "00cc0000:84"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "テストだぜ。BGM:NONE",
+    "ru": "Это тест. BGM:NONE",
+    "en": "This's a test. BGM:NONE",
+    "ids": [
+      "00cc0001:60",
+      "00cc0001:144"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "テストだぜ。BGM:kaiwabgm_loneliness\r\nVolume:ＢＧＭ,0.65,1",
+    "ru": "Это тест. BGM:kaiwabgm_loneliness\r\nГромкость: BGM,0.65,1",
+    "en": "This's a test. BGM:kaiwabgm_loneliness\r\nVolume: BGM,0.65,1",
+    "ids": [
+      "00cc0001:72"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "テストだぜ。なにもしない",
+    "ru": "Это тест. Ничего не происходит.",
+    "en": "This's a test. Not doing anything.",
+    "ids": [
+      "00cc0001:84"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "テストだぜ。Volume:ＢＧＭ,0.3,1",
+    "ru": "Это тест. Громкость:BGM,0.3,1",
+    "en": "This's a test. Volume:BGM,0.3,1",
+    "ids": [
+      "00cc0001:96"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "テストだぜ。BGM:kaiwabgm_love",
+    "ru": "Это тест. BGM:kaiwabgm_love",
+    "en": "This's a test. BGM:kaiwabgm_love",
+    "ids": [
+      "00cc0001:108"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "テストだぜ。BGM:kaiwabgm_funny,10",
+    "ru": "Это тест. BGM:kaiwabgm_funny,10",
+    "en": "This's a test. BGM:kaiwabgm_funny,10",
+    "ids": [
+      "00cc0001:120"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "テストだぜ。Volume:環境音,0.6,1.5",
+    "ru": "Это тест. Громкость звуков среды:0.6,1.5",
+    "en": "This's a test. Volume:environmental sounds,0.6,1.5",
+    "ids": [
+      "00cc0001:132"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "テストだぜ。kaiwabgm_fuonB",
+    "ru": "Это тест. kaiwabgm_fuonB",
+    "en": "This's a test. kaiwabgm_fuonB",
+    "ids": [
+      "00cc0001:156"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "テストだぜ。Volume:環境音,0.7,1.3",
+    "ru": "Это тест. Громкость звуков среды:0.7,1.3",
+    "en": "This's a test. Volume:environmental sounds,0.7,1.3",
+    "ids": [
+      "00cc0001:168"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "テストだぜ。BGM:kaiwabgm_happy",
+    "ru": "Это тест. BGM:kaiwabgm_happy",
+    "en": "This's a test. BGM:kaiwabgm_happy",
+    "ids": [
+      "00cc0001:180"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "テストだぜ。BGM:kaiwabgm_sadness",
+    "ru": "Это тест. BGM:kaiwabgm_sadness",
+    "en": "This's a test. BGM:kaiwabgm_sadness",
+    "ids": [
+      "00cc0001:192"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "テスト継続",
+    "ru": "Продолжение теста",
+    "en": "Test continuation",
+    "ids": [
+      "00cc0001:204"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "チェイス中は <Action:Button_Cross@Chase><Color:7>ボタンでジャンプ<Color:Default>して\r\n障害物を避けることができます。\r\nうまく活用して相手を追いましょう。",
+    "ru": "Во время погони нажимайте <Action:Button_Cross@Chase>,\r\nчтобы <Color:7>перепрыгивать препятствия<Color:Default>.\r\nПрыгайте через баки, чтобы догнать беглеца.",
+    "en": "Press <Action:Button_Cross@Chase> during a chase to <Color:7>jump over obstacles<Color:Default>.\r\nNow jump over those trash cans and catch that man!",
+    "ids": [
+      "0120017a:60"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "チェイス中に特定の場所で<Action:Button_Cross@Chase>が表示されることがあります。\r\n表示中に<Action:Button_Cross@Chase>ボタンをタイミングよく押すことで\r\n<Color:7>スペシャルアクション<Color:Default>を出すことができます。\r\nうまく活用して相手を追いましょう。",
+    "ru": "Во время погони иногда появляется <Action:Button_Cross@Chase>.\r\nВовремя нажмите кнопку для <Color:7>особого действия<Color:Default>.\r\nТак вы перепрыгнете машину и догоните беглеца.",
+    "en": "You may be prompted to press <Action:Button_Cross@Chase> at certain points in the chase.\r\nPress the button at the right time to activate a <Color:7>Special Action<Color:Default>!\r\nNow vault the car in front of you and catch that man!",
+    "ids": [
+      "0120035a:60"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "<Action:Button_R2@Chase>ボタンでダッシュが可能です。\r\n\r\nダッシュで走り黒い服の男を追いかけて捕まえます。",
+    "ru": "Нажмите <Action:Button_R2@Chase> для ускорения.\r\nДогоните мужчину в чёрном и схватите.",
+    "en": "Don't let him get away!\r\n\r\nPress <Action:Button_R2@Chase> when chasing to dash.",
+    "ids": [
+      "012003bf:112",
+      "012003bf:364"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "ダッシュをしている間は通行人にぶつかると\r\n止まってしまいます。\r\n通行人にぶつからないよううまく避けながら\r\nダッシュを使ってください。",
+    "ru": "Если на ускорении врежетесь в прохожего,\r\nостановитесь. Обегайте прохожих.",
+    "en": "Running into a passerby when dashing will momentarily\r\nstop your momentum. Avoid them at all costs!",
+    "ids": [
+      "012003bf:124",
+      "012003bf:376"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "<Action:Button_Cross@Chase>ボタンでジャンプが可能です。\r\n自転車やガードレール、ポリバケツといった\r\n低いオブジェクトを飛び越すことができます。",
+    "ru": "Нажмите <Action:Button_Cross@Chase> для прыжка.\r\nПрыгайте через велосипеды, ограждения,\r\nмусорные баки и прочие низкие преграды.",
+    "en": "Press <Action:Button_Cross@Chase> to jump. You can jump over bicycles, guard rails, garbage cans, and other low objects.",
+    "ids": [
+      "012003bf:136",
+      "012003bf:388"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "右下にあるゲージがお互いの<Color:7>体力<Color:Default>です。\r\n<Color:7>ダッシュ状態で逃げる相手に当たる<Color:Default>ことで\r\n相手の体力を大きく減らすことができます。",
+    "ru": "Справа внизу две шкалы <Color:7>выносливости<Color:Default>:\r\nваша и беглеца. <Color:7>Толкните его на ускорении<Color:Default>,\r\nчтобы он быстро потерял силы.",
+    "en": "The gauges at the bottom right represent your <Color:7>stamina<Color:Default>.\r\n<Color:7>Hit the runner while dashing<Color:Default>\r\nto greatly reduce their stamina.",
+    "ids": [
+      "012003bf:148"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "相手の体力がゼロの状態で<Action:Button_Square@Chase>ボタンを押すと\r\n捕まえることができます。",
+    "ru": "Когда у беглеца кончится выносливость,\r\nнажмите <Action:Button_Square@Chase>, чтобы схватить его.",
+    "en": "When the runner's stamina reaches zero, press <Action:Button_Square@Chase> to grab him.",
+    "ids": [
+      "012003bf:160"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "（ん……？）",
+    "ru": "(Хм?)",
+    "en": "(Hm?)",
+    "ids": [
+      "012003bf:196"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "（黒い服の外国人……）",
+    "ru": "(Иностранец в чёрном…)",
+    "en": "(A foreigner in a black suit...)",
+    "ids": [
+      "012003bf:232"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "（さっきのヤツらと関係があるかもしれないな）",
+    "ru": "(Возможно, он связан с теми ребятами)",
+    "en": "(He must be with those guys I just fought off.)",
+    "ids": [
+      "012003bf:256"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "おい、そこのアンタ。ちょっと待ちな。",
+    "ru": "Эй, ты! Погоди.",
+    "en": "Hey, you there. We need to talk.",
+    "ids": [
+      "012003bf:268"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "おい！",
+    "ru": "Эй, стой!",
+    "en": "Get back here!",
+    "ids": [
+      "012003bf:328"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "（ちっ！  やはりさっきの奴らと何か関係が？\r\n　捕まえて事を聞きだすか）",
+    "ru": "(Чёрт… Он с ними заодно? Надо догнать\r\nего и расспросить)",
+    "en": "(Dammit! I need to know what those guys are up to!)",
+    "ids": [
+      "012003bf:352"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "右下にあるゲージがお互いの体力です。\r\nダッシュ状態で逃げる相手に体当たりをすると\r\n相手の体力を大きく減らすことができます。",
+    "ru": "Справа внизу шкалы выносливости Кирю и беглеца.\r\nТолкните его на ускорении, чтобы он быстро\r\nпотерял силы.",
+    "en": "The gauges at the bottom right represent your\r\nstamina and that of your target. Tackle the\r\nrunner to greatly reduce their stamina.",
+    "ids": [
+      "012003bf:400"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "逆にダッシュしていると桐生の体力が徐々に減り\r\nジャンプに失敗したり通行人にぶつかった時は\r\n大きく減少します。",
+    "ru": "На ускорении Кирю постепенно устаёт.\r\nЕсли неудачно прыгнуть или врезаться\r\nв прохожего, он сразу потеряет много сил.",
+    "en": "Kiryu's stamina gradually decreases while he is\r\ndashing, and will be greatly reduced if he\r\nmisses a jump or runs into someone.",
+    "ids": [
+      "012003bf:412"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "相手の体力がゼロの状態で <Action:Button_Square@Chase>ボタンを押すと\r\n捕まえることができます。",
+    "ru": "Когда у беглеца кончится выносливость,\r\nнажмите <Action:Button_Square@Chase>, чтобы схватить его.",
+    "en": "When the runner's stamina reaches zero, press  <Action:Button_Square@Chase> to grab him.",
+    "ids": [
+      "012003bf:424"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "（こっちは警官が張っている……\r\n　今は行くべきではないな。）",
+    "ru": "(Полиция караулит… Туда пока нельзя)",
+    "en": "(The cops are here, too... Might want to keep my distance.)",
+    "ids": [
+      "01200407:60"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "右下に表示されている相手のゲージが\r\nゼロになったらチャンスです！\r\n相手の近くで<Action:Button_Cross@Chase>を押すとヒートアクションが繰り出せます。",
+    "ru": "Когда шкала беглеца справа внизу опустеет,\r\nподбегите к нему и нажмите <Action:Button_Cross@Chase>\r\nдля приёма пыла.",
+    "en": "When your target's stamina gauge on the\r\nbottom right reaches zero, press<Action:Button_Cross@Chase>\r\nnear the target to perform a Heat Action.",
+    "ids": [
+      "01200419:60"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "白の書に書かれていた\r\n「<Color:9>組小太刀・幻狼<Color:Default>」が使えるようになった！",
+    "ru": "Теперь доступен приём «Парные клинки:\r\nпризрачный волк» из Белого трактата.",
+    "en": "You can now use Dual Short Sword: Sly Wolf,\r\ndescribed in the White Journal.",
+    "ids": [
+      "01200571:60"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "ハァ……　ハァ……！",
+    "ru": "Ха-ах… Ха-ах…",
+    "en": "*pant* *pant*",
+    "ids": [
+      "012007be:108",
+      "012007bf:108",
+      "012007c0:108",
+      "012007c1:108",
+      "01200d70:72",
+      "0120266f:108",
+      "01202670:108",
+      "01202671:108",
+      "01202672:108",
+      "01202673:108",
+      "01202674:108",
+      "01202675:108",
+      "01202676:108",
+      "01202677:108",
+      "01202678:108",
+      "01202679:108",
+      "0120267a:108",
+      "0120267b:108",
+      "0120267c:108"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "だめだ……\r\nこれ以上は走れない……",
+    "ru": "Всё… Не могу бежать…",
+    "en": "Dammit... I can't keep this up.",
+    "ids": [
+      "012007be:120",
+      "012007bf:120",
+      "012007c0:120",
+      "012007c1:120",
+      "01200d70:84",
+      "01202670:120",
+      "01202671:120",
+      "01202672:120",
+      "01202673:120",
+      "01202674:120",
+      "01202675:120",
+      "01202677:120",
+      "01202678:120",
+      "01202679:120"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "くそッ……！\r\n見失ってしまったか……！",
+    "ru": "Чёрт! Упустил его…",
+    "en": "Dammit! I lost him...",
+    "ids": [
+      "012007be:168",
+      "012007c0:168",
+      "0120266f:168",
+      "01202671:168",
+      "01202672:168",
+      "01202673:168",
+      "01202674:168",
+      "01202675:168"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "くそッ……！\r\n見失ってしまったか……！",
+    "ru": "Чёрт! Упустил его…",
+    "en": "Damn it, I lost him!",
+    "ids": [
+      "012007bf:168",
+      "012007c1:168",
+      "01202676:168",
+      "01202677:168",
+      "01202678:168",
+      "01202679:168"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "赤の書に書かれていた\r\n「<Color:9>必殺剣・踊り猫<Color:Default>」が使えるようになった！",
+    "ru": "Теперь доступен приём «Смертельный меч:\r\nтанцующая кошка» из Красного трактата.",
+    "en": "You can now use Finish Blade: Dancing Cat,\r\ndescribed in the Red Journal.",
+    "ids": [
+      "01200aa2:60"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "赤の書に書かれていた\r\n「<Color:9>必殺剣・二天<Color:Default>」が使えるようになった！",
+    "ru": "Теперь доступен приём «Смертельный меч: Мусаси»\r\nиз Красного трактата.",
+    "en": "You can now use Finish Blade: Musashi,\r\ndescribed in the Red Journal.",
+    "ids": [
+      "01200aa2:72"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "青の書に書かれていた\r\n「<Color:9>剛剣・蝿啼かせ<Color:Default>」が使えるようになった！",
+    "ru": "Теперь доступен приём «Тяжёлое оружие:\r\nмухобойка» из Синего трактата.",
+    "en": "You can now use Heavy Maul: Fly Swatter,\r\ndescribed in the Blue Journal.",
+    "ids": [
+      "01200e30:60"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "<Action:Button_Square@Chase><Color:7>ボタンでタックル<Color:Default>を出すことができます。\r\nうまく当てて相手のスタミナを減らしましょう。\r\n逆にダッシュ中に人にぶつかったりすると\r\n<Color:7>桐生のゲージが減少<Color:Default>してしまいますので\r\nぶつからないようにうまく避けて追いかけましょう。",
+    "ru": "Нажмите <Action:Button_Square@Chase> вблизи беглеца,\r\nчтобы <Color:7>толкнуть<Color:Default> его и снизить <Color:7>выносливость<Color:Default>.\r\n\r\nНо если на ускорении врезаться в прохожего,\r\n<Color:7>снизится выносливость Кирю<Color:Default>.\r\nОбегайте прохожих!",
+    "en": "Press <Action:Button_Square@Chase> to <Color:7>tackle<Color:Default>  when you're near the target.\r\nSuccessfully striking your target will reduce their <Color:7>stamina<Color:Default>.\r\n\r\nHowever, running into a passerby will <Color:7>decrease Kiryu's stamina<Color:Default>.\r\nAvoid them at all costs!",
+    "ids": [
+      "01200e6b:60"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "ハァ！　ハァ！",
+    "ru": "Ха-ах! Ха-ах!",
+    "en": "*pant* *pant*",
+    "ids": [
+      "01200ec1:60"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "くッ！　もう走れん……",
+    "ru": "Чёрт! Больше бежать не могу…",
+    "en": "I can't... keep running...",
+    "ids": [
+      "01200ec1:72"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "（秘伝書を無事手に入れることができたようだ。\r\n　龍宮城の古牧道場へ戻ろう。）",
+    "ru": "(Трактат у меня. Пора вернуться в додзё Комаки во Дворце дракона)",
+    "en": "(I got the book. I'd better get back to Komaki's dojo at the Dragon Palace.)",
+    "ids": [
+      "01200f28:60"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "相手が疲れて諦めるまで逃げきりましょう。\r\n自分のゲージがゼロになる前に\r\n<Color:7>相手のゲージがゼロ<Color:Default>になれば勝利です。\r\n相手のゲージは走っていると徐々に減少していきます。",
+    "ru": "Бегите, пока преследователь не сдастся.\r\nВы победите, если <Color:7>его шкала опустеет<Color:Default>\r\nраньше вашей. Его силы убывают на бегу.",
+    "en": "Keep running until your pursuer is too tired\r\nto chase you. If the <Color:7>pursuer's gauge runs out<Color:Default>\r\nbefore yours does, you win. The pursuer's gauge\r\nwill gradually decrease during the chase.",
+    "ids": [
+      "01201f2d:60",
+      "01201f2f:60",
+      "012020ae:60",
+      "012020c1:60",
+      "012023c9:60"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "相手が疲れて諦めるまで逃げきりましょう。\r\n自分のゲージがゼロになる前に\r\n<Color:7>相手のゲージがゼロ<Color:Default>になれば勝利です。\r\n相手のゲージは走っていると徐々に減少していきます。",
+    "ru": "Бегите, пока преследователь не сдастся.\r\nВы победите, если <Color:7>его шкала опустеет<Color:Default>\r\nраньше вашей. Его силы убывают на бегу.",
+    "en": "Keep running until your pursuer is too tired\r\nto chase you. If the <Color:7>pursuer's gauge runs out<Color:Default>\r\nbefore yours, you win. The pursuer's gauge\r\nwill gradually decrease during the chase.",
+    "ids": [
+      "012023c6:60"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "ヒートゲージが溜まった状態で\r\n刀を持った相手の攻撃にあわせて<Action:Battle_Heavy_Attack@Combat>ボタンを押すと発動します。",
+    "ru": "При полной шкале пыла нажмите\r\n<Action:Battle_Heavy_Attack@Combat>, когда враг атакует мечом.",
+    "en": "With your Heat Gauge full, press <Action:Battle_Heavy_Attack@Combat> at the\r\nsame time that an opponent attacks with a sword.",
+    "ids": [
+      "012023ca:60"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "相手を掴み、ヒートゲージが溜まっている状態で\r\n<Color:7>膝程度の高さがある物<Color:Default>の付近に\r\n近づいてください。\r\nその状態で<Action:Battle_Heavy_Attack@Combat>ボタンを押すと発動します。",
+    "ru": "При полной шкале пыла схватите врага\r\nи подойдите к предмету высотой примерно\r\n<Color:7>до колена<Color:Default>. Нажмите <Action:Battle_Heavy_Attack@Combat>.",
+    "en": "With your Heat Gauge full, grab your opponent and\r\napproach an object that is around <Color:7>knee height<Color:Default>.\r\nPress <Action:Battle_Heavy_Attack@Combat> to activate this technique.",
+    "ids": [
+      "012023cc:60"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "<Action:Battle_Fight_Stance@Combat>で構え中に、古牧のパンチ攻撃に\r\nタイミングよく<Action:Battle_Drop_Weapon@Combat> ボタンを押して\r\n<Color:7>古牧流・受け流し<Color:Default>を決めてください。",
+    "ru": "Удерживайте <Action:Battle_Fight_Stance@Combat> для стойки.\r\nПри ударе Комаки кулаком нажмите <Action:Battle_Drop_Weapon@Combat>,\r\nчтобы выполнить <Color:7>отражение удара Комаки<Color:Default>.",
+    "en": "Hold <Action:Battle_Fight_Stance@Combat> to enter a fighting stance and\r\npress <Action:Battle_Drop_Weapon@Combat> just as the opponent throws a\r\n punch to perform a <Color:7>Komaki Parry<Color:Default>.",
+    "ids": [
+      "012023ce:60"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "その後、古牧流・受け流しで気絶した相手に近づき\r\n<Action:Battle_Heavy_Attack@Combat>ボタンを押すと<Color:7>古牧流・王龍の極み<Color:Default>が発動します。",
+    "ru": "Подойдите к оглушённому врагу, затем нажмите\r\n<Action:Battle_Heavy_Attack@Combat> для <Color:7>приёма Короля драконов\r\nшколы Комаки<Color:Default>.",
+    "en": "After this, approach the unconscious opponent and\r\npress <Action:Battle_Heavy_Attack@Combat> to perform <Color:7>Komaki Dragon King Essence<Color:Default>.",
+    "ids": [
+      "012023ce:72"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "黒の書に書かれていた\r\n「<Color:9>秘剣・巻鳶斬り<Color:Default>」が使えるようになった！",
+    "ru": "Теперь доступен приём «Тайный клинок: крюк»\r\nиз Чёрного трактата.",
+    "en": "You can now use Hidden Blade: Hook,\r\ndescribed in the Black Journal.",
+    "ids": [
+      "012023d1:60"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "黒の書に書かれていた\r\n「<Color:9>秘剣・荒れ牛<Color:Default>」が使えるようになった！",
+    "ru": "Теперь доступен приём «Тайный клинок:\r\nбешеный бык» из Чёрного трактата.",
+    "en": "You can now use Hidden Blade: Raging Bull,\r\ndescribed in the Black Journal.",
+    "ids": [
+      "012023d1:72"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "<Action:Button_R2@Chase> ボタンでダッシュ\r\n<Action:Button_Cross@Chase>ボタンでジャンプをすることができます。\r\nダッシュ中は<Action:Button_L1@Chase>ボタン、<Action:Button_R1@Chase>ボタンで後ろを\r\n振り返ることができます。\r\n後ろばかり見ていると\r\n壁や人にぶつかるので気をつけてください。",
+    "ru": "Удерживайте <Action:Button_R2@Chase> для ускорения.\r\nДля прыжка нажмите <Action:Button_Cross@Chase>.\r\n\r\nНа ускорении нажмите <Action:Button_L1@Chase>\r\nили <Action:Button_R1@Chase>, чтобы оглянуться.\r\n\r\nЕсли долго смотреть назад, можно врезаться\r\nв прохожего или стену.",
+    "en": "Press and hold <Action:Button_R2@Chase> to dash, and press <Action:Button_Cross@Chase> to jump.\r\n\r\nYou can look behind you with either <Action:Button_L1@Chase> or <Action:Button_R1@Chase>,\r\nbut you won't be able to tell what's ahead of you.\r\n\r\nBe extra careful not to run into anything when looking back!",
+    "ids": [
+      "012025f6:60"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "これで指南は終了です。\r\nタックルで相手のゲージをゼロにしてください。",
+    "ru": "Обучение завершено.\r\nТолкайте беглеца, пока у него не кончатся силы.",
+    "en": "This concludes the tutorial.\r\nDon't let him get away!",
+    "ids": [
+      "0120266e:60"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "だめだ……\r\nこれ以上は走れない……",
+    "ru": "Всё… Не могу бежать…",
+    "en": "Dammit... I can't keep this up...",
+    "ids": [
+      "0120266f:120",
+      "01202676:120"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "くそッ……！\r\n見失ってしまったか……！",
+    "ru": "Чёрт! Упустил его…",
+    "en": "Dammit, I lost him...",
+    "ids": [
+      "01202670:168"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "くすん……おじさんのバカ……",
+    "ru": "Хнык… Дядя Кадзу, ты дурак…",
+    "en": "*sniffle* You're the worst, Uncle Kaz...",
+    "ids": [
+      "0120267a:72",
+      "0120267b:72",
+      "0120267c:72"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "綾子……！\r\nも、もう走れない……　出直そう。",
+    "ru": "Аяко!..\r\nБ-больше бежать не могу… Попробую снова.",
+    "en": "Dammit, I can't keep going...",
+    "ids": [
+      "0120267a:120",
+      "0120267b:120",
+      "0120267c:120"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "くそ……！\r\n見失ってしまった……！",
+    "ru": "Чёрт! Упустил её…",
+    "en": "Damn, I lost her...!",
+    "ids": [
+      "0120267a:168",
+      "0120267b:168",
+      "0120267c:168"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "相手が疲れて諦めるまで逃げきりましょう。\r\n自分のゲージがゼロになる前に\r\n<Color:7>相手のゲージがゼロ<Color:Default>になれば勝利です。\r\n相手のゲージは走っていると徐々に減少していきます。",
+    "ru": "Бегите, пока преследователь не сдастся.\r\nЕсли <Color:7>его шкала выносливости<Color:Default> опустеет первой,\r\nвы победите. Его силы убывают на бегу.",
+    "en": "Keep running until your pursuer is too tired\r\nto keep chasing you. If the <Color:7>pursuer's energy gauge<Color:Default>\r\nruns out before yours does, you win. The pursuer's\r\nenergy gauge will gradually decrease during the chase.",
+    "ids": [
+      "012026e2:60"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "よろしゅうござんすね。\r\n入ります。",
+    "ru": "Готовы? Бросаю.",
+    "en": "Ready? Here we go.",
+    "ids": [
+      "01400000:156"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "さあ、張った張った！",
+    "ru": "Ставьте, ставьте!",
+    "en": "What's it gonna be!?",
+    "ids": [
+      "01400000:168"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "丁半そろいました。",
+    "ru": "Ставки на чёт и нечёт сделаны.",
+    "en": "Now they fall.",
+    "ids": [
+      "01400000:180"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "勝負！",
+    "ru": "Играем!",
+    "en": "Game on!",
+    "ids": [
+      "01400000:192"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "ピンゾロの丁！",
+    "ru": "1⑬1, чёт!",
+    "en": "Snake Eyes, even!",
+    "ids": [
+      "01400001:380"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "イチニの半！",
+    "ru": "1⑬2, нечёт!",
+    "en": "1-2, odd!",
+    "ids": [
+      "01400001:392"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "サンイチの丁！",
+    "ru": "3⑬1, чёт!",
+    "en": "3-1, even!",
+    "ids": [
+      "01400001:404"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "ヨイチの半！",
+    "ru": "4⑬1, нечёт!",
+    "en": "4-1, odd!",
+    "ids": [
+      "01400001:416"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "グイチの丁！",
+    "ru": "5⑬1, чёт!",
+    "en": "5-1, even!",
+    "ids": [
+      "01400001:428"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "イチロクの半！",
+    "ru": "1⑬6, нечёт!",
+    "en": "1-6, odd!",
+    "ids": [
+      "01400001:440"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "ニゾロの丁！",
+    "ru": "2⑬2, чёт!",
+    "en": "2-2, even!",
+    "ids": [
+      "01400001:452"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "サニの半！",
+    "ru": "3⑬2, нечёт!",
+    "en": "3-2, odd!",
+    "ids": [
+      "01400001:464"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "シニの丁！",
+    "ru": "4⑬2, чёт!",
+    "en": "4-2, even!",
+    "ids": [
+      "01400001:476"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "グニの半！",
+    "ru": "5⑬2, нечёт!",
+    "en": "5-2, odd!",
+    "ids": [
+      "01400001:488"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "ニロクの丁！",
+    "ru": "2⑬6, чёт!",
+    "en": "2-6, even!",
+    "ids": [
+      "01400001:500"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "サンゾロの丁！",
+    "ru": "3⑬3, чёт!",
+    "en": "3-3, even!",
+    "ids": [
+      "01400001:512"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "シソウの半！",
+    "ru": "4⑬3, нечёт!",
+    "en": "4-3, odd!",
+    "ids": [
+      "01400001:524"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "グサンの丁！",
+    "ru": "5⑬3, чёт!",
+    "en": "5-3, even!",
+    "ids": [
+      "01400001:536"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "サブロクの半！",
+    "ru": "3⑬6, нечёт!",
+    "en": "3-6, odd!",
+    "ids": [
+      "01400001:548"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "シゾロの丁！",
+    "ru": "4⑬4, чёт!",
+    "en": "4-4, even!",
+    "ids": [
+      "01400001:560"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "グシの半！",
+    "ru": "5⑬4, нечёт!",
+    "en": "5-4, odd!",
+    "ids": [
+      "01400001:572"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "シロクの丁！",
+    "ru": "4⑬6, чёт!",
+    "en": "4-6, even!",
+    "ids": [
+      "01400001:584"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "ゴゾロの丁！",
+    "ru": "5⑬5, чёт!",
+    "en": "5-5, even!",
+    "ids": [
+      "01400001:596"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "ゴロクの半！",
+    "ru": "5⑬6, нечёт!",
+    "en": "5-6, odd!",
+    "ids": [
+      "01400001:608"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "ロクゾロの丁！",
+    "ru": "6⑬6, чёт!",
+    "en": "6-6, even!",
+    "ids": [
+      "01400001:620"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "やるじゃないか。",
+    "ru": "А ты неплох!",
+    "en": "Not too bad!",
+    "ids": [
+      "01400002:396"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "残念だったね。",
+    "ru": "Жаль.",
+    "en": "That's the way it goes.",
+    "ids": [
+      "01400002:408"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "流石だねぇ……",
+    "ru": "Вот это да…",
+    "en": "Good one...",
+    "ids": [
+      "01400002:420"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "もう止めたほうが良いんじゃないかい？",
+    "ru": "Может, пора остановиться?",
+    "en": "Maybe you oughta call it quits.",
+    "ids": [
+      "01400002:432"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "続けるかい？",
+    "ru": "Продолжим?",
+    "en": "Wanna keep going?",
+    "ids": [
+      "01400002:444"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "出直してきな！",
+    "ru": "Приходи в другой раз!",
+    "en": "Try again next time!",
+    "ids": [
+      "01400002:456"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "サシ勝負を続けるかい？",
+    "ru": "Продолжим один на один?",
+    "en": "Wanna play the house, one-on-one?",
+    "ids": [
+      "01400002:468"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "な、なに言ってるんだい！？\r\n言いがかりつけてないで\r\nさっさと張りな！",
+    "ru": "Ч-что ты такое говоришь?!\r\nПерестань обвинять и делай ставку!",
+    "en": "What're you goin' on about!? Quit making excuses and\r\nmake a bet!",
+    "ids": [
+      "01400002:480"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "フッ……　いいだろう。",
+    "ru": "Хех… Хорошо.",
+    "en": "Heh... Fine.",
+    "ids": [
+      "01400002:492",
+      "01400003:180"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "フン……\r\n何の根拠があって言ってるんだい？\r\nさっさと張りな！",
+    "ru": "Хм… Где доказательства?\r\nДелай ставку!",
+    "en": "Hmph... You don't have a shred of proof, so just bet!",
+    "ids": [
+      "01400002:504"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "……",
+    "ru": "……",
+    "en": "......",
+    "ids": [
+      "01400002:516",
+      "01400003:192"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "（全く動じていない……　俺の勘違いか？）",
+    "ru": "(Не растерялась… Может, я ошибся?)",
+    "en": "(She kept her cool. Guess I was wrong.)",
+    "ids": [
+      "01400002:528"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "参ったよ。\r\nもう勘弁しておくれ。",
+    "ru": "Сдаюсь.\r\nПощади меня.",
+    "en": "You got me. Take it easy, why don't ya?",
+    "ids": [
+      "01400002:540"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "ふんっ、出直してきな。",
+    "ru": "Хм, приходи в другой раз.",
+    "en": "Heh, try again next time.",
+    "ids": [
+      "01400002:552"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "また来るんだね。",
+    "ru": "Приходи ещё.",
+    "en": "Come again.",
+    "ids": [
+      "01400002:564"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "あ、あんた……",
+    "ru": "Приходи!",
+    "en": "Hold on now... Promise me you'll be back.",
+    "ids": [
+      "01400002:576"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "ま、また来ないと承知しないよ！",
+    "ru": "Приходи!",
+    "en": "Hold on now... Promise me you'll be back.",
+    "ids": [
+      "01400002:588"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "あ、あんた……",
+    "ru": "Ну что?",
+    "en": "So, what'll it be?",
+    "ids": [
+      "01400002:600"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "強い男は……　嫌いじゃないよ……",
+    "ru": "Ну что?",
+    "en": "So, what'll it be?",
+    "ids": [
+      "01400002:612"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "さあ、どうするんだい？",
+    "ru": "Ну что?",
+    "en": "So, what'll it be?",
+    "ids": [
+      "01400002:624"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "さあ、どうするんだい？",
+    "ru": "Дуэль на выигрыш?",
+    "en": "Carry over your winnings to play the house?",
+    "ids": [
+      "01400002:636",
+      "01400002:648"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "いまの勝ち分を賭けてサシ勝負してみないかい？",
+    "ru": "Дуэль на выигрыш?",
+    "en": "Carry over your winnings to play the house?",
+    "ids": [
+      "01400002:660"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "いまの勝ち分を賭けてサシ勝負してみないかい？",
+    "ru": "Хм, неплохо.",
+    "en": "Hm, not bad.",
+    "ids": [
+      "01400002:672"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "いまの勝ち分を賭けてサシ勝負してみないかい？",
+    "ru": "Хм, не повезло.",
+    "en": "Hm, that's the way it goes.",
+    "ids": [
+      "01400002:684"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "待ちな……\r\nその程度の腕じゃ俺はだませねえぜ。",
+    "ru": "Постой…\r\nС такими умениями меня не обманешь.",
+    "en": "Hold it... Don't think an amateur like you can trick me.",
+    "ids": [
+      "01400003:156"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "待ちな……\r\nまさかイカサマしてねえだろうな？",
+    "ru": "Постой… Ты ведь не жульничаешь?",
+    "en": "Nice try... but there's no way that's gonna work on me.",
+    "ids": [
+      "01400003:168"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "\r\n（全く動じていない……　俺の勘違いか？",
+    "ru": "\r\n(Не растерялась… Может, я ошибся?)",
+    "en": "\r\n(He's really not budging. Maybe I was wrong?)",
+    "ids": [
+      "01400003:204"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "（遥は丁だと言っている……\r\n　さて、どうするか。）",
+    "ru": "(Харука говорит, что будет чёт…\r\nЧто делать?)",
+    "en": "(Haruka says it'll be even... What should I do?)",
+    "ids": [
+      "01400003:216"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "（遥は半だと言っている……\r\n　さて、どうするか。）",
+    "ru": "(Харука говорит, что будет нечёт…\r\nЧто делать?)",
+    "en": "(Haruka says it'll be odd... What should I do?)",
+    "ids": [
+      "01400003:228"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "（タネが尽きたな……）",
+    "ru": "(Деньги кончились…)",
+    "en": "(I'm all spent out.)",
+    "ids": [
+      "01400003:240"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "これは……\r\n丁！",
+    "ru": "Это...? Чёт!",
+    "en": "Is this...?Even!",
+    "ids": [
+      "01400004:188"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "これは……\r\n半！",
+    "ru": "Это...? Нечёт!",
+    "en": "Is this...?Odd!",
+    "ids": [
+      "01400004:200"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "次の出目が丁になりました。",
+    "ru": "Следующий бросок будет чётным.",
+    "en": "The next roll came up even.",
+    "ids": [
+      "01400005:204"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "次の出目が半になりました。",
+    "ru": "Следующий бросок будет нечётным.",
+    "en": "The next roll came up odd.",
+    "ids": [
+      "01400005:216"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "次の出目がピンゾロになりました。",
+    "ru": "Следующий бросок ⑬ две единицы.",
+    "en": "The next roll was Snake Eyes.",
+    "ids": [
+      "01400005:228"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "博徒の賭けの偏りが激しくなりました。",
+    "ru": "Ставки игроков стали сильно неравномерными.",
+    "en": "The gamblers' bets are becoming very lopsided.",
+    "ids": [
+      "01400005:240"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "１ゲーム中に２度アイテムを使用することはできません。",
+    "ru": "Нельзя использовать предмет дважды за игру.",
+    "en": "An item can not be used twice in one game.",
+    "ids": [
+      "01400005:252"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "何も起こらなかった。",
+    "ru": "Ничего не произошло.",
+    "en": "Nothing happened.",
+    "ids": [
+      "01400005:264"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "２つの出目予想を行うには、持ち点が40点必要です。",
+    "ru": "Для угадывания значений\nобеих костей нужно 40 очков.",
+    "en": "You need 40 chips to guess both dice rolls.",
+    "ids": [
+      "01400005:276"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "２つの出目予想を行うには、持ち点が100点必要です。",
+    "ru": "Для угадывания значений\nобеих костей нужно 100 очков.",
+    "en": "You need 100 chips to guess both dice rolls.",
+    "ids": [
+      "01400005:288"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "２つの出目予想を行うには、持ち点が160点必要です。",
+    "ru": "Для угадывания значений\nобеих костей нужно 160 очков.",
+    "en": "You need 160 chips to guess both dice rolls.",
+    "ids": [
+      "01400005:300"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "２つの出目予想を行うには、持ち点が200点必要です。",
+    "ru": "Для угадывания значений\nобеих костей нужно 200 очков.",
+    "en": "You need 200 chips to guess both dice rolls.",
+    "ids": [
+      "01400005:312"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "あんた、少しはやるみたいだね。\r\nどうだい\r\n１つの出目予想をやってみないかい？",
+    "ru": "А ты кое-что умеешь. Не хочешь\r\nпопробовать угадать число на одной кости?",
+    "en": "You're not bad. So how about it? Wanna try and guess\r\nthe number on one of the dice?",
+    "ids": [
+      "01400006:140"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "やるじゃないか。\r\nどうだい\r\n２つの出目予想をやってみないかい？",
+    "ru": "Хорошо получается! Как насчёт того,\r\nчтобы угадать числа на обеих костях?",
+    "en": "Not too bad! You're not bad. So how about it? Wanna try and guess\r\nthe numbers on both dice?",
+    "ids": [
+      "01400006:152"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "……流石だね。\r\nあんた、次に勝ったらあたしとサシ勝負してみないかい？",
+    "ru": "Как и ожидалось... Если снова победишь,\r\nне хочешь сыграть со мной один на один?",
+    "en": "Nice one... If you can win again, do you wanna try playing\r\nagainst the house, one-on-one?",
+    "ids": [
+      "01400006:164"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "「１つの出目予想」とは、\r\n２つのサイのうち、いずれか片方の出目が\r\n１～６のどれになるかを予想する賭けです。\r\n\r\n予想が的中した場合、\r\n丁半予想が的中した時よりも\r\n高額の報酬を獲得できます。",
+    "ru": "Можно поставить на число, которое выпадет на одной из двух костей. Если\r\nугадаете, выиграете больше жетонов, чем при обычной ставке на чёт или нечет.",
+    "en": "You can bet on what number will show on one of the two dice.\r\nIf you guess right, you can earn even more tags than by simply guessing odd or even.",
+    "ids": [
+      "01400007:108"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "「２つの出目予想」とは、\r\n２つのサイがそれぞれ\r\n１～６のどれになるかを予想する賭けです。\r\n\r\n予想が的中した場合\r\nその場の賭け金を総取りできます。",
+    "ru": "Можно также поставить на числа\r\nобеих костей. Если угадаете, заберёте\r\nвсе деньги из текущего банка.",
+    "en": "You can also bet on which numbers will show on both dice.\r\nIf you guess right, you get all of the money\r\nin the current pot.",
+    "ids": [
+      "01400007:120"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "ただし、参加するには賭け点限度額の\r\n２０％を賭ける必要があります。",
+    "ru": "Но для участия нужно поставить 20％\r\nот предельной ставки.",
+    "en": "However, you must wager 20％ of the betting\r\nlimit in order to make your bet.",
+    "ids": [
+      "01400007:132"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "「サシ勝負」とは、\r\n丁半、もしくは出目予想が的中した場合\r\nその勝ち点を賭けて壷振りと１対１で勝負する賭けです。\r\n\r\n勝負は丁半予想で行います。\r\n的中すると賭け点の倍を獲得できます。\r\n勝負は最大５回まで連続して行うことができます。",
+    "ru": "Чтобы играть против заведения, сначала\r\nпоставьте на чёт или нечёт. Если угадаете,\r\nвыигранные жетоны станут вашей ставкой против\r\nзаведения. В этой игре вы снова угадываете\r\nчёт или нечёт. При верном результате ставка\r\nудвоится. Можно сделать до пяти бросков.",
+    "en": "To play against the house, first place a bet as to whether\r\nthe numbers will be odd or even. Guess right, and the tags\r\nyou win become your bet against the house. When\r\nplaying against the house, you will guess either odd or\r\neven. Guess right, and you win double the tags you bet.\r\nUp to five rolls are possible.",
+    "ids": [
+      "01400007:144"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "丁半博打とは、２つのサイコロを振り、出目の合計が\r\n偶数（丁）か、奇数（半）かを予想する遊びです。",
+    "ru": "Тё-хан ⑬ игра, в которой бросают две кости\r\nи угадывают, чётная или нечётная будет сумма.",
+    "en": "Cho-han is a game where you guess if the sum of a pair\r\nof dice rolled will be odd or even.",
+    "ids": [
+      "01400007:156"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "曲に合わせてタイミングよくボタンを押していく\r\nリズムアクションゲームです。\r\n歌詞の進行と共に伸びていくバーとボタンが重なる瞬間に\r\n正しい入力ができれば、入力成功となります。",
+    "ru": "Караоке ⑬ ритм-игра: нажимайте указанные на экране\r\nкнопки в такт песне, когда курсор доходит до них.\r\nЧтобы набрать больше очков, нажимайте правильные\r\nкнопки в нужный момент.",
+    "en": "Karaoke is a rhythm game in which you press buttons shown\r\non-screen in time with a song. Simply press the indicated\r\nbutton when the cursor reaches it. Make sure to press the\r\ncorrect buttons at the right time to get the most points.",
+    "ids": [
+      "01630085:136"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "入力タイミングが大きくズレてしまった場合や、\r\n間違ったボタンを入力してしまった場合は、\r\n入力失敗となります。",
+    "ru": "Если нажать слишком рано или поздно\r\nлибо нажать не ту кнопку, будет промах.",
+    "en": "The better your timing, the more points you will get.\r\nIf your timing is really off, your press won't count\r\neven if it was the correct button.",
+    "ids": [
+      "01630085:148"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "入力を成功すればする程、高得点を得ることができます。\r\n入力失敗が続いた場合は、途中で演奏が終了してしまう\r\nことがありますので注意しましょう。",
+    "ru": "За точность дают очки.\r\nЧереда ошибок может прервать песню.",
+    "en": "Do your best to keep time with the song to rack up the\r\npoints and get a high score.",
+    "ids": [
+      "01630085:160"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "最後まで歌い終える（歌わせ終える）ことができれば\r\nクリアとなります。\r\n曲をしっかりと覚えて入力を成功させ、\r\n高得点を目指しましょう。",
+    "ru": "Допойте песню сами или с партнёром.\r\nИзучайте песни и улучшайте технику,\r\nчтобы поставить новый рекорд.",
+    "en": "Complete the game by singing (or letting your partner sing)\r\na song from start to finish. Familiarize yourself with each\r\nsong and perfect your technique as you aim for a new high\r\nscore.",
+    "ids": [
+      "01630085:172"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "そろそろお時間となります。\r\nお帰りの際は、マイクと伝票をフロントまで\r\nお持ちくださいませ。",
+    "ru": "<Color:14>В настройках можно переключаться между английским\r\nи японским текстом песен.<Color:Default>",
+    "en": "<Color:14>You can choose to switch between English and Japanese lyrics\r\nin the Options Menu.<Color:Default>",
+    "ids": [
+      "01630085:184"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "そろそろお時間となります。\r\nご延長は５００円になりますが\r\nいかがいたしましょうか？",
+    "ru": "Время почти истекло. Перед уходом принесите\r\nмикрофоны и счёт к стойке.",
+    "en": "Your time is almost up. Please bring the microphones and your check to the front before leaving.",
+    "ids": [
+      "01630085:196"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "",
+    "ru": "Время почти истекло. Продлить за 500 иен?",
+    "en": "Your time is almost up. Would you like to extend your session for 500 yen?",
+    "ids": [
+      "01630085:208"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "延長で頼む。",
+    "ru": "(Денег больше нет. Пора заканчивать)",
+    "en": "(I don't have any more money on me. I'd better stop.)",
+    "ids": [
+      "01630085:232"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "かしこまりました。ご延長ですね。\r\nごゆっくりお楽しみくださいませ。",
+    "ru": "Да, давай.",
+    "en": "Yeah, sounds good.",
+    "ids": [
+      "01630085:244"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "かしこまりました。\r\nお帰りの際は、マイクと伝票をフロントまで\r\nお持ちくださいませ。",
+    "ru": "Продлеваю. Приятного отдыха.",
+    "en": "Thank you, I'll add more time. Please enjoy your session.",
+    "ids": [
+      "01630085:256"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "延長だ",
+    "ru": "Понятно. Перед уходом принесите микрофоны\r\nи счёт к стойке.",
+    "en": "Understood. Please bring the microphones and check to the\r\nfront before you leave.",
+    "ids": [
+      "01630085:268"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "いや、結構だ",
+    "ru": "Продлить время",
+    "en": "I'd like more time.",
+    "ids": [
+      "01630085:280"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "",
+    "ru": "Нет, спасибо",
+    "en": "No, thank you.",
+    "ids": [
+      "01630085:292"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "釣りをしますか？",
+    "ru": "Хотите порыбачить здесь?",
+    "en": "Do you want to fish here?",
+    "ids": [
+      "017c0002:336"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "（よし、釣りをするか……）",
+    "ru": "(Порыбачу)",
+    "en": "(Let's do some fishing.)",
+    "ids": [
+      "017c0002:348"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "（やめておくか……）",
+    "ru": "(Может, позже…)",
+    "en": "(Maybe later...)",
+    "ids": [
+      "017c0002:372"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "最初にエサを選び、その後投げ込む位置を決めます。\r\n\r\nエサにはそれぞれ有効範囲が決まっており\r\n有効範囲以外ではあまり魚が掛からなくなります。\r\nエサは所持している食べ物アイテムの中から\r\n使用出来そうなものがリストアップされます。",
+    "ru": "Выберите наживку, затем место заброса.\r\n\r\nКаждая наживка действует на разном расстоянии.\r\nЕсли наживка неподходящая, рыба не клюнет.\r\nВ списке отображаются подходящие предметы,\r\nкоторые есть у вас.",
+    "en": "Select your bait, then decide where to cast your line.\r\n\r\nEach type of bait has a different range of effect, and\r\nthe fish won't bite if you use the wrong bait. Items\r\nin your possession that can be used as bait will be\r\nshown in a list.",
+    "ids": [
+      "017c0002:384"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "また、ゲージ上には魚が多くいる場所が表示されています。\r\n沢山魚がいる場所に有効範囲が重なるエサを選びましょう。",
+    "ru": "Шкала показывает, где больше всего рыбы.\r\nВыбирайте наживку для этих мест.",
+    "en": "The gauge shows where fish are most concentrated.\r\nUse bait that is effective in those areas.",
+    "ids": [
+      "017c0002:396"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "エサを投げ込んだら、魚が掛かるのを待ちます。\r\n\r\n<Action:Button_Cross@Fishing>の表示が出たら、魚が掛かったサインです。\r\n素早く<Action:Button_Cross@Fishing>を押しましょう。 ヒットしたら、糸を巻き取ります。",
+    "ru": "Забросьте леску и ждите поклёвки. Появится значок <Action:Button_Cross@Fishing>.\r\nБыстро нажмите <Action:Button_Cross@Fishing>\r\nи подтягивайте леску.",
+    "en": "Cast your line and wait for a fish to bite. The <Action:Button_Cross@Fishing> icon will\r\nappear when a fish is biting. Quickly press<Action:Button_Cross@Fishing>\r\nand reel the line in.",
+    "ids": [
+      "017c0002:408"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "<Action:Button_R1@Fishing>で糸を巻き取り、<Action:Button_L1@Fishing>で糸を出します。\r\n糸のテンションを表現したゲージに気をつけ\r\n切れない様にうまくコントロールしましょう。 <Action:Button_LS_Left@Fishing><Action:Button_LS_Right@Fishing>で\r\n\r\n魚の方向に合わせて移動し、\r\n<Action:Button_LS_Up@Fishing><Action:Button_LS_Down@Fishing>で竿を上下に動かします。",
+    "ru": "<Action:Button_R1@Fishing> подтягивает леску, <Action:Button_L1@Fishing> ослабляет.\r\nСледите за натяжением, не давайте леске порваться.\r\nИспользуйте <Action:Button_LS_Left@Fishing><Action:Button_LS_Right@Fishing> в направлении движения рыбы.\r\nКнопками <Action:Button_LS_Up@Fishing><Action:Button_LS_Down@Fishing> поднимайте или опускайте удочку.",
+    "en": "<Action:Button_R1@Fishing> reels in, while <Action:Button_L1@Fishing> adds slack.\r\nPay attention to the Tension Gauge, and don't let the\r\nfish snap your line. Move<Action:Button_LS_Left@Fishing><Action:Button_LS_Right@Fishing>\r\nfollowing the movement of the fish.Move<Action:Button_LS_Up@Fishing><Action:Button_LS_Down@Fishing>\r\nto raise or lower the pole.",
+    "ids": [
+      "017c0002:420"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "うまく糸のテンションをコントロールして\r\n糸を巻き切れれば釣り上げられます。",
+    "ru": "Контролируйте натяжение лески и подтяните\r\nрыбу к себе, чтобы поймать.",
+    "en": "Control the tension on the line and reel the fish all\r\nthe way in to successfully catch it.",
+    "ids": [
+      "017c0002:432"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "（あの辺に魚がいそうだな……）",
+    "ru": "(Там, наверное, много рыбы…)",
+    "en": "(I bet there are lots of fish over there...)",
+    "ids": [
+      "017c0002:444"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "（よし、エサを用意しよう。\r\n　手持ちの中でエサに使えそうなのは\r\n　こんなものか……）",
+    "ru": "(Подготовлю наживку. Вот что есть\r\nу меня…)",
+    "en": "(All right, let's get the bait ready. This is what I've got\r\nwith me...)",
+    "ids": [
+      "017c0002:468"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "（釣り方を確認しよう。）",
+    "ru": "(Надо посмотреть инструкцию)",
+    "en": "(I should check the instructions.)",
+    "ids": [
+      "017c0002:480"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "（やっぱり、やめておこう。）",
+    "ru": "(Может, позже)",
+    "en": "(Maybe later.)",
+    "ids": [
+      "017c0002:492"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "（魚が掛からなかったか……）",
+    "ru": "(Не клюнуло…)",
+    "en": "(I didn't get a bite...)",
+    "ids": [
+      "017c0002:504"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "（合わせ損なったか……）",
+    "ru": "(Не успел подсечь…)",
+    "en": "(My timing was off...)",
+    "ids": [
+      "017c0002:516"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "（釣り糸を切られてしまったか……）",
+    "ru": "(Леска оборвалась…)",
+    "en": "(The line broke...)",
+    "ids": [
+      "017c0002:528"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "（魚がバレてしまったか……）",
+    "ru": "(Рыба сорвалась…)",
+    "en": "(The fish got away...)",
+    "ids": [
+      "017c0002:540"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "（新しいエサを用意しよう。）",
+    "ru": "(Надо насадить новую наживку)",
+    "en": "(I need to put on new bait.)",
+    "ids": [
+      "017c0002:564"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "（このくらいにしておこう。）",
+    "ru": "(Пока хватит)",
+    "en": "(That's enough for now.)",
+    "ids": [
+      "017c0002:576"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "釣りをする",
+    "ru": "Начать рыбалку",
+    "en": "Start Fishing",
+    "ids": [
+      "017c0002:588",
+      "017c0002:612"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "やめる",
+    "ru": "Не рыбачить",
+    "en": "Don't Fish",
+    "ids": [
+      "017c0002:600",
+      "017c0002:636"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "釣り方を確認",
+    "ru": "Прочитать инструкцию",
+    "en": "Read Instructions",
+    "ids": [
+      "017c0002:624"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "釣りを続ける",
+    "ru": "Продолжить рыбалку",
+    "en": "Keep Fishing",
+    "ids": [
+      "017c0002:648"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "やめる",
+    "ru": "Закончить рыбалку",
+    "en": "Stop Fishing",
+    "ids": [
+      "017c0002:660"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "く、強ぇ……",
+    "ru": "С-сильный ты…",
+    "en": "Damn, you're good...",
+    "ids": [
+      "01910054:132"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "観念してついて来い。",
+    "ru": "Сдавайся. Пойдём со мной.",
+    "en": "Ready to go now?",
+    "ids": [
+      "01910054:144"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "やめろー!!",
+    "ru": "Стой!",
+    "en": "Stop!",
+    "ids": [
+      "01910054:156"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "おじちゃんをいじめるな!!",
+    "ru": "Не трогай дядю!",
+    "en": "Leave him alone!",
+    "ids": [
+      "01910054:168"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "お前……",
+    "ru": "А?",
+    "en": "Huh?",
+    "ids": [
+      "01910054:180"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "いじめるなったらいじめるな!!",
+    "ru": "Да не трогай ты дядю!",
+    "en": "I said leave him alone!",
+    "ids": [
+      "01910054:192"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "心配してくれてありがとうな。\r\nほら、おじちゃんは元気だぞ！",
+    "ru": "Спасибо, что заступился.\r\nВидишь, с дядей всё в порядке!",
+    "en": "Thanks, but I'm okay. See?",
+    "ids": [
+      "01910054:204"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "本当に？",
+    "ru": "Правда?",
+    "en": "Really?",
+    "ids": [
+      "01910054:216"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "本当だとも。\r\n大丈夫だから、おうちへお帰り。",
+    "ru": "Правда. Всё хорошо,\r\nбеги домой.",
+    "en": "Really. You don't have to worry. Run along home now, okay?",
+    "ids": [
+      "01910054:228"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "あの子は？",
+    "ru": "Кто этот малый?",
+    "en": "Who's that kid?",
+    "ids": [
+      "01910054:300"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "偶然知り合った子供だ。\r\nどこの誰かは知らない。",
+    "ru": "Случайно встретились.\r\nДаже не знаю, чей он.",
+    "en": "We just ran into each other one day. Not sure who he is or\r\nwhere he's from.",
+    "ids": [
+      "01910054:312"
+    ]
+  },
+  {
+    "i": 278,
+    "ja": "俺にも子供がいてな。\r\n男と女、一人ずつ。\r\nちょうどあれくらいのはずだ。",
+    "ru": "У меня тоже двое детей.\r\nМальчик и девочка.\r\nНаверное, уже такого же возраста.",
+    "en": "I have kids myself, you know. A boy and a girl. I bet\r\nthey're just about his size...",
+    "ids": [
+      "01910054:324"
+    ]
+  },
+  {
+    "i": 279,
+    "ja": "はず？\r\n会ってないのか？",
+    "ru": "Должны? Не видишься с ними?",
+    "en": "What do you mean, you bet? Aren't they your kids?",
+    "ids": [
+      "01910054:336"
+    ]
+  },
+  {
+    "i": 280,
+    "ja": "ヒットマンなんて仕事やってたら\r\n会いたくたって会えねぇよ。",
+    "ru": "Убийце с детьми не увидеться,\r\nкак бы ни хотелось.",
+    "en": "In my line of work, I can't be with them, no matter\r\nhow much I want to be.",
+    "ids": [
+      "01910054:348"
+    ]
+  },
+  {
+    "i": 281,
+    "ja": "今は知り合いに預けてある。",
+    "ru": "Сейчас они у знакомого.",
+    "en": "A friend's taking care of them now.",
+    "ids": [
+      "01910054:360"
+    ]
+  },
+  {
+    "i": 282,
+    "ja": "何かワケがありそうだな。",
+    "ru": "Видно, есть причина.",
+    "en": "You sound bitter about that.",
+    "ids": [
+      "01910054:372"
+    ]
+  },
+  {
+    "i": 283,
+    "ja": "元々は俺も極道者だったんだが\r\n兄貴分の失態を擦り付けられて\r\n組を追い出されちまった。",
+    "ru": "Я был якудзой. На меня свалили\r\nпромах старшего и выгнали из семьи.",
+    "en": "I used to be in the yakuza, but my boss blamed me for a\r\nmistake he made, and I got kicked out of the family.",
+    "ids": [
+      "01910054:384"
+    ]
+  },
+  {
+    "i": 284,
+    "ja": "その時は堅生会なんて便利なものは無くてな。\r\n仕事を探すのに四苦八苦して\r\nその間、働きに出ていた女房は過労で死んじまった。",
+    "ru": "Тогда ещё не было Общества честной жизни.\r\nЕле-еле нашёл работу, а пока искал,\r\nжена до смерти заработалась.",
+    "en": "Back then, there wasn't anything like the HLA. I had a\r\nhard time trying to find a job, and my wife died from\r\noverworking herself.",
+    "ids": [
+      "01910054:396"
+    ]
+  },
+  {
+    "i": 285,
+    "ja": "そうだったのか……",
+    "ru": "Вот как...",
+    "en": "I'm sorry to hear that...",
+    "ids": [
+      "01910054:408"
+    ]
+  },
+  {
+    "i": 286,
+    "ja": "それでも二人の子供には金が必要だ。\r\nこんな形ではあるが、なんとか稼いで\r\n仕送りしてやるくらいしか俺にはできない",
+    "ru": "Но двоих детей надо кормить.\r\nВот и зарабатываю как могу,\r\nа деньги им посылаю.",
+    "en": "I needed money to feed my kids. This was the only kind\r\nof work I could find.",
+    "ids": [
+      "01910054:420"
+    ]
+  },
+  {
+    "i": 287,
+    "ja": "自分が着る服も、戦うための武器も\r\nそのための金が惜しくて揃えていない……",
+    "ru": "Даже на одежду и оружие не трачусь.\r\nДеньги жалко.",
+    "en": "I want to make sure I can send money to them, so I don't\r\nspend money on myself for clothes or weapons.",
+    "ids": [
+      "01910054:432"
+    ]
+  },
+  {
+    "i": 288,
+    "ja": "それで、「ぼろ布の蓮谷」か……",
+    "ru": "Поэтому тебя прозвали Хасутани-Оборванец...",
+    "en": "Hence the name Old Rags Hasutani.",
+    "ids": [
+      "01910054:444"
+    ]
+  },
+  {
+    "i": 289,
+    "ja": "復讐者に入ったのは\r\n俺にヘマをなすりつけた奴が憎いのもあったが……",
+    "ru": "Я пошёл к «Мстителям» отчасти из злости\r\nна того типа, что свалил на меня свой промах…",
+    "en": "A part of the reason I joined the Reapers was because I was\r\nangry about getting blamed for something I didn't do.",
+    "ids": [
+      "01910054:456"
+    ]
+  },
+  {
+    "i": 290,
+    "ja": "なにより、金銭面で面倒を見てくれるというのが\r\n一番大きかった。",
+    "ru": "Но главное ⑬ у них мне помогают деньгами.",
+    "en": "But mostly, it was because the Reapers took care of me\r\nfinancially.",
+    "ids": [
+      "01910054:468"
+    ]
+  },
+  {
+    "i": 291,
+    "ja": "子供たちはお前がそういう仕事をしてることを\r\n知らないんだろ？",
+    "ru": "Дети ведь не знают, чем ты зарабатываешь?",
+    "en": "I'm betting your kids don't know you're in this line of\r\nwork.",
+    "ids": [
+      "01910054:480"
+    ]
+  },
+  {
+    "i": 292,
+    "ja": "言えるはずないだろ。\r\nだが、人を殺そうが金は金だ。",
+    "ru": "Как я им скажу?\r\nА деньги есть деньги, хоть и за убийство.",
+    "en": "There's no way I could tell them, but I need the money.",
+    "ids": [
+      "01910054:492"
+    ]
+  },
+  {
+    "i": 293,
+    "ja": "どれだけ俺の手が汚れようとも\r\n子供たちが飯を食えればそれでいい。",
+    "ru": "Пускай у меня руки в крови,\r\nлишь бы дети не голодали.",
+    "en": "If I have to get blood on my hands to feed my children,\r\nthen so be it.",
+    "ids": [
+      "01910054:504"
+    ]
+  },
+  {
+    "i": 294,
+    "ja": "そうは言うがな……\r\nお前が捕まったらどうするんだ？",
+    "ru": "Допустим… А что, если тебя поймают?",
+    "en": "That's what you say... but what if you get caught?",
+    "ids": [
+      "01910054:516"
+    ]
+  },
+  {
+    "i": 295,
+    "ja": "え……？",
+    "ru": "Что?..",
+    "en": "What...?",
+    "ids": [
+      "01910054:528"
+    ]
+  },
+  {
+    "i": 296,
+    "ja": "こんなことを続けて警察にでも捕まったら\r\n子供たちは食いっぱぐれるだろうが。",
+    "ru": "Продолжишь в том же духе, попадёшься полиции.\r\nИ на что твои дети жить будут?",
+    "en": "If you keep this up and get arrested, what's going to happen\r\nto your kids?",
+    "ids": [
+      "01910054:540"
+    ]
+  },
+  {
+    "i": 297,
+    "ja": "さらに、そうなれば仕事の内容を\r\n隠し通すことも難しくなる。",
+    "ru": "Да и скрыть, чем ты зарабатывал,\r\nтогда вряд ли получится.",
+    "en": "And how would you be able to keep them from finding out?",
+    "ids": [
+      "01910054:552"
+    ]
+  },
+  {
+    "i": 298,
+    "ja": "それはそうだが……",
+    "ru": "Это да, но…",
+    "en": "You're right, but...",
+    "ids": [
+      "01910054:564"
+    ]
+  },
+  {
+    "i": 299,
+    "ja": "今からでも遅くはない。\r\nもう一度、堅気で真っ当な仕事を探したらどうだ？",
+    "ru": "Ещё не поздно.\r\nПопробуй снова найти честную работу.",
+    "en": "It's not too late. You can try to find an honest job again.",
+    "ids": [
+      "01910054:576"
+    ]
+  },
+  {
+    "i": 300,
+    "ja": "今は堅生会がある。\r\n伊吹はきっと、お前の力になってくれるぜ。",
+    "ru": "Теперь есть Общество честной жизни.\r\nИбуки обязательно поможет тебе.",
+    "en": "The HLA and Ibuki can definitely help you out now.",
+    "ids": [
+      "01910054:588"
+    ]
+  },
+  {
+    "i": 301,
+    "ja": "そんなにうまくいくだろうか……",
+    "ru": "Думаешь, выйдет?..",
+    "en": "Nothing's ever that easy.",
+    "ids": [
+      "01910054:600"
+    ]
+  },
+  {
+    "i": 302,
+    "ja": "お前が組を追われたときと今とでは\r\nまた状況が違う。",
+    "ru": "С тех пор как тебя выгнали из семьи,\r\nмногое изменилось.",
+    "en": "Things have changed since you were kicked out of your\r\nfamily.",
+    "ids": [
+      "01910054:612"
+    ]
+  },
+  {
+    "i": 303,
+    "ja": "もう一度やってみる価値はあるんじゃないか？",
+    "ru": "Разве не стоит попробовать ещё раз?",
+    "en": "Don't you think it's worth another try?",
+    "ids": [
+      "01910054:624"
+    ]
+  },
+  {
+    "i": 304,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "01910054:636"
+    ]
+  },
+  {
+    "i": 305,
+    "ja": "……そうだな。\r\nもう一度頑張ってみるか……",
+    "ru": "…Да, пожалуй.\r\nПопробую ещё раз…",
+    "en": "...I think you're right. I'll give it another shot.",
+    "ids": [
+      "01910054:648"
+    ]
+  },
+  {
+    "i": 306,
+    "ja": "あんたのおかげで目が覚めた。\r\n……ありがとうな。",
+    "ru": "Ты открыл мне глаза.\r\n…Спасибо.",
+    "en": "You've opened my eyes. Thank you...",
+    "ids": [
+      "01910054:660"
+    ]
+  },
+  {
+    "i": 307,
+    "ja": "それでね、先生が褒めてくれたんだよ！\r\nすごいね、って！",
+    "ru": "А потом учительница меня похвалила!\r\nСказала, что я молодец!",
+    "en": "And then the teacher said she liked it! She said it looked\r\nreally good!",
+    "ids": [
+      "01910054:720"
+    ]
+  },
+  {
+    "i": 308,
+    "ja": "そうかそうか。\r\nそれはよかったなぁ。",
+    "ru": "Ну вот, молодец!",
+    "en": "Wow, that's great! That's my guy.",
+    "ids": [
+      "01910054:732"
+    ]
+  },
+  {
+    "i": 309,
+    "ja": "それでね、あのね……",
+    "ru": "А ещё, знаешь что…",
+    "en": "And you know what else?",
+    "ids": [
+      "01910054:744"
+    ]
+  },
+  {
+    "i": 310,
+    "ja": "（あれがヒットマンの蓮谷か……\r\n　子供と仲よさそうに話しているが……）",
+    "ru": "(Это Хасутани, наёмный убийца…\r\nА с мальчишкой так ладит…)",
+    "en": "(That looks like the hitman Hasutani... He seems pretty\r\nclose to that kid.)",
+    "ids": [
+      "01910054:756"
+    ]
+  },
+  {
+    "i": 311,
+    "ja": "ちょっとすまんな。\r\nお前が蓮谷か？",
+    "ru": "Извини, что перебиваю.\r\nТы Хасутани?",
+    "en": "Sorry to interrupt. Are you Hasutani?",
+    "ids": [
+      "01910054:828"
+    ]
+  },
+  {
+    "i": 312,
+    "ja": "ああ、そうだが……",
+    "ru": "Да, а что?",
+    "en": "Yeah, that's me.",
+    "ids": [
+      "01910054:840"
+    ]
+  },
+  {
+    "i": 313,
+    "ja": "少し、話があるんだが……",
+    "ru": "Нам надо поговорить…",
+    "en": "You have a minute?",
+    "ids": [
+      "01910054:852"
+    ]
+  },
+  {
+    "i": 314,
+    "ja": "おじちゃん、この人と話があるから\r\n今日はおうちへお帰り。",
+    "ru": "Мне надо поговорить с этим дядей.\r\nНа сегодня всё. Беги домой.",
+    "en": "I need to talk with this man here, so why don't you head on\r\nhome for today?",
+    "ids": [
+      "01910054:876"
+    ]
+  },
+  {
+    "i": 315,
+    "ja": "えー!!\r\nもっと遊ぼうよー!!",
+    "ru": "Ну-у! Давай ещё поиграем!",
+    "en": "Nooo! I wanna hang out with you!",
+    "ids": [
+      "01910054:888"
+    ]
+  },
+  {
+    "i": 316,
+    "ja": "また明日な。\r\nほら、帰った帰った。",
+    "ru": "Завтра снова увидимся.\r\nДавай, беги домой.",
+    "en": "We'll see each other again tomorrow. Come on, now, off\r\nyou go.",
+    "ids": [
+      "01910054:900"
+    ]
+  },
+  {
+    "i": 317,
+    "ja": "それで、俺に話ってのは？",
+    "ru": "Так о чём хотел поговорить?",
+    "en": "What did you want to talk to me about?",
+    "ids": [
+      "01910054:960"
+    ]
+  },
+  {
+    "i": 318,
+    "ja": "お前、復讐者のヒットマンだろう？\r\n通称、ぼろ布の蓮谷。",
+    "ru": "Ты наёмный убийца «Мстителей», да?\r\nХасутани-Оборванец.",
+    "en": "You're one of the Reaper hitmen, aren't you? Old Rags\r\nHasutani?",
+    "ids": [
+      "01910054:972"
+    ]
+  },
+  {
+    "i": 319,
+    "ja": "その通り名を知ってるって事は\r\n愉快な話じゃなさそうだな。",
+    "ru": "Раз знаешь прозвище,\r\nдобра от разговора не жду.",
+    "en": "The fact you know that nickname isn't a good sign, is it?",
+    "ids": [
+      "01910054:984"
+    ]
+  },
+  {
+    "i": 320,
+    "ja": "俺は堅生会に頼まれて\r\nお前を捕まえに来た。",
+    "ru": "Я пришёл за тобой по просьбе\r\nОбщества честной жизни.",
+    "en": "The Honest Living Association sent me to come find you.",
+    "ids": [
+      "01910054:996"
+    ]
+  },
+  {
+    "i": 321,
+    "ja": "堅生会……\r\nなるほどな。",
+    "ru": "Общество честной жизни… Ясно.",
+    "en": "The HLA...? I see.",
+    "ids": [
+      "01910054:1008"
+    ]
+  },
+  {
+    "i": 322,
+    "ja": "ただ、俺は何があろうと捕まるわけにはいかない。\r\n抵抗させてもらうぜ。",
+    "ru": "Но меня вам ни за что не взять.\r\nПридётся драться.",
+    "en": "I'm sorry, but I'm afraid I can't afford to get caught. I\r\nwon't go without a fight.",
+    "ids": [
+      "01910054:1020"
+    ]
+  },
+  {
+    "i": 323,
+    "ja": "別にお前と争いたいわけじゃないんだ。\r\n俺達は復讐者の情報を集めている。\r\n協力して欲しい。",
+    "ru": "Не хочу с тобой драться.\r\nМы собираем сведения о «Мстителях».\r\nХочу, чтобы ты помог.",
+    "en": "There's no need to fight over this. We're just gathering\r\ninformation on the Reapers, and we want your help.",
+    "ids": [
+      "01910054:1032"
+    ]
+  },
+  {
+    "i": 324,
+    "ja": "こんな俺にも通すべき仁義はある。\r\n安く見ないでくれ。",
+    "ru": "У меня тоже есть принципы.\r\nНе думай, что сдамся так просто.",
+    "en": "Look, even I have my principles. Don't think I'd stoop that\r\nlow.",
+    "ids": [
+      "01910054:1044"
+    ]
+  },
+  {
+    "i": 325,
+    "ja": "どうしても引っ張りたいなら……\r\n力ずくで来い！",
+    "ru": "Хочешь меня увести…\r\nПопробуй силой!",
+    "en": "If you want me to go with you, you'll have to make me!",
+    "ids": [
+      "01910054:1056"
+    ]
+  }
+]

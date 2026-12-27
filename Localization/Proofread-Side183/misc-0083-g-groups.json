@@ -1,0 +1,524 @@
+[
+  {
+    "i": 0,
+    "ja": "やあ、ダーツのことなら俺に聞いてくれ。",
+    "ru": "Эй, приятель, спрашивай всё, что хочешь узнать о дартсе.",
+    "en": "Hey pal, ask me anything you want about darts.",
+    "ids": [
+      "0083078b:456"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "そうか、じゃあまた聞いてくれ。",
+    "ru": "Да? Ну, обращайся, если понадобится.",
+    "en": "Yeah? Well just let me know if you do.",
+    "ids": [
+      "0083078b:468"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "アワードのどんなことを知りたい？",
+    "ru": "Что хочешь узнать о наградах?",
+    "en": "What do you want to know about awards?",
+    "ids": [
+      "0083078b:480"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "アワードってのは、まあ平たく言えば\r\nファインプレーの証明みたいなもんだよ。",
+    "ru": "Проще говоря, награда ⑬ это\nотметка за удачную игру.",
+    "en": "Simply put, awards are proof of how well you play.",
+    "ids": [
+      "0083078b:492"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "プレイ中、一定の成績を収めると\r\nアワードを達成したことになるんだ。",
+    "ru": "Награду получишь, если добьёшься нужного результата в игре.",
+    "en": "You receive an award once you achieve results above a certain level during a game.",
+    "ids": [
+      "0083078b:504"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "アワードを連発できるようになったら\r\nいっぱしのダーツプレーヤーだな。",
+    "ru": "Начнёшь получать награды одну за другой ⑬ считай, стал мастером дартса.",
+    "en": "You'll be seen as a decent darts player once you've won several awards.",
+    "ids": [
+      "0083078b:516"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "１ゲーム中にどのアワードを\r\n何回達成できたかは\r\nゲーム終了時の結果画面で確認できるぜ。",
+    "ru": "На экране результатов после каждой игры видно, какие награды ты получил и сколько раз за игру.",
+    "en": "The results screen at the end of each game will show which awards you won and how many times you won them for that game.",
+    "ids": [
+      "0083078b:528"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "アワードにはいくつか種類があるんだけど\r\nどれについて説明しようか？",
+    "ru": "Наград много. О какой хочешь узнать?",
+    "en": "There are many kinds of awards. Which one would you like to know about?",
+    "ids": [
+      "0083078b:540"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "ＬＯＷ　ＴＯＮ（ロウトン）ってのは\r\n１ラウンドで１０１～１５０点獲得すると\r\n認められるアワードだな。",
+    "ru": "«Лоу-тон» ⑬ награда за набор от 101 до 150 очков в одном раунде.",
+    "en": "Low Ton is an award for scoring between 101 and 150 points in a single round.",
+    "ids": [
+      "0083078b:552"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "ただし、ＨＡＴ　ＴＲＩＣＫや\r\nＴＨＲＥＥ　ＩＮ　ＴＨＥ　ＢＬＡＣＫを\r\n達成しても……",
+    "ru": "Только хет-трик и «Три в чёрном» за «Лоу-тон» не засчитываются.",
+    "en": "However, please note that getting a hat trick or three in the black will not result in getting a low ton.",
+    "ids": [
+      "0083078b:564"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "ＬＯＷ　ＴＯＮを達成したことには\r\nならないから、気をつけてくれ。",
+    "ru": "Награда «Лоу-тон» доступна в игре\n«01» и режиме «Набор очков», так\nчто старайся получить её! Удачи!",
+    "en": "The Low Ton award is available in the '01 Game and Count-Up, so make sure to go for it when playing them. Good luck!",
+    "ids": [
+      "0083078b:576"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "０１ゲームとカウントアップで有効だから\r\n是非狙ってみてくれ。",
+    "ru": "«Хай-тон» ⑬ награда за набор от 151 до 180 очков в одном раунде.",
+    "en": "High Ton is an award for scoring between 151 and 180 points in a single round.",
+    "ids": [
+      "0083078b:588"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "ＨＩＧＨ　ＴＯＮ（ハイトン）ってのは\r\n１ラウンドで１５１～１８０点獲得すると\r\n認められるアワードだな。",
+    "ru": "Эта награда доступна в игре «01»\nи режиме «Набор очков». Получишь\nеё ⑬ с тобой придётся считаться!",
+    "en": "This award is available in the '01 Game and Count-Up. You're a force to be reckoned with if you're able to snag this award!",
+    "ids": [
+      "0083078b:600"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "０１ゲームとカウントアップで有効だ。\r\nこれを決められるようになったら\r\n大したもんだよ。",
+    "ru": "«Хет-трик» ⑬ награда за попадание в яблочко всеми тремя бросками одного раунда.",
+    "en": "Hat Trick is an award for hitting the bull's-eye with all three throws in one round.",
+    "ids": [
+      "0083078b:612"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "ＨＡＴ　ＴＲＩＣＫ（ハットトリック）ってのは\r\n１ラウンドで３投すべてＢＵＬＬに\r\n命中した時のアワードだな。",
+    "ru": "Эта награда доступна во всех трёх режимах: «01», «Крикет», «Набор очков». Попробуй заработать её!",
+    "en": "This award is available in all three game types ('01 Game, Cricket, and Count-Up), so try to earn it if you can!",
+    "ids": [
+      "0083078b:624"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "０１ゲーム、クリケット、カウントアップ\r\nすべてのゲームで有効だ。\r\n確かなワザがないと達成できないぜ。",
+    "ru": "«Три в одной ячейке» ⑬ довольно сложная награда. Да и название длинное.",
+    "en": "Three in a Bed is kind of a complicated award. Its name's pretty long, too.",
+    "ids": [
+      "0083078b:636"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "ＴＨＲＥＥ　ＩＮ　Ａ　ＢＥＤ（スリーインアベッド）\r\nってのはちょっと複雑なアワードだ。\r\n名前も長いしな。",
+    "ru": "Награда выдаётся за три попадания в удвоение одного числа или три попадания в утроение одного числа за раунд.",
+    "en": "This award is for hitting the same number in the double ring with all three throws or the triple ring with all three throws in one round.",
+    "ids": [
+      "0083078b:648"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "１ラウンドで３投すべて同じナンバーのダブルか\r\n３投すべて同じナンバーのトリプルに命中すると\r\n認められるんだ。",
+    "ru": "Эта награда доступна во всех трёх режимах: «01», «Крикет», «Набор очков». Получишь её ⑬ ты потрясающий игрок!",
+    "en": "This award is available in all three game types ('01 Game, Cricket, and Count-Up). You're an amazing player if you can get it!",
+    "ids": [
+      "0083078b:660"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "０１ゲーム、クリケット、カウントアップ\r\nどのゲームでも有効だ。\r\n狙って出せるようになったらすごいね。",
+    "ru": "«Белая лошадь» ⑬ награда, доступная только в крикете. Не забывай!",
+    "en": "White Horse is an award that's only available in Cricket. Don't forget!",
+    "ids": [
+      "0083078b:672"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "ＷＨＩＴＥ　ＨＯＲＳＥ（ホワイトホース）\r\nってのは、クリケットでのみ有効な\r\nアワードだから、注意してくれ。",
+    "ru": "Она выдаётся за попадание всеми тремя бросками в утроения разных чисел крикета за один раунд.",
+    "en": "It's awarded for hitting different cricket numbers in the triple ring with all three throws in one round.",
+    "ids": [
+      "0083078b:684"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "１ラウンドで３投すべて\r\n異なるクリケットナンバーの\r\nトリプルに命中した時のアワードだ。",
+    "ru": "Кстати, в крикете играют по секторам с 15 по 20 и яблочку.",
+    "en": "Oh, and did I mention that the cricket numbers are 15 to 20 and the bull's-eye?",
+    "ids": [
+      "0083078b:696"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "そうそう、クリケットナンバーってのは\r\n１５～２０、ＢＵＬＬのことだからな。",
+    "ru": "«Тон-80» ⑬ награда за три попадания в утроение 20 за один раунд.",
+    "en": "Ton 80 is an award for hitting 20 in the triple ring with all three throws in one round.",
+    "ids": [
+      "0083078b:708"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "ＴＯＮ　８０（トンエイティ）ってのは\r\n１ラウンドで３投すべてトリプル２０に\r\n命中した時のアワードだ。",
+    "ru": "Эта награда доступна во всех трёх режимах: «01», «Крикет», «Набор очков». Попробуй заработать её!",
+    "en": "This award is available in all three game types ('01 Game, Cricket, and Count-Up), so try to earn it if you can!",
+    "ids": [
+      "0083078b:720"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "０１ゲーム、クリケット、カウントアップ\r\nどのゲームでも有効だ。\r\n決めたら自慢していいと思うぜ。",
+    "ru": "«Три в чёрном» ⑬ более сложный\nвариант награды «Хет-трик».",
+    "en": "Three in the Black is an advanced version of the Hat Trick award.",
+    "ids": [
+      "0083078b:732"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "ＴＨＲＥＥ　ＩＮ　ＴＨＥ　ＢＬＡＣＫ\r\n（スリーインザブラック）ってのは\r\nハットトリックの上級版ってとこだな。",
+    "ru": "Она выдаётся за попадание во внутреннее яблочко всеми тремя бросками за один раунд.",
+    "en": "It's awarded for hitting different double bull's-eye with all three throws in one round.",
+    "ids": [
+      "0083078b:744"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "１ラウンドで３投すべて\r\nダブルＢＵＬＬに命中した時のアワードだ。",
+    "ru": "Эта награда доступна во всех трёх режимах: «01», «Крикет», «Набор очков». Попробуй заработать её!",
+    "en": "This award is available in all three game types ('01 Game, Cricket, and Count-Up), so try to earn it if you can!",
+    "ids": [
+      "0083078b:756"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "０１ゲーム、クリケット、カウントアップ\r\nどのゲームでも有効だから、\r\nいつかはこれを決めてみてくれ。",
+    "ru": "Что хочешь узнать о клубной карте Darts Live?",
+    "en": "What do you want to know about the Darts Live Membership Card?",
+    "ids": [
+      "0083078b:768"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "ダーツライブメンバーズカードの\r\nどんなことを知りたい？",
+    "ru": "Здесь всем, кто играет впервые, бесплатно выдают карту Darts Live. Щедро, да?",
+    "en": "This bar knows how to treat its customers well, so it gives a free Darts Live Membership Card to customers playing for the first time.",
+    "ids": [
+      "0083078b:780"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "この店は気前がいいから初プレイの客には\r\nダーツライブメンバーズカードってのを\r\nタダでくれるんだ。",
+    "ru": "Карта хранит твоё имя и результаты игр «01», «Крикет» и «Набор очков», а также общий ранг во всех трёх режимах.",
+    "en": "The card records your name and your results in the '01 Game, Cricket, and Count-Up, as well as your overall rank for all three.",
+    "ids": [
+      "0083078b:792"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "カードには自分の名前と\r\n０１ゲーム、クリケット、カウントアップの成績と\r\nそれらを総合したランクを記録できるぜ。",
+    "ru": "О каких данных на карте хочешь узнать?",
+    "en": "Cards can record all sorts of information. What would you like to hear about?",
+    "ids": [
+      "0083078b:804"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "カードに記録できる情報には\r\nいくつか種類があるんだけど、\r\nどれについて説明しようか？",
+    "ru": "Статистика ⑬ это вроде среднего счёта. Чем результат выше, тем лучше ты играешь.",
+    "en": "Simply put, stats are your average scores. The higher the number, the better you are as a player.",
+    "ids": [
+      "0083078b:816"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "ＳＴＡＴＳ（スタッツ）ってのは\r\nまあ平たく言えば平均スコアみたいなもんだな。\r\nこの数字が高いほど腕のいいプレーヤーってことだ。",
+    "ru": "На карте записывается\nстатистика игр «01» и «Крикет».",
+    "en": "Your card will record your stats for the '01 Game and Cricket.",
+    "ids": [
+      "0083078b:828"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "０１ゲームとクリケットはこのスタッツが\r\nカードに記録として残るぜ。",
+    "ru": "В «Наборе очков» карта помнит твой лучший результат. Попробуй его побить!",
+    "en": "For Count-Up, the previous high score is recorded on your card, so try to break it!",
+    "ids": [
+      "0083078b:840"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "ちなみにカウントアップは\r\n過去最高スコアがカードに記録されるから\r\nこれもハイスコアを目指してくれ。",
+    "ru": "Твой рейтинг рассчитывается по общей статистике игр «01» и «Крикет» и составляет от 1 до 18.",
+    "en": "Your rating takes into account your overall stats for the '01 Game and Cricket, rating you on a scale between 1 and 18.",
+    "ids": [
+      "0083078b:852"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "ＲＡＴＩＮＧ（レーティング）ってのは\r\n０１ゲームとクリケット、両方のスタッツを総合して\r\n１～１８の段階に分けた評価のことだ。",
+    "ru": "18 ⑬ высший рейтинг. Есть к чему стремиться!",
+    "en": "The highest rating is 18, so work hard, and you just might snag it!",
+    "ids": [
+      "0083078b:864"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "１８が最高レベルだから、\r\nこれを目指して頑張ってくれよ。",
+    "ru": "По рейтингу тебя относят к одному из шести классов: C, CC, B, BB, A и AA.",
+    "en": "A flight is like a division. There are six flights, each named with letters: C, CC, B, BB, A, and AA.",
+    "ids": [
+      "0083078b:876"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "ＦＬＩＧＨＴ（フライト）ってのは\r\nレーティングを基にして……",
+    "ru": "Выше всего класс AA.",
+    "en": "The highest flight is AA, but you probably already figured that out.",
+    "ids": [
+      "0083078b:888"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "Ｃ・ＣＣ・Ｂ・ＢＢ・Ａ・ＡＡの６ランクに\r\nわけた評価のことだ。\r\nもちろんＡＡが最高ランクだぜ。",
+    "ru": "Расскажи о наградах",
+    "en": "Tell me about awards.",
+    "ids": [
+      "0083078b:900"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "アワードについて",
+    "ru": "Расскажи о клубной карте Darts Live",
+    "en": "Tell me about the Darts Live Membership Card.",
+    "ids": [
+      "0083078b:912"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "ダーツライブメンバーズカードについて",
+    "ru": "У меня нет вопросов",
+    "en": "I don't have any questions.",
+    "ids": [
+      "0083078b:924"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "聞くことはない",
+    "ru": "Что такое награды?",
+    "en": "What are awards?",
+    "ids": [
+      "0083078b:936"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "アワードとは何か？",
+    "ru": "Какие есть награды?",
+    "en": "What kinds of awards are there?",
+    "ids": [
+      "0083078b:948"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "アワードの種類",
+    "ru": "Ничего",
+    "en": "Never mind.",
+    "ids": [
+      "0083078b:960"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "聞かない",
+    "ru": "Лоу-тон",
+    "en": "Low Ton",
+    "ids": [
+      "0083078b:972"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "ＬＯＷ　ＴＯＮ",
+    "ru": "Хай-тон",
+    "en": "High Ton",
+    "ids": [
+      "0083078b:984"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "ＨＩＧＨ　ＴＯＮ",
+    "ru": "Хет-трик",
+    "en": "Hat Trick",
+    "ids": [
+      "0083078b:996"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "ＨＡＴ　ＴＲＩＣＫ",
+    "ru": "Три в одной ячейке",
+    "en": "Three in a Bed",
+    "ids": [
+      "0083078b:1008"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "ＴＨＲＥＥ　ＩＮ　Ａ　ＢＥＤ",
+    "ru": "Белая лошадь",
+    "en": "White Horse",
+    "ids": [
+      "0083078b:1020"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "ＷＨＩＴＥ　ＨＯＲＳＥ",
+    "ru": "Тон-80",
+    "en": "Ton 80",
+    "ids": [
+      "0083078b:1032"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "ＴＯＮ　８０",
+    "ru": "Три в чёрном",
+    "en": "Three in the Black",
+    "ids": [
+      "0083078b:1044"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "ＴＨＲＥＥ　ＩＮ　ＴＨＥ　ＢＬＡＣＫ",
+    "ru": "Нет, спасибо",
+    "en": "No thanks.",
+    "ids": [
+      "0083078b:1056"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "聞かない",
+    "ru": "Что такое?",
+    "en": "What is it?",
+    "ids": [
+      "0083078b:1068"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "どんなものか？",
+    "ru": "Какая информация хранится на карте?",
+    "en": "What kind of information is on the card?",
+    "ids": [
+      "0083078b:1080"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "記録できる内容",
+    "ru": "Ничего",
+    "en": "Never mind.",
+    "ids": [
+      "0083078b:1092"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "聞かない",
+    "ru": "Статистика",
+    "en": "Stats",
+    "ids": [
+      "0083078b:1104"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "ＳＴＡＴＳ",
+    "ru": "Рейтинг",
+    "en": "Rating",
+    "ids": [
+      "0083078b:1116"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "ＲＡＴＩＮＧ",
+    "ru": "Класс",
+    "en": "Flight",
+    "ids": [
+      "0083078b:1128"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "ＦＬＩＧＨＴ",
+    "ru": "Ничего",
+    "en": "Never mind.",
+    "ids": [
+      "0083078b:1140"
+    ]
+  }
+]

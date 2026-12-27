@@ -1,0 +1,18 @@
+test_ab_lock (__main__.Tests.test_ab_lock) ... ok
+test_crash_recovery (__main__.Tests.test_crash_recovery) ... ok
+test_failed_commit (__main__.Tests.test_failed_commit) ... ok
+test_game_open (__main__.Tests.test_game_open) ... ok
+test_install_restore_reinstall_idempotence (__main__.Tests.test_install_restore_reinstall_idempotence) ... ok
+test_invalid_backup (__main__.Tests.test_invalid_backup) ... ok
+test_link (__main__.Tests.test_link) ... ok
+test_unknown_mod_after_crash (__main__.Tests.test_unknown_mod_after_crash) ... ok
+test_wrong_dll (__main__.Tests.test_wrong_dll) ... ok
+test_wrong_journal (__main__.Tests.test_wrong_journal) ... ok
+test_wrong_payload (__main__.Tests.test_wrong_payload) ... ok
+test_wrong_source (__main__.Tests.test_wrong_source) ... ok
+test_wrong_target_test (__main__.Tests.test_wrong_target_test) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.727s
+
+OK

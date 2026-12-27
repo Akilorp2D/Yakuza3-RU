@@ -1,0 +1,8 @@
+Reproducible source packaging. Supply these files from authorized prior user-provided local copies; protected stock is not distributed in this source package.
+base/Yakuza3_Yui_RU_Setup_RC4.exe (SHA256 01e3d03f36726460a78aa17e927fb73acfa909d54d83077e12cf80afbe6b352c)
+base/EN-cse_en.par (SHA256 9b0ddbeae6e73b458f72e900a911607092e530a6069683336d14ced45b81380e; original user-resource reconstruction)
+base/Yakuza3_Release_Stock_Fixture.zip (validated exact delta fixture; five original assets)
+base/Yakuza3.exe (SHA256 8d0ff71602c497dbb07b007c136a2c3ac69e34d3f4bb6e9dbffd451e146bc00b; copied for fixture only, never executed)
+Install verified official Go1.23.6 into go/ (linux-amd64 toolchain tar SHA256 9379441ea310de000f33a4dc767bd966e72ab2826270e038e78b2c53c2e7802d).
+Run python -B build_rc5.py, python -B build_fresh.py, python -B test_native.py once in clean directory.
+The candidate source audit and two hash-guarded patch manifests/payloads are included. Rebuild uses independent previous PAR model functions only. No protected original resource, game executable, or full RC4 installer is embedded in this source bundle.

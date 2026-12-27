@@ -1,0 +1,25 @@
+{
+  "before": "63cc4cffdfc71eb9f7d2e0499103a6d3be849727a98774e6ee02132f19c92fa1",
+  "after": "aeb5e1b9cb7c5532b697fbec0194674985c638ce1f3f8d2f91ad94b2ea48ea5a",
+  "source_exe": "8d0ff71602c497dbb07b007c136a2c3ac69e34d3f4bb6e9dbffd451e146bc00b",
+  "call": "0x5402f",
+  "game_hook": "0x2cdb99",
+  "unwind": [
+    [
+      356352,
+      356381,
+      357276
+    ],
+    [
+      356400,
+      356820,
+      357284
+    ],
+    [
+      356832,
+      357047,
+      357304
+    ]
+  ],
+  "size": 138752
+}

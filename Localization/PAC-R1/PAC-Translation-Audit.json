@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "rows": 2053,
+  "members": 48,
+  "sha256": "9ffcd45916007affa3646f6841d71f47ddfa6fe8fd8902dd19d468566aa53ecc",
+  "layout": {
+    "method": "static visible-character width; no runtime claim",
+    "max_line": 38,
+    "max_lines": 3,
+    "over_38": []
+  }
+}

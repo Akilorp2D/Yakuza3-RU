@@ -1,0 +1,12 @@
+ascii_ok 0x58000 122 stack [] 40 prologue 4 unwind True
+is_scope_top 0x58080 97 stack [] 0 prologue 0 unwind False
+buffer_valid 0x580f0 560 stack ['rbp', 'rdi', 'rsi', 'rbx'] 40 prologue 8 unwind True
+current_scope 0x58320 58 stack [] 0 prologue 0 unwind False
+dispatch_hook 0x58360 340 stack ['rdi', 'rsi', 'rbx'] 32 prologue 7 unwind True
+physical_char 0x584c0 222 stack ['rdi', 'rsi', 'rbx'] 336 prologue 10 unwind True
+peek_hook 0x585a0 281 stack ['rbp', 'rdi', 'rsi', 'rbx'] 56 prologue 8 unwind True
+classify 0x586c0 271 stack ['rbx'] 0 prologue 1 unwind True
+activate 0x587d0 303 stack ['r12', 'rbp', 'rdi', 'rsi', 'rbx'] 32 prologue 10 unwind True
+popup_update 0x58900 1199 stack ['r15', 'r14', 'r13', 'r12', 'rbp', 'rdi', 'rsi', 'rbx'] 88 prologue 16 unwind True
+safe_init 0x58db0 1065 stack ['r15', 'r14', 'r13', 'r12', 'rbp', 'rdi', 'rsi', 'rbx'] 72 prologue 16 unwind True
+b84f806711ca5d89e8717894f70d9d98d83c2541a0908f52a3aadc550baf16fe 146944

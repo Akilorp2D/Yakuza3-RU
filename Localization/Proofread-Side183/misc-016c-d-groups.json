@@ -1,0 +1,3151 @@
+[
+  {
+    "i": 0,
+    "ja": "泰平通りのジェラテリア神室には行ったか？\r\nサラリーマンにも人気らしいぞ。",
+    "ru": "Была в джелатерии «Камуро» на бульваре Тайхэй?\r\nПопулярна у офисных работников.",
+    "en": "Did you know Gelateria Kamuro over on Taihei Boulevard is often packed with businessmen?",
+    "ids": [
+      "016c01f6:396"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "やっぱり、そうなんだ！\r\nあそこのジェラート、ホントにおいしいもんね<Color:7>⑮<Color:Default>",
+    "ru": "Ага, так и думала! Джелато\nу них очень вкусное! <Color:7>⑮<Color:Default>",
+    "en": "Oh, yeah! That makes sense! The gelato there is sooo good! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f6:408"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "なんだ、知ってたのか？",
+    "ru": "А, ты уже знала?",
+    "en": "Oh, you'd already heard?",
+    "ids": [
+      "016c01f6:420"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "サラリーマンも好きっていうのは知らなかったよ。\r\n桐生さんも好きなの？",
+    "ru": "Не знала, что офисным работникам тоже нравится. Кирю-сан, а ты любишь?",
+    "en": "Kind of? I didn't know that businessmen were that into it. Are you a gelato fan too, Kiryu-san?",
+    "ids": [
+      "016c01f6:432"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "あぁ、たまに食べに行くな。",
+    "ru": "Да, иногда захожу.",
+    "en": "Somewhat. I go there every now and then.",
+    "ids": [
+      "016c01f6:444"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "ジェラート食べてる桐生さん。\r\nフフフフフ……\r\n全然、想像できないなぁ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Кирю-сан ест джелато… Хи-хи… Никак не могу представить. <Color:7>⑮⑮<Color:Default>",
+    "en": "Huh... Hehehe. I'm just trying to imagine you eating gelato. It's such a ridiculous mental image. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f6:456"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "昭和通りにある寿司吟に、\r\n俳優の下坂ノボルがお忍びで来てたらしいぞ。",
+    "ru": "Говорят, знаменитый актёр Нобору Кударидзака инкогнито приходил в «Суси Гин» на улице Сёва.",
+    "en": "I heard the famous actor Noboru Kudarizaka likes to visit Sushi Gin on Showa Street, completely incognito.",
+    "ids": [
+      "016c01f6:468"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "ホントに!?\r\n下坂さん、あのお店に来てたの？",
+    "ru": "Правда?! Кударидзака-сан туда ходил?",
+    "en": "No way! Kudarizaka goes there? He never told me that.",
+    "ids": [
+      "016c01f6:480"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "なんだ、知り合いか？",
+    "ru": "Ты его знаешь?",
+    "en": "Wait, you know him?",
+    "ids": [
+      "016c01f6:492"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "うん。\r\nこの前、テレビに出たとき、\r\nテレビ局の廊下ですれ違ったの。",
+    "ru": "Ага. Когда недавно выступала на телевидении, встретились в коридоре телестудии.",
+    "en": "Mm-hmm. We passed each other in a studio hallway once, back when I was on TV.",
+    "ids": [
+      "016c01f6:504"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "ちょっと待て\r\nそれは知り合いとは言わねぇだろ。",
+    "ru": "Постой. Это же не называется знакомством.",
+    "en": "Hold on a sec. Passing him in a hallway doesn't make him a friend.",
+    "ids": [
+      "016c01f6:516"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "なんでそんなこと言うのーっ!!\r\n下坂さんも、あたしに挨拶してくれたんだよ。\r\n桐生一馬、謝ってよーっ!!",
+    "ru": "Зачем так говоришь?! Кударидзака-сан тоже со мной поздоровался! Кадзума Кирю, извинись!",
+    "en": "Why would you say that!? He said hello to me too, you know! You'd better apologize to me for being so mean, Kazuma Kiryu!",
+    "ids": [
+      "016c01f6:528"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "七福通りの韓来って焼肉屋のキムチ、\r\n本場の韓国の唐辛子で作ってるらしいぞ。\r\nなんとかシンのおかげで、身体にいいらしいな。",
+    "ru": "Кимчи в «Канрае» на улице Ситифуку делают\r\nиз настоящего корейского перца.\r\nКакой-то там «цин» полезен для здоровья.",
+    "en": "Ever heard of Kanrai over on Shichifuku Street? Well, their kimchi is supposed to be made with authentic Korean pepper. It's apparently good for you, due to the... something-cin?",
+    "ids": [
+      "016c01f6:540"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "韓来のキムチ、おいしいよね<Color:7>⑮⑮<Color:Default>\r\nあたし、キムチ大好きなの<Color:7>⑮<Color:Default>\r\n食べ始めたら止まらないぐらい<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "В «Канрае» вкусное кимчи! <Color:7>⑮⑮<Color:Default>\r\nОбожаю кимчи. <Color:7>⑮<Color:Default>\r\nКак начну есть, не остановиться! <Color:7>⑮⑮⑮<Color:Default>",
+    "en": "Yeah, Kanrai's kimchi is super good! <Color:7>⑮⑮<Color:Default> I'm a huge kimchi\r\nfan. <Color:7>⑮<Color:Default> Once I start chowing down on kimchi, I won't stop till it's\r\nall gone! <Color:7>⑮⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f6:552"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "そうなのか。",
+    "ru": "Правда?",
+    "en": "Really?",
+    "ids": [
+      "016c01f6:564"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "居酒屋行っても、タコキムチとか頼むし。\r\nふふふふふ……\r\nちょっとオヤジ入ってるかな？",
+    "ru": "В идзакая даже заказываю кимчи с осьминогом.\r\nХи-хи… Словно старик, да?",
+    "en": "I always get kimchi, no matter where I go. Like, I always order octopus kimchi when I go out drinking. Hehehe... I sound like an old man, don't I?",
+    "ids": [
+      "016c01f6:576"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "ピンク通りにある九州一番星、\r\nあそこのラーメン、コラーゲンたっぷりらしいぞ。",
+    "ru": "В рамене из «Кюсю № 1» на Пинк-стрит,\r\nговорят, полно коллагена.",
+    "en": "I heard the ramen over at Kyushu No. 1 Star over on Pink Street is full of collagen... Ladies like that, right?",
+    "ids": [
+      "016c01f6:588"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "九州一番星って……豚骨ラーメンだったっけ。",
+    "ru": "В «Кюсю № 1» готовят рамен тонкоцу, да?",
+    "en": "Hmm... Kyushu No. 1 Star does tonkotsu ramen, right?",
+    "ids": [
+      "016c01f6:600"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "あぁ、そうだ。",
+    "ru": "Ага.",
+    "en": "Yeah, that's right.",
+    "ids": [
+      "016c01f6:612"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "コラーゲンか……トキメク言葉だね。\r\n今度、食べに行ってみよー<Color:7>⑮<Color:Default>",
+    "ru": "Коллаген… Какое приятное слово. Надо сходить попробовать! <Color:7>⑮<Color:Default>",
+    "en": "Collagen, huh... Well, if it sounds cool, it must be good for you! Let's go get some ramen sometime, okay? <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f6:624"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "吉田バッティングセンター、知ってるか？\r\nたまにプロの野球選手が来るらしいぞ。",
+    "ru": "Знаешь бейсбольный центр «Ёсида»?\nГоворят, иногда туда приходят\nпрофессиональные бейсболисты.",
+    "en": "You know the Yoshida Batting Center? Pro baseball players go there to practice sometimes.",
+    "ids": [
+      "016c01f6:636"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "最近の野球選手って\r\nめっちゃカッコいい人多いよね<Color:7>⑮<Color:Default>",
+    "ru": "Ой! Среди современных бейсболистов много таких красавчиков! <Color:7>⑮<Color:Default>",
+    "en": "Oooh! There are a ton of super hot guys playing professional baseball lately, too. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f6:648"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "そうか？",
+    "ru": "Правда?",
+    "en": "Really?",
+    "ids": [
+      "016c01f6:660"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "今度、見に行ってみようかな。",
+    "ru": "Надо как-нибудь сходить посмотреть.",
+    "en": "Yeah! Maybe we should go check it out sometime.",
+    "ids": [
+      "016c01f6:672"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "中道通りのアルプスって喫茶店で、\r\n抹茶フェアをやってるの知ってるか？",
+    "ru": "Знаешь про акцию маття в кафе «Альпс»\r\nна улице Накамити?",
+    "en": "You heard about the Matcha Fair that Café Alps is having? It's that little place over on Nakamichi Street.",
+    "ids": [
+      "016c01f6:684"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "和スイーツ？　和スイーツでしょ!?\r\n最近、流行ってるみたいだね<Color:7>⑮<Color:Default>\r\nめっちゃ、おいしそーっ<Color:7>⑮<Color:Default>",
+    "ru": "Японские сладости, да? Они сейчас в моде.\r\nВыглядят так вкусно! <Color:7>⑮<Color:Default>",
+    "en": "Ooh, that's the place with all the Japanese sweets, right? They're getting pretty popular, huh? And their sweets look sooo good! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f6:696"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "食いに行ってみたらどうだ？",
+    "ru": "Попробуй сходить.",
+    "en": "Why don't we go try them sometime?",
+    "ids": [
+      "016c01f6:708"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "うん、そうするね。\r\nめっちゃ楽しみだなぁ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Ага, схожу. Так жду! <Color:7>⑮⑮<Color:Default>",
+    "en": "Yeah, that's a great idea! I can't wait to go with you. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f6:720"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "スマイルバーガーの角煮バーガー、\r\n食ったことあるか？",
+    "ru": "Пробовала бургер с тушёной\nсвининой в «Смайл Бургере»?",
+    "en": "Have you eaten the braised pork burger over at Smile Burger?",
+    "ids": [
+      "016c01f6:732"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "角煮バーガー？\r\nなに、それ？　ドッキリ？",
+    "ru": "Бургер с какуни? Что это, розыгрыш?",
+    "en": "Raised pork burger? How do you raise pork?",
+    "ids": [
+      "016c01f6:744"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "豚の角煮をハンバーガーみたいに\r\nパンで挟んだものだ。",
+    "ru": "Тушёную кусочками свинину кладут между булочками, как в гамбургере.",
+    "en": "No, I said it's braised pork. They take pork, sear it, then cook it in a kind of stew. Then they put it between two buns like a hamburger.",
+    "ids": [
+      "016c01f6:756"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "ふーん……\r\nそんなのもあるんだね。",
+    "ru": "Хм… Надо же, и такое бывает.",
+    "en": "Huh... I never knew that was a thing.",
+    "ids": [
+      "016c01f6:768"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "でも、角煮はご飯と一緒に食べたほうが\r\nおいしいんじゃない？",
+    "ru": "Но с рисом свинина какуни ведь вкуснее, нет?",
+    "en": "Wouldn't rice go better with that kind of pork, though?",
+    "ids": [
+      "016c01f6:780"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "昭和通りのブランドショップのル・マルシェ、\r\nバッグとかの予約ができるらしいぞ。",
+    "ru": "Говорят, в бутике «Ле Марше» на улице Сёва можно заказать сумки.",
+    "en": "I heard you can make bag reservations at Le Marche over on Showa Street.",
+    "ids": [
+      "016c01f6:792"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "ふーん……",
+    "ru": "Хм.",
+    "en": "Huh.",
+    "ids": [
+      "016c01f6:804"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "それだけか？",
+    "ru": "И всё?",
+    "en": "Not your thing?",
+    "ids": [
+      "016c01f6:816"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "あたし、自分で買ったりしないから\r\nそういうの、よくわからないの。",
+    "ru": "Я сама ничего не покупаю,\nпоэтому плохо в таком разбираюсь.",
+    "en": "I mean, I don't go shopping on my own, so I don't keep up with stuff like that.",
+    "ids": [
+      "016c01f6:828"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "欲しいのがあったら、持ってレジに並んでるだけで\r\nいろんな人が買ってくれるし。",
+    "ru": "Если что-то хочу, просто беру и встаю в очередь к кассе, а люди покупают мне!",
+    "en": "Whenever I want something, I just grab it, hop in line, and wait for someone else to buy it for me!",
+    "ids": [
+      "016c01f6:840"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "あれ？\r\nこの話、しなかったっけ？",
+    "ru": "Разве я тебе об этом не рассказывала?",
+    "en": "Wait, didn't I tell you about this before?",
+    "ids": [
+      "016c01f6:852"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "そ、そうだったな……",
+    "ru": "Д-да, точно…",
+    "en": "Yeah, you did...",
+    "ids": [
+      "016c01f6:864"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "「鍛高譚」って、知ってるか？\r\n紫蘇で作った焼酎なんだが……",
+    "ru": "Знаешь «Тантакатан»? Сётю из красной периллы…",
+    "en": "Have you ever heard of Tantakatan? It's a kind of shochu made with red perilla.",
+    "ids": [
+      "016c01f6:876"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "知ってる！　知ってる!!\r\n「たんたかたん」って、おいしいよね！",
+    "ru": "Знаю, знаю! «Тантакатан» такой вкусный!",
+    "en": "Ooh, yeah! I've heard of it! It's super good, right?",
+    "ids": [
+      "016c01f6:888"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "飲みやすくて、\r\nジュースで割るとうまいらしいぞ。",
+    "ru": "Говорят, легко пьётся, особенно с соком.",
+    "en": "Apparently it's easy to drink, and even better when you mix it with juice.",
+    "ids": [
+      "016c01f6:900"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "それ知ってるよ！\r\nあたしはクランベリージュースで割るのが\r\n好きなんだぁ<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "Знаю! Я люблю разбавлять\nего клюквенным соком. <Color:7>⑮⑮⑮<Color:Default>",
+    "en": "Oh man, I know that from personal experience! I love drinking it with cranberry juice. <Color:7>⑮⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f6:912"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "口当たりもよくて飲みやすいから、\r\nつい飲み過ぎちゃうの<Color:7>⑮⑮<Color:Default>",
+    "ru": "Так легко пьётся, что невольно перебираю. <Color:7>⑮⑮<Color:Default>",
+    "en": "It's so smooth, I end up chugging the whole drink in one go. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f6:924"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "沖縄のかりゆしアーケードにある沖縄そば屋の\r\nラフテーそば、コラーゲンたっぷりでいいらしいぞ。",
+    "ru": "В торговой галерее «Кариюси» на Окинаве\r\nесть лапшичная. Говорят, в соба с рафтэ\r\nполно коллагена.",
+    "en": "Next time you're in Okinawa, try out the Okinawan Soba place at the Kariyushi Arcade. Their rafute soba's supposed to be the best on the island.",
+    "ids": [
+      "016c01f6:936"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "ラフテー？\r\n豚肉の角煮みたいなヤツ？",
+    "ru": "Рафтэ? Что-то вроде тушёной свинины?",
+    "en": "Rafute? Is that that stuff that's like braised pork, but Okinawan?",
+    "ids": [
+      "016c01f6:948"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "なんかテレビでも言ってたかも！\r\n沖縄のラフテーは、余分な脂が抜けてるから\r\n栄養満点で、身体にもいいって。",
+    "ru": "Кажется, по телевизору рассказывали! В окинавском рафтэ убирают лишний жир, оно питательное и полезное.",
+    "en": "I think I heard about that on TV! They trim off all the extra fat, which makes it way healthier.",
+    "ids": [
+      "016c01f6:960"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "ほう……よく知ってるな。",
+    "ru": "Ого… Хорошо разбираешься.",
+    "en": "Huh. I'm surprised you knew about it.",
+    "ids": [
+      "016c01f6:972"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "ふふふ……\r\nあたしのネタもなかなかのものでしょ。",
+    "ru": "Хи-хи… И мои познания ничего себе, а?",
+    "en": "Hehehe... I know a little bit of random trivia here and there.",
+    "ids": [
+      "016c01f6:984"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "沖縄の初町にあるアクアスカイって、\r\nバーを知ってるか？",
+    "ru": "Знаешь бар «Аква Скай» в Хацумати на Окинаве?",
+    "en": "Have you ever heard of a bar called Aqua Sky? It's all the way in Okinawa, over at Hatsumachi.",
+    "ids": [
+      "016c01f6:996"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "え……？\r\nそんなの知らないよ。",
+    "ru": "Э…? Нет, не знаю.",
+    "en": "What? Why would I know about a specific bar all the way over there?",
+    "ids": [
+      "016c01f6:1008"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "そこに伝説のおつまみってのがあるんだが……\r\nなにかわかるか？",
+    "ru": "Там есть легендарная закуска.\nДогадываешься какая?",
+    "en": "Apparently, there's a really popular appetizer there. Can you guess what that might be?",
+    "ids": [
+      "016c01f6:1020"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "伝説のおつまみ？\r\n沖縄なら……豆腐ようとか？",
+    "ru": "Легендарная закуска? На Окинаве… Тофуйо, может?",
+    "en": "A popular appetizer... Well, since it's Okinawa, it's probably something weird like tofuyo, right?",
+    "ids": [
+      "016c01f6:1032"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "塩だ。",
+    "ru": "Соль.",
+    "en": "It's actually just salt.",
+    "ids": [
+      "016c01f6:1044"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "塩？\r\n塩って……ソルトの塩？",
+    "ru": "Соль? Обычная соль?",
+    "en": "Wait... it's just salt? Like, table salt?",
+    "ids": [
+      "016c01f6:1056"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "あぁ、沖縄で作られている「幻の塩」があるんだ。\r\nしょっぱいだけでなく、甘さがあって……\r\n酒の味を引き立てるんだ。",
+    "ru": "Да, только редкая соль, которую делают на Окинаве. Она не только солёная, но и сладковатая, подчёркивает вкус напитков.",
+    "en": "No, not just any old salt, but an especially rare one made only in Okinawa. Not only is it salty, but it also has a sweetness to it... Helps bring out the flavor of your drink.",
+    "ids": [
+      "016c01f6:1068"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "へぇ……塩が、伝説のおつまみ。\r\n本物の大人の味って感じがするね。",
+    "ru": "Ого… Соль как легендарная закуска. Такой по-настоящему взрослый вкус.",
+    "en": "Huh... Drinking with a side of salt... That's pretty dang classy.",
+    "ids": [
+      "016c01f6:1080"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "今度、試してみるといい。",
+    "ru": "Как-нибудь попробуй.",
+    "en": "You should try it sometime.",
+    "ids": [
+      "016c01f6:1092",
+      "016c01f7:1140",
+      "016c01f8:1092"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "泰平通りのジェラテリア神室のことだが……",
+    "ru": "Насчёт джелатерии «Камуро» на бульваре Тайхэй…",
+    "en": "So, about Gelateria Kamuro...",
+    "ids": [
+      "016c01f6:1104"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "桐生さんも、あそこのジェラートが好きって話？",
+    "ru": "О том, как ты любишь их джелато, Кирю-сан?",
+    "en": "Are you gonna tell me how much you like gelato, Kiryu-san?",
+    "ids": [
+      "016c01f6:1116"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "いや、まぁ……",
+    "ru": "Ну, не совсем…",
+    "en": "No, I just...",
+    "ids": [
+      "016c01f6:1128"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "でも、食べ過ぎたら太っちゃうから\r\nガマンしないとダメなの。",
+    "ru": "Только если переесть, растолстеешь.\nНадо себя сдерживать.",
+    "en": "You know, if you don't control yourself around gelato, you're gonna get fat.",
+    "ids": [
+      "016c01f6:1140"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "昭和通りにある寿司吟、行ってみたか？\r\n下坂ノボルの……",
+    "ru": "Сходила в «Суси Гин» на улице\nСёва? Там бывает Кударидзака…",
+    "en": "Have you been to Sushi Gin on Showa Street yet? The place that Noboru Kudarizaka visits...",
+    "ids": [
+      "016c01f6:1152"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "桐生さん、イジワルだから\r\nその話はしてあげないよ。",
+    "ru": "Кирю-сан, ты вредный, поэтому я с тобой об этом говорить не буду.",
+    "en": "You're a big meanie, Kiryu-san, so I'm not gonna talk about this with you.",
+    "ids": [
+      "016c01f6:1164"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "おい……",
+    "ru": "Эй…",
+    "en": "Uh, what?",
+    "ids": [
+      "016c01f6:1176"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "今度、テレビ局で会ったら、\r\n下坂さんに直接聞くからいいでーす。",
+    "ru": "Когда встречу Кударидзаку-сан\nна студии, сама спрошу!",
+    "en": "I'll ask Kudarizaka-san about it in person the next time I'm at the studio!",
+    "ids": [
+      "016c01f6:1188"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "韓来のキムチのことだが……",
+    "ru": "Насчёт кимчи из «Канрай»…",
+    "en": "So there's this kimchi at Kanrai...",
+    "ids": [
+      "016c01f6:1200"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "調べたよ。\r\nカボチャイジンが身体にいいんだって。",
+    "ru": "Посмотрела! Говорят, «тыкваицин» полезен для\r\nздоровья.",
+    "en": "Yeah, I looked it up. The cabbage gin is supposed to be really good for you.",
+    "ids": [
+      "016c01f6:1212"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "カボチャイジン？",
+    "ru": "Тыкваи… что?",
+    "en": "Cabbage... gin?",
+    "ids": [
+      "016c01f6:1224"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "焼肉食べるときに出てくる\r\n野菜といえばカボチャとか……そんな感じ？\r\nカボチャイジンって、韓国の言葉でしょ。",
+    "ru": "К якинику подают тыкву, да?\r\n«Тыкваицин» ⑬ по-корейски?",
+    "en": "Yeah! That's what they give you on the side when you have yakiniku, right? It must be some secret Korean recipe.",
+    "ids": [
+      "016c01f6:1236"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "……カプサイシンじゃないのか？",
+    "ru": "…Ты случайно не про капсаицин?",
+    "en": "...Wait, did you mean capsaicin?",
+    "ids": [
+      "016c01f6:1248"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "九州一番星、行ったか？",
+    "ru": "Сходила в «Кюсю № 1»?",
+    "en": "Have you gone to Kyushu No. 1 Star yet?",
+    "ids": [
+      "016c01f6:1260",
+      "016c01f7:1368",
+      "016c01f8:1260"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "うん、行ったよー。\r\n濃厚豚骨ラーメン、食べてきた<Color:7>⑮<Color:Default>",
+    "ru": "Ага! Сходила и попробовала вкусный,\r\nнасыщенный рамен тонкоцу! <Color:7>⑮<Color:Default>",
+    "en": "Yup! I got the tonkotsu ramen. The broth was so rich and\r\ndelicious! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f6:1272"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "どうだった。",
+    "ru": "Ну и как?",
+    "en": "Did you notice anything different about your skin?",
+    "ids": [
+      "016c01f6:1284"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "お肌がプルプルになった気がする<Color:7>⑮⑮<Color:Default>\r\nコラーゲン、最強だね<Color:7>⑮<Color:Default>",
+    "ru": "Кажется, кожа стала мягче.\n<Color:7>⑮⑮<Color:Default> Коллаген ⑬ сила! <Color:7>⑮<Color:Default>",
+    "en": "Yeah! It definitely got softer. <Color:7>⑮⑮<Color:Default> Isn't collagen just awesome? <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f6:1296"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "吉田バッティングセンター、行ったか？",
+    "ru": "Сходила в бейсбольный центр «Ёсида»?",
+    "en": "Have you been by the Yoshida Batting Center by any chance?",
+    "ids": [
+      "016c01f6:1308"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "まだ。\r\nなんか忙しくて、行ってるヒマがなくて。",
+    "ru": "Ещё нет. Занята была, времени не нашлось.",
+    "en": "Not yet. I've been too busy to go.",
+    "ids": [
+      "016c01f6:1320"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "そうか、残念だな。",
+    "ru": "Вот как. Жаль.",
+    "en": "Oh, that's too bad.",
+    "ids": [
+      "016c01f6:1332"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "アルプスの抹茶フェア、行ったか？",
+    "ru": "Была на акции маття в кафе «Альпс»?",
+    "en": "Have you been to the Matcha Fair at Café Alps?",
+    "ids": [
+      "016c01f6:1344",
+      "016c01f7:1488",
+      "016c01f8:1344"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "まだ行けてないよー！\r\n早くしないと、フェアが終わっちゃう!!",
+    "ru": "Ещё нет! Надо скорее, а то акция закончится!",
+    "en": "Not yet! I gotta go before it ends, though!",
+    "ids": [
+      "016c01f6:1356"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "そうかもな。",
+    "ru": "Пожалуй, да.",
+    "en": "Sounds like a plan.",
+    "ids": [
+      "016c01f6:1368"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "桐生さんのせいだよーっ!!\r\n桐生一馬、謝ってーっ！",
+    "ru": "Это из-за тебя, Кирю-сан!\nКадзума Кирю, извинись!",
+    "en": "It'll be your fault if I miss it, Kazuma Kiryu! You'd better apologize to me if I do!",
+    "ids": [
+      "016c01f6:1380"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "角煮バーガー、食ったか？",
+    "ru": "Попробовала бургер с какуни?",
+    "en": "Did you end up trying the braised pork burger?",
+    "ids": [
+      "016c01f6:1392"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "お店の子が食べてたよ。\r\nブログで人気が出たんだって。",
+    "ru": "Одна девочка из клуба попробовала. Говорит, популярность пришла благодаря блогам.",
+    "en": "No, but one of the other girls here had it. She said she's seeing it all over the blogs she follows.",
+    "ids": [
+      "016c01f6:1404"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "あたしもブログやってるし\r\nなんか流行らせてみようかな<Color:7>⑮<Color:Default>",
+    "ru": "Я тоже веду блог, может, и мне что-нибудь раскрутить? <Color:7>⑮<Color:Default>",
+    "en": "Maybe I should get in on it too. It could help my blog get more popular. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f6:1416"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "ははは……\r\nそれもいいかもな。",
+    "ru": "Ха-ха… Почему бы и нет.",
+    "en": "Heh, that might be a good idea.",
+    "ids": [
+      "016c01f6:1428"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "ル・マルシェの予約の話だが……",
+    "ru": "Насчёт заказов в «Ле Марше»…",
+    "en": "Le Marche has this reservation system...",
+    "ids": [
+      "016c01f6:1440"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "予約なんかしなくても\r\nあたしが欲しいって言ったら\r\n誰かが買ってきてくれるからなぁ……",
+    "ru": "Мне и заказывать не надо. Скажу, что хочу вещь, и кто-нибудь её купит…",
+    "en": "I don't need a reservation, though. If I tell someone I want something, they'll just buy it for me. It's that easy.",
+    "ids": [
+      "016c01f6:1452"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "そ、そうだったな……",
+    "ru": "А, точно…",
+    "en": "Right, you did say that...",
+    "ids": [
+      "016c01f6:1464"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "「鍛高譚」飲んでるか？",
+    "ru": "Пробовала «Тантакатан»?",
+    "en": "Have you tried Tantakatan yet?",
+    "ids": [
+      "016c01f6:1476"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "もちろん。\r\n「たんたかたん」、\r\nお店に来てくれたお客さんにも、評判いいよ<Color:7>⑮<Color:Default>",
+    "ru": "Конечно! Клиентам, которые приходят в клуб, «Тантакатан» тоже нравится. <Color:7>⑮<Color:Default>",
+    "en": "Of course I have! Heck, even our customers are super into it. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f6:1488"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "そうなのか？",
+    "ru": "Правда?",
+    "en": "Really?",
+    "ids": [
+      "016c01f6:1500",
+      "016c01f8:852"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "当然でしょ<Color:7>⑮<Color:Default>\r\n紫蘇で作ったお酒だから、スッキリしてるし\r\nどんな料理にも合うしー<Color:7>⑮⑮<Color:Default>",
+    "ru": "Ещё бы! <Color:7>⑮<Color:Default> Напиток из периллы такой свежий и подходит к любым блюдам! <Color:7>⑮⑮<Color:Default>",
+    "en": "Yeah! <Color:7>⑮<Color:Default> The reason it's so good is the red perilla it's made from. It pairs perfectly with any kind of food, too! <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f6:1512"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "ついつい飲み過ぎちゃうんだよね<Color:7>⑮<Color:Default>",
+    "ru": "Вот и выпиваю больше, чем собиралась. <Color:7>⑮<Color:Default>",
+    "en": "I always end up chugging it instead of sipping it slowly. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f6:1524"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "沖縄のラフテーそばの話だが……",
+    "ru": "Насчёт окинавской соба с рафтэ…",
+    "en": "So. Let's talk rafute soba...",
+    "ids": [
+      "016c01f6:1536"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "桐生さんの話を聞いたら、急に食べたくなって\r\n家の近くの沖縄料理屋に行ったよ。",
+    "ru": "После твоего рассказа так захотелось, что сходила в окинавский ресторан у дома.",
+    "en": "Oh, yeah! I started craving it bad after the last time you talked about it, so I went to the Okinawan restaurant near my place to try some.",
+    "ids": [
+      "016c01f6:1548"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "ラフテー、めっちゃ、うまかった。\r\nでも、沖縄に行って本場のラフテーも食べたーい！",
+    "ru": "Рафтэ было очень вкусным. Но хочу поехать на Окинаву и попробовать настоящее!",
+    "en": "It was sooo good, but I know I've gotta get myself to Okinawa if I want something super authentic!",
+    "ids": [
+      "016c01f6:1560"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "伝説のおつまみのこと、知ってるか？",
+    "ru": "Знаешь про легендарную закуску?",
+    "en": "Have I mentioned there's a really popular snack⑬",
+    "ids": [
+      "016c01f6:1572"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "前に聞いた。\r\n沖縄の塩のことでしょ？",
+    "ru": "Ага, рассказывал. Окинавскую соль, да?",
+    "en": "Yeah, you did. Okinawan salt, right?",
+    "ids": [
+      "016c01f6:1584",
+      "016c01f8:1572"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "こっちじゃ手に入らないし。\r\n沖縄に行ったら、お土産に買ってきてよ。",
+    "ru": "Тут её не достать. Когда поедешь на Окинаву, привези в подарок.",
+    "en": "I can't get any around here, though. You should buy me some the next time you're in Okinawa.",
+    "ids": [
+      "016c01f6:1596"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "泰平通りのジェラテリア神室、\r\nサラリーマンに人気らしいぞ。",
+    "ru": "Джелатерия «Камуро» на бульваре Тайхэй,\r\nговорят, популярна у офисных работников.",
+    "en": "I heard the Gelateria Kamuro on Taihei Boulevard's pretty popular among office workers.",
+    "ids": [
+      "016c01f7:396"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "桐生さん、ジェラート食べるんですか？",
+    "ru": "А вы едите джелато?",
+    "en": "Do you eat a lot of gelato, Kiryu-san?",
+    "ids": [
+      "016c01f7:408"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "あぁ、よく行くぞ。",
+    "ru": "Да, часто хожу.",
+    "en": "Yeah, I go pretty often.",
+    "ids": [
+      "016c01f7:420"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "男の人って、\r\nケーキとか甘いものが好きな人多いですよね<Color:7>⑮<Color:Default>",
+    "ru": "Многим мужчинам нравятся торты и прочие сладости. <Color:7>⑮<Color:Default>",
+    "en": "A lot of men I know seem to like cakes and other sweets. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f7:432"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "わたし、好きなんですよ。\r\n甘いものが好きな男性って……",
+    "ru": "Мне нравятся мужчины, которые любят сладкое…",
+    "en": "I like them, too. Men who like sweets, that is...",
+    "ids": [
+      "016c01f7:444"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "ふふふふ……\r\nなんだか、かわいくないですか<Color:7>⑮⑮<Color:Default>",
+    "ru": "Хи-хи… Разве это не мило? <Color:7>⑮⑮<Color:Default>",
+    "en": "Hehehe... Well, aren't you adorable? <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f7:456"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "昭和通りにある寿司吟に、\r\n俳優の下坂ノボルがお忍びで来てたらしいぞ。",
+    "ru": "Говорят, актёр Нобору Кударидзака тайком\r\nзаглядывал в «Суси Гин» на улице Сёва.",
+    "en": "I heard the famous actor Noboru Kudarizaka sometimes goes incognito to visit Sushi Gin on Showa Street.",
+    "ids": [
+      "016c01f7:468"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "え!?\r\n下坂ノボルがですか？\r\nわたし、ファンなんですよ<Color:7>⑮<Color:Default>",
+    "ru": "Как ⑬ Нобору Кударидзака?! Я его поклонница! <Color:7>⑮<Color:Default>",
+    "en": "Wha⑬!? Did you say Noboru Kudarizaka? I'm a huge fan of his! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f7:480"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "そうなのか？",
+    "ru": "Правда?",
+    "en": "You are?",
+    "ids": [
+      "016c01f7:492"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "ええ、実は……\r\nアクション映画が好きで、よく見るんです。",
+    "ru": "Да… Я часто смотрю боевики. Люблю их.",
+    "en": "Yes, actually... I love action movies.",
+    "ids": [
+      "016c01f7:504"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "仁侠映画とかもよく見ますよ。\r\n男の世界……あこがれますよね。",
+    "ru": "И фильмы про якудза. Мужской мир\r\nменя восхищает…",
+    "en": "I watch them all the time, especially yakuza films. I just long for that hypermasculine world...",
+    "ids": [
+      "016c01f7:516"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "そういうものか。",
+    "ru": "Вот как.",
+    "en": "Do you?",
+    "ids": [
+      "016c01f7:528"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "ふふふ……\r\n今度、寿司吟に行ってみようかな<Color:7>⑮<Color:Default>",
+    "ru": "Хи-хи… Может, схожу в «Суси Гин». <Color:7>⑮<Color:Default>",
+    "en": "Hehehe... Maybe I'll check out Sushi Gin next time. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f7:540"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "七福通りの韓来って焼肉屋のキムチ、\r\n本場の韓国の唐辛子で作ってるらしいぞ。\r\nなんとかシンのおかげで、身体にいいらしいな。",
+    "ru": "В «Канрай» на улице Ситифуку кимчи делают\r\nиз настоящего корейского перца. Говорят,\r\nв нём для здоровья полезен какой-то там «цин».",
+    "en": "I heard that the kimchi over at the yakiniku restaurant Kanrai is made with real peppers from Korea. Apparently it's good for you, due to the... something-cin.",
+    "ids": [
+      "016c01f7:552"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "えっと……\r\n確か、カプサイシン……でしたっけ？",
+    "ru": "Э-э… Кажется, капсаицин?",
+    "en": "Um... The... capsaicin, I think it was?",
+    "ids": [
+      "016c01f7:564"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "あぁ、それだ。\r\nカプサイシンが身体にいいらしいな。",
+    "ru": "Да, точно. Говорят, он полезен для здоровья.",
+    "en": "Yeah, that's it. Capsaicin is supposed to be good for your health.",
+    "ids": [
+      "016c01f7:576"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "でも……わたし、辛いの苦手なんです。\r\nカレーもいつも甘めですし。",
+    "ru": "Только я острое плохо переношу.\r\nДаже карри беру неострое.",
+    "en": "I don't like spicy food, though. I always get the sweet curries.",
+    "ids": [
+      "016c01f7:588"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "昔はよく辛いものも食べてたんですけど、\r\n息子に合わせてたら、\r\n辛いの苦手になっちゃって……",
+    "ru": "Раньше я часто ела острое, но стала готовить\r\nкак любит сын, и теперь отвыкла…",
+    "en": "I used to eat spicy food all the time, but ever since I matched my tastes to my son's, I haven't really been able to deal with anything spicy...",
+    "ids": [
+      "016c01f7:600"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "なら、しかたないな。",
+    "ru": "Ясно.",
+    "en": "That's too bad.",
+    "ids": [
+      "016c01f7:612"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "ピンク通りにある九州一番星、\r\nあそこのラーメン、コラーゲンたっぷりらしいぞ。",
+    "ru": "В рамене из «Кюсю № 1» на Пинк-стрит,\r\nговорят, полно коллагена.",
+    "en": "I heard the ramen at Kyushu No. 1 Star over on Pink Street is full of collagen.",
+    "ids": [
+      "016c01f7:624"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "九州一番星って、あのラーメン屋さんですか？",
+    "ru": "«Кюсю № 1»… Это та раменная?",
+    "en": "Kyushu No. 1 Star... that ramen shop, right?",
+    "ids": [
+      "016c01f7:636"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "前の大将が帰ってきて、\r\n本格的な九州豚骨ラーメンになったんだ。",
+    "ru": "Ага. Вернулся прежний хозяин, теперь\r\nтам настоящий тонкоцу, как на Кюсю.",
+    "en": "The previous owner returned, and now they're making authentic Kyushu-style tonkotsu ramen.",
+    "ids": [
+      "016c01f7:648"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "大将が言うには、骨がくずれるまで\r\n豚骨を煮込んでるから、コラーゲンがすごいらしい。",
+    "ru": "Хозяин говорит, что кости варят, пока\r\nне разварятся. Вот в бульоне и много\r\nколлагена.",
+    "en": "According to the owner, they boil the pork bones until they break down in the broth, making it super rich in collagen.",
+    "ids": [
+      "016c01f7:660"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "コラーゲンと聞いたら、\r\n食べないわけにはいきませんね<Color:7>⑮<Color:Default>\r\n今度、食べに行ってみます。",
+    "ru": "Раз там коллаген, надо пробовать! <Color:7>⑮<Color:Default>\r\nКак-нибудь схожу.",
+    "en": "Well, hearing you talk about it makes me want to go out and try some. <Color:7>⑮<Color:Default> I'll stop by there next time I'm free.",
+    "ids": [
+      "016c01f7:672"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "吉田バッティングセンター、知ってるか？",
+    "ru": "Знаешь бейсбольный центр «Ёсида»?",
+    "en": "You know the Yoshida Batting Center?",
+    "ids": [
+      "016c01f7:684"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "えぇ、七福通りを入ったところのですよね。\r\nそれがどうかしたんですか？",
+    "ru": "Да, тот, что на улице Ситифуку? А что с ним?",
+    "en": "Yeah, the one over on Shichifuku Street, right? What about it?",
+    "ids": [
+      "016c01f7:696"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "あそこのバッティングセンター、\r\nたまにプロの野球選手が来るらしいぞ。",
+    "ru": "Говорят, туда иногда приходят\nпрофессиональные бейсболисты.",
+    "en": "Turns out pro baseball players visit it sometimes.",
+    "ids": [
+      "016c01f7:708"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "え!?　そうなんですか？",
+    "ru": "Ого! Правда?",
+    "en": "Whoa! Really?",
+    "ids": [
+      "016c01f7:720"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "あぁ、野球に興味あるのか？",
+    "ru": "Да. Тебе интересен бейсбол?",
+    "en": "Yeah. Do you like baseball?",
+    "ids": [
+      "016c01f7:732"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "ふふふふふ……\r\nこう見えても、\r\nけっこうスポーツ好きなんですよ。",
+    "ru": "Хи-хи… С виду не скажешь,\r\nно я очень люблю спорт.",
+    "en": "Hehehe... Despite appearances, I happen to be a pretty big sports fan.",
+    "ids": [
+      "016c01f7:744"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "中道通りのアルプスって喫茶店で、\r\n抹茶フェアをやってるの知ってるか？",
+    "ru": "Знаешь про акцию маття в кафе «Альпс»\r\nна улице Накамити?",
+    "en": "Have you heard about the Matcha Fair that Café Alps is having over on Nakamichi Street?",
+    "ids": [
+      "016c01f7:756"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "そうなんですか？\r\nわたし、和スイーツ、大好きなんですぅ<Color:7>⑮<Color:Default>",
+    "ru": "Правда? Я обожаю японские сладости! <Color:7>⑮<Color:Default>",
+    "en": "Oh, really? I just love Japanese sweets! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f7:768"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "そうだったのか。",
+    "ru": "Ага?",
+    "en": "Oh yeah?",
+    "ids": [
+      "016c01f7:780"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "ふふふ……\r\n今度、食べに行ってみようかな。",
+    "ru": "Хи-хи… Может, как-нибудь схожу попробовать.",
+    "en": "Hehehe.... Maybe I'll go next time I'm free.",
+    "ids": [
+      "016c01f7:792"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "スマイルバーガーの角煮バーガー、\r\n食ったことあるか？",
+    "ru": "Пробовала бургер с тушёной\nсвининой в «Смайл Бургере»?",
+    "en": "Have you tried the braised pork burger over at Smile Burger?",
+    "ids": [
+      "016c01f7:804",
+      "016c01f8:744"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "あ、もしかして、\r\nアイドルのブログ、読んだんですか？",
+    "ru": "А, вы про блог той звезды?",
+    "en": "Oh! Did you read about that on a certain idol's blog?",
+    "ids": [
+      "016c01f7:816"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "なんだ、知ってたのか。",
+    "ru": "А, ты уже в курсе?",
+    "en": "Oh, you already knew about it?",
+    "ids": [
+      "016c01f7:828"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "ふふふ……\r\nわたしもブログ、書いてるんですよ。",
+    "ru": "Хи-хи… Я тоже веду блог.",
+    "en": "Hehehe... I happen to be a blogger myself.",
+    "ids": [
+      "016c01f7:840"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "わたしのブログは、\r\n息子とお仕事のことばっかりですけど<Color:7>⑮⑮<Color:Default>",
+    "ru": "Правда, пишу только про сына и работу. <Color:7>⑮⑮<Color:Default>",
+    "en": "Though all I ever post about is work and my son. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f7:852"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "昭和通りのブランドショップのル・マルシェ、\r\nバッグとかの予約ができるらしいぞ。",
+    "ru": "На улице Сёва есть «Ле Марше».\r\nТам заказывают сумки и прочее.",
+    "en": "I heard you can make reservations for handbags at Le Marche over on Showa Street.",
+    "ids": [
+      "016c01f7:864"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "え!?　ホントですか？",
+    "ru": "Правда?!",
+    "en": "Huh!? Really?",
+    "ids": [
+      "016c01f7:876"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "２ヶ月ごとにヨーロッパに仕入れに行くから、\r\nそのタイミングで店主に注文しておけば、\r\n買い付けてきてくれるらしいぞ。",
+    "ru": "Раз в два месяца они ездят в Европу\r\nза товаром. Закажи у хозяина заранее,\r\nи он привезёт, что нужно.",
+    "en": "Apparently, they go over to Europe every two months to pick up some new inventory, so if you put in an order with the owner ahead of time, he can buy you one.",
+    "ids": [
+      "016c01f7:888"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "そうなんですか!?\r\nちょうど、欲しいお財布があったんですよ。",
+    "ru": "Правда?! А я как раз хочу один кошелёк.",
+    "en": "Really!? There just so happens to be this bag I really want.",
+    "ids": [
+      "016c01f7:900"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "どこに行っても売り切れだったので、\r\nあきらめてたんですけど……",
+    "ru": "Везде распродали, я уже смирилась…",
+    "en": "It's sold out everywhere, so I'd given up on finding it...",
+    "ids": [
+      "016c01f7:912"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "今度、ル・マルシェに行ったら、\r\n店主にお願いしておきますね<Color:7>⑮⑮<Color:Default>",
+    "ru": "В следующий раз в «Ле\nМарше» попрошу хозяина! <Color:7>⑮⑮<Color:Default>",
+    "en": "Next time I go to Le Marche, I'll ask the owner! <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f7:924"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "「鍛高譚」って、知ってるか？\r\n紫蘇で作った焼酎なんだが……",
+    "ru": "Знаешь «Тантакатан»? Это сётю с периллой…",
+    "en": "Do you know what Tantakatan is? It's a kind of shochu made from red perilla...",
+    "ids": [
+      "016c01f7:936",
+      "016c01f8:888"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "あぁ、「たんたかたん」でしょ？\r\nもちろん、知ってますよ！",
+    "ru": "А, «Тантакатан»? Конечно, знаю!",
+    "en": "Oh, Tantakatan? Yeah, of course I know it!",
+    "ids": [
+      "016c01f7:948"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "わたしは、クランベリージュースで割って\r\nカクテルっぽく飲むのが好きなんです。",
+    "ru": "Люблю смешивать его с клюквенным соком.\r\nПолучается почти коктейль.",
+    "en": "I like to mix it with cranberry juice for certain cocktails.",
+    "ids": [
+      "016c01f7:960"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "口当たりが良くて、おいしいから、\r\nついつい、飲みすぎちゃうんですよね<Color:7>⑮⑮<Color:Default>\r\nふふふふふ……",
+    "ru": "Он мягкий и вкусный, так что невольно выпиваю слишком много. <Color:7>⑮⑮<Color:Default> Хи-хи…",
+    "en": "It's delicious and has a great mouthfeel, so I always end up drinking it too quickly. <Color:7>⑮⑮<Color:Default> Hehehe...",
+    "ids": [
+      "016c01f7:972"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "沖縄のかりゆしアーケードにある沖縄そば屋の\r\nラフテーそば、コラーゲンたっぷりでいいらしいぞ。",
+    "ru": "В торговой галерее «Кариюси» на Окинаве\r\nесть лапшичная. Говорят, в соба с рафтэ\r\nполно коллагена.",
+    "en": "There's a shop in Okinawa's Kariyushi Arcade with really good rafute...",
+    "ids": [
+      "016c01f7:984"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "ラフテー？\r\n豚肉の角煮みたいなヤツ？",
+    "ru": "Рафтэ? Это вроде тушёной свинины?",
+    "en": "Rafute? That's braised pork belly, right?",
+    "ids": [
+      "016c01f7:996"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "たしかに、テレビでも言ってた。\r\n沖縄のラフテーは、余分な脂が抜けてるから、\r\n栄養満点で、身体にもいいって。",
+    "ru": "По ТВ говорили: когда рафтэ готовят,\r\nлишний жир уходит. Потому оно\r\nи питательное, и полезное.",
+    "en": "I think I've seen it on TV before. Okinawan rafute loses its excess fat while it cooks, so it's actually quite nutritious and healthy.",
+    "ids": [
+      "016c01f7:1008"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "ほう……よく知ってるな。",
+    "ru": "Ого… Хорошо разбираешься.",
+    "en": "Oh, I'm surprised you knew about it.",
+    "ids": [
+      "016c01f7:1020"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "ふふふ……\r\nわたしのネタもなかなかのものでしょ。",
+    "ru": "Хи-хи… Я тоже кое-что знаю, да?",
+    "en": "Hehehe... I'm just full of trivia, you know.",
+    "ids": [
+      "016c01f7:1032"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "沖縄の初町にあるアクアスカイって、\r\nバーを知ってるか？",
+    "ru": "Знаешь бар «Аква Скай» в Хацумати на Окинаве?",
+    "en": "Have you heard of the legendary snack at the bar Aqua Sky in Hatsumachi, Okinawa?",
+    "ids": [
+      "016c01f7:1044"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "え……？\r\nそんなの知らないし。",
+    "ru": "А?.. Нет, не знаю.",
+    "en": "Huh...? No, I can't say I have.",
+    "ids": [
+      "016c01f7:1056"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "そこに伝説のおつまみってのがあるんだが……\r\nなにかわかるか？",
+    "ru": "Там подают легендарную закуску.\r\nУгадаешь, какую?",
+    "en": "Well, there's this legendary snack there... Care to guess what it is?",
+    "ids": [
+      "016c01f7:1068"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "伝説のおつまみ？\r\n沖縄なら……豆腐ようとか？",
+    "ru": "Легендарная закуска? На Окинаве… Тофуйо, может?",
+    "en": "A legendary snack? Well, since it's Okinawa... Would it be something like tofuyo?",
+    "ids": [
+      "016c01f7:1080"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "塩だ。",
+    "ru": "Соль.",
+    "en": "It's salt.",
+    "ids": [
+      "016c01f7:1092",
+      "016c01f8:1044"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "塩？\r\n塩って……ソルトの塩？",
+    "ru": "Соль? Обычная соль?",
+    "en": "Salt? As in salt and pepper?",
+    "ids": [
+      "016c01f7:1104"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "あぁ、沖縄で作られている「幻の塩」があるんだ。\r\nしょっぱいだけでなく、甘さがあって……\r\n酒の味を引き立てるんだ。",
+    "ru": "Да, есть такая редкая окинавская соль.\r\nОна не только солёная, но и сладковатая.\r\nХорошо подчёркивает вкус выпивки.",
+    "en": "Yeah, it's a special kind of salt that's only made in Okinawa. It has a hint of sweetness to it, too, which supposedly brings out the flavor in alcoholic drinks.",
+    "ids": [
+      "016c01f7:1116"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "へぇ……塩が、伝説のおつまみ。\r\n本物のオトナって感じ。",
+    "ru": "Ого… Соль, и та легендарная закуска.\r\nПрямо по-взрослому.",
+    "en": "Huh... Salt. That's so... tastefully adult.",
+    "ids": [
+      "016c01f7:1128"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "泰平通りのジェラテリア神室の話だが……",
+    "ru": "Насчёт джелатерии «Камуро» на бульваре Тайхэй…",
+    "en": "So, about Gelateria Kamuro...",
+    "ids": [
+      "016c01f7:1152",
+      "016c01f8:1104"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "ふふふふ……\r\n桐生さん、本当にジェラートが好きなんですね。",
+    "ru": "Хи-хи… Любите же вы джелато, Кирю-сан.",
+    "en": "Hehehe... You must really like gelato, Kiryu-san.",
+    "ids": [
+      "016c01f7:1164"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "あのお店には、わたしもよく行くんですよ。\r\n息子がストロベリージェラートが大好きなので\r\nたまに買って帰るんです。",
+    "ru": "Я тоже часто туда хожу. Мой сын обожает клубничное джелато, иногда покупаю ему по дороге домой.",
+    "en": "I go to that gelateria a lot, too. My son loves strawberry gelato, so I buy it for him every now and then.",
+    "ids": [
+      "016c01f7:1176"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "そうなのか。",
+    "ru": "Вот как?",
+    "en": "Oh, you do?",
+    "ids": [
+      "016c01f7:1188"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "はい。\r\n二人で半分こなんですけどね<Color:7>⑮⑮<Color:Default>",
+    "ru": "Да. Правда, делим порцию пополам. <Color:7>⑮⑮<Color:Default>",
+    "en": "Yes. We split a serving, though. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f7:1200"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "昭和通りにある寿司吟、行ってみたか？",
+    "ru": "Сходила в «Суси Гин» на улице Сёва?",
+    "en": "Have you tried out Sushi Gin yet?",
+    "ids": [
+      "016c01f7:1212"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "えぇ、そしたら偶然、\r\n下坂ノボルがお店にやってきて……",
+    "ru": "Да, и совершенно случайно туда\nпришёл Нобору Кударидзака…",
+    "en": "Yeah. And guess what? I actually ran into Noboru Kudarizaka...",
+    "ids": [
+      "016c01f7:1224"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "それで？",
+    "ru": "Да? И что?",
+    "en": "You did? What happened?",
+    "ids": [
+      "016c01f7:1236"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "サインをもらったついでに、\r\n営業しちゃいました<Color:7>⑮⑮<Color:Default>",
+    "ru": "Попросила автограф, а заодно и клуб прорекламировала. <Color:7>⑮⑮<Color:Default>",
+    "en": "I asked him for his autograph, but then we ended up talking business. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f7:1248"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "今度、お店に遊びに来てくれるって、\r\n約束してくれましたよ。",
+    "ru": "Он обещал как-нибудь к нам заглянуть.",
+    "en": "He promised me that he'd visit our club later.",
+    "ids": [
+      "016c01f7:1260"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "フッ……\r\nさすがだな。",
+    "ru": "Хе-хе… Вот это ты умеешь.",
+    "en": "Wow... I'm impressed.",
+    "ids": [
+      "016c01f7:1272"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "韓来のキムチだが……",
+    "ru": "Насчёт кимчи из «Канрай»…",
+    "en": "About that kimchi at Kanrai...",
+    "ids": [
+      "016c01f7:1284",
+      "016c01f8:1200"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "桐生さんの話を聞いたお店の子が、\r\n買って来てくれたので、\r\nちょっと食べてみたんです。",
+    "ru": "Девушка из клуба узнала о нём от вас\r\nи принесла попробовать.",
+    "en": "After you told me about it, I asked one of the other girls to buy me some so I could try it for myself.",
+    "ids": [
+      "016c01f7:1296"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "どうだった？",
+    "ru": "Ну и как?",
+    "en": "How was it?",
+    "ids": [
+      "016c01f7:1308"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "辛かったですぅ！",
+    "ru": "Острое!",
+    "en": "Super spicy!",
+    "ids": [
+      "016c01f7:1320"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "だろうな。",
+    "ru": "Ну да.",
+    "en": "Well, yeah.",
+    "ids": [
+      "016c01f7:1332"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "でも、ついつい食べちゃうんですよね。\r\nクセになっちゃう感じ<Color:7>⑮<Color:Default>",
+    "ru": "Острое, а сама тянусь за добавкой.\r\nЗатянуло! <Color:7>⑮<Color:Default>",
+    "en": "But I ended up eating it all. It's easy to get hooked on kimchi like that! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f7:1344"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "今度、息子にも食べさせてあげようかな。",
+    "ru": "Может, в следующий раз дам сыну попробовать.",
+    "en": "Maybe I'll let my son try some.",
+    "ids": [
+      "016c01f7:1356"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "はい、行ってきました。\r\nでも……あの豚骨の匂いがきつすぎて……",
+    "ru": "Сходила, но запах тонкоцу слишком сильный…",
+    "en": "Yes, I did. But the smell of pork bones was a little too strong for me...",
+    "ids": [
+      "016c01f7:1380"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "お店の近くまで行きましたが、\r\n引き返してしまいました……",
+    "ru": "Дошла почти до входа, но повернула обратно…",
+    "en": "The odor turned me away before I even went inside...",
+    "ids": [
+      "016c01f7:1392"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "あの匂いがいいんだけどな。",
+    "ru": "А мне нравится этот запах.",
+    "en": "I actually like how it smells.",
+    "ids": [
+      "016c01f7:1404"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "すみませんでした……\r\nせっかく教えてもらったのに……",
+    "ru": "Простите… Вы же от души посоветовали…",
+    "en": "Sorry... I know you went out of your way to tell me about it...",
+    "ids": [
+      "016c01f7:1416"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "吉田バッティングセンター、行ったか？",
+    "ru": "Сходила в бейсбольный центр «Ёсида»?",
+    "en": "Have you been to the Yoshida Batting Center yet?",
+    "ids": [
+      "016c01f7:1428"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "ふふふ……\r\nちょっとのぞいてきました。",
+    "ru": "Хи-хи… Заглянула ненадолго.",
+    "en": "Hehehe... I took a peek inside.",
+    "ids": [
+      "016c01f7:1440"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "残念ながら、\r\n野球選手は遊びに来てませんでしたけど。",
+    "ru": "Жаль, профи в тот день не было.",
+    "en": "Unfortunately, there weren't any pro players there when I went.",
+    "ids": [
+      "016c01f7:1452"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "そうか。",
+    "ru": "А.",
+    "en": "Oh.",
+    "ids": [
+      "016c01f7:1464"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "今度、息子を連れて、\r\n遊びに行ってみようかな<Color:7>⑮<Color:Default>",
+    "ru": "Может, как-нибудь сына туда свожу поиграть. <Color:7>⑮<Color:Default>",
+    "en": "Maybe I'll bring my son to play there on my next day off. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f7:1476"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "はい、抹茶パフェ食べてきました<Color:7>⑮<Color:Default>\r\nおいしかったぁ……",
+    "ru": "Да, попробовала парфе с маття. <Color:7>⑮<Color:Default> Такое вкусное…",
+    "en": "Yes, I had a matcha parfait. <Color:7>⑮<Color:Default> It was delectable...",
+    "ids": [
+      "016c01f7:1500"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "そうか、よかったな。",
+    "ru": "Приятно слышать.",
+    "en": "I'm glad to hear that.",
+    "ids": [
+      "016c01f7:1512"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "こうなったら、\r\n全メニューの制覇、挑戦しようかな……って<Color:7>⑮<Color:Default>",
+    "ru": "Теперь думаю попробовать всё меню. <Color:7>⑮<Color:Default>",
+    "en": "Now I feel like I need to sample the entire menu. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f7:1524"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "ふふふ……\r\nいい情報、ありがとうございました<Color:7>⑮⑮<Color:Default>",
+    "ru": "Хи-хи… Спасибо за наводку, Кирю-сан! <Color:7>⑮⑮<Color:Default>",
+    "en": "Heh... Thanks for the tip, Kiryu-san! <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f7:1536"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "角煮バーガー、食ったか？",
+    "ru": "Ела бургер со свининой?",
+    "en": "Have you tried that braised pork burger yet?",
+    "ids": [
+      "016c01f7:1548"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "あ、食べましたよ。\r\n結構、おいしいんですね。",
+    "ru": "А, пробовала. Довольно вкусно.",
+    "en": "Oh, I did. It was pretty tasty.",
+    "ids": [
+      "016c01f7:1560"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "パンと角煮って合うのかなぁ……って、\r\n思ってたんですけど。\r\n息子もおいしい、おいしいって食べてましたよ<Color:7>⑮<Color:Default>",
+    "ru": "Думала, подойдёт ли свинина к булке.\r\nА сын ел и приговаривал: «Вкусно!» <Color:7>⑮<Color:Default>",
+    "en": "I think braised pork pairs pretty well with bread. My son kept saying how yummy it was. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f7:1572"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "それはよかったな。",
+    "ru": "Вот и хорошо.",
+    "en": "I'm glad you both liked it.",
+    "ids": [
+      "016c01f7:1584"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "ル・マルシェで予約できたか？",
+    "ru": "Получилось заказать в «Ле Марше»?",
+    "en": "Did you get to reserve anything at Le Marche?",
+    "ids": [
+      "016c01f7:1596"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "できました。\r\n来月、買い付けに行くので、\r\nついでに探してきてくれるそうです。",
+    "ru": "Получилось. В следующем месяце поедут за товаром и поищут заодно то, что мне нужно.",
+    "en": "I did. They're going to Europe next month, so they'll find the bag I want when they do.",
+    "ids": [
+      "016c01f7:1608"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "それはよかったな。",
+    "ru": "Приятно слышать.",
+    "en": "Glad to hear it.",
+    "ids": [
+      "016c01f7:1620"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "はい、桐生さんのおかげです。\r\n今度、お礼しますね<Color:7>⑮<Color:Default>",
+    "ru": "Всё благодаря вам, Кирю-сан.\r\nКак-нибудь отблагодарю. <Color:7>⑮<Color:Default>",
+    "en": "I have you to thank for that, Kiryu-san. I'll be sure to repay you next time. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f7:1632"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "「鍛高譚」なんだが……",
+    "ru": "А «Тантакатан»…",
+    "en": "So, about that Tantakatan...",
+    "ids": [
+      "016c01f7:1644"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "この前も言ってましたよね。\r\n桐生さんも「たんたかたん」好きなんですか？",
+    "ru": "Вы рассказывали. Вам тоже\r\n«Тантакатан» нравится, Кирю-сан?",
+    "en": "You mentioned it before. Do you like Tantakatan, too, Kiryu-san?",
+    "ids": [
+      "016c01f7:1656"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "まぁ、そうだな。",
+    "ru": "Можно и так сказать.",
+    "en": "You could say that, yeah.",
+    "ids": [
+      "016c01f7:1668"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "ふふふふふ……\r\n好みが合うのっていいですよね<Color:7>⑮<Color:Default>",
+    "ru": "Хи-хи… Хорошо, когда вкусы совпадают. <Color:7>⑮<Color:Default>",
+    "en": "Hehehe... I'm glad we share similar tastes. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f7:1680"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "今度……ゆっくりと、\r\n二人きりで飲みましょうね<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "В следующий раз не спеша\\r\\nвыпьем вдвоём. <Color:7>⑮⑮⑮<Color:Default>",
+    "en": "Let's take it slow and enjoy a bottle together next time\r\nI see you. <Color:7>⑮⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f7:1692"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "沖縄のラフテーそばの話だが……",
+    "ru": "А как окинавская соба с рафтэ?",
+    "en": "About that Okinawan rafute...",
+    "ids": [
+      "016c01f7:1704"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "桐生さんに話聞いたら、急に食べたくなって、\r\n家の近くの沖縄料理屋に行った。",
+    "ru": "После вашего рассказа так захотелось,\r\nчто я сходила в окинавский ресторан у дома.",
+    "en": "I had a craving for it after you told me about it, Kiryu-san, so, I went to an Okinawan restaurant near my house.",
+    "ids": [
+      "016c01f7:1716"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "ラフテー、マジ美味かった。\r\nでも……沖縄行って本場のラフテーも食べたい！",
+    "ru": "Рафтэ было очень вкусным. Но ещё хочу\r\nпоехать на Окинаву и попробовать там!",
+    "en": "That rafute was seriously delicious. But now I want to go try it in Okinawa!",
+    "ids": [
+      "016c01f7:1728"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "伝説のおつまみのこと、知ってるか？",
+    "ru": "Помнишь легендарную закуску?",
+    "en": "You know that legendary snack I mentioned?",
+    "ids": [
+      "016c01f7:1740"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "前に聞いた。\r\n沖縄の塩のことでしょ？",
+    "ru": "Да, вы рассказывали. Соль с Окинавы?",
+    "en": "You told me before. Okinawan salt, right?",
+    "ids": [
+      "016c01f7:1752"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "こっちじゃ手に入らないし。\r\n沖縄行ったら、買ってきてよ。",
+    "ru": "Тут её не купить. Будете на Окинаве,\r\nмне привезёте?",
+    "en": "I can't get any over here. Be sure to bring me back some if you ever go to Okinawa, okay?",
+    "ids": [
+      "016c01f7:1764"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "泰平通りのジェラテリア神室、\r\nサラリーマンに人気らしいぞ。",
+    "ru": "Джелатерия «Камуро» на бульваре Тайхэй,\r\nговорят, популярна у офисных работников.",
+    "en": "I heard the Gelateria Kamuro on Taihei Boulevard's pretty popular with office workers.",
+    "ids": [
+      "016c01f8:396"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "ふぅん……\r\nサラリーマンも疲れてるのかもね。",
+    "ru": "Хм… Наверное, и офисные работники устают.",
+    "en": "Hmm... I guess office workers get tired, too.",
+    "ids": [
+      "016c01f8:408"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "疲れてる？",
+    "ru": "Устают?",
+    "en": "Where'd that come from?",
+    "ids": [
+      "016c01f8:420"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "疲れてる時って、\r\n甘いものが食べたくなくな～い？",
+    "ru": "Когда устаёшь, хочется сладкого, правда?",
+    "en": "When you're tired, that's when you get cravings for sweets, right?",
+    "ids": [
+      "016c01f8:432"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "確かに……そうかもしれんな。",
+    "ru": "Да… Может быть.",
+    "en": "That... might be true.",
+    "ids": [
+      "016c01f8:444"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "あそこのジェラートおいしいし、\r\n夜中までやってるから、買いやすいんだよね<Color:7>⑮<Color:Default>",
+    "ru": "Там вкусное джелато, и открыто допоздна.\r\nУдобно заскочить. <Color:7>⑮<Color:Default>",
+    "en": "The gelato there is so good. Plus they open late, just in time for someone to stop by. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f8:456"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "昭和通りにある寿司吟に、\r\n俳優の下坂ノボルがお忍びで来てたらしいぞ。",
+    "ru": "Говорят, актёр Нобору Кударидзака тайком\r\nзаглядывал в «Суси Гин» на улице Сёва.",
+    "en": "There's some famous actor, Noboru Kudarizaka? I hear he sometimes visits Sushi Gin on Showa Street, incognito.",
+    "ids": [
+      "016c01f8:468"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "へぇ……そうなんだ。\r\n下坂ノボルって、結構好きだったのに、\r\nやっぱり彼女いるんだ。",
+    "ru": "Вот как… Мне он нравился, а у него\r\nвсё-таки есть девушка.",
+    "en": "Huh. Really? I like Noboru Kudarizaka, but he has a girlfriend.",
+    "ids": [
+      "016c01f8:480"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "相手は誰かわからないけどな。",
+    "ru": "Пока никто не знает, кто она.",
+    "en": "Nobody knows who it is, though.",
+    "ids": [
+      "016c01f8:492"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "別に付き合いたいとかじゃないから、\r\nどうでもいいんだけど～。",
+    "ru": "Да мне с ним не встречаться. Какая разница?",
+    "en": "It's not like I want to date him, so it's just, like, whatever.",
+    "ids": [
+      "016c01f8:504"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "七福通りの韓来って焼肉屋のキムチ、\r\n本場の韓国の唐辛子で作ってるらしいぞ。\r\nなんとかシンのおかげで、身体にいいらしいな。",
+    "ru": "В «Канрай» на улице Ситифуку кимчи делают\r\nиз настоящего корейского перца. Говорят,\r\nв нём для здоровья полезен какой-то там «цин».",
+    "en": "I heard that the kimchi over at Kanrai is made with real peppers from Korea. It's healthy, cause of... cap-something.",
+    "ids": [
+      "016c01f8:516"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "カプサイシン？\r\n確かに、身体にいいって言うよね。\r\nそれで、韓国には美人が多いとかって。",
+    "ru": "Капсаицин? Говорят, полезен. Мол, поэтому в Корее столько красавиц.",
+    "en": "Capsaicin? People do say it's good for you. Apparently Korea is full of gorgeous women.",
+    "ids": [
+      "016c01f8:528"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "ほぅ……",
+    "ru": "Правда?",
+    "en": "Really?",
+    "ids": [
+      "016c01f8:540"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "韓来はおいしいからたまに行くけど、\r\nキムチばっかりってのはないかな。",
+    "ru": "В «Канрай» вкусно, иногда захожу.\r\nНо одним кимчи питаться не буду.",
+    "en": "I go to Kanrai sometimes since it's tasty, but I can't eat kimchi every day.",
+    "ids": [
+      "016c01f8:552"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "ピンク通りにある九州一番星、\r\nあそこのラーメン、コラーゲンたっぷりらしいぞ。",
+    "ru": "В рамене из «Кюсю № 1» на Пинк-стрит,\r\nговорят, полно коллагена.",
+    "en": "I heard the ramen at Kyushu No. 1 Star on Pink Street is full of collagen.",
+    "ids": [
+      "016c01f8:564"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "そうなんだ。\r\nラーメン、よく食べるけど、\r\n九州一番星は行ったことなかった。",
+    "ru": "Ага. Я часто ем рамен, но в «Кюсю № 1»\r\nещё не была.",
+    "en": "Really? I eat a lot of ramen, but I've never been to Kyushu No. 1 Star.",
+    "ids": [
+      "016c01f8:576"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "結構うまいぞ。",
+    "ru": "Там довольно вкусно.",
+    "en": "It's pretty good.",
+    "ids": [
+      "016c01f8:588"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "わたし、一人でゴハン食べるのイヤなんだよね。\r\nラーメン屋さんなんて、絶対、一人じゃ入れない！",
+    "ru": "Не люблю есть одна.\nВ раменную одна точно не зайду!",
+    "en": "I don't like going out to eat alone. And I can't just walk into an alleyway ramen joint by myself!",
+    "ids": [
+      "016c01f8:600"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "でも、桐生さんのおススメだしなぁ……\r\n今度、友だち誘って行ってみようかな。",
+    "ru": "Но раз Кирю-сан советует… Может, позову подругу и схожу.",
+    "en": "Still, if you're the one recommending it... Maybe I'll ask a friend to go with me.",
+    "ids": [
+      "016c01f8:612"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "吉田バッティングセンター、知ってるか？\r\nたまにプロの野球選手が来るらしいぞ。",
+    "ru": "Знаешь бейсбольный центр «Ёсида»?\nГоворят, иногда туда приходят\nпрофессиональные бейсболисты.",
+    "en": "You know about the Yoshida Batting Center? Apparently pro baseball players visit it sometimes.",
+    "ids": [
+      "016c01f8:624"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "そうなんですか!!\r\nわたし、野球のルールはよく知らないけど、\r\nよく野球を見にスタジアムに行くんだよね。",
+    "ru": "Правда?! Я не очень знаю правила бейсбола, но часто хожу смотреть матчи на стадионе.",
+    "en": "Really!? I don't know the rules of baseball very well, but I watch games at the stadium like all the time.",
+    "ids": [
+      "016c01f8:636"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "ルールを知らないのにか？",
+    "ru": "Правил не знаешь?",
+    "en": "You don't know the rules?",
+    "ids": [
+      "016c01f8:648"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "うん。\r\nユニフォームとかも持ってるし。\r\n高校野球も見まくり。",
+    "ru": "Ага. У меня и форма есть.\r\nА школьный бейсбол постоянно смотрю.",
+    "en": "Nope. But I do have a uniform! I watched games all the time in high school.",
+    "ids": [
+      "016c01f8:660"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "今度、吉田バッティングセンター、\r\n行ってみようかな。\r\n誰が来てるんだろ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Может, схожу в бейсбольный центр «Ёсида». Интересно, кто там бывает? <Color:7>⑮⑮<Color:Default>",
+    "en": "Maybe I'll go check out Yoshida Batting Center sometime. I might just spot a star. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f8:672"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "そ、そうか……",
+    "ru": "Понял.",
+    "en": "Right.",
+    "ids": [
+      "016c01f8:684"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "中道通りのアルプスって喫茶店で、\r\n抹茶フェアをやってるの知ってるか？",
+    "ru": "Знаешь про акцию маття в кафе «Альпс»\r\nна улице Накамити?",
+    "en": "Have you heard about the Matcha Fair at Café Alps over on Nakamichi Street?",
+    "ids": [
+      "016c01f8:696"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "あ、知ってる。\r\n抹茶パフェとか、抹茶シフォンケーキとか。",
+    "ru": "А, знаю. Парфе с маття, шифоновый бисквит с маття и всё такое.",
+    "en": "Oh, I heard. They've got matcha parfaits, matcha chiffon cakes, all that stuff.",
+    "ids": [
+      "016c01f8:708"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "あぁ、それだ。",
+    "ru": "Да, точно.",
+    "en": "Yeah, that's the one.",
+    "ids": [
+      "016c01f8:720"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "でも、わたしは和スイーツより、\r\nくずもちとお汁粉と抹茶とか\r\n普通に和菓子のほうが好きなんだよね～。",
+    "ru": "Но мне больше по душе старые добрые вагаси:\r\nкудзу-моти, сируко и маття.",
+    "en": "But I dunno about these \"Japanese-inspired\" desserts. I like traditional stuff like kudzu mochi, shiruko, or real matcha.",
+    "ids": [
+      "016c01f8:732"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "角煮バーガー？\r\nなにそれ。",
+    "ru": "Со свининой? Это как?",
+    "en": "Braised pork burger? What's that?",
+    "ids": [
+      "016c01f8:756"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "ブログで人気が出たらしいぞ。",
+    "ru": "Говорят, стал популярен благодаря блогам.",
+    "en": "Apparently it's popular with bloggers.",
+    "ids": [
+      "016c01f8:768"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "ブログから人気出たんだ。\r\n最近、そういうの多くない？",
+    "ru": "Благодаря блогам? В последнее время такое часто случается, да?",
+    "en": "It got popular because of blogs? That's been happening a lot lately, huh?",
+    "ids": [
+      "016c01f8:780"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "ていうか、\r\n桐生さんってブログ読むんだ。",
+    "ru": "Погоди, Кирю-сан, а ты читаешь блоги?",
+    "en": "Wait, so you read blogs, Kiryu-san?",
+    "ids": [
+      "016c01f8:792"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "いや、俺は……",
+    "ru": "Да я ⑬",
+    "en": "No, I⑬",
+    "ids": [
+      "016c01f8:804"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "桐生さんがブログ書いてるんなら、\r\nマジ読んでみたいんですけどー<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "Если ведёшь блог, Кирю-сан,\r\nя бы с радостью почитала! <Color:7>⑮⑮⑮<Color:Default>",
+    "en": "Do you seriously write your own blog!? Oh my god, I totally have to see it! <Color:7>⑮⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f8:816"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "昭和通りのブランドショップのル・マルシェ、\r\nバッグとかの予約ができるらしいぞ。",
+    "ru": "На улице Сёва есть «Ле Марше».\r\nТам заказывают сумки и прочее.",
+    "en": "I heard you can make reservations for fancy handbags at Le Marche over on Showa Street.",
+    "ids": [
+      "016c01f8:828"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "あ、わたし、ネットの通販で買ってるから、\r\nそういうのいいかな。",
+    "ru": "А, я всё покупаю через интернет,\nтак что мне не нужно.",
+    "en": "Oh. I do all my shopping online, though, so I don't need that.",
+    "ids": [
+      "016c01f8:840"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "ネットショッピングって、\r\n手軽に買えるのがよくな～い？",
+    "ru": "Интернет-магазины ⑬ это так удобно!",
+    "en": "Online shopping's the best! It's just the most convenient way, y'know?",
+    "ids": [
+      "016c01f8:864"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "桐生さんもやればいいのに。\r\n携帯からでもネットショッピングできるし。",
+    "ru": "Тебе тоже стоит попробовать, Кирю-сан. Даже с телефона можно заказать.",
+    "en": "You should try it, Kiryu-san. You can even shop from your phone.",
+    "ids": [
+      "016c01f8:876"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "「たんたかたん」？\r\nあー、知ってるけど……それがどうかしたの？",
+    "ru": "«Тантакатан»? А, знаю… А что?",
+    "en": "Tantakatan? Yeah, I know it... What about it?",
+    "ids": [
+      "016c01f8:900"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "飲みやすくて、\r\nジュースで割るとうまいらしいぞ。",
+    "ru": "Легко пьётся, а с соком, говорят, вкусно.",
+    "en": "It goes down easy, and pairs well with juices.",
+    "ids": [
+      "016c01f8:912"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "ふぅん……ちょっと興味でた。\r\n今度、飲んでみるね<Color:7>⑮<Color:Default>",
+    "ru": "Хм… Заинтересовал. Как-нибудь попробую. <Color:7>⑮<Color:Default>",
+    "en": "Huh. I'm curious now. I'll remember to try some next time. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f8:924"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "沖縄のかりゆしアーケードにある沖縄そば屋の\r\nラフテーそば、コラーゲンたっぷりでいいらしいぞ。",
+    "ru": "В торговой галерее «Кариюси» на Окинаве\r\nесть лапшичная. Говорят, в соба с рафтэ\r\nполно коллагена.",
+    "en": "I heard they do great rafute soba at an Okinawan soba shop in Okinawa's Kariyushi Arcade. It's delicious, and rich in collagen.",
+    "ids": [
+      "016c01f8:936"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "ラフテー？\r\n豚肉の角煮みたいなヤツ？",
+    "ru": "Рафтэ? Это вроде тушёной свинины?",
+    "en": "Rafute? That's like braised pork belly, right?",
+    "ids": [
+      "016c01f8:948"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "たしかに、テレビでも言ってた。\r\n沖縄のラフテーは、余分な脂が抜けてるから、\r\n栄養満点で、身体にもいいって。",
+    "ru": "По ТВ говорили: когда рафтэ готовят,\r\nлишний жир уходит. Потому оно\r\nи питательное, и полезное.",
+    "en": "I think I saw something about that on TV. They said Okinawan rafute loses its excess fat in cooking, so it's super healthy.",
+    "ids": [
+      "016c01f8:960"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "ほう……よく知ってるな。",
+    "ru": "Ого… Хорошо разбираешься.",
+    "en": "Oh... You know a lot about this, huh.",
+    "ids": [
+      "016c01f8:972"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "ふふふ……\r\nわたしのネタもなかなかのものでしょ。",
+    "ru": "Хи-хи… Я тоже кое-что знаю, да?",
+    "en": "Heheheh. I pick up a lot of trivia, y'know.",
+    "ids": [
+      "016c01f8:984"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "沖縄の初町にあるアクアスカイって、\r\nバーを知ってるか？",
+    "ru": "Знаешь бар «Аква Скай» в Хацумати на Окинаве?",
+    "en": "Have you heard about this the legendary snack at Aqua Sky? The bar in Hatsumachi?",
+    "ids": [
+      "016c01f8:996"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "え……？\r\nそんなの知らないし。",
+    "ru": "А?.. Нет, не знаю.",
+    "en": "Huh? Never heard of it.",
+    "ids": [
+      "016c01f8:1008"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "そこに伝説のおつまみってのがあるんだが……\r\nなにかわかるか？",
+    "ru": "Там подают легендарную закуску.\r\nУгадаешь, какую?",
+    "en": "Well, there's this legendary snack there... Any guesses what it is?",
+    "ids": [
+      "016c01f8:1020"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "伝説のおつまみ？\r\n沖縄なら……豆腐ようとか？",
+    "ru": "Легендарная закуска? На Окинаве… Тофуйо, может?",
+    "en": "A legendary snack? Well, if it's Okinawa... something like tofuyo?",
+    "ids": [
+      "016c01f8:1032"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "塩？\r\n塩って……ソルトの塩？",
+    "ru": "Соль? Обычная соль?",
+    "en": "Salt? What, like out of a shaker?",
+    "ids": [
+      "016c01f8:1056"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "あぁ、沖縄で作られている「幻の塩」があるんだ。\r\nしょっぱいだけでなく、甘さがあって……\r\n酒の味を引き立てるんだ。",
+    "ru": "Да, есть такая редкая окинавская соль.\r\nОна не только солёная, но и сладковатая.\r\nХорошо подчёркивает вкус выпивки.",
+    "en": "Yeah, it's a special salt that's only made in Okinawa. It's got a hint of sweetness to it, too... Apparently enhances their drinks.",
+    "ids": [
+      "016c01f8:1068"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "へぇ……塩が、伝説のおつまみ。\r\n本物のオトナって感じ。",
+    "ru": "Ого… Соль, и та легендарная закуска.\r\nПрямо по-взрослому.",
+    "en": "Huh... Drinking with a side of salt? That actually sounds super classy.",
+    "ids": [
+      "016c01f8:1080"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "サラリーマンに人気ってヤツ？\r\nその話、２回目ですけど。",
+    "ru": "Та, где полно офисных работников?\r\nТы мне уже второй раз это рассказываешь.",
+    "en": "The one all the office workers go to? Yeah, I know. We talked about it before.",
+    "ids": [
+      "016c01f8:1116"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "そうだったか？",
+    "ru": "Правда?",
+    "en": "Did we?",
+    "ids": [
+      "016c01f8:1128"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "せっかくなんだし、\r\nもっとおもしろい話がいいんだけどー。",
+    "ru": "Раз уж мы встретились, хотелось бы поговорить о чём-то интереснее.",
+    "en": "I don't get to see you that often. Can't we talk about something more interesting?",
+    "ids": [
+      "016c01f8:1140"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "昭和通りにある寿司吟、行ってみたか？",
+    "ru": "Сходила в «Суси Гин» на улице Сёва?",
+    "en": "Have you been to Sushi Gin on Showa Street yet?",
+    "ids": [
+      "016c01f8:1152"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "まだ行ってない。\r\nもう、下坂ノボルにも興味ないし。",
+    "ru": "Пока нет. Да и Нобору Кударидзака\r\nмне неинтересен.",
+    "en": "Not yet. Honestly, I don't really care about Noboru Kudarizaka.",
+    "ids": [
+      "016c01f8:1164"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "そ、そうか……",
+    "ru": "…",
+    "en": "Oh.",
+    "ids": [
+      "016c01f8:1176"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "なんか、どうでもよくな～い？",
+    "ru": "Да и вообще, какая разница?",
+    "en": "You know? It's whatever.",
+    "ids": [
+      "016c01f8:1188"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "本場の唐辛子で作ってるってヤツでしょ。\r\nそれなら、前に聞いたよ。",
+    "ru": "То самое, из настоящего корейского перца? Ты уже рассказывал.",
+    "en": "The one made with genuine Korean chili peppers, right? We already talked about that stuff.",
+    "ids": [
+      "016c01f8:1212"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "そうだったか。",
+    "ru": "Правда?",
+    "en": "Oh, I did?",
+    "ids": [
+      "016c01f8:1224"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "もう忘れてる。\r\nそれって、ひどくな～い？",
+    "ru": "Ты уже забыл? Ну и ну.",
+    "en": "You forgot already? That's not cool, man.",
+    "ids": [
+      "016c01f8:1236"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "す、すまん……",
+    "ru": "Извини.",
+    "en": "Sorry.",
+    "ids": [
+      "016c01f8:1248"
+    ]
+  },
+  {
+    "i": 278,
+    "ja": "行きましたよ。\r\nでも、女の子２人で行くとこじゃなくな～い？",
+    "ru": "Сходила. Но, по-твоему, это место\r\nдля двух девушек?",
+    "en": "I have, yeah. Gotta say, not an easy place for a girl to just walk into.",
+    "ids": [
+      "016c01f8:1272"
+    ]
+  },
+  {
+    "i": 279,
+    "ja": "まぁ、そうかもな。",
+    "ru": "Ну, наверное.",
+    "en": "Yeah, point taken.",
+    "ids": [
+      "016c01f8:1284"
+    ]
+  },
+  {
+    "i": 280,
+    "ja": "でも、おいしかった<Color:7>⑮<Color:Default>\r\nちょっとクセになるかもね～。",
+    "ru": "Но вкусно. <Color:7>⑮<Color:Default> Пожалуй, затянет…",
+    "en": "It was super yummy, though. <Color:7>⑮<Color:Default> I could get hooked on that ramen...",
+    "ids": [
+      "016c01f8:1296"
+    ]
+  },
+  {
+    "i": 281,
+    "ja": "吉田バッティングセンター、行ったか？",
+    "ru": "Сходила в бейсбольный центр «Ёсида»?",
+    "en": "Have you been by the Yoshida Batting Center?",
+    "ids": [
+      "016c01f8:1308"
+    ]
+  },
+  {
+    "i": 282,
+    "ja": "行ったけど、野球選手来てなかった……\r\nやっぱり、そう簡単には会えないよね～。",
+    "ru": "Сходила, только бейсболистов там не было…\r\nТаких просто так не встретишь.",
+    "en": "I went, but there weren't any pro players there... Figures I wouldn't run into them that easily.",
+    "ids": [
+      "016c01f8:1320"
+    ]
+  },
+  {
+    "i": 283,
+    "ja": "まぁ、そうだろうな。",
+    "ru": "Да, скорее всего.",
+    "en": "Yeah, probably not.",
+    "ids": [
+      "016c01f8:1332"
+    ]
+  },
+  {
+    "i": 284,
+    "ja": "あ……行ってない。\r\nまた今度いくかも～みたいな。",
+    "ru": "А… Не сходила. Может, в другой раз.",
+    "en": "Oh... not yet. I was thinking I'd go later.",
+    "ids": [
+      "016c01f8:1356"
+    ]
+  },
+  {
+    "i": 285,
+    "ja": "そうか……",
+    "ru": "Понятно…",
+    "en": "I see...",
+    "ids": [
+      "016c01f8:1368"
+    ]
+  },
+  {
+    "i": 286,
+    "ja": "角煮バーガー、食ったか？",
+    "ru": "Ела бургер со свининой?",
+    "en": "Did you try the braised pork burger?",
+    "ids": [
+      "016c01f8:1380"
+    ]
+  },
+  {
+    "i": 287,
+    "ja": "まだ。\r\nわざわざ、角煮をハンバーガーに\r\nしなくてもよくな～い？",
+    "ru": "Пока нет. А зачем тушёную свинину\r\nкласть в бургер?",
+    "en": "Not yet. I've been too busy. But is it that big a deal? It's just pork in a burger.",
+    "ids": [
+      "016c01f8:1392"
+    ]
+  },
+  {
+    "i": 288,
+    "ja": "そ……それもそうだな。",
+    "ru": "Н-ну, наверное, ты права.",
+    "en": "Well, you might have a point.",
+    "ids": [
+      "016c01f8:1404"
+    ]
+  },
+  {
+    "i": 289,
+    "ja": "ル・マルシェの予約の話だが……",
+    "ru": "Насчёт заказов в «Ле Марше»…",
+    "en": "About reservations at Le Marche...",
+    "ids": [
+      "016c01f8:1416"
+    ]
+  },
+  {
+    "i": 290,
+    "ja": "その話、この前に聞いたって。\r\nネットで買ってるからいいって言ったと思うけど……\r\nもしかして、忘れたとか？",
+    "ru": "Уже рассказывал. Я же сказала, что покупаю\r\nв интернете. Неужели забыл?",
+    "en": "You asked me about that before. And I think I said I shop online... Don't tell me you forgot.",
+    "ids": [
+      "016c01f8:1428"
+    ]
+  },
+  {
+    "i": 291,
+    "ja": "いや……",
+    "ru": "Ну…",
+    "en": "No, I...",
+    "ids": [
+      "016c01f8:1440"
+    ]
+  },
+  {
+    "i": 292,
+    "ja": "絶対、忘れてる。\r\nもう……マジ信じられな～い。",
+    "ru": "Точно забыл. Просто не верится…",
+    "en": "You definitely forgot. Ugh. Unbelievable.",
+    "ids": [
+      "016c01f8:1452"
+    ]
+  },
+  {
+    "i": 293,
+    "ja": "「鍛高譚」、飲んでみたか？",
+    "ru": "Попробовала «Тантакатан»?",
+    "en": "Did you try Tantakatan yet?",
+    "ids": [
+      "016c01f8:1464"
+    ]
+  },
+  {
+    "i": 294,
+    "ja": "飲んだ。\r\nクランベリージュースで割ると、\r\nカクテルみたいですごくおいしかった<Color:7>⑮<Color:Default>",
+    "ru": "Пробовала. С клюквенным соком очень вкусно, прямо как коктейль. <Color:7>⑮<Color:Default>",
+    "en": "Yeah, I had some. It was really tasty when I mixed it with cranberry juice, like a cocktail. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f8:1476"
+    ]
+  },
+  {
+    "i": 295,
+    "ja": "ふふふ……そうか。",
+    "ru": "Хех. Понял.",
+    "en": "Heh. I see.",
+    "ids": [
+      "016c01f8:1488"
+    ]
+  },
+  {
+    "i": 296,
+    "ja": "ふふふふふ……\r\nいろいろと試してみたんですよ。\r\nジンジャーエールで割ったり……とか。",
+    "ru": "Хи-хи… Я попробовала с разными напитками. Например, с имбирным элем…",
+    "en": "Heheheh... I tried it with lots of stuff. It's so good in ginger ale, too...",
+    "ids": [
+      "016c01f8:1500"
+    ]
+  },
+  {
+    "i": 297,
+    "ja": "今度……ゆっくりと、\r\n二人きりで飲みましょうね<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "В следующий раз не спеша\\r\\nвыпьем вдвоём. <Color:7>⑮⑮⑮<Color:Default>",
+    "en": "Next time... let's kick back and enjoy a fresh bottle\r\ntogether. <Color:7>⑮⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f8:1512"
+    ]
+  },
+  {
+    "i": 298,
+    "ja": "沖縄のラフテーそばの話だが……",
+    "ru": "А как окинавская соба с рафтэ?",
+    "en": "About that Okinawan rafute soba...",
+    "ids": [
+      "016c01f8:1524"
+    ]
+  },
+  {
+    "i": 299,
+    "ja": "桐生さんに話聞いたら、急に食べたくなって、\r\n家の近くの沖縄料理屋に行った。",
+    "ru": "После твоего рассказа так захотелось, что сходила в окинавский ресторан рядом с домом.",
+    "en": "After you brought it up, I got this crazy craving, so I went to the Okinawan restaurant near my place.",
+    "ids": [
+      "016c01f8:1536"
+    ]
+  },
+  {
+    "i": 300,
+    "ja": "ラフテー、マジ美味かった。\r\nでも……沖縄行って本場のラフテーも食べたい！",
+    "ru": "Рафтэ было очень вкусным. Но ещё хочу\r\nпоехать на Окинаву и попробовать там!",
+    "en": "Rafute is seriously yummy! But now... I want to go try rafute in Okinawa!",
+    "ids": [
+      "016c01f8:1548"
+    ]
+  },
+  {
+    "i": 301,
+    "ja": "伝説のおつまみのこと、知ってるか？",
+    "ru": "А про легендарную закуску ⑬",
+    "en": "Have I mentioned there's a really popular snack⑬",
+    "ids": [
+      "016c01f8:1560"
+    ]
+  },
+  {
+    "i": 302,
+    "ja": "こっちじゃ手に入らないし。\r\n沖縄行ったら、買ってきてよ。",
+    "ru": "Тут её не достать. Когда поедешь\r\nна Окинаву, привези мне.",
+    "en": "I can't get any around here, though. Next time you're in Okinawa, grab me some.",
+    "ids": [
+      "016c01f8:1584"
+    ]
+  },
+  {
+    "i": 303,
+    "ja": "琉球街のスマイルバーガーにある\r\nゴーヤーバーガーを知ってるか？",
+    "ru": "Знаешь бургер с гоя из «Смайл Бургера»\r\nв центре Рюкю?",
+    "en": "Did you know the Smile Burger over in Downtown Ryukyu is selling goya burgers?",
+    "ids": [
+      "016c01f9:396"
+    ]
+  },
+  {
+    "i": 304,
+    "ja": "沖縄限定なんですよね。\r\n桐生さん、もう食べました？",
+    "ru": "Он только на Окинаве. А вы уже пробовали?",
+    "en": "Oh, yeah. That's an Okinawan specialty. Have you tried it?",
+    "ids": [
+      "016c01f9:408"
+    ]
+  },
+  {
+    "i": 305,
+    "ja": "なんだ、知ってたのか。",
+    "ru": "А, ты знаешь.",
+    "en": "Ah, so you knew about this already.",
+    "ids": [
+      "016c01f9:420"
+    ]
+  },
+  {
+    "i": 306,
+    "ja": "ふふふふ……\r\n当たり前じゃないですか。",
+    "ru": "Хи-хи… Ещё бы.",
+    "en": "Haha, of course.",
+    "ids": [
+      "016c01f9:432"
+    ]
+  },
+  {
+    "i": 307,
+    "ja": "内地から来るお客さんも多いですからね、\r\n沖縄のことを教えてあげると、\r\nすごく喜んでくれるんですよ<Color:7>⑮⑮<Color:Default>",
+    "ru": "У нас много гостей с главных островов.\r\nИм так приятно, когда рассказываешь\r\nчто-нибудь об Окинаве. <Color:7>⑮<Color:Default>",
+    "en": "We get a lot of customers from the mainland, so we're always trying to tell them something about Okinawa. Gets them real excited. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f9:444"
+    ]
+  },
+  {
+    "i": 308,
+    "ja": "なるほどな。",
+    "ru": "Понятно.",
+    "en": "Naturally.",
+    "ids": [
+      "016c01f9:456"
+    ]
+  },
+  {
+    "i": 309,
+    "ja": "かりゆしアーケードにある沖縄そば屋の\r\nラフテーそば、コラーゲンたっぷりでいいらしいぞ。",
+    "ru": "В галерее «Кариюси», говорят, есть вкусная\r\nсоба с рафтэ. Коллагена полно.",
+    "en": "They serve some rafute soba over at the Kariyushi Arcade that's supposed to be really good. Full of collagen, too.",
+    "ids": [
+      "016c01f9:468"
+    ]
+  },
+  {
+    "i": 310,
+    "ja": "公設市場の前にある屋台のお店？\r\nまだ、食べに行ったことないんですよ。",
+    "ru": "А, ларёк у городского рынка?\r\nТак и не сходила попробовать.",
+    "en": "Oh, you mean the soba stand in front of the Public Market entrance? I actually haven't tried it yet.",
+    "ids": [
+      "016c01f9:480"
+    ]
+  },
+  {
+    "i": 311,
+    "ja": "いつもお客さんがたくさんいるから、\r\nなかなかチャンスがなくて……",
+    "ru": "Там всегда много посетителей, случая не было…",
+    "en": "It's always so crowded by the time I get there, I never really got around to waiting in line.",
+    "ids": [
+      "016c01f9:492"
+    ]
+  },
+  {
+    "i": 312,
+    "ja": "あそこの沖縄そば、\r\nけっこう美味かったぞ。",
+    "ru": "Там довольно вкусная окинавская соба.",
+    "en": "You should. The Okinawan soba there is definitely worth the wait.",
+    "ids": [
+      "016c01f9:504"
+    ]
+  },
+  {
+    "i": 313,
+    "ja": "桐生さんが言うと、\r\n本当においしそうに感じますね。\r\n今度、友だち誘って、行ってみようかな～。",
+    "ru": "Раз вы советуете, Кирю-сан, так и тянет\r\nпопробовать. Схожу с подругой.",
+    "en": "Well, if you're the one who's recommending it, then maybe I'll invite a friend and head over there sometime. Good looking out, Kiryu-san.",
+    "ids": [
+      "016c01f9:516"
+    ]
+  },
+  {
+    "i": 314,
+    "ja": "初町にあるアクアスカイに\r\n伝説のおつまみがあるの、知ってるか？",
+    "ru": "Знаешь о легендарной закуске в баре «Аква Скай» в Хацумати?",
+    "en": "So there's a bar in Hatsumachi called Aqua Sky, and they serve something with their drinks you'd probably never expect.",
+    "ids": [
+      "016c01f9:528"
+    ]
+  },
+  {
+    "i": 315,
+    "ja": "伝説のおつまみ……\r\n豆腐ようのことですか？",
+    "ru": "Легендарная закуска… Тофуйо?",
+    "en": "What is it? Some kind of appetizer? Is it... tofuyo?",
+    "ids": [
+      "016c01f9:540"
+    ]
+  },
+  {
+    "i": 316,
+    "ja": "ちがう。\r\nじつは……塩なんだ。",
+    "ru": "Нет. На самом деле… соль.",
+    "en": "Nope. The answer is... salt.",
+    "ids": [
+      "016c01f9:552"
+    ]
+  },
+  {
+    "i": 317,
+    "ja": "塩!?\r\nただの塩……ですか？",
+    "ru": "Соль?! Просто соль?",
+    "en": "Salt!? That's it?",
+    "ids": [
+      "016c01f9:564"
+    ]
+  },
+  {
+    "i": 318,
+    "ja": "いや、離島で作られている\r\n幻の塩っていう、特別な塩なんだ。",
+    "ru": "Нет. Это «Мабороси», особая соль\r\nс дальнего острова.",
+    "en": "Not just any salt, but a special kind made on a remote Okinawan island. It's called Maboroshi Salt.",
+    "ids": [
+      "016c01f9:576"
+    ]
+  },
+  {
+    "i": 319,
+    "ja": "へぇ……\r\nなんだかすごそうですね。\r\n桐生さんは、幻の塩を食べたんですか？",
+    "ru": "Ого… Интересно. А вы пробовали эту соль,\r\nКирю-сан?",
+    "en": "Ooh... that sounds kinda cool. Have you tried it for yourself?",
+    "ids": [
+      "016c01f9:588"
+    ]
+  },
+  {
+    "i": 320,
+    "ja": "あぁ、マスターに出してもらってな。\r\n単に塩辛いだけでなく、甘味もあって\r\n酒の味が引き立つ塩だったぞ。",
+    "ru": "Да, бармен подал. Она солёная, но ещё\r\nи сладковатая. Подчёркивает вкус выпивки.",
+    "en": "Yeah, the bartender put some out for me. It's salty, but it also has a sweetness to it that really makes your drink come alive.",
+    "ids": [
+      "016c01f9:600"
+    ]
+  },
+  {
+    "i": 321,
+    "ja": "さすがは桐生さん<Color:7>⑮<Color:Default>\r\n本物の味がわかる男って、素敵ですよね<Color:7>⑮⑮<Color:Default>",
+    "ru": "Это в вашем духе, Кирю-сан. <Color:7>⑮<Color:Default>\r\nМужчина с тонким вкусом так обаятелен. <Color:7>⑮⑮<Color:Default>",
+    "en": "Quite impressive, Kiryu-san. <Color:7>⑮<Color:Default> There's nothing like a gentleman who boasts a refined palate. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f9:612"
+    ]
+  },
+  {
+    "i": 322,
+    "ja": "わたしも桐生さんみたいに、\r\n本物がわかる女になりたいな<Color:7>⑮<Color:Default>",
+    "ru": "Вот бы и мне разбираться во вкусах, как вы. <Color:7>⑮<Color:Default>",
+    "en": "Someday I'll be a true connoisseur, just like you. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f9:624"
+    ]
+  },
+  {
+    "i": 323,
+    "ja": "「鍛高譚」って、知ってるか？\r\n紫蘇で作った焼酎なんだが……",
+    "ru": "Знаешь «Тантакатан»? Сётю с периллой…",
+    "en": "Do you know about Tantakatan? It's a shochu made from perilla leaves...",
+    "ids": [
+      "016c01f9:636"
+    ]
+  },
+  {
+    "i": 324,
+    "ja": "「たんたかたん」ですか？\r\nお店にもありますよね。\r\nもちろん知ってますけど……",
+    "ru": "«Тантакатан»? Да, знаю.\r\nУ нас в клубе есть…",
+    "en": "Oh, that? We have that at the club. Or at least I think I've seen some lying around...",
+    "ids": [
+      "016c01f9:648"
+    ]
+  },
+  {
+    "i": 325,
+    "ja": "うまい飲み方知ってるか？",
+    "ru": "Знаешь, как его лучше пить?",
+    "en": "Well, what's the best way to drink it?",
+    "ids": [
+      "016c01f9:660"
+    ]
+  },
+  {
+    "i": 326,
+    "ja": "いえ……\r\nお客さんはロックや水割りで飲んでましたけど……",
+    "ru": "Нет… Клиенты пьют со льдом\nили разбавляют водой…",
+    "en": "Um... I have seen customers drink it on the rocks, or maybe mixed with water... but I don't know if that's any good.",
+    "ids": [
+      "016c01f9:672"
+    ]
+  },
+  {
+    "i": 327,
+    "ja": "「鍛高譚」をジュースで割ると、うまいんだ。",
+    "ru": "«Тантакатан» вкусно разбавить соком.",
+    "en": "From what I hear, you're supposed to mix Tantakatan with juice.",
+    "ids": [
+      "016c01f9:684"
+    ]
+  },
+  {
+    "i": 328,
+    "ja": "そうなんですか？\r\n桐生さんのおすすめなら間違いなさそうですね<Color:7>⑮<Color:Default>\r\n今度、試してみます<Color:7>⑮⑮<Color:Default>",
+    "ru": "Правда? Раз вы советуете, не ошибусь. <Color:7>⑮<Color:Default>\r\nПопробую как-нибудь. <Color:7>⑮⑮<Color:Default>",
+    "en": "Oh really? Well, if you're suggesting it, then I know it can't be wrong. <Color:7>⑮<Color:Default> I'll give that a try sometime. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f9:696"
+    ]
+  },
+  {
+    "i": 329,
+    "ja": "ダミー",
+    "ru": "Заглушка",
+    "en": "Dummy",
+    "ids": [
+      "016c01f9:708",
+      "016c01f9:720",
+      "016c01f9:732",
+      "016c01f9:744",
+      "016c01f9:756",
+      "016c01f9:768",
+      "016c01f9:780",
+      "016c01f9:996",
+      "016c01f9:1008",
+      "016c01f9:1020",
+      "016c01f9:1032",
+      "016c01f9:1044",
+      "016c01f9:1056",
+      "016c01f9:1068"
+    ]
+  },
+  {
+    "i": 330,
+    "ja": "スマイルバーガーのゴーヤーバーガーだが……",
+    "ru": "Насчёт бургера с гоя в «Смайл Бургере»…",
+    "en": "So, I heard that Smile Burger's offering a goya patty now...",
+    "ids": [
+      "016c01f9:792"
+    ]
+  },
+  {
+    "i": 331,
+    "ja": "この前、聞きましたよ～。\r\n沖縄限定のゴーヤーバーガーのお話。",
+    "ru": "Вы рассказывали! Бургер с гоя,\r\nкоторый только на Окинаве продают.",
+    "en": "Yeah, and only the Okinawa branches have it. You told me about it last time!",
+    "ids": [
+      "016c01f9:804"
+    ]
+  },
+  {
+    "i": 332,
+    "ja": "そうだったか？",
+    "ru": "Правда?",
+    "en": "Did I?",
+    "ids": [
+      "016c01f9:816"
+    ]
+  },
+  {
+    "i": 333,
+    "ja": "もぅ……\r\nしょうがない人なんだからぁ。",
+    "ru": "Ну, что же с тобой делать.",
+    "en": "Wow. You really are hopeless.",
+    "ids": [
+      "016c01f9:828"
+    ]
+  },
+  {
+    "i": 334,
+    "ja": "沖縄そば屋の話だが……",
+    "ru": "Насчёт окинавской лапшичной…",
+    "en": "About the rafute from Okinawan Soba...",
+    "ids": [
+      "016c01f9:840"
+    ]
+  },
+  {
+    "i": 335,
+    "ja": "すみません……\r\nまだ行けてないんです……",
+    "ru": "Простите… Не сходила.",
+    "en": "Oh, right... Sorry, but I haven't been able to go just yet.",
+    "ids": [
+      "016c01f9:852"
+    ]
+  },
+  {
+    "i": 336,
+    "ja": "そうか……",
+    "ru": "Понятно.",
+    "en": "Oh... Okay then.",
+    "ids": [
+      "016c01f9:864"
+    ]
+  },
+  {
+    "i": 337,
+    "ja": "アクアスカイの伝説のおつまみのことだが……",
+    "ru": "Насчёт легендарной закуски в «Аква Скай»…",
+    "en": "About that thing they serve over at Aqua Sky...",
+    "ids": [
+      "016c01f9:876"
+    ]
+  },
+  {
+    "i": 338,
+    "ja": "幻の塩ですよね。\r\n塩をつまみにお酒を飲むって……\r\n本格的過ぎて、今のわたしには無理そう。",
+    "ru": "Та редкая соль? Закусывать солью…\r\nСлишком изысканно. Я пока не готова.",
+    "en": "Oh, that rare salt? I'm honestly not sure I could handle a round of drinking with salt as my only appetizer. Sounds kinda rough to me.",
+    "ids": [
+      "016c01f9:888"
+    ]
+  },
+  {
+    "i": 339,
+    "ja": "そうか？",
+    "ru": "Правда?",
+    "en": "Hmm. Maybe so.",
+    "ids": [
+      "016c01f9:900"
+    ]
+  },
+  {
+    "i": 340,
+    "ja": "まだまだ女を磨かないと。\r\n桐生さんに鍛えてもらおうかな<Color:7>⑮<Color:Default>",
+    "ru": "Мне ещё вкус оттачивать. Возьмёте\r\nв ученицы, Кирю-сан? <Color:7>⑮<Color:Default>",
+    "en": "Guess I still have a ways to go, huh? Maybe I should have you coach me through it. <Color:7>⑮<Color:Default> Now wouldn't that be nice?",
+    "ids": [
+      "016c01f9:912"
+    ]
+  },
+  {
+    "i": 341,
+    "ja": "「鍛高譚」、ジュース割りで飲んでみたか？",
+    "ru": "Уже попробовала «Тантакатан» с соком?",
+    "en": "Have you tried out Tantakatan with juice yet?",
+    "ids": [
+      "016c01f9:924"
+    ]
+  },
+  {
+    "i": 342,
+    "ja": "はい、\r\nいろんなジュース、試してみましたよ。",
+    "ru": "Да, попробовала с разными соками.",
+    "en": "I did. In fact, I tried it out with lots of different juices.",
+    "ids": [
+      "016c01f9:936"
+    ]
+  },
+  {
+    "i": 343,
+    "ja": "クランベリージュースで割って飲んだら、\r\nカクテルみたいで、すっごくおいしくて<Color:7>⑮<Color:Default>",
+    "ru": "С клюквенным соком получилось как коктейль, очень вкусно! <Color:7>⑮<Color:Default>",
+    "en": "Cranberry juice was especially good. Tasted just like a cocktail! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f9:948"
+    ]
+  },
+  {
+    "i": 344,
+    "ja": "飲み口もやさしくて、スッキリしてるから、\r\nつい飲みすぎちゃいました<Color:7>⑮⑮<Color:Default>",
+    "ru": "Такой мягкий и свежий вкус,\r\nчто я даже выпила лишнего. <Color:7>⑮⑮<Color:Default>",
+    "en": "And the fact that it was so smooth... was dangerous. I ended up drinking too much. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f9:960"
+    ]
+  },
+  {
+    "i": 345,
+    "ja": "フフフ……",
+    "ru": "Хе-хе…",
+    "en": "Heh. Careful next time.",
+    "ids": [
+      "016c01f9:972"
+    ]
+  },
+  {
+    "i": 346,
+    "ja": "桐生さんのおススメに間違いなしですね<Color:7>⑮<Color:Default>",
+    "ru": "С советами Кирю-сана не ошибёшься! <Color:7>⑮<Color:Default>",
+    "en": "Right, right. But hey, with you making the recommendations, how could I go wrong? <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f9:984"
+    ]
+  }
+]

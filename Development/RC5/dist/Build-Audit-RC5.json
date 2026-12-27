@@ -1,0 +1,167 @@
+{
+  "base_rc4_exe_sha256": "01e3d03f36726460a78aa17e927fb73acfa909d54d83077e12cf80afbe6b352c",
+  "changed_targets": {
+    "data/2d/tex_common_en.par": {
+      "before": "ab8cd0dc58fdae9bae4a216507b3ff3b3cafe1022b9ff668299aa5fcc32627ff",
+      "after": "3964fb34b5ee72f409d6b48ffa91302d8b861a14f36e1d6a2dc1e3437943a82b",
+      "size": 5629952,
+      "range_count": 507
+    },
+    "data/auth/subtitle.par": {
+      "before": "60425593dd65a4c4544dc073a27c9bc473db91286e01c4207404ebbe22fbadb9",
+      "after": "e3b9fc4fc93b6307c2af249fbacf31795fbb78aeb8218a2ec0e196441c77155e",
+      "size": 1302528,
+      "range_count": 6
+    }
+  },
+  "preserved_targets": [
+    "data/2d/cse_en.par",
+    "data/2d/first_load_picture_en.par",
+    "data/2d/picture_en.par",
+    "data/2d/sprite_en.par",
+    "data/bootpar/boot_en.par",
+    "data/db.ogre3/en/middle_file_reactive_obj_name.bin",
+    "data/db.ogre3/en/msg.bin",
+    "data/db.ogre3/en/msg_replacer.bin",
+    "data/effect.par",
+    "data/fontpar/font_hd_en.par",
+    "data/minigame/karaoke_en.par",
+    "data/minigame/karaoke_en_e.par",
+    "data/pausepar/pause_en.par",
+    "data/scenario_en/mail.bin",
+    "data/staffrollpar/staffroll_en.par",
+    "data/wdr_par_en/common.par",
+    "data/wdr_par_en/wdr.par",
+    "dinput8.dll",
+    "YuiRuntime.ini"
+  ],
+  "runtime": "NOT TESTED",
+  "stock_guard_correction": {
+    "path": "data/2d/cse_en.par",
+    "true_en": "9b0ddbeae6e73b458f72e900a911607092e530a6069683336d14ced45b81380e",
+    "prior_intermediate": "fe9550dbaa607c69674b0911e8bcd3996ad6f6981458f3e58b9643a9062903c3",
+    "accepted_compatibility_retained": true
+  },
+  "unchanged_zip_members": 34,
+  "verified_output_hashes": {
+    "data/2d/cse_en.par": {
+      "sha256": "798691fec18ad16724f65c8e63e8fc8cbc0fb1b9441b038b8b5cad61eabe577b",
+      "size": 478058496,
+      "mode": "full_payload"
+    },
+    "data/2d/first_load_picture_en.par": {
+      "sha256": "0120b188c41165009e75e27df04d9ab922f83151880d0b0f8c88bd90039da6e2",
+      "size": 15480832,
+      "mode": "full_payload"
+    },
+    "data/2d/picture_en.par": {
+      "sha256": "d05e5e600a8ec489118d42ab9f85290a9fba051b8d715f123c1f07b46ae548fa",
+      "size": 130797568,
+      "mode": "stock_delta_chain"
+    },
+    "data/2d/sprite_en.par": {
+      "sha256": "7ce5bb4b40629f463a515280d48009c5cd297c18de5ef471fd5391345988ad0f",
+      "size": 5568512,
+      "mode": "full_payload"
+    },
+    "data/2d/tex_common_en.par": {
+      "sha256": "3964fb34b5ee72f409d6b48ffa91302d8b861a14f36e1d6a2dc1e3437943a82b",
+      "size": 5629952,
+      "mode": "full_payload"
+    },
+    "data/auth/subtitle.par": {
+      "sha256": "e3b9fc4fc93b6307c2af249fbacf31795fbb78aeb8218a2ec0e196441c77155e",
+      "size": 1302528,
+      "mode": "full_payload"
+    },
+    "data/bootpar/boot_en.par": {
+      "sha256": "2557023b38fca74d43f4b6edd4beff1bebb80cbc47f3e8f6f35eb85ef737c4f8",
+      "size": 3489792,
+      "mode": "full_payload"
+    },
+    "data/db.ogre3/en/middle_file_reactive_obj_name.bin": {
+      "sha256": "b7cf193cdd5e8badf7c51858cd4d88d2828d15428463cd9eb1774704e15927aa",
+      "size": 137955,
+      "mode": "full_payload"
+    },
+    "data/db.ogre3/en/msg.bin": {
+      "sha256": "d5f32c7b461d5dc4efa67297978f69cf7dc7d237d79fe1102909facac2cd1539",
+      "size": 198210,
+      "mode": "full_payload"
+    },
+    "data/db.ogre3/en/msg_replacer.bin": {
+      "sha256": "fac11f68aad95edc0758069e8e17536bf3633079f735f24f79bf036c40366c42",
+      "size": 888645,
+      "mode": "full_payload"
+    },
+    "data/effect.par": {
+      "sha256": "ea7fbb63f0763e9675ce1eca1ce602d1e0734fb70db10b094c8e99510d73648c",
+      "size": 26685440,
+      "mode": "stock_delta_chain"
+    },
+    "data/fontpar/font_hd_en.par": {
+      "sha256": "7597b9e3492b64cd743cb5641e5d8d6b549cafba6422724c2ee8a626162b8b3f",
+      "size": 8101888,
+      "mode": "full_payload"
+    },
+    "data/minigame/karaoke_en.par": {
+      "sha256": "d2ae90315991cd3728e9f8106e238b5f138082ead8468d49e69efaed30615a4a",
+      "size": 61843456,
+      "mode": "stock_delta_chain"
+    },
+    "data/minigame/karaoke_en_e.par": {
+      "sha256": "a5af2d66db9130aa03ae6de182e85e7131ce8e06204e062687bb8a744f18b828",
+      "size": 64690176,
+      "mode": "stock_delta_chain"
+    },
+    "data/pausepar/pause_en.par": {
+      "sha256": "c65844b3855c527c58c9f16f85a621c9ef3526e40c6d77ad22b2c7f901b2494b",
+      "size": 21319680,
+      "mode": "full_payload"
+    },
+    "data/scenario_en/mail.bin": {
+      "sha256": "b2f1e6cf94ce70e64f48efd40bd3f24494633c67ee4309219bef75e80a122476",
+      "size": 113780,
+      "mode": "full_payload"
+    },
+    "data/staffrollpar/staffroll_en.par": {
+      "sha256": "757dd1c0347af19d79c983523ed058722fc87d78d06d71f2137e25ded941d9f6",
+      "size": 21041152,
+      "mode": "stock_delta_chain"
+    },
+    "data/wdr_par_en/common.par": {
+      "sha256": "ef8e17ec44218dd67bbda1d4709bd36c662dab403acac5f5600fff2c8a1d8122",
+      "size": 380928,
+      "mode": "full_payload"
+    },
+    "data/wdr_par_en/wdr.par": {
+      "sha256": "ef67fda9ba8f8baa795f03046845cd60631d2b3f371bc1418f380e1cba6605d7",
+      "size": 77484032,
+      "mode": "full_payload"
+    },
+    "dinput8.dll": {
+      "sha256": "aeb5e1b9cb7c5532b697fbec0194674985c638ce1f3f8d2f91ad94b2ea48ea5a",
+      "size": 138752,
+      "mode": "full_payload"
+    },
+    "YuiRuntime.ini": {
+      "sha256": "ba4dd662a60d04c553eca82cf467ea8d92e4e9d44fe41864ccb54646a00b7851",
+      "size": 66,
+      "mode": "full_payload"
+    }
+  },
+  "loader": {
+    "method": "fresh exact Go1.23.6 cross compile from prior installer source, UI version, default backup and A/B transaction lock guard updated",
+    "go_toolchain_sha256": "9379441ea310de000f33a4dc767bd966e72ab2826270e038e78b2c53c2e7802d",
+    "loader_sha256": "d5eeb6ea48a14c5b81559a143f67fcdc92d41c64e7608b50a38acf33b4ef3513",
+    "native_sha256": "dd60dbd4308933951a5abfe8ddde82eff1df4aa1e625d9a500c881bc7fdb8194",
+    "manifest_sha": "ba9f5d33a5e16ffeb745db02c894aa50211bb1575ff938c9f00b45df28a70b89",
+    "payload_sha": "92df3aaccf391094bf2f7cb4ade9435c07c8b55b90e0478a8525345d72f84bd5",
+    "exe_sha256": "4f70d89eda8012204daf3f2a936f4591ee29335346c8d43909e0c67df2e69e5b",
+    "size": 398954809,
+    "machine": "PE x64",
+    "compiled_new": true,
+    "unit_tests_passed": 5,
+    "runtime": "Windows NOT TESTED"
+  }
+}

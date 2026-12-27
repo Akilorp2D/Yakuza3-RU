@@ -1,0 +1,521 @@
+[
+  {
+    "i": 0,
+    "ja": "いらっしゃいませー！",
+    "ru": "Добро пожаловать!",
+    "en": "Welcome!",
+    "ids": [
+      "00200a48:216"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "ご注文は何になさいますか？",
+    "ru": "Что будете заказывать?",
+    "en": "What can I get for you today?",
+    "ids": [
+      "00200a48:228"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "いや、俺は客じゃないんだ。\r\nアンタがじいさんの弟子か？",
+    "ru": "Нет, я не клиент.\r\nТы ученик старика?",
+    "en": "Actually, I'm not a customer. Are you one of old man Komaki's pupils?",
+    "ids": [
+      "00200a48:240"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "！！！\r\nアンタが桐生さんか。",
+    "ru": "...!\r\nТак это ты Кирю-сан?",
+    "en": "Huh!? Wait... Are you Kazuma Kiryu?",
+    "ids": [
+      "00200a48:252"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "師匠から話は受けている。\r\n俺と戦って実戦の勘を取り戻そうってんだな？",
+    "ru": "Учитель рассказал мне о тебе. Хочешь\r\nсразиться со мной и вернуть боевое чутьё?",
+    "en": "The master told me about you. You need to fight me to remember what you learned before, is that right?",
+    "ids": [
+      "00200a48:264"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "今は飲食店のバイトだが\r\n昔は俺も最強を目指していたもんだ。",
+    "ru": "Сейчас подрабатываю в общепите,\r\nа когда-то стремился стать сильнейшим.",
+    "en": "I may be working in a fast food restaurant now, but there was a time when I thought I could be the very best.",
+    "ids": [
+      "00200a48:276"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "堂島の龍……\r\n師匠も認めたその実力。",
+    "ru": "Дракон Додзимы...\r\nСила, которую признал сам учитель.",
+    "en": "So you're the Dragon of Dojima... Even the master recognizes your legendary skill.",
+    "ids": [
+      "00200a48:288"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "アンタに俺の古牧流が通じるかどうか！\r\n試させてもらうぜ！\r\n表へ出てくれ！",
+    "ru": "Проверю, сработает ли мой стиль Комаки\r\nпротив тебя! Выйдем на улицу!",
+    "en": "I'd love to get the chance to see if my Komaki techniques can stand up to you! Let's take it outside!",
+    "ids": [
+      "00200a48:300"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "てんちょうー！　休憩はいりますー！",
+    "ru": "Управляющий! Ухожу на перерыв!",
+    "en": "Boss! I'm taking my break now!",
+    "ids": [
+      "00200a48:324"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "ちょ、ちょっと勝手に……",
+    "ru": "Э-эй, не самовольничай...",
+    "en": "Hey! Hold on a... Dangit!",
+    "ids": [
+      "00200a48:336"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "ん、アンタか。\r\nまたやろうってのかい？",
+    "ru": "А, ты.\r\nСнова хочешь сразиться?",
+    "en": "Oh, it's you. Wanna give it another try?",
+    "ids": [
+      "00200a48:360"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "よしわかった。挑戦者拒まずだ！\r\n受けてたつぜ。\r\nてんちょうー！　休憩はいりますー！",
+    "ru": "Хорошо. Не отказываюсь от вызовов!\r\nПринимаю.\r\nУправляющий, ухожу на перерыв!",
+    "en": "All right. I never turn down a challenger! Let's do this! Hey boss, I'm taking my break now!",
+    "ids": [
+      "00200a48:384"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "またいつでも挑戦は受けるぜ。",
+    "ru": "В любое время приму вызов снова.",
+    "en": "All right. Come back whenever. I'm always ready for a fight!",
+    "ids": [
+      "00200a48:408"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "ああ、今度は勝つぜ",
+    "ru": "На этот раз выиграю",
+    "en": "Yeah, you're going down.",
+    "ids": [
+      "00200a48:420",
+      "00200f19:164"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "いや、また今度にしておく",
+    "ru": "В другой раз",
+    "en": "No, maybe later.",
+    "ids": [
+      "00200a48:432",
+      "00200f19:176"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "おとなしくしろ！",
+    "ru": "Стой!",
+    "en": "Stop right there!",
+    "ids": [
+      "00200aa0:124"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "くそッ……！",
+    "ru": "Чёрт...!",
+    "en": "Dammit!",
+    "ids": [
+      "00200aa0:136",
+      "00200f3d:136"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "くそっ！　負けてしまったか……\r\n（仮会話）",
+    "ru": "Чёрт! Упустил...",
+    "en": "Dammit! I lost...",
+    "ids": [
+      "00200ae3:116",
+      "00200c18:116"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "くそっ！　負けてしまったか……\r\n（仮会話）",
+    "ru": "Чёрт! Я проиграл... (Временный текст)",
+    "en": "Dammit! I lost...\r\n(Temporary text)",
+    "ids": [
+      "00200b5d:116",
+      "00200b61:116"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "おや、桐生さん。\r\nまた挑戦するのですか？",
+    "ru": "О, Кирю-сан.\r\nСнова хотите бросить вызов?",
+    "en": "Do you want to try again, Kiryu-san?",
+    "ids": [
+      "00200f19:104"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "分かりました。　それでは外へどうぞ。\r\n全力でお願いしますよ。",
+    "ru": "Хорошо. Тогда прошу на улицу.\r\nВыложитесь на полную.",
+    "en": "Okay. Let's take this outside, then. Don't go easy on me, all right?",
+    "ids": [
+      "00200f19:128"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "いつでも挑戦は受けて立ちますよ。",
+    "ru": "В любое время готов принять вызов.",
+    "en": "Come by anytime. I'm happy to take you on whenever you like.",
+    "ids": [
+      "00200f19:152"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "亀吉なら<Color:7>賭場<Color:Default>にいくっつってたべ。",
+    "ru": "Камэкити говорил, что идёт в игорный зал.",
+    "en": "Kamekichi said he was goin' to the gambling hall.",
+    "ids": [
+      "00200f1e:76"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "（賭場……<Color:7>龍宮城<Color:Default>だな。\r\n　いってみよう。）",
+    "ru": "(Игорный зал... Дворец\nдракона, значит. Пойду туда)",
+    "en": "(Gambling hall? He must be talking about the Dragon Palace. I'll try there.)",
+    "ids": [
+      "00200f1e:88",
+      "00200f1e:172"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "おい、アンタ。",
+    "ru": "Эй, ты.",
+    "en": "Hey, you.",
+    "ids": [
+      "00200f1e:100"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "ん～。あんた誰だい。\r\n俺に何か用ですか～？",
+    "ru": "Хм... Кто ты?\r\nЧто-то от меня нужно?",
+    "en": "Hmm? Who're you? What do you want from me?",
+    "ids": [
+      "00200f1e:112"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "アンタが亀吉か？",
+    "ru": "Ты Камэкити?",
+    "en": "Are you Kamekichi?",
+    "ids": [
+      "00200f1e:124"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "いやぁ～兄さん。　そりゃ人違いだ。\r\n俺は亀吉じゃないよ～。\r\nヒック。",
+    "ru": "Не-а, братец. Ошибся человеком.\r\nЯ не Камэкити. Ик!",
+    "en": "Nah, buddy. You've got the wrong guy. I'm no Kamekichi. Hic!",
+    "ids": [
+      "00200f1e:136"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "亀吉ならさっきまでここにいたんだが……\r\nどこへ行くッつってたかな。",
+    "ru": "Камэкити только что здесь был...\r\nКуда он там собирался?",
+    "en": "The real Kamekichi was here until just a little while ago, though. Let's see. Where did he say he was going...?",
+    "ids": [
+      "00200f1e:148"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "ああ～そうだ。\r\n金が入ったから<Color:7>賭場<Color:Default>にいくっつってたべ。",
+    "ru": "А-а, точно. Деньги у него появились, вот и сказал, что пойдёт в игорный зал.",
+    "en": "Oh, that's right. He got himself some money, so he said he was heading to the gambling hall.",
+    "ids": [
+      "00200f1e:160"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "なんとかって本なら<Color:7>えびすや<Color:Default>に売っちまったよ……",
+    "ru": "Ту книгу я продал в ломбард «Эбису»...",
+    "en": "I told you, I don't have that book no more. I sold it to Ebisu Pawn.",
+    "ids": [
+      "00200f1f:76"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "（急がないと誰かが買ってしまうかもしれない……\r\n　中道通り裏にある<Color:7>えびすや<Color:Default>にいってみよう。）",
+    "ru": "(Если не потороплюсь, кто-то другой купит. Надо в ломбард «Эбису» в переулке Накамити)",
+    "en": "(Someone else might buy it if I don't hurry... I need to get to Ebisu Pawn in Nakamichi Alley.)",
+    "ids": [
+      "00200f1f:88"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "おい、お前が亀吉か？",
+    "ru": "Эй, ты Камэкити?",
+    "en": "Hey, are you Kamekichi?",
+    "ids": [
+      "00200f1f:100"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "あ～、なんだいアンタ。\r\nこっちは負けが込んでて落ち込んでるんだ。\r\n邪魔しないでくれよ。",
+    "ru": "А... Чего тебе?\r\nМне и так не везёт в игре. Не мешай.",
+    "en": "What the hell do you want? Can't you see I'm on a losing streak? I just wanna be left alone...",
+    "ids": [
+      "00200f1f:112"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "お前、古牧のじいさんのところから\r\n秘伝書を持っていっただろう。\r\nそれを返してもらいに来た。",
+    "ru": "Ты же забрал секретный трактат\r\nу старика Комаки? Я пришёл за ним.",
+    "en": "You took a book from Master Komaki's dojo, didn't you? I'm here to get it back.",
+    "ids": [
+      "00200f1f:124"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "秘伝書……？\r\nああ、あの薄汚い本のことかい。",
+    "ru": "Секретный трактат...?\r\nА, та грязная книжонка?",
+    "en": "What book? Oh, you mean that dirty old thing?",
+    "ids": [
+      "00200f1f:136"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "あれなら賭場代を出すために<Color:7>えびすや<Color:Default>に売っちまったよ。\r\nまあはした金だったがね。\r\nあああ～、でも負けちまってまた借金地獄に……。",
+    "ru": "Продал её в ломбард «Эбису», чтобы были\r\nденьги на игру. Дали гроши... А-а-а,\r\nно проиграл и опять по уши в долгах.",
+    "en": "I sold it to Ebisu Pawn to get me some gambling money. They didn't give me much for it, though... and the money's long gone.",
+    "ids": [
+      "00200f1f:148"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "売っただと……！",
+    "ru": "Продал?!",
+    "en": "You sold it?",
+    "ids": [
+      "00200f1f:160"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "（早く行かないと誰かに買われてしまうかもしれないな。）",
+    "ru": "(Надо скорее, а то кто-нибудь купит)",
+    "en": "(I'd better get over there before someone else buys it.)",
+    "ids": [
+      "00200f1f:172"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "（中道通り裏にある<Color:7>えびすや<Color:Default>にいってみよう。）",
+    "ru": "(Надо в ломбард «Эбису» в переулке Накамити)",
+    "en": "(I need to go to Ebisu Pawn in Nakamichi Alley.)",
+    "ids": [
+      "00200f1f:184"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "……おとなしくしろ！",
+    "ru": "Не двигайся!",
+    "en": "Don't move!",
+    "ids": [
+      "00200f3d:124"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "いつでもここを使ってください！",
+    "ru": "Пользуйтесь этим местом в любое время!",
+    "en": "Come by any time you like!",
+    "ids": [
+      "00200f3e:76"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "あ、桐生さん。",
+    "ru": "А, Кирю-сан.",
+    "en": "Oh, Kiryu-san.",
+    "ids": [
+      "00200f3e:88"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "よう。\r\nまたここを使わせてもらうかもしれないが頼むぜ。",
+    "ru": "Привет. Возможно, мне ещё пригодится\r\nэта площадка.",
+    "en": "Hey, Okuda. Think I'm gonna need to train again, if you\r\ndon't mind.",
+    "ids": [
+      "00200f3e:100"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "まだまだ工事終了は先ですし問題ないですよ！\r\n桐生さんのお役に立てるなら真島の親父も喜びますし。",
+    "ru": "Стройка ещё нескоро закончится,\r\nтак что нет проблем! Босс Мадзима\nбудет рад, что мы помогли вам.",
+    "en": "Oh, no problem at all! Construction's not slated to start,\r\nwell, technically ever, so we're in the clear! I'm sure the boss'll be thrilled to lend you a hand, too.",
+    "ids": [
+      "00200f3e:112"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "しかしマックと真島組の関係者が知り合いとはな……\r\n奇妙な組み合わせだな。",
+    "ru": "Не ожидал, что Мак знаком с человеком\r\nиз семьи Мадзимы... Странное сочетание.",
+    "en": "I have to say, I never thought Mack's friend would end up\r\nbeing a Majima Family henchman. You two make an interesting pair.",
+    "ids": [
+      "00200f3e:124"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "へへ……　みんなそう言いますよ。",
+    "ru": "Хе-хе... Все так говорят.",
+    "en": "You'd be surprised how often we hear that.",
+    "ids": [
+      "00200f3e:136"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "あいつと初めて会ったのは神室町のバーでした。",
+    "ru": "Впервые встретились в баре Камурочо.",
+    "en": "Wanna know how we first met? It was at a smoky bar in a back alley in Kamurocho.",
+    "ids": [
+      "00200f3e:148"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "カミさんと揉めてイライラしながら一人で\r\n飲んでたんですが、隣の席のヤツが酒をこぼした\r\nだかなんだかで因縁をつけられたんですよ。",
+    "ru": "Поругался с женой, выпивал один,\r\nраздражённый. К парню рядом прицепились,\r\nмол, он пролил выпивку.",
+    "en": "I'd been arguing with the old ball and chain back home, so I\r\nwas sulking hard. Went the only place I knew I could get\r\nsome peace and quiet.",
+    "ids": [
+      "00200f3e:160"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "そのバーはウチのシマでしたし\r\nイライラしてたのもあったんで\r\nまあ気まぐれで助けてやったんです。",
+    "ru": "Бар на нашей территории. Да и я был\r\nзлой, так что помог ему, просто из прихоти.",
+    "en": "But then some guy started going off about a foreigner who\r\nspilled a drink on him. Clearly this asshole was just trying\r\nto pick a fight with the out-of-towner.",
+    "ids": [
+      "00200f3e:172"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "そいつがまあマックだった訳で。",
+    "ru": "Вот этот парень и оказался Маком.",
+    "en": "I dunno if it was my mood or 'cause it was my turf, but I felt obligated to help the poor foreigner out. And as you might've guessed, that foreigner was Mack.",
+    "ids": [
+      "00200f3e:184"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "その後話を聞きながら一杯やってたんですが\r\n世界中を回ってるだけあって\r\n各地の色々な話を聞けましてね。",
+    "ru": "Потом вместе выпивали и разговаривали.\r\nОн ведь весь мир объездил,\r\nрассказывал про разные места.",
+    "en": "We got to talking right after, and he spent the rest of the\r\nnight regaling me with tall tales of all the places around\r\nthe world he's gone searching for the perfect shot.",
+    "ids": [
+      "00200f3e:196"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "俺もいつか世界を回ってみたいと思ってたんで\r\n話してるうちに意気投合しちまいまして。",
+    "ru": "Я тоже мечтал объехать мир.\r\nРазговорились и нашли общий язык.",
+    "en": "I guess we just hit it off, you know? Makes sense, too.\r\nI've got a pretty big travel bug myself.",
+    "ids": [
+      "00200f3e:208"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "なるほどな。",
+    "ru": "Вот как.",
+    "en": "That's incredible.",
+    "ids": [
+      "00200f3e:220"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "マックが神室町に戻ってくるたびに飲んでます。\r\nサイコーのイチマイとやらも気になりますし\r\nほかならぬ桐生さんのためなら何でもしますよ！",
+    "ru": "Когда Мак возвращается в Камурочо,\r\nмы выпиваем. Мне интересен его идеальный\r\nкадр. И ради вас, Кирю-сан, всё сделаю!",
+    "en": "Long story short, we always get together and toss a few back\r\nwhen Mack's in town. And now I'm gonna do whatever it takes\r\nto help him get that shot he's been after all these years.",
+    "ids": [
+      "00200f3e:232"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "気兼ねなくここを使ってください。",
+    "ru": "Пользуйтесь площадкой, не стесняйтесь.",
+    "en": "Anyway, feel free to come by whenever you want.",
+    "ids": [
+      "00200f3e:244"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "そうか、悪いな。\r\nしばらく使わせてもらうがよろしく頼む。",
+    "ru": "Вот как. Спасибо, Окуда.\r\nЕщё немного буду пользоваться площадкой.",
+    "en": "Thanks, Okuda.",
+    "ids": [
+      "00200f3e:256"
+    ]
+  }
+]

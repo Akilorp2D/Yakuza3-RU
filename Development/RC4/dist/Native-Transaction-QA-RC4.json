@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "baseline": "21 exact RC3 assets reconstructed from previous installer, exact user-uploaded Yakuza3.exe (not executed), synthetic save sentinel",
+  "real_go_linux_cli": true,
+  "windows_installer_runtime": "NOT TESTED",
+  "checks": [
+    "RC3 exact 21 resources before",
+    "check no writes/no backup",
+    "install exact 4 modified resources and preserve 17",
+    "test all 21 dynamic SHA",
+    "idempotent install",
+    "restore refuses third-party corruption without touching remaining 20",
+    "restore exact 21 RC3 assets",
+    "unknown-source preflight refuses with no writes",
+    "EXE and synthetic save untouched"
+  ],
+  "journal_changes": 4,
+  "calls": [
+    {
+      "mode": "check",
+      "exit": 0,
+      "stdout": "Совместим: data/2d/cse_en.par\nСовместим: data/2d/first_load_picture_en.par\nPASS: data/2d/picture_en.par\nPASS: data/2d/sprite_en.par\nPASS: data/2d/tex_common_en.par\nPASS: data/auth/subtitle.par\nPASS: data/bootpar/boot_en.par\nСовместим: data/db.ogre3/en/middle_file_reactive_obj_name.bin\nPASS: data/db.ogre3/en/msg.bin\nPASS: data/db.ogre3/en/msg_replacer.bin\nСовместим: data/effect.par\nPASS: data/fontpar/font_hd_en.par\nPASS: data/minigame/karaoke_en.par\nPASS: data/minigame/karaoke_en_e.par\nPASS: data/pausepar/pause_en.par\nPASS: data/scenario_en/mail.bin\nPASS: data/staffrollpar/staffroll_en.par\nPASS: data/wdr_par_en/common.par\nPASS: data/wdr_par_en/wdr.par\nPASS: dinput8.dll\nPASS: YuiRuntime.ini\nPASS: совместимость; файлы игры не изменены\n",
+      "stderr": ""
+    },
+    {
+      "mode": "install",
+      "exit": 0,
+      "stdout": "Совместим: data/2d/cse_en.par\nСовместим: data/2d/first_load_picture_en.par\nPASS: data/2d/picture_en.par\nPASS: data/2d/sprite_en.par\nPASS: data/2d/tex_common_en.par\nPASS: data/auth/subtitle.par\nPASS: data/bootpar/boot_en.par\nСовместим: data/db.ogre3/en/middle_file_reactive_obj_name.bin\nPASS: data/db.ogre3/en/msg.bin\nPASS: data/db.ogre3/en/msg_replacer.bin\nСовместим: data/effect.par\nPASS: data/fontpar/font_hd_en.par\nPASS: data/minigame/karaoke_en.par\nPASS: data/minigame/karaoke_en_e.par\nPASS: data/pausepar/pause_en.par\nPASS: data/scenario_en/mail.bin\nPASS: data/staffrollpar/staffroll_en.par\nPASS: data/wdr_par_en/common.par\nPASS: data/wdr_par_en/wdr.par\nPASS: dinput8.dll\nPASS: YuiRuntime.ini\nПодготовлен: data/2d/cse_en.par\nПодготовлен: data/2d/first_load_picture_en.par\nПодготовлен: data/db.ogre3/en/middle_file_reactive_obj_name.bin\nПодготовлен: data/effect.par\nУстановлен: data/2d/cse_en.par\nУстановлен: data/2d/first_load_picture_en.par\nУстановлен: data/db.ogre3/en/middle_file_reactive_obj_name.bin\nУстановлен: data/effect.par\nSTATIC PASS: файлы проверены; EXE и сохранения не затронуты.\nРезервная копия: /workspace/scratch/a62faffd2f8f/release_rc4/test/RC3-rollback\n",
+      "stderr": ""
+    },
+    {
+      "mode": "test",
+      "exit": 0,
+      "stdout": "PASS: data/2d/cse_en.par\nPASS: data/2d/first_load_picture_en.par\nPASS: data/2d/picture_en.par\nPASS: data/2d/sprite_en.par\nPASS: data/2d/tex_common_en.par\nPASS: data/auth/subtitle.par\nPASS: data/bootpar/boot_en.par\nPASS: data/db.ogre3/en/middle_file_reactive_obj_name.bin\nPASS: data/db.ogre3/en/msg.bin\nPASS: data/db.ogre3/en/msg_replacer.bin\nPASS: data/effect.par\nPASS: data/fontpar/font_hd_en.par\nPASS: data/minigame/karaoke_en.par\nPASS: data/minigame/karaoke_en_e.par\nPASS: data/pausepar/pause_en.par\nPASS: data/scenario_en/mail.bin\nPASS: data/staffrollpar/staffroll_en.par\nPASS: data/wdr_par_en/common.par\nPASS: data/wdr_par_en/wdr.par\nPASS: dinput8.dll\nPASS: YuiRuntime.ini\nSTATIC PASS; реальные экраны отдельно\n",
+      "stderr": ""
+    },
+    {
+      "mode": "install",
+      "exit": 0,
+      "stdout": "PASS: data/2d/cse_en.par\nPASS: data/2d/first_load_picture_en.par\nPASS: data/2d/picture_en.par\nPASS: data/2d/sprite_en.par\nPASS: data/2d/tex_common_en.par\nPASS: data/auth/subtitle.par\nPASS: data/bootpar/boot_en.par\nPASS: data/db.ogre3/en/middle_file_reactive_obj_name.bin\nPASS: data/db.ogre3/en/msg.bin\nPASS: data/db.ogre3/en/msg_replacer.bin\nPASS: data/effect.par\nPASS: data/fontpar/font_hd_en.par\nPASS: data/minigame/karaoke_en.par\nPASS: data/minigame/karaoke_en_e.par\nPASS: data/pausepar/pause_en.par\nPASS: data/scenario_en/mail.bin\nPASS: data/staffrollpar/staffroll_en.par\nPASS: data/wdr_par_en/common.par\nPASS: data/wdr_par_en/wdr.par\nPASS: dinput8.dll\nPASS: YuiRuntime.ini\nSTATIC PASS; реальные экраны отдельно\n",
+      "stderr": ""
+    },
+    {
+      "mode": "restore",
+      "exit": 2,
+      "stdout": "",
+      "stderr": "BLOCKED: стороннее изменение data/db.ogre3/en/middle_file_reactive_obj_name.bin; откат не начат\n"
+    },
+    {
+      "mode": "restore",
+      "exit": 0,
+      "stdout": "Восстановлен: data/effect.par\nВосстановлен: data/db.ogre3/en/middle_file_reactive_obj_name.bin\nВосстановлен: data/2d/first_load_picture_en.par\nВосстановлен: data/2d/cse_en.par\n",
+      "stderr": ""
+    },
+    {
+      "mode": "install",
+      "exit": 2,
+      "stdout": "Совместим: data/2d/cse_en.par\nСовместим: data/2d/first_load_picture_en.par\nPASS: data/2d/picture_en.par\nPASS: data/2d/sprite_en.par\nPASS: data/2d/tex_common_en.par\nPASS: data/auth/subtitle.par\nPASS: data/bootpar/boot_en.par\n",
+      "stderr": "BLOCKED: BLOCKED: неизвестная версия data/db.ogre3/en/middle_file_reactive_obj_name.bin; SHA=58fd69f620894869cdd6dcbbfeb2ce9d595841ce7db4a313a195e1f3b2a28837\n"
+    }
+  ]
+}

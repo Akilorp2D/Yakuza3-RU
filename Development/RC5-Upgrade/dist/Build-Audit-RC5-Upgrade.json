@@ -1,0 +1,44 @@
+{
+  "mode": "exact RC4→RC5 only",
+  "full_rc5_manifest_sha256": "ba9f5d33a5e16ffeb745db02c894aa50211bb1575ff938c9f00b45df28a70b89",
+  "changed": {
+    "data/2d/tex_common_en.par": {
+      "before": "ab8cd0dc58fdae9bae4a216507b3ff3b3cafe1022b9ff668299aa5fcc32627ff",
+      "after": "3964fb34b5ee72f409d6b48ffa91302d8b861a14f36e1d6a2dc1e3437943a82b",
+      "payload_bytes": 123296,
+      "ops": 1015
+    },
+    "data/auth/subtitle.par": {
+      "before": "60425593dd65a4c4544dc073a27c9bc473db91286e01c4207404ebbe22fbadb9",
+      "after": "e3b9fc4fc93b6307c2af249fbacf31795fbb78aeb8218a2ec0e196441c77155e",
+      "payload_bytes": 13938,
+      "ops": 13
+    }
+  },
+  "preserved": [
+    "data/2d/cse_en.par",
+    "data/2d/first_load_picture_en.par",
+    "data/2d/picture_en.par",
+    "data/2d/sprite_en.par",
+    "data/bootpar/boot_en.par",
+    "data/db.ogre3/en/middle_file_reactive_obj_name.bin",
+    "data/db.ogre3/en/msg.bin",
+    "data/db.ogre3/en/msg_replacer.bin",
+    "data/effect.par",
+    "data/fontpar/font_hd_en.par",
+    "data/minigame/karaoke_en.par",
+    "data/minigame/karaoke_en_e.par",
+    "data/pausepar/pause_en.par",
+    "data/scenario_en/mail.bin",
+    "data/staffrollpar/staffroll_en.par",
+    "data/wdr_par_en/common.par",
+    "data/wdr_par_en/wdr.par",
+    "dinput8.dll",
+    "YuiRuntime.ini"
+  ],
+  "exe_sha256": "fa9e45f3fb9776bf45d1e944922a670fd8bca179ca86bacff1333ce08599f508",
+  "exe_bytes": 2585581,
+  "manifest_sha256": "4886432515553043d3fcf8cf7d9a89a499ee0121c2483466c1bfa1c34bf4ffbb",
+  "payload_sha256": "32ced0d5842e4523736909af5e3b75855e80c511701b8e763eadcba78e3b1e8e",
+  "windows_runtime": "NOT TESTED"
+}

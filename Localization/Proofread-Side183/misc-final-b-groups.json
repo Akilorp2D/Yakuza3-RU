@@ -1,0 +1,1205 @@
+[
+  {
+    "i": 0,
+    "ja": "（復讐者の常闇は\r\n　ひと気の無いところにいると言っていたな……）",
+    "ru": "(Говорили, Токоями из «Мстителей»\r\nдержится подальше от людей…)",
+    "en": "(They said the Reaper Tokoyami would be lurking in a place\r\nwhere there weren't any people around...)",
+    "ids": [
+      "01910061:116"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "（神室町で一番ひと気が少ないのはこの辺だが\r\n　覆面を被った奴なんていそうにないな）",
+    "ru": "(Это самый безлюдный район Камурочо,\r\nно никого в маске не видно...)",
+    "en": "(This is the most deserted area in Kamurocho, but I don't\r\nsee anybody wearing a mask.)",
+    "ids": [
+      "01910061:128"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "動くな。",
+    "ru": "Не двигайся.",
+    "en": "Don't move.",
+    "ids": [
+      "01910061:140"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "俺のことをこれ以上調べようとするなら\r\nお前を殺す。",
+    "ru": "Продолжишь копать под меня ⑬ убью.",
+    "en": "If you ever come looking for me again, I'll kill you.",
+    "ids": [
+      "01910061:152"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "死にたくなければ\r\n首を突っ込まないことだ。",
+    "ru": "Хочешь жить ⑬ не суйся не в своё дело.",
+    "en": "If you know what's good for you, you'll stop poking around\r\nin other people's business.",
+    "ids": [
+      "01910061:164"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "（今のは、復讐者の常闇か？）",
+    "ru": "(Это был Токоями из «Мстителей»?)",
+    "en": "(Was that the Reaper Tokoyami?)",
+    "ids": [
+      "01910061:224"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "おい、あんた。\r\n覆面を被った怪しい奴を見なかったか？",
+    "ru": "Эй, послушай.\r\nНе видел подозрительного мужчину в маске?",
+    "en": "Hey, did you see a suspicious-looking man in a mask?",
+    "ids": [
+      "01910061:248"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "01910061:260",
+      "0191006e:124",
+      "0191006e:184"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "これ以上首を突っ込むなと言ったはずだ。",
+    "ru": "Я же велел тебе не соваться.",
+    "en": "I told you to mind your own business.",
+    "ids": [
+      "01910061:272"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "!!\r\nじゃあ、お前がさっきの……",
+    "ru": "Так это ты был только что?..",
+    "en": "Wait⑬ You were the one who threatened me just now?",
+    "ids": [
+      "01910061:284"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "忠告を無視した罰だ。\r\nここで死んでもらう。",
+    "ru": "Я тебя предупредил. Не послушался ⑬\r\nздесь и умрёшь.",
+    "en": "Ignore my warning, will you? Then it's time for you to pay\r\nthe price.",
+    "ids": [
+      "01910061:296"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "（あれは、ヒットマンのユウト。\r\n　チンピラに絡まれているようだが……）",
+    "ru": "(Это Юто, наёмный убийца…\r\nК нему, похоже, пристали хулиганы)",
+    "en": "(So that's the hitman Yuto... Looks like those punks are giving him a hard time.)",
+    "ids": [
+      "0191006e:88"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "このガキ。\r\n涼しい顔してすましてんじゃねえぞ、おい！",
+    "ru": "Эй, сопляк!\r\nЧего такой спокойный?!",
+    "en": "You little snot! Drop the fuckin' \"innocent\" bit!",
+    "ids": [
+      "0191006e:100"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "さっさと出すもん出せっつうんだよ！",
+    "ru": "Выкладывай, кому сказано!",
+    "en": "Just cough up the money already!",
+    "ids": [
+      "0191006e:112"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "……ふぅ。",
+    "ru": "…Уф.",
+    "en": "Dammit...",
+    "ids": [
+      "0191006e:136"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "テメェ！\r\nなに、ため息ついてやがんだ！",
+    "ru": "Ах ты, гад!\r\nЧего вздыхаешь?!",
+    "en": "You little shit! What the hell's that all about, huh!?",
+    "ids": [
+      "0191006e:148"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "……お前ら、死にたいのか？",
+    "ru": "…Вам жить надоело?",
+    "en": "Do you guys have a death wish or something?",
+    "ids": [
+      "0191006e:160"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "あぁ？\r\n殺せるもんなら殺してみろや！",
+    "ru": "А?! Ну-ка, попробуй убить, если сможешь!",
+    "en": "What? I'd like to see you try, motherfucker!",
+    "ids": [
+      "0191006e:172"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "（まずい、ユウトは復讐者のヒットマンだ。\r\n　あいつらを本気で殺しかねない……）",
+    "ru": "(Плохо дело. Юто из «Мстителей».\r\nОн ведь и правда может их убить…)",
+    "en": "(Uh-oh. Yuto is an Reaper hitman. He might actually kill them...)",
+    "ids": [
+      "0191006e:196"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "待て、そこまでだ。",
+    "ru": "Погодите, хватит.",
+    "en": "Okay, that's enough.",
+    "ids": [
+      "0191006e:208"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "なんだテメェ！\r\n邪魔すんのか、コラ！",
+    "ru": "Ты ещё кто, сука?!\r\nРешил вмешаться?!",
+    "en": "Who the fuck are you? Get the hell outta here!",
+    "ids": [
+      "0191006e:220"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "お前ら、自分の命が大事なら\r\nこれ以上はやめておけ。",
+    "ru": "Если жизнь дорога,\r\nбольше не лезьте.",
+    "en": "You better give it a rest, unless you really do have a death wish.",
+    "ids": [
+      "0191006e:232"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "あぁ？　何言ってんだ、テメェ！\r\nぶっ殺すぞ！",
+    "ru": "А?! Что ты несёшь, тварь?!\r\nПрикончу!",
+    "en": "Huh? What did you say, pops!? You're goin' down!",
+    "ids": [
+      "0191006e:244"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "こいつのかわりにボコられてぇのか？\r\nあぁ!?",
+    "ru": "Решил вместо него получить по морде, а?!",
+    "en": "You're gonna take a bashing for this little snot!? Huh!?",
+    "ids": [
+      "0191006e:256"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "……仕方ない。\r\n俺が相手をしてやる。\r\n……来い。",
+    "ru": "…Ну что ж, тогда я ваш противник.\r\n…Нападайте.",
+    "en": "If it's a fight you're looking for, then it's a fight you'll get. Come at me.",
+    "ids": [
+      "0191006e:268"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "（あれは、ヒットマンのバツか……）",
+    "ru": "(Это наёмный убийца Бацу...?)",
+    "en": "(That looks like Batsu, the hitman...)",
+    "ids": [
+      "01910089:88"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "な、なにするんだ！",
+    "ru": "Ты что творишь?!",
+    "en": "What are you doing!?",
+    "ids": [
+      "01910089:100"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "極道に身を置いた貴様が悪い。\r\nここで死んでもらう。",
+    "ru": "Сам виноват, что стал якудзой.\r\nТы умрёшь здесь.",
+    "en": "It's your own damn fault for joining the yakuza. Now it's\r\ntime for you to pay the price.",
+    "ids": [
+      "01910089:112"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "いったいなんだって言うんだ！",
+    "ru": "Да о чём ты вообще?!",
+    "en": "What the hell are you talking about!?",
+    "ids": [
+      "01910089:124"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "ちょっと待て。\r\nそこまでだ。",
+    "ru": "Постой.\r\nДостаточно.",
+    "en": "Hold it right there. That's enough.",
+    "ids": [
+      "01910089:136"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "なんだ、貴様は？",
+    "ru": "Ты ещё кто такой?",
+    "en": "Who the hell are you?",
+    "ids": [
+      "01910089:148"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "お前、ヒットマンのバツだな？",
+    "ru": "Ты наёмный убийца Бацу, верно?",
+    "en": "You're Batsu, the hitman, aren't you?",
+    "ids": [
+      "01910089:160"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "だとしたらどうする？",
+    "ru": "А если и так?",
+    "en": "What if I am?",
+    "ids": [
+      "01910089:172"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "おい。\r\nあとは任せて早く逃げろ。",
+    "ru": "Эй, я тут разберусь. Беги!",
+    "en": "Hey. I'll take care of this. Get out of here.",
+    "ids": [
+      "01910089:184"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "す、すまねぇ。\r\n恩に着るぜ。",
+    "ru": "С-спасибо. В долгу не останусь!",
+    "en": "Thank you! I'll never forget this!",
+    "ids": [
+      "01910089:196"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "貴様も極道か？",
+    "ru": "Ты тоже якудза?",
+    "en": "You in the biz, too?",
+    "ids": [
+      "01910089:220"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "今は堅気だ。\r\nなんだ？ 極道だったら殺すのか？",
+    "ru": "Теперь я живу честно.\r\nА будь я якудзой, ты бы меня убил?",
+    "en": "Not anymore. Why? Would you kill me if I were?",
+    "ids": [
+      "01910089:232"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "そうだ。\r\n極道は滅びるべきだ。",
+    "ru": "Да.\r\nЯкудза должны исчезнуть.",
+    "en": "Yeah. That's right. The yakuza have to be destroyed.",
+    "ids": [
+      "01910089:244"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "また極端な話だな。\r\nそんなに極道が憎いのか？",
+    "ru": "Радикально. Так сильно ненавидишь якудзу?",
+    "en": "That's extreme. What do you have against the yakuza, anyway?",
+    "ids": [
+      "01910089:256"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "極道の肩を持つのなら貴様も同罪だ。\r\n万死に値する！",
+    "ru": "Если защищаешь якудзу, то и сам виноват.\r\nЗаслуживаешь смерти!",
+    "en": "If you side with them, you're just as guilty as they are!\r\nYou deserve to die, too!",
+    "ids": [
+      "01910089:268"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "話はできそうにないな。",
+    "ru": "Похоже, разговаривать бессмысленно.",
+    "en": "Looks like talking isn't gonna get us anywhere.",
+    "ids": [
+      "01910089:280"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "死んで償え、極道者!!",
+    "ru": "Искупи свои грехи смертью, якудза!",
+    "en": "Pay for your sins, yakuza scum!",
+    "ids": [
+      "01910089:292"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "だから、アイスはいらないよ。\r\nおじさん呼んでも無駄だからね！",
+    "ru": "Мы же сказали, не надо мороженого!\r\nА позовёшь дядю ⑬ не поможет!",
+    "en": "I told you we don't want any ice cream! Uncle Kaz is gonna say the same thing!",
+    "ids": [
+      "019100b6:104"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "違うっちゃよ。\r\n桐生さんちゅう人に会いたいだけぞな。",
+    "ru": "Да нет же. Я всего лишь хочу увидеться\r\nс Кирю-саном.",
+    "en": "Dammit, kid, you're not listenin' to the words comin' out of my mouth! I need to see a guy named Kazuma Kiryu.",
+    "ids": [
+      "019100b6:116"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "おい、ちょっと待て。",
+    "ru": "Что здесь происходит?",
+    "en": "What's going on here?",
+    "ids": [
+      "019100b6:128"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "おお？\r\n兄さんが桐生さんちゃね？",
+    "ru": "О? Ты Кирю-сан, что ли?",
+    "en": "Wait... Are you Kazuma Kiryu?",
+    "ids": [
+      "019100b6:140"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "ああ。\r\nうちの子供に何の用だ？\r\nアイスの押し売りなら勘弁してもらおうか。",
+    "ru": "Ага. Что тебе от моих детей надо?\r\nМороженое нам не навязывай.",
+    "en": "Yeah. What do you want with one of my kids? I don't appreciate people pressuring them to buy ice cream.",
+    "ids": [
+      "019100b6:152"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "違うんダス。\r\nオレっちは桐生さんに会いに来ただけっちゃ。\r\n「上山」いう男に話は聞いとろう？",
+    "ru": "Да нет же! Я только тебя искал, Кирю-сан.\r\nКамияма обо мне рассказывал?",
+    "en": "Kazuma Kiryu! I have come for you! Yeah, that's right. I know you know Kamiyama.",
+    "ids": [
+      "019100b6:164"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "オレっちは「与那城」言います。\r\nオレっちは上山に武器格闘を仕込んだ者じゃけん。\r\n武器の技さ、誰よりも知っとる自負がありんす。",
+    "ru": "Я Ёнасиро, учил Камияму драться с оружием.\r\nМогу сказать: в таких приёмах\r\nникто не смыслит больше моего.",
+    "en": "I trained Kamiyama in the use of a bunch of the weapons he carries. I'm kind of a master at 'em. A weapons master, you might say. Name's Yonashiro.",
+    "ids": [
+      "019100b6:176"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "武器を覚えたいって上山から話を聞いて来たさ。\r\n良ければ早速これから教えたるでぇ。",
+    "ru": "Камияма сказал, ты хочешь научиться\r\nдраться с оружием. Можем хоть сейчас начать.",
+    "en": "Kamiyama told me all about how you were lookin' for new and exciting ways to bust skulls, so here I am.",
+    "ids": [
+      "019100b6:188"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "何で師匠が弟子の頼みを聞いて\r\nわざわざ来たりするんだ？",
+    "ru": "И зачем учителю ехать сюда\r\nпо просьбе ученика?",
+    "en": "Why would a master come all this way at the request of his pupil?",
+    "ids": [
+      "019100b6:200"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "ちょっちゅ疑っとォね？\r\nまあ、普段はビーチでアイスさ売っとるけん。\r\nこう見えて意外とイイ人よ？",
+    "ru": "Сомневаешься? Я обычно мороженое продаю\r\nна пляже. С виду не скажешь,\r\nно я добрый человек.",
+    "en": "Okay, okay, you're a little suspicious. Understandable. But I'm not a rich dude. I spend most of my time selling ice cream on the beach.",
+    "ids": [
+      "019100b6:212"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "わざわざ来た理由はね、上山は弟子だけんども、\r\n武器さ安くこしらえてくれるっちゃ。\r\n上山の頼みは断れんね。",
+    "ru": "Камияма мой ученик, но он ещё и делает\r\nмне оружие задёшево.\r\nКак я могу ему отказать?",
+    "en": "Kamiyama is my pupil, but he also sells me weapons at a discount 'cause I'm such a great guy. And because I'm such a great guy, I can't refuse him when he asks me to do something.",
+    "ids": [
+      "019100b6:224"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "（上山の師匠か……\r\n　相当武器の格闘術に精通しているようだな。\r\n　ここはひとつ教えてもらってみるか？）",
+    "ru": "(Учитель Камиямы… Видать, толк в оружии\r\nзнает. Может, взять у него урок?)",
+    "en": "(So this is Kamiyama's weapons master? Maybe I should have him teach me.)",
+    "ids": [
+      "019100b6:236"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "じゃあ、ちょっと教えてもらおうか。",
+    "ru": "Хорошо, поучусь у тебя.",
+    "en": "Okay, I'll take you up on that.",
+    "ids": [
+      "019100b6:248"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "よし来たァ！\r\nすたらば、ビーチさ来てくんろ。\r\n準備ばして待っているさかい。",
+    "ru": "Вот это дело! Приходи на пляж.\r\nПодготовлюсь и буду ждать.",
+    "en": "Yesss! I was worried you were gonna chicken out. Come find me on the beach. If you're man enough, that is!",
+    "ids": [
+      "019100b6:260"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "向かいの砂浜だな。\r\n分かった。",
+    "ru": "На пляж напротив.\r\nПонял.",
+    "en": "Got it. I'll see you down there.",
+    "ids": [
+      "019100b6:272"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "すまないが、今は忙しい。\r\n後にしてくれないか？",
+    "ru": "Извини, сейчас занят. Давай в другой раз.",
+    "en": "Sorry, but I'm a little busy right now. Let's do it another time.",
+    "ids": [
+      "019100b6:332"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "おお!?\r\n随分と忙しか人ね！",
+    "ru": "<Italic>Ого</Italic>! Ишь какой занятой!",
+    "en": "<Italic>What</Italic>!? Too busy to learn how to bust skulls!?",
+    "ids": [
+      "019100b6:344"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "分かったぁ。\r\nオレっちはこの向かいのビーチで待っとるけん。\r\nいつでも来ちゃってちょうだいよ！",
+    "ru": "Ладно! Буду ждать на пляже напротив.\r\nПриходи когда угодно!",
+    "en": "Hey, I understand. The power weighs heavy on many a fighter. I'll be down at the beach when you've worked up the courage to come.",
+    "ids": [
+      "019100b6:356"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "向かいの砂浜だな。\r\n分かった。",
+    "ru": "На пляж напротив. Понял.",
+    "en": "Got it. I'll see you down there when I'm ready.",
+    "ids": [
+      "019100b6:368"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "教えてもらう",
+    "ru": "Поучиться у него",
+    "en": "Learn From Him",
+    "ids": [
+      "019100b6:428"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "また今度にする",
+    "ru": "Не сейчас",
+    "en": "Maybe Later",
+    "ids": [
+      "019100b6:440"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "（古風なソファだな……）",
+    "ru": "(Старомодный диван…)",
+    "en": "(An old-fashioned sofa...)",
+    "ids": [
+      "019100e3:192"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "（座ってみるとするか……）",
+    "ru": "(Пожалуй, сяду…)",
+    "en": "(I guess I'll try this thing out...)",
+    "ids": [
+      "019100e3:216"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "（……もう少し休んでいくか）",
+    "ru": "(Ещё немного отдохнуть?)",
+    "en": "(Should I rest a little longer?)",
+    "ids": [
+      "019100e3:276"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "（……もう行くとするか）",
+    "ru": "(Пожалуй, пора идти)",
+    "en": "(I guess it's time to go.)",
+    "ids": [
+      "019100e3:288",
+      "019100e3:408"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "（せっかくだから\r\n　もう少し休んでいくか……）",
+    "ru": "(Раз уж пришёл, ещё отдохну…)",
+    "en": "(I just got here. I'll rest a couple more minutes...)",
+    "ids": [
+      "019100e3:360"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "……あの、桐生さん。",
+    "ru": "…Кирю-сан?",
+    "en": "Uh, Kiryu-san?",
+    "ids": [
+      "019100e3:504"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "なんだ？",
+    "ru": "Что такое?",
+    "en": "What's that?",
+    "ids": [
+      "019100e3:516"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "お茶でも淹れましょうか？",
+    "ru": "Заварить вам чаю?",
+    "en": "Would you like some tea?",
+    "ids": [
+      "019100e3:528"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "座ってみる",
+    "ru": "Сесть",
+    "en": "I'll try it out.",
+    "ids": [
+      "019100e3:588"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "今はやめておく",
+    "ru": "Не сейчас",
+    "en": "Not right now.",
+    "ids": [
+      "019100e3:600"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "休んでいく",
+    "ru": "Отдохнуть",
+    "en": "Yeah, I'll keep resting.",
+    "ids": [
+      "019100e3:612"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "もう行く",
+    "ru": "Уйти",
+    "en": "Nah, it's time to go.",
+    "ids": [
+      "019100e3:624"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "もう行く",
+    "ru": "Уйти",
+    "en": "It's time to go.",
+    "ids": [
+      "019100e3:636"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "もう少しゆっくりしていく",
+    "ru": "Ещё немного отдохнуть",
+    "en": "I'll wait a bit longer.",
+    "ids": [
+      "019100e3:648"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "（ここから先は資料室か……\r\n　立ち入らない方がよさそうだ）",
+    "ru": "(Дальше архив...\r\nЛучше туда не заходить)",
+    "en": "(So the next room is the archive room? It's probably better not go in...)",
+    "ids": [
+      "0191012b:60"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "（マックの言っていた天啓が気になるな……\r\n　見に行ってみるか）",
+    "ru": "(Что за озарение, о котором говорил Мак?\r\nПойду посмотрю)",
+    "en": "(Revelations, huh? Guess I'll go take a look.)",
+    "ids": [
+      "0191016e:60",
+      "0191016f:60",
+      "01910170:60"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "（伊吹がメールに書いていた\r\n　堅生会の男ってのは、あいつだな……）",
+    "ru": "(Вот он, человек из Общества честной жизни,\r\nо котором Ибуки писал в письме…)",
+    "en": "(The HLA member that Ibuki emailed me about must be that guy over there...)",
+    "ids": [
+      "01910180:84"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "（ここの店舗は営業していないんだったな……\r\n　堅生会本部には裏口から入ろう）",
+    "ru": "(Ресторан не работает. В штаб Общества\r\nчестной жизни зайду с чёрного хода)",
+    "en": "(The restaurant is shut down. Guess I'll have to go in the back way to get to HLA Headquarters.)",
+    "ids": [
+      "01910187:60"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "（ヒットマンのシュウを探しに\r\n　ミレニアムタワーの屋上に行ってみるか……）",
+    "ru": "(Может, поискать наёмного убийцу Сю\r\nна крыше Башни Тысячелетия…)",
+    "en": "(Guess I'll try looking for the hitman Shu on the roof\r\nof the Millennium Tower...)",
+    "ids": [
+      "01910188:76"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "（タワーの屋上へは、伊吹の部下に頼んで\r\n　入れてもらうとしよう……）",
+    "ru": "(Надо попросить людей Ибуки\nпустить меня на крышу)",
+    "en": "(I should ask Ibuki's men to let me up to the roof.)",
+    "ids": [
+      "01910188:88"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "（ヒットマンのシュウがいるのは\r\n　神室町全域を見渡せる場所だったな。\r\n　……ミレニアムタワーなのか？）",
+    "ru": "(Сю прячется там, откуда виден весь Камурочо.\r\nМожет, в Башне Тысячелетия?)",
+    "en": "(The hitman Shu should be somewhere he can look out over\r\nall of Kamurocho... Like the Millennium Tower?)",
+    "ids": [
+      "01910188:100"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "（いや、逆に高すぎて狙撃には向かないはずだ。\r\n　それとも、ミレニアムタワーのどこかに\r\n　狙撃に適した場所があるんだろうか……？）",
+    "ru": "(Нет, для снайпера крыша слишком высоко.\r\nМожет, в Башне Тысячелетия\r\nнайдётся место пониже?)",
+    "en": "(On second thought, it might be way too high up for a\r\nsniper. Still, there might be a good vantage point within\r\nthe building itself...)",
+    "ids": [
+      "01910188:112"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "（いつもミレニアムタワーにいる\r\n　弾き語りのＨＩＤＥＫＩなら\r\n　何か知っているかもしれないな……）",
+    "ru": "(Хидэки всегда поёт у Башни Тысячелетия.\r\nМожет, он что-нибудь знает…)",
+    "en": "(That street musician Hideki is always hanging around\r\nthe Millennium Tower. He might know something...)",
+    "ids": [
+      "01910188:124"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "（いつもミレニアムタワーの前で\r\n　弾き語りをしている男がいたな。\r\n　あいつに何か聞いてみるとするか……）",
+    "ru": "(У Башни Тысячелетия всё время поёт\r\nкакой-то парень. Надо спросить у него…)",
+    "en": "(There's a street musician who's always hanging around in\r\nfront of the Millennium Tower. Maybe I should ask him some\r\nquestions.)",
+    "ids": [
+      "01910188:136"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "ようこそ。\r\nルーレットテーブルへ。",
+    "ru": "Добро пожаловать за стол рулетки.",
+    "en": "Welcome to the roulette table.",
+    "ids": [
+      "01a60001:108"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "それではゲームを開始します。",
+    "ru": "Начнём.",
+    "en": "Let's begin.",
+    "ids": [
+      "01a60001:120",
+      "01a60001:144"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "ようこそ。　ルーレットテーブルへ。\r\nサシで勝負しましょうか。",
+    "ru": "Добро пожаловать за стол рулетки.\r\nХотите сыграть с дилером один на один?",
+    "en": "Welcome to the roulette table. Would you like to play\r\nagainst the house, one-on-one?",
+    "ids": [
+      "01a60001:132"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "またの御越しお待ちしております。",
+    "ru": "Будем рады видеть вас снова.",
+    "en": "We look forward to seeing you again.",
+    "ids": [
+      "01a60001:156"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "チップが足らないようですね、\r\nまたの御越しお待ちしております。",
+    "ru": "Похоже, у вас недостаточно фишек.\r\nПриходите ещё.",
+    "en": "You seem to be short on chips. Please come visit\r\nus again soon.",
+    "ids": [
+      "01a60001:168"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "１枚カードを引きます。",
+    "ru": "Возьму карту.",
+    "en": "I'll draw a card.",
+    "ids": [
+      "01d70001:236"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "この手札で勝負します。",
+    "ru": "Остановлюсь на этих картах.",
+    "en": "I'll stay with this hand.",
+    "ids": [
+      "01d70001:248"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "ＢＥＴ額を２倍に出来ますが、あと１枚\r\nカードを強制的に引かされます。",
+    "ru": "Можете удвоить ставку, но нужно взять ещё одну карту.",
+    "en": "You can double your bet, but you must draw one more card.",
+    "ids": [
+      "01d70001:260"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "手札を２組に分けます。\r\nすでに賭けているチップと同額をＢＥＴします。",
+    "ru": "Разделите карты на две руки. На вторую\r\nпоставьте столько же фишек.",
+    "en": "Split your hand in two. The second hand will mirror your\r\ncurrent bet.",
+    "ids": [
+      "01d70001:272"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "この勝負を降りることで\r\nＢＥＴ額の半分が返却されます。",
+    "ru": "Если сдадитесь сейчас, половина вашей ставки вернётся.",
+    "en": "Folding at this point will return half of your current bet.",
+    "ids": [
+      "01d70001:284"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "ディーラーがブラックジャックの可能性に\r\nＢＥＴ額の半額の保険をかけます。",
+    "ru": "Поставьте половину ставки в качестве страховки от\r\nблэкджека дилера.",
+    "en": "Set half the bet amount as insurance against the dealer\r\ngetting a blackjack.",
+    "ids": [
+      "01d70001:296"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "BET LIMITを参考にMIN～MAXまでのチップを賭けて、\r\nゲームに参加します。",
+    "ru": "Поставьте число фишек от минимума\r\nдо максимума лимита.",
+    "en": "Refer to the bet limit to see how many chips you can bet.",
+    "ids": [
+      "01d70001:308"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "前回のゲームで賭けたチップを賭けて、\r\nゲームに参加します。",
+    "ru": "Сыграть с той же ставкой, что в прошлой партии.",
+    "en": "Play by betting the same amount as in the last game.",
+    "ids": [
+      "01d70001:320"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "いつもどおりのブラックジャックです。\r\n報酬 2000枚",
+    "ru": "Обычный блэкджек\r\nБонус: 2 000 фишек",
+    "en": "Standard Blackjack\r\nBonus: 2,000 chips",
+    "ids": [
+      "01d70001:332"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "「2」と「3」と「4」のカードが含まれていないデッキで\r\nブラックジャックをプレイします。\r\n報酬 2500枚",
+    "ru": "Блэкджек без карт 2, 3 и 4.\r\nБонус: 2 500 фишек",
+    "en": "Blackjack using a deck with no 2, 3, or 4 cards.\r\nBonus: 2,500 chips",
+    "ids": [
+      "01d70001:344"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "「7」と「8」と「9」のカードが含まれていないデッキで\r\nブラックジャックをプレイします。\r\n報酬 2000枚",
+    "ru": "Блэкджек без карт 7, 8 и 9.\r\nБонус: 2 000 фишек",
+    "en": "Blackjack using a deck with no 7, 8, or 9 cards.\r\nBonus: 2,000 chips",
+    "ids": [
+      "01d70001:356"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "「J」と「Q」と「K」のカードが含まれていないデッキで\r\nブラックジャックをプレイします。\r\n報酬 4000枚",
+    "ru": "Блэкджек без карт J, Q и K.\r\nБонус: 4 000 фишек",
+    "en": "Blackjack using a deck with no J, Q, or K cards.\r\nBonus: 4,000 chips",
+    "ids": [
+      "01d70001:368"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "私の勝ちですね。\r\n次の勝負に行きましょう。",
+    "ru": "Дилер победил. Начнём следующий раунд.",
+    "en": "The house wins. Let's start the next round.",
+    "ids": [
+      "01d70002:316"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "今回の対戦は私の勝ちですね。",
+    "ru": "Я выиграл.",
+    "en": "I won that one.",
+    "ids": [
+      "01d70002:328"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "引き分けですね。\r\n次の勝負に行きましょう。",
+    "ru": "Ничья. Начнём следующий раунд.",
+    "en": "Push. Let's start the next round.",
+    "ids": [
+      "01d70002:340"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "引き分けですね。",
+    "ru": "Ничья.",
+    "en": "Push. Let's start the next round.",
+    "ids": [
+      "01d70002:352"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "一組引き分けのようですね。",
+    "ru": "Одна ваша рука сыграла вничью.",
+    "en": "One of your hands is a push.",
+    "ids": [
+      "01d70002:364"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "私の負けですね。\r\n次の勝負に行きましょう。",
+    "ru": "Дилер проиграл. Начнём следующий раунд.",
+    "en": "The house loses. Let's start the next round.",
+    "ids": [
+      "01d70002:376"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "今回の対戦は私の負けですね。",
+    "ru": "Я проиграл.",
+    "en": "The house loses.",
+    "ids": [
+      "01d70002:388"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "私の勝ちですね。",
+    "ru": "Дилер победил.",
+    "en": "The house wins.",
+    "ids": [
+      "01d70002:400"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "あなたの勝ちですね。",
+    "ru": "Вы победили.",
+    "en": "You win.",
+    "ids": [
+      "01d70002:412"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "一組あなたの勝ちですね。",
+    "ru": "Одна ваша рука выиграла.",
+    "en": "One of your hands wins.",
+    "ids": [
+      "01d70002:424"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "二組ともあなたの勝ちですね。",
+    "ru": "Обе ваши руки выиграли.",
+    "en": "Both of your hands win.",
+    "ids": [
+      "01d70002:436"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "二組とも私の勝ちですね。",
+    "ru": "Я выиграл обе ваши руки.",
+    "en": "The house wins against both of your hands.",
+    "ids": [
+      "01d70002:448"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "二組ともあなたの勝ちですね。\r\n一組SIXUNDERですね、すごい！",
+    "ru": "Обе руки выиграли. В одной ⑬ шесть карт\r\nбез перебора. Впечатляет!",
+    "en": "Both of your hands win. One of your hands is a Six-Card\r\nCharlie. Impressive!",
+    "ids": [
+      "01d70002:460"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "二組ともあなたの勝ちですね。\r\n二組ともSIXUNDERですかぁ～かなりの強運の持ち主ですね。",
+    "ru": "Обе руки выиграли, и в обеих шесть\r\nкарт без перебора! Невероятное везение!",
+    "en": "Both of your hands win. And both are Six-Card Charlies!\r\nYou really have the devil's luck!",
+    "ids": [
+      "01d70002:472"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "一組あなたの勝ちですね。\r\nSIXUNDERおめでとうございます。",
+    "ru": "Одна рука выиграла. Поздравляю\r\nс шестью картами без перебора.",
+    "en": "One of your hands wins. Congratulations on your\r\nSix-Card Charlie.",
+    "ids": [
+      "01d70002:484"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "６枚引かれて21以下ですのでシックスアンダーですね。\r\n無条件であなたの勝ちです。",
+    "ru": "У вас шесть карт без перебора.\r\nЭто автоматическая победа.",
+    "en": "You have a Six Card Charlie: you've drawn six cards\r\nwithout going bust. This means you win automatically.",
+    "ids": [
+      "01d70002:496"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "インシュアランス成功おめでとうございます。\r\n良い判断でした。",
+    "ru": "Ваша страховка сыграла. Отличная ставка.",
+    "en": "You've succeeded on your insurance bet. Well-placed, sir.",
+    "ids": [
+      "01d70002:508"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "続けますか？",
+    "ru": "Хотите продолжить?",
+    "en": "Would you like to keep playing?",
+    "ids": [
+      "01d70003:92"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "次のゲームでチップを５００枚賭けていただければ\r\n配当を３倍にいたします。　チャレンジされますか？\r\n（ＢＪ時は５倍／DOUBLE DOWN時は２倍になります）",
+    "ru": "Если поставите 500 фишек в следующей партии,\r\nустановлю тройную выплату. Испытаете удачу?\r\n(Блэкджек: ставка ×5, удвоение: ставка ×2.)",
+    "en": "If you bet 500 chips on the next game, I'll set a triple\r\npayout. Care to test your luck?\r\n(Blackjack: 5x wager, Double Down: 2x wager.)",
+    "ids": [
+      "01d70003:104"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "次のゲームでチップを２０００枚賭けていただければ\r\n配当を３倍にいたします。　チャレンジされますか？\r\n（ＢＪ時は５倍／DOUBLE DOWN時は２倍になります）",
+    "ru": "Если поставите 2 000 фишек в следующей партии,\r\nустановлю тройную выплату. Испытаете удачу?\r\n(Блэкджек: ставка ×5, удвоение: ставка ×2.)",
+    "en": "If you wager 2,000 chips on the next game, I'll set a triple\r\npayout. Care to test your luck?\r\n(Blackjack: 5x wager, Double Down: 2x wager.)",
+    "ids": [
+      "01d70003:116"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "ここだ。",
+    "ru": "Вот и пришли.",
+    "en": "Here we are.",
+    "ids": [
+      "01e40849:84"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "……す、スゲェ!!",
+    "ru": "Ого!",
+    "en": "Whoa!",
+    "ids": [
+      "01e40849:96"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "桐生さん！　ありがとう！\r\n恩に着るぜ！",
+    "ru": "Кирю-сан, спасибо! В долгу не останусь!",
+    "en": "Kiryu-san, thank you! I seriously owe you one!",
+    "ids": [
+      "01e40849:108"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "ああ。",
+    "ru": "Ага.",
+    "en": "Sure.",
+    "ids": [
+      "01e40849:120"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "よっしゃ！　じゃ、早速出てみるか！\r\n桐生さん、それじゃ行くってくるわ。",
+    "ru": "Ну, выступлю сейчас!\r\nДо встречи, Кирю-сан!",
+    "en": "Yeah! I can't wait to fight! I'm gonna go head in!",
+    "ids": [
+      "01e40849:132"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "頑張って来い。",
+    "ru": "Удачи.",
+    "en": "Good luck.",
+    "ids": [
+      "01e40849:144"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "ああ！",
+    "ru": "Спасибо!",
+    "en": "Thanks!",
+    "ids": [
+      "01e40849:156"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "三雄が投げるボールにタイミングよく\r\n<Action:Button_Cross@Battingcenter>ボタンを入力することで、ボールを\r\n打ち返すことが出来ます。\r\n\r\n１０球打ち返すと終了となります。",
+    "ru": "Вовремя нажимайте <Action:Button_Cross@Battingcenter>, чтобы отбивать мячи,\r\nкоторые бросает Мицуо. Тренировка закончится, когда отобьёте десять мячей.",
+    "en": "Press <Action:Button_Cross@Battingcenter> at the right time to hit the balls that Mitsuo\r\nthrows to you. Hit ten balls to finish fielding practice.",
+    "ids": [
+      "01e40924:60"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "三雄が投げるボールを見事に打ち返し、\r\n子供たちの守備練習の相手を\r\nしてあげましょう。",
+    "ru": "Отбивайте мячи, которые бросает Мицуо,\r\nчтобы дети могли потренироваться в защите.",
+    "en": "Help the kids practice their fielding by hitting the balls\r\nthat Mitsuo throws to you.",
+    "ids": [
+      "01e40924:72"
+    ]
+  }
+]

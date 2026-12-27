@@ -1,0 +1,2790 @@
+[
+  {
+    "i": 0,
+    "ja": "オイ……",
+    "ru": "Эй…",
+    "en": "Hey.",
+    "ids": [
+      "00e40633:248"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "ん？\r\n……お前は桐生一馬だな？",
+    "ru": "Хм? Ты ведь Кадзума Кирю?",
+    "en": "Hm? Oh, hey. You're Kazuma Kiryu, aren't you?",
+    "ids": [
+      "00e40633:260"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "なぜ、オレの名前を知っている？",
+    "ru": "Откуда знаешь моё имя?",
+    "en": "How did you know my name?",
+    "ids": [
+      "00e40633:272"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "ストリートバトル５０戦無敗……\r\nこの辺りじゃ有名だ。\r\nかなり派手にやっているみたいだな。",
+    "ru": "Пятьдесят уличных боёв без поражений...\r\nТебя здесь все знают.\r\nНехило выступаешь.",
+    "en": "You're famous! Everybody knows you around here! Fifty\r\nundefeated street battles! You have quite the reputation.",
+    "ids": [
+      "00e40633:284"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "お前は一体……",
+    "ru": "А ты кто...?",
+    "en": "But who are you?",
+    "ids": [
+      "00e40633:296"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "ブルース海老沼だ。\r\n地下闘技場でお前と戦っただろう？",
+    "ru": "Брюс Эбинума. Мы сражались\r\nна Подземной арене, помнишь?",
+    "en": "Bruce Ebinuma. We fought at the Underground Coliseum,\r\nremember?",
+    "ids": [
+      "00e40633:308"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "……あの黄色い道着を来た拳法使いか。",
+    "ru": "А... Тот мастер кэмпо в жёлтом костюме.",
+    "en": "Oh, that Kenpo guy in the yellow gi...",
+    "ids": [
+      "00e40633:320"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "そうだ。",
+    "ru": "Да, я.",
+    "en": "Yeah. That's me.",
+    "ids": [
+      "00e40633:332"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "こんなところで何をしているんだ？",
+    "ru": "Что ты здесь делаешь?",
+    "en": "What are you doing here?",
+    "ids": [
+      "00e40633:344"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "人を探していてな。",
+    "ru": "Ищу одного человека.",
+    "en": "Looking for somebody.",
+    "ids": [
+      "00e40633:356"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "人？",
+    "ru": "Человека?",
+    "en": "That so?",
+    "ids": [
+      "00e40633:368"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "ああ。\r\nだが、たった今見つかった。\r\nお前だ、桐生一馬。",
+    "ru": "Да. И только что нашёл. Тебя, Кадзума Кирю.",
+    "en": "Yeah. Luckily, I just found him.",
+    "ids": [
+      "00e40633:380"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "何？　オレを探していたのか？",
+    "ru": "Что? Ты искал меня?",
+    "en": "Wait, you were looking for me?",
+    "ids": [
+      "00e40633:392"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "いや、厳密に言うと探していたのは強い男だ。",
+    "ru": "Нет, точнее, не <Italic>тебя</Italic>.\nЯ искал сильного человека.",
+    "en": "Well, not <Italic>you</Italic>, exactly. I was just looking for somebody strong.",
+    "ids": [
+      "00e40633:404"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "強い男……\r\nどういうことだ？",
+    "ru": "В чём?",
+    "en": "What for?",
+    "ids": [
+      "00e40633:416"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "地下闘技場だよ。\r\nあそこのタッグマッチＧＰに私と共に\r\n出場してくれる強い男を探していたんだ。",
+    "ru": "На Подземной арене.\r\nИскал сильного бойца, который выступит со мной\r\nв Гран-при парных боёв.",
+    "en": "The Underground Coliseum. I need somebody to enter the\r\nTag Match Grand Prix there with me.",
+    "ids": [
+      "00e40633:428"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "タッグマッチか……\r\nだが、どうしてそんなにタッグマッチに\r\nこだわるんだ？",
+    "ru": "Парные бои...\r\nПочему именно они тебя так интересуют?",
+    "en": "Why're you so interested in the Tag Match Grand Prix?",
+    "ids": [
+      "00e40633:440"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "私はタッグマッチで敗れた経験があるんだ。\r\nタッグマッチＧＰに出場するまで、私は負け\r\n知らずだった。　私一人いれば勝てると思っていた。",
+    "ru": "Однажды проиграл в парном бою.\r\nДо Гран-при парных боёв не знал поражений.\r\nДумал, смогу выиграть один.",
+    "en": "I lost there once. Before entering that thing, I was\r\nundefeated. I got cocky and thought I could pull off a tag\r\nmatch on my strength alone.",
+    "ids": [
+      "00e40633:452"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "だから、神室町にいるチンピラを\r\n金で釣って出場したんだ。\r\nしかし、結果は惨敗だった。",
+    "ru": "Вот и заманил деньгами хулигана из Камурочо,\r\nа в итоге мы с треском проиграли.",
+    "en": "So I paid some punk from Kamurocho to enter with me, but\r\nwe ended up losing...",
+    "ids": [
+      "00e40633:464"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "タッグとは一人がどんなに良くてもダメだ\r\nということをそこで思い知ったんだ。",
+    "ru": "Тогда понял, что для парного боя\r\nнужны <Italic>два</Italic> хороших бойца. Один, каким\nбы хорошим ни был, не справится.",
+    "en": "It taught me that, for tag matches, you need <Italic>two</Italic> good\r\nfighters. One is just not enough.",
+    "ids": [
+      "00e40633:476"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "だから強い男を探していたのか。",
+    "ru": "Поэтому ты искал сильного человека?",
+    "en": "So that's why you've been looking for somebody strong?",
+    "ids": [
+      "00e40633:488"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "一度でいい。　心の通い合ったパートナーと\r\n共に勝利の喜びを分かち合いたくなった。\r\nだから、強い男を探していたんだ。",
+    "ru": "Да, хоть раз хочу разделить радость победы\r\nс напарником, с которым мы понимаем друг друга.",
+    "en": "That's right. Just once, I want to experience the joy of\r\nvictory there alongside a good partner!",
+    "ids": [
+      "00e40633:500"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "そうだったのか。",
+    "ru": "Понятно.",
+    "en": "I see.",
+    "ids": [
+      "00e40633:512"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "桐生一馬……　お前は強い。\r\nストリートバトル５０戦無敗……\r\nそして何より地下闘技場で私に勝った。",
+    "ru": "Кирю, ты силён.\r\nПятьдесят уличных боёв без поражений…\r\nА главное, ты победил меня на Подземной арене.",
+    "en": "Kazuma Kiryu, you're a great fighter, undefeated in fifty\r\nstreet battles... You even beat me at the Underground Coliseum.",
+    "ids": [
+      "00e40633:524"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "頼む。\r\n私とタッグを組んでくれ。",
+    "ru": "Прошу. Стань моим напарником!",
+    "en": "Please! You gotta enter that tag match with me!",
+    "ids": [
+      "00e40633:536"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "（この男なら良いタッグパートナーに\r\n　なるかもしれないな。どうするか……）",
+    "ru": "(Из него может получиться хороший напарник...\r\nЧто делать?)",
+    "en": "(Hmm. This guy might make a good tag match partner...)",
+    "ids": [
+      "00e40633:548",
+      "00e4084a:348",
+      "00e40853:616",
+      "00e40922:384"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "分かった。",
+    "ru": "Конечно.",
+    "en": "Sure.",
+    "ids": [
+      "00e40633:560"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "本当か？",
+    "ru": "Правда?!",
+    "en": "Really!?",
+    "ids": [
+      "00e40633:572"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "ああ。",
+    "ru": "Ага.",
+    "en": "Yeah.",
+    "ids": [
+      "00e40633:584",
+      "00e40633:800",
+      "00e4084e:280"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "すまない。　恩に着る。\r\nお前と勝利の喜びを分かち合えるよう\r\n精一杯頑張るよ。",
+    "ru": "Буду в долгу. Сделаю всё, чтобы\r\nмы вместе отпраздновали победу!",
+    "en": "Thank you so much! I'm going to fight my heart out, so\r\nwe can experience the joy of victory together!",
+    "ids": [
+      "00e40633:596",
+      "00e40633:812"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "ああ。",
+    "ru": "Ага.",
+    "en": "Sounds good.",
+    "ids": [
+      "00e40633:608",
+      "00e40633:824"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "では早速、地下闘技場に行って登録を\r\n済ませてくる。　いつ来てもいいようにして\r\nおくから、好きなときに来てくれ。",
+    "ru": "Тогда сразу иду на Подземную арену,\r\nзарегистрирую нашу пару. Сделаю так, чтобы\r\nты мог прийти, когда захочешь.",
+    "en": "I'll go and register us at the Underground Coliseum right\r\naway! I'll make it so you can just come and fight whenever\r\nyou want!",
+    "ids": [
+      "00e40633:620",
+      "00e40633:836"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "分かった。",
+    "ru": "Понятно.",
+    "en": "Got it.",
+    "ids": [
+      "00e40633:632",
+      "00e40633:848"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "では、地下闘技場で待っているぞ。",
+    "ru": "Ну, буду ждать на Подземной арене!",
+    "en": "All right. See you at the Underground Coliseum!",
+    "ids": [
+      "00e40633:644",
+      "00e40633:860"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "ダメだ。",
+    "ru": "Нет.",
+    "en": "No.",
+    "ids": [
+      "00e40633:716",
+      "00e4084a:516",
+      "00e40922:612"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "……なぜだ？",
+    "ru": "...Почему?",
+    "en": "Why not?",
+    "ids": [
+      "00e40633:728"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "オレにも都合がある。\r\nお前にずっと付き合っていられるほど\r\n暇じゃないんだ。",
+    "ru": "У меня свои дела.\r\nЯ не настолько свободен, чтобы целыми днями\r\nзаниматься с тобой.",
+    "en": "I have things to do. I don't have time to just hang around\r\nwith you all day.",
+    "ids": [
+      "00e40633:740"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "お前の都合のいいときだけでいい。\r\n私は常に準備をしておく。\r\nお前は気が向いたときに来てくれればいいだけだ。",
+    "ru": "Только когда тебе будет удобно.\r\nЯ всегда буду наготове.\r\nПриходи, когда захочешь.",
+    "en": "Well, whenever it's convenient, then! I'll be ready anytime.\r\nJust come by whenever you feel like it!",
+    "ids": [
+      "00e40633:752"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "どうだ？\r\n考え直してもらえないか？",
+    "ru": "Ну что? Может, передумаешь?",
+    "en": "Come on. Give it another thought?",
+    "ids": [
+      "00e40633:764"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "……仕方ねぇな、分かったよ。",
+    "ru": "...Ладно, ничего не поделаешь.",
+    "en": "What the hell. Fine.",
+    "ids": [
+      "00e40633:776"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "本当か？",
+    "ru": "Правда?",
+    "en": "Really?",
+    "ids": [
+      "00e40633:788"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "<Color:7>ストリートバトル５０戦無敗<Color:Default>の男を\r\n探しているのだ。\r\nすまんが後にしてくれ。",
+    "ru": "Ищу человека, который провёл <Color:7>пятьдесят уличных\r\nбоёв без поражений<Color:Default>. Извини, не сейчас.",
+    "en": "I'm looking for a guy who's <Color:7>undefeated in over fifty street\r\nbattles<Color:Default>. Sorry. I don't have time to talk to you right now.",
+    "ids": [
+      "00e40633:932"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "オイ、お前どこかで会った気がするのだが……",
+    "ru": "Эй, кажется, мы где-то встречались...",
+    "en": "Hey, haven't we met before?",
+    "ids": [
+      "00e40633:944"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "ん？　後にしてくれ。\r\n私は今、人を探しているのだ。\r\n強い男をな。",
+    "ru": "Хм? Давай потом.\r\nЯ ищу кое-кого. Сильного бойца.",
+    "en": "What? I'm busy right now. I'm looking for somebody⑬\r\nsomebody really strong.",
+    "ids": [
+      "00e40633:956"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "強い男？",
+    "ru": "Сильного человека?",
+    "en": "Someone strong? For a job or something?",
+    "ids": [
+      "00e40633:968"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "そうだ。　先ほどの男が言っていた\r\n<Color:7>ストリートバトル５０戦以上無敗<Color:Default>\r\nのような強い男だ。",
+    "ru": "Да. Один парень говорил про бойца:\r\n<Color:7>не меньше 50 уличных боёв без поражений<Color:Default>.\r\nТакой и нужен.",
+    "en": "Kinda. I'm looking for someone like the man I was talking\r\nto. A guy who's <Color:7>undefeated in over fifty street battles<Color:Default>.\r\nThat's the kind of guy I want.",
+    "ids": [
+      "00e40633:980"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "<Color:7>ストリートバトル５０戦無敗<Color:Default>か……",
+    "ru": "<Color:7>Пятьдесят уличных боёв без поражений<Color:Default>?",
+    "en": "<Color:7>Undefeated in over fifty street battles<Color:Default>?",
+    "ids": [
+      "00e40633:992"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "そうだ。　見たところお前はまだその域に\r\n達していないようだな。",
+    "ru": "Да. А ты, судя по виду, пока до него не дорос.",
+    "en": "Yeah, but from what I can tell, you're not quite at that\r\nlevel yet.",
+    "ids": [
+      "00e40633:1004"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "今はお前の話を聞いている暇はない。\r\nすまんが後にしてくれ。",
+    "ru": "Сейчас не до твоих разговоров.\r\nИзвини, потом.",
+    "en": "Sorry. I don't have time to talk to you right now.",
+    "ids": [
+      "00e40633:1016"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "あ、ああ……",
+    "ru": "А-ага...",
+    "en": "Okay, then.",
+    "ids": [
+      "00e40633:1028"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "分かった",
+    "ru": "Конечно",
+    "en": "Sure.",
+    "ids": [
+      "00e40633:1040"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "ダメだ",
+    "ru": "Нет",
+    "en": "No.",
+    "ids": [
+      "00e40633:1052",
+      "00e4084a:756",
+      "00e40853:1072",
+      "00e40922:912"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "あ、あの……\r\nありがとうございました。",
+    "ru": "Э-эм...\r\nБольшое спасибо.",
+    "en": "Um... Thank you very much.",
+    "ids": [
+      "00e40847:172"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "オイ、大丈夫か？\r\nどうしたんだ？",
+    "ru": "Эй, ты в порядке?\r\nЧто случилось?",
+    "en": "Hey, you all right? What happened?",
+    "ids": [
+      "00e4084a:132"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "……あ、き、桐生さん。\r\n情けねぇ……　勇んで闘技場に出たのに\r\nこのザマだぜ……",
+    "ru": "А, К-Кирю-сан… Вот позор. Рвался\r\nна арену, и теперь глянь на меня…",
+    "en": "Oh, Kiryu-san... Some tough guy I am... I was so excited\r\nto come here, but look at me now...",
+    "ids": [
+      "00e4084a:144"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "負けたのか？",
+    "ru": "Проиграл?",
+    "en": "You lost?",
+    "ids": [
+      "00e4084a:204"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "……ああ。\r\nここの奴らみんなバケモンだな……",
+    "ru": "...Ага.\r\nЗдесь все просто чудовища...",
+    "en": "Yeah... The fighters here are too damn good.",
+    "ids": [
+      "00e4084a:216"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "……取りあえず、怪我の治療をしろ。",
+    "ru": "Ты сперва раны обработай.",
+    "en": "You should get those injuries checked out.",
+    "ids": [
+      "00e4084a:228"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "……なぁ、桐生さん。\r\nオレと一緒に大会に出てくれねぇか？",
+    "ru": "...Слушай, Кирю-сан.\r\nВыступишь со мной на турнире?",
+    "en": "Kiryu-san... Will you join the tournament with me?",
+    "ids": [
+      "00e4084a:240"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "何？",
+    "ru": "Что?",
+    "en": "What?",
+    "ids": [
+      "00e4084a:252"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "タッグマッチＧＰってやつがあるらしい。\r\nそれにオレと一緒に出てくれねぇか？",
+    "ru": "Говорят, есть Гран-при парных боёв.\r\nВыступишь там со мной?",
+    "en": "I heard about something called the Tag Match Grand Prix.\r\nWill you fight in that with me?",
+    "ids": [
+      "00e4084a:264"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "なぜ、オレと出たいんだ？",
+    "ru": "Почему я?",
+    "en": "Why me?",
+    "ids": [
+      "00e4084a:276"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "前にも言っただろ？\r\nオレは桐生さんの弟子になりたい。",
+    "ru": "Помнишь, говорил раньше?\r\nХочу стать твоим учеником, Кирю-сан.",
+    "en": "Like I said before... I want to be your apprentice.",
+    "ids": [
+      "00e4084a:288"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "けど、それがダメならせめて桐生さんの戦いを見て、\r\n少しでも自分のものにしたいと思ったんだ。",
+    "ru": "Но если нельзя, хотя бы посмотрю, как ты\r\nсражаешься, и чему-нибудь у тебя научусь.",
+    "en": "But if I can't do that, then the least I could do is watch\r\nyou fight and learn a thing or two.",
+    "ids": [
+      "00e4084a:300"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "オレの戦い……？",
+    "ru": "На мои бои посмотреть...?",
+    "en": "You really think you can learn something like that?",
+    "ids": [
+      "00e4084a:312"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "ああ、そうだよ。\r\n桐生さんの戦いを見たい。\r\nそれも一番近いところで……",
+    "ru": "Ага! Хочу увидеть, как ты сражаешься.\r\nИ не с трибуны, а вблизи…",
+    "en": "Definitely. I just need to really get in close.",
+    "ids": [
+      "00e4084a:324"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "それには一緒に戦うのが一番だ。\r\nだから、オレとタッグマッチＧＰに\r\n出てくれ！　お願いだ！",
+    "ru": "Лучше всего для этого сражаться вместе.\r\nПоэтому выступи со мной в Гран-при парных боёв!\r\nПрошу!",
+    "en": "The best way to do that is fight together, right? So please,\r\nteam up with me in the Tag Match Grand Prix!",
+    "ids": [
+      "00e4084a:336"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "いいだろう。",
+    "ru": "Конечно, почему бы и нет?",
+    "en": "Sure, why not?",
+    "ids": [
+      "00e4084a:360"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "マジでか!?\r\nあ、ありがとう!!",
+    "ru": "Серьёзно?!\r\nС-спасибо!",
+    "en": "For real!? Thank you!",
+    "ids": [
+      "00e4084a:372",
+      "00e4084a:600"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "ああ。",
+    "ru": "Ага.",
+    "en": "No problem.",
+    "ids": [
+      "00e4084a:384"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "じゃ、桐生さんと一緒にタッグマッチＧＰに出られる\r\nように登録しとくぜ！\r\nいつでも来てくれよ！",
+    "ru": "Тогда зарегистрирую нас в Гран-при парных боёв.\r\nПриходи в любое время!",
+    "en": "Okay. I'll go ahead and register us as a team for the Grand\r\nPrix. Just come by the Coliseum anytime!",
+    "ids": [
+      "00e4084a:396",
+      "00e4084a:624"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "ああ。\r\nだが、まずその怪我の手当てをして来い。",
+    "ru": "Ага. Но сначала обработай раны.",
+    "en": "Sure. Just get those injuries looked at, all right?",
+    "ids": [
+      "00e4084a:408"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "あ、ああ、分かった。\r\nそれじゃ、怪我の手当てしたら頼むぜ！",
+    "ru": "А-ага, понял.\r\nТогда, как подлечусь, рассчитываю на тебя!",
+    "en": "Oh, right! I will! Once I'm all healed up, let's kick some\r\nass, together!",
+    "ids": [
+      "00e4084a:420",
+      "00e4084a:648"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "ああ。",
+    "ru": "Понял.",
+    "en": "You got it.",
+    "ids": [
+      "00e4084a:432",
+      "00e4084a:612",
+      "00e4084a:660"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "じゃあな！",
+    "ru": "До встречи!",
+    "en": "See you later!",
+    "ids": [
+      "00e4084a:444",
+      "00e4084a:672"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "どうしてだ？",
+    "ru": "...Почему?",
+    "en": "Why not?",
+    "ids": [
+      "00e4084a:528"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "オレが一緒に出るからといって、\r\n勝てる訳じゃない。",
+    "ru": "Даже если я выступлю с тобой,\r\nэто не значит, что мы победим.",
+    "en": "Teaming up with you doesn't guarantee we'll win.",
+    "ids": [
+      "00e4084a:540"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "それにこれ以上闘技場に出ると怪我だけじゃ\r\n済まんかもしれないぜ？",
+    "ru": "И если ещё раз выйдешь на арену,\r\nможет, одними ранами больше не отделаешься.",
+    "en": "Plus, if you keep fighting, you'll just put yourself\r\ninto worse shape.",
+    "ids": [
+      "00e4084a:552"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "そんなことはねぇ！\r\n桐生さんが一緒に出てくれるんなら、\r\n大丈夫だ！",
+    "ru": "Ничего подобного!\r\nС тобой, Кирю-сан, всё будет в порядке!",
+    "en": "That's not true! I know that we'd win if we entered the\r\ntournament together!",
+    "ids": [
+      "00e4084a:564"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "絶対足はひっぱらねぇ！\r\nそれにもし何かあってもオレは後悔しねぇ！\r\nな!?　頼む!!",
+    "ru": "Я точно не буду обузой!\r\nИ что бы ни случилось, я не пожалею!\r\nНу?! Пожалуйста!",
+    "en": "Besides, even on the off chance we didn't win, I still\r\n wouldn't regret a thing. And I promise I won't slow\r\nyou down. Please! I'm beggin' you!",
+    "ids": [
+      "00e4084a:576"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "……仕方ねぇな。\r\nいいだろう。",
+    "ru": "...Ничего не поделаешь. Хорошо.",
+    "en": "All right, you talked me into it. Sure, why not?",
+    "ids": [
+      "00e4084a:588"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "ああ。\r\nだが、まずその怪我の手当てをして来い。",
+    "ru": "Врача!",
+    "en": "You got it.",
+    "ids": [
+      "00e4084a:636"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "いいだろう",
+    "ru": "Конечно",
+    "en": "Sure.",
+    "ids": [
+      "00e4084a:744",
+      "00e40853:1060"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "う……　ぐ……\r\nな、何なんだテメェ……",
+    "ru": "Ух… Да кто ты такой?",
+    "en": "Ngh... Who the hell are you...?",
+    "ids": [
+      "00e4084e:220"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "お前こそ一体何をしているんだ？",
+    "ru": "А ты сам-то что творишь?",
+    "en": "What the hell were you trying to prove here?",
+    "ids": [
+      "00e4084e:232"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "練習だよ。\r\n目を鍛えるためのな。",
+    "ru": "Тренируюсь.\r\nРазвиваю зрение.",
+    "en": "I was just practicing. I've gotta train my eyesight.",
+    "ids": [
+      "00e4084e:244"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "目を鍛える？\r\nどういうことだ。",
+    "ru": "Развиваешь зрение?\r\nКак это?",
+    "en": "Your eyesight? What for?",
+    "ids": [
+      "00e4084e:256"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "アンタ、地下闘技場って知ってるか？",
+    "ru": "Знаешь Подземную арену?",
+    "en": "You know about the Underground Coliseum?",
+    "ids": [
+      "00e4084e:268"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "オレはそこのトーナメントに出てるんだ。\r\n試合がない日は、こうやって色んなとこで\r\n練習してんだよ。",
+    "ru": "Я участвую там в турнирах.\r\nКогда нет боёв, тренируюсь в разных местах.",
+    "en": "I compete in tournaments there. On days when I don't have a\r\nfight, I go to different places to train myself.",
+    "ids": [
+      "00e4084e:292"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "だからって、店の奴に迷惑を\r\nかけていいことにはならねぇだろ。",
+    "ru": "Тренируйся сколько хочешь,\r\nтолько не мешай людям работать.",
+    "en": "That doesn't give you the right to cause issues for the poor\r\nemployees here.",
+    "ids": [
+      "00e4084e:304"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "分かったよ。\r\n……もうやらねぇよ。",
+    "ru": "Понял...\r\nБольше не буду.",
+    "en": "You're right. I won't do it anymore...",
+    "ids": [
+      "00e4084e:316"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "……そうだ!!",
+    "ru": "Идея!",
+    "en": "Oh, yeah!",
+    "ids": [
+      "00e4084e:328"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "何だ。",
+    "ru": "Что ещё?",
+    "en": "What now?",
+    "ids": [
+      "00e4084e:340"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "アンタ、オレと一緒に地下闘技場に出ねぇか!?",
+    "ru": "Выступишь со мной на Подземной арене?!",
+    "en": "Fight with me at the Underground Coliseum!",
+    "ids": [
+      "00e4084e:352"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "何？",
+    "ru": "Что?",
+    "en": "Where'd this come from?",
+    "ids": [
+      "00e4084e:364"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "タッグだよ！　タッグ！\r\nオレと一緒にタッグマッチＧＰに出ねぇか!?",
+    "ru": "В паре!\r\nВыступишь со мной в Гран-при парных боёв?",
+    "en": "Tag Matches! Join the Tag Match Grand Prix with me!",
+    "ids": [
+      "00e4084e:376"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "何を言っているんだ。",
+    "ru": "О чём ты вообще говоришь?",
+    "en": "Give me a break.",
+    "ids": [
+      "00e4084e:388"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "オレはマジだぜ！\r\nアンタみたいに強い奴と組めたら、\r\n優勝間違いなしだぜ！",
+    "ru": "Я серьёзно!\r\nС таким сильным бойцом, как ты,\r\nточно победим!",
+    "en": "No! I'm being serious! A guy like me and someone as strong\r\nas you would make a winning team for sure!",
+    "ids": [
+      "00e4084e:400"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "なっ!?　いいだろ？\r\n絶対、損はさせねぇよ！\r\nよーし、決定！",
+    "ru": "Ну, как?\r\nГарантирую, не пожалеешь!\r\nТак, решено!",
+    "en": "How about it? I guarantee you won't regret it! We good?\r\nGood! It's a done deal!",
+    "ids": [
+      "00e4084e:412"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "お、オイ……",
+    "ru": "Э-эй...",
+    "en": "Hey, wait a minute!",
+    "ids": [
+      "00e4084e:424"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "オレは波多江真幸だ。\r\nアンタ、名前は？",
+    "ru": "Я Масаюки Хатаэ.\r\nА тебя как зовут?",
+    "en": "I'm Masayuki Hatae. What's your name?",
+    "ids": [
+      "00e4084e:436"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "き、桐生一馬だ。",
+    "ru": "К-Кадзума Кирю.",
+    "en": "Uh, Kazuma Kiryu.",
+    "ids": [
+      "00e4084e:448"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "桐生さんか！\r\nじゃ、こらからよろしくな！",
+    "ru": "Кирю-сан!\r\nРассчитываю на тебя!",
+    "en": "Kiryu-san! Great meeting you!",
+    "ids": [
+      "00e4084e:460"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "オレは先に地下闘技場に行ってるからよ！\r\nいつ来てくれてもいいからよ！\r\nそれじゃ、待ってるぜ！",
+    "ru": "Я побежал на Подземную арену!\r\nПриходи когда угодно, буду ждать!",
+    "en": "I'll head on to the Underground Coliseum now! You can\r\ncome by whenever you want! I'll be waiting there for you!",
+    "ids": [
+      "00e4084e:472"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "（何て騒がしい奴なんだ……）",
+    "ru": "(Ну и шумный парень...)",
+    "en": "(Whew. Can he be any more hyper?)",
+    "ids": [
+      "00e4084e:532"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "どうしたんだ？",
+    "ru": "Что происходит?",
+    "en": "What's going on?",
+    "ids": [
+      "00e4084e:556"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "あ……　いえね、あのお客さんがボールを\r\n打たずに飛んでくるボールを\r\n避けてるんですよ……",
+    "ru": "Видите ли, тот посетитель не отбивает мячи,\r\nа уклоняется от них...",
+    "en": "That guy's not even using a bat... He's just trying to\r\ndodge the balls...",
+    "ids": [
+      "00e4084e:568"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "危ないから止めてくださいって言ってるんですけど、\r\n全然言うことを聞いてくれないんです。\r\n何であんなことしてるんですかねぇ……",
+    "ru": "Говорю, что опасно и надо прекратить,\r\nно совсем не слушается. Зачем он это делает...?",
+    "en": "I'm trying to tell him to stop before he gets himself hurt,\r\nbut he won't listen to me. Why on Earth is he doing that...?",
+    "ids": [
+      "00e4084e:580"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "お客さーん！　危ないから止めてくださーい！",
+    "ru": "Эй, прекратите, пожалуйста! Это опасно!",
+    "en": "Sir! Please, you're going to hurt yourself!",
+    "ids": [
+      "00e4084e:592"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "うるせぇ！　今、集中してるんだ！\r\n黙ってろ！",
+    "ru": "Заткнись! Мешаешь сосредоточиться!",
+    "en": "Shut it! I'm trying to concentrate! Don't distract me!",
+    "ids": [
+      "00e4084e:604"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "はぁ……　見ての通り、\r\n全然聞いてくれないんですよ。\r\n良かったらあなたからも言ってくれませんか？",
+    "ru": "Эх... Как видите, совсем не слушает.\r\nНе могли бы и вы ему сказать?",
+    "en": "Ugh... See? He just won't listen to me. Do you think\r\nyou could convince him?",
+    "ids": [
+      "00e4084e:616"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "（どうするか……）",
+    "ru": "(Что же делать...)",
+    "en": "(I suppose I could, but...)",
+    "ids": [
+      "00e4084e:628",
+      "00e4084e:652"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "お願いします。\r\nあなたからも注意してもらえませんか？",
+    "ru": "Прошу. Можете и вы его предупредить?",
+    "en": "Please. Would you talk to him for me?",
+    "ids": [
+      "00e4084e:640"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "（オレには関係ないな……）",
+    "ru": "(Это меня не касается...)",
+    "en": "(It's really none of my business...)",
+    "ids": [
+      "00e4084e:664"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "（この店にはいつも遊ばせて\r\n　もらっているからな……　助けてやるか……）",
+    "ru": "(Я ведь часто здесь развлекаюсь...\r\nПожалуй, помогу)",
+    "en": "(This place has always been good to me. I should return the\r\nfavor by helping out.)",
+    "ids": [
+      "00e4084e:676"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "オイ、いい加減にしろ。\r\nそろそろ出たらどうだ。\r\n店が迷惑しているだろ。",
+    "ru": "Эй, хватит. Выходи.\r\nТы мешаешь работать.",
+    "en": "Hey, man, how about you give it a rest? You're causing\r\na disturbance.",
+    "ids": [
+      "00e4084e:688"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "……ああ!?\r\n誰だテメェ？",
+    "ru": "Чего?! Ты кто такой?!",
+    "en": "The fuck!? Who the hell are you, anyway!?",
+    "ids": [
+      "00e4084e:700"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "やっと出てきたか。\r\n何をやってたんだ？",
+    "ru": "Наконец-то вышел.\r\nЧто ты там делал?",
+    "en": "At least he finally came out. The hell were you doing in\r\nthere?",
+    "ids": [
+      "00e4084e:772"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "テメェには関係ねぇだろうが！\r\nこっちは金払ってんだ！\r\n何をしようがオレの勝手だろ！",
+    "ru": "Не твоё дело!\r\nЯ деньги заплатил!\r\nЧто хочу, то и делаю!",
+    "en": "None of your business, buddy! I paid to use the cage, so\r\nwhat does it matter how I use it!?",
+    "ids": [
+      "00e4084e:784"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "店に迷惑をかけるなって言ってんだよ。\r\nテメェが馬鹿やったせいで、\r\n怪我でもされたら、店が困るんだよ。",
+    "ru": "Я сказал: не мешай людям работать.\r\nЕсли ты тут покалечишься,\r\nзаведению за это отвечать.",
+    "en": "Your money or not, you're causing a disturbance, and if you\r\nget hurt in there, you'll only make more trouble for these\r\npoor employees.",
+    "ids": [
+      "00e4084e:796"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "ああん!?\r\n誰が怪我するって？",
+    "ru": "А?!\r\nКто тут получит травму?!",
+    "en": "What!? I ain't gonna get hurt!",
+    "ids": [
+      "00e4084e:808"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "テメェだよ。\r\n球が当たったら危ねぇだろうが。\r\n怪我しねぇうちに止めておけ。",
+    "ru": "Ты. Мяч может здорово покалечить.\r\nПрекрати, пока цел.",
+    "en": "You will if one of those fastballs connects with your skull.\r\nGive it a rest before you get knocked senseless.",
+    "ids": [
+      "00e4084e:820"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "テメェ……\r\nグダグダうっせぇんだよ!!",
+    "ru": "Ты...\r\nДа задолбал болтать!",
+    "en": "Hmph... Got quite a mouth on you, don'tcha!?",
+    "ids": [
+      "00e4084e:832"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "やめるように言う",
+    "ru": "Потребовать прекратить",
+    "en": "Tell Him to Stop",
+    "ids": [
+      "00e4084e:856",
+      "00e4084e:880"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "放っておく",
+    "ru": "Не вмешиваться",
+    "en": "Stay Out of It",
+    "ids": [
+      "00e4084e:868",
+      "00e4084e:892"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "お前、神室町でかなり暴れまわってるみたいだな。",
+    "ru": "Слышал, ты в Камурочо немало шуму навёл.",
+    "en": "You've been causing quite a ruckus in Kamurocho, huh?",
+    "ids": [
+      "00e40853:220"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "……何だと？",
+    "ru": "Что?",
+    "en": "Who's asking?",
+    "ids": [
+      "00e40853:232"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "お前が暴れた後は辺り一面ひでぇ有様だ。\r\nビールビンの破片が飛び散り、看板はボコボコ、\r\nゴミ箱もぐちゃぐちゃ……",
+    "ru": "После твоих драк повсюду полный разгром.\r\nОсколки пивных бутылок, разбитые вывески,\r\nсмятые мусорные баки...",
+    "en": "You always leave everything around you a mess. Broken beer\r\nbottles everywhere, destroyed signboards, banged-up\r\ntrashcans...",
+    "ids": [
+      "00e40853:244"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "そこいらにあるもん何でもかんでも武器にして\r\n喧嘩した証拠だ。\r\n全く、ひでぇ事しやがるぜ。",
+    "ru": "Видно, ты в драке хватаешь всё, что под руку\r\nпопадётся. Вот это ты учинил.",
+    "en": "With aftermath like that, you must be a guy who uses\r\neverything he can get his hands on as a weapon.",
+    "ids": [
+      "00e40853:256"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "いくら喧嘩慣れしててもなかなか\r\n出来るもんじゃねぇ。",
+    "ru": "Не всякий бывалый драчун на такое способен.",
+    "en": "I mean, who does stuff like that, right? Not just any\r\ncasual street fighter, that's for sure!",
+    "ids": [
+      "00e40853:268"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "お前……\r\n一体、何者だ？",
+    "ru": "Ты... Кто вообще такой?",
+    "en": "Huh? Who the hell are you, anyway?",
+    "ids": [
+      "00e40853:280"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "忘れたか？　桧山大治だ。\r\n地下闘技場でお前と戦っただろう？",
+    "ru": "Не вспомнил? Дайдзи Хияма.\r\nСражались на Подземной арене, помнишь?",
+    "en": "Don't you remember? The name's Daiji Hiyama. We fought\r\nin the Underground Coliseum, remember?",
+    "ids": [
+      "00e40853:292"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "桧山……　あのプロレスラーか。\r\n何の用だ？\r\n地下闘技場で負けた腹いせにでも来たか？",
+    "ru": "Хияма... Тот рестлер?\r\nЧто тебе нужно? Пришёл отомстить\r\nза поражение на арене?",
+    "en": "Hiyama... Oh, yeah. That pro wrestler, right? What do you\r\nwant? You still pissed about me beating you?",
+    "ids": [
+      "00e40853:304"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "フン。　そんなんじゃねえよ。\r\nなぁ、お前、オレとタッグ組まねぇか？",
+    "ru": "Хм. Нет.\r\nСлушай, не хочешь стать моим напарником?",
+    "en": "Hmph. No! I just wanted to ask you to team up with me\r\nfor a tag match.",
+    "ids": [
+      "00e40853:316"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "何？　タッグだと？",
+    "ru": "Что? Напарником?",
+    "en": "A tag match?",
+    "ids": [
+      "00e40853:328"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "ああ。\r\n地下闘技場のタッグマッチＧＰにオレと出ねぇか？",
+    "ru": "Ага. Выступишь со мной в Гран-при\r\nпарных боёв на Подземной арене?",
+    "en": "That's right, the Tag Match Grand Prix at the Underground\r\nColiseum.",
+    "ids": [
+      "00e40853:340"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "なぜ、オレとタッグを組みたいんだ？",
+    "ru": "Почему я?",
+    "en": "Why me?",
+    "ids": [
+      "00e40853:352"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "……昔の相棒とお前が重なってな。",
+    "ru": "...Ты напоминаешь мне прежнего напарника.",
+    "en": "You remind me of my old partner.",
+    "ids": [
+      "00e40853:364"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "昔の相棒？",
+    "ru": "Бывший?",
+    "en": "Is that right?",
+    "ids": [
+      "00e40853:376"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "オレは昔、前原辰彦ってプロレスラーと\r\nタッグを組んでたんだ。",
+    "ru": "Когда-то выступал в паре\r\nс рестлером Тацухико Маэбарой.",
+    "en": "Yeah. A long time ago I was teamed up with a pro wrestler\r\nnamed Tatsuhiko Maebara.",
+    "ids": [
+      "00e40853:388"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "モンスターブラザーズって言やぁ、結構名の通った\r\nコンビだったんだぜ？",
+    "ru": "Назывались мы «Братья-монстры».\r\nНас тогда многие знали.",
+    "en": "We called ourselves the Monster Brothers. Not a bad name\r\nfor a tag team, eh?",
+    "ids": [
+      "00e40853:400"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "じゃあ、またそいつと組めばいいじゃねぇか。",
+    "ru": "Так почему снова не выступишь с ним?",
+    "en": "So why don't you just team up with him again?",
+    "ids": [
+      "00e40853:412"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "そいつは無理だな。",
+    "ru": "Уже не могу.",
+    "en": "I can't, not anymore.",
+    "ids": [
+      "00e40853:424"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "なぜだ？",
+    "ru": "Почему?",
+    "en": "Why's that?",
+    "ids": [
+      "00e40853:436"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "死んじまったんだよ。\r\nちょうど一年前だ。\r\n癌だとよ。",
+    "ru": "Умер.\r\nРовно год назад.\r\nРак, говорят.",
+    "en": "Because he's dead. Died exactly one year ago. Cancer's\r\na bitch.",
+    "ids": [
+      "00e40853:448"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "癌……",
+    "ru": "Рак...",
+    "en": "Damn... You got that right.",
+    "ids": [
+      "00e40853:460"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "相棒を失って以来、オレはリングから遠ざかった。\r\n一時は引退も考えた……\r\nでも、そんな時、相棒のことを思い出したんだ……",
+    "ru": "После потери напарника я ушёл с ринга.\r\nДаже думал завершить карьеру...\r\nНо потом вспомнил товарища...",
+    "en": "I've stayed away from the ring since his death. I even\r\nthought about retiring... But then I asked myself, what\r\nwould he think about that?",
+    "ids": [
+      "00e40853:472"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "こんな姿のオレを見たら相棒が\r\n悲しむんじゃねぇかってな。",
+    "ru": "Подумал, что он бы огорчился,\r\nувидев меня таким.",
+    "en": "He wouldn't be happy to see me acting like this...",
+    "ids": [
+      "00e40853:484"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "00e40853:496"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "オレは相棒が心配しねぇように、\r\nもう一度元気に戦ってる姿を見せたくて、\r\nリングに戻ることにしたんだ。",
+    "ru": "Я решил вернуться на ринг.\r\nХочу, чтобы он знал: я всё ещё в строю\r\nи дерусь как прежде.",
+    "en": "That's why I decided to head back into the ring once more\r\nand  put up a good fight, so that wherever he is, he'll\r\nlook down at me and be happy.",
+    "ids": [
+      "00e40853:508"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "その矢先、お前の噂を聞いたんだ。\r\n地下闘技場ってとこで、オレの相棒に\r\nそっくりな男が戦っているってな。",
+    "ru": "Тут-то я о тебе и услышал.\r\nГоворили, на Подземной арене дерётся\r\nпарень, вылитый мой напарник.",
+    "en": "That's when I heard about you. Somebody told me that a guy\r\nexactly like my old partner was fighting in the Underground\r\nColiseum.",
+    "ids": [
+      "00e40853:520"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "……何？",
+    "ru": "Что?",
+    "en": "What?",
+    "ids": [
+      "00e40853:532"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "オレは居ても立ってもいられなくなって\r\n地下闘技場に出場することにしたんだ。",
+    "ru": "Не мог усидеть на месте\r\nи записался на Подземную арену.",
+    "en": "I got so excited, I didn't know what to do with myself!\r\nThat's when I decided to go there and fight.",
+    "ids": [
+      "00e40853:544"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "トーナメントに出場してみるといるじゃねぇか\r\nオレの目の前に相棒そっくりの男が……",
+    "ru": "Вышел на турнир и глазам не поверил:\r\nпередо мной будто мой напарник стоит.",
+    "en": "And guess what? I found the guy they were talking about,\r\nright there at the tournament.",
+    "ids": [
+      "00e40853:556"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "オレが……　か？",
+    "ru": "Я...?",
+    "en": "And you're saying that guy was me?",
+    "ids": [
+      "00e40853:568"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "ああ。　その強さ、眼差し……\r\n何より、喧嘩でそこいらの物何でもかんでも\r\n武器にするところなんか特にな。",
+    "ru": "Ага. Сила та же, взгляд тот же…\r\nА главное, ты как и он пускаешь в ход\r\nвсё, что подвернётся.",
+    "en": "That's right. Your technique, and those eyes of yours...\r\nAnd more than anything, the way you use anything around\r\nyou as a weapon.",
+    "ids": [
+      "00e40853:580"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "……自分勝手な頼みかもしれねぇが、\r\n頼む！　オレとタッグを組んでくれ！",
+    "ru": "...Может, эгоистичная просьба,\r\nно прошу! Стань моим напарником!",
+    "en": "I know it's a selfish thing to ask, but please! Be my tag\r\npartner!",
+    "ids": [
+      "00e40853:592"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "相棒に……　オレが元気でやってる姿を\r\n見せてやりたいんだ！\r\nお願いだ！",
+    "ru": "Хочу показать товарищу,\r\nчто всё ещё стою на ногах и сражаюсь!\r\nПожалуйста!",
+    "en": "I want to show my old partner that I haven't given up on\r\nthe ring yet. Please!",
+    "ids": [
+      "00e40853:604"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "……分かった。\r\nいいだろう。",
+    "ru": "Понял. Давай.",
+    "en": "Yeah, sure.",
+    "ids": [
+      "00e40853:628"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "ほ、本当か!?",
+    "ru": "Правда?!",
+    "en": "Really!?",
+    "ids": [
+      "00e40853:640",
+      "00e40853:856"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "ああ。\r\nオレにその前原っていう相棒の代わりが\r\n勤まるか分からねぇがな。",
+    "ru": "Хорошо. Не знаю только, сумею ли\r\nзаменить твоего Маэбару.",
+    "en": "Really. I can't promise I'll be as good as your old partner,\r\nthough.",
+    "ids": [
+      "00e40853:652",
+      "00e40853:868"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "いや、オレが見込んだ男だ。\r\n間違いねぇさ。",
+    "ru": "Я тебя сам выбрал.\r\nНе ошибся.",
+    "en": "Don't worry. You're exactly who I've been looking for.\r\nNo mistake about it.",
+    "ids": [
+      "00e40853:664",
+      "00e40853:880"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "フッ……",
+    "ru": "Хех.",
+    "en": "Heh.",
+    "ids": [
+      "00e40853:676",
+      "00e40853:892",
+      "00e40922:444",
+      "00e40922:732"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "それじゃ、オレは地下闘技場に行って\r\n待ってるぜ。\r\nお前の都合のいいときに来てくれ。",
+    "ru": "Тогда пойду на Подземную арену\r\nи буду ждать.\r\nПриходи, когда удобно.",
+    "en": "I'll head on to the Underground Coliseum, then. I'll be\r\nwaiting for you there! Come on by whenever it's\r\nconvenient for you.",
+    "ids": [
+      "00e40853:688",
+      "00e40853:904"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "ああ。\r\n分かった。",
+    "ru": "Договорились.",
+    "en": "Sounds like a plan.",
+    "ids": [
+      "00e40853:700",
+      "00e40853:916"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "それじゃあな。",
+    "ru": "До встречи.",
+    "en": "See you soon!",
+    "ids": [
+      "00e40853:712",
+      "00e40853:928"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "……ダメだ。",
+    "ru": "Нет.",
+    "en": "No.",
+    "ids": [
+      "00e40853:784"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "なぜだ？",
+    "ru": "...Почему?",
+    "en": "Why not?",
+    "ids": [
+      "00e40853:796"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "お前の気持ちも分かるが、\r\nこっちにだって選ぶ権利はある。\r\nお前、本当に強いのか？",
+    "ru": "Понимаю твои чувства,\r\nно у меня тоже есть право выбора.\r\nТы действительно силён?",
+    "en": "I feel bad for what happened to you, but I've gotta choose\r\nmy partner on my own. Are you really a good fighter\r\nin the ring?",
+    "ids": [
+      "00e40853:808"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "心配いらねぇ。\r\nお前には負けたが、地下闘技場の奴らには\r\nまだまだ負けん。",
+    "ru": "Не переживай.\r\nТебе проиграл, но остальным бойцам\r\nПодземной арены не уступлю.",
+    "en": "Don't you worry about that! I may have lost to you before,\r\nbut I can hold my own against those other coliseum fighters!",
+    "ids": [
+      "00e40853:820"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "絶対にお前の足を\r\n引っ張るようなことはしねぇ。\r\nオレはただ相棒に……",
+    "ru": "Обузой я не стану.\r\nПросто хочу, чтобы мой напарник…",
+    "en": "I promise I won't hold you back. I just want to do this\r\nfor my old friend.",
+    "ids": [
+      "00e40853:832"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "……分かったよ。\r\nそこまで言うなら、タッグを組もう。",
+    "ru": "...Понял.\r\nРаз так просишь, выступим вместе.",
+    "en": "All right, then. If it means that much to you, I'll do it.",
+    "ids": [
+      "00e40853:844"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "やっぱいねぇなぁ。\r\n何でもかんでも武器にする、\r\n熱い喧嘩をする奴はよぉ……",
+    "ru": "Нет, таких больше не найти…\r\nЧтоб в драке хватал всё подряд\r\nи бился с таким азартом…",
+    "en": "*sigh* Where did all those versatile fighters go?\r\nThey weren't afraid to use anything and everything as\r\na weapon...",
+    "ids": [
+      "00e40853:1000"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "やっぱり、あいつみたいな男はそうそうえねぇな。\r\nビールビンで頭かち割って、そこいらの看板で\r\nボコボコに殴る……",
+    "ru": "Таких ещё поискать.\r\nТо голову пивной бутылкой разобьёт,\r\nто вывеской отходит…",
+    "en": "I don't think I'll ever find anyone like him again. Hell,\r\nhe'd break a beer bottle over your head, then beat you\r\nwith a signboard...",
+    "ids": [
+      "00e40853:1012"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "挙句の果てにはゴミ箱まで武器にする。\r\nそんな喧嘩する奴もういねぇのか……",
+    "ru": "Даже мусорный бак пускал в ход.\r\nНеужто больше нет таких бойцов?",
+    "en": "Then he'd finish you off with a trash can! I don't see\r\nanyone who fights like that anymore...",
+    "ids": [
+      "00e40853:1024"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "何を言ってるんだ？",
+    "ru": "Ты о чём?",
+    "en": "What are you talking about?",
+    "ids": [
+      "00e40853:1036"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "あ？　放っておいてくれ。\r\nオレは今忙しいんだよ。",
+    "ru": "А? Оставь меня в покое.\r\nЯ занят сейчас.",
+    "en": "Huh? Just leave me alone. I'm too busy to talk right now.",
+    "ids": [
+      "00e40853:1048"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "まぁ、自慢じゃねぇけど、\r\nオレは喧嘩で負けたことはねぇな。",
+    "ru": "Не хочу хвастаться, но я ещё ни разу не проигрывал драку.",
+    "en": "I don't mean to brag, but I've never lost a fight. Ever!",
+    "ids": [
+      "00e40920:144"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "マジで!?\r\nやっぱ、ノブ君はスゲェな！",
+    "ru": "Серьёзно?!\r\nНобу-кун, ты просто невероятный!",
+    "en": "Really!? That's amazing, Nobu-kun!",
+    "ids": [
+      "00e40920:156"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "昨日、喧嘩した奴なんか窓ガラスぶち破って\r\n血だらけになっちまったからな！\r\nハッハッハッ！",
+    "ru": "Вчера один на меня полез и вылетел\r\nпрямо в окно. Весь в крови был!\r\nХа-ха-ха!",
+    "en": "The punk I was fighting yesterday crashed through a\r\nwindow and got all bloodied up! Hahaha!",
+    "ids": [
+      "00e40920:168"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "もう～、やり過ぎだよ、ノブ君！\r\nでも、そいつもバカだね～。\r\nノブ君に喧嘩売るなんて。",
+    "ru": "Ну-у, перебор, Нобу-кун!\r\nНо тот парень и правда дурак.\r\nРешил нарываться на Нобу-куна!",
+    "en": "Nobu-kun! Now, that's taking things a little too far!\r\nHe should've known not to pick a fight with you, though.",
+    "ids": [
+      "00e40920:180"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "（全く……　何を自慢しているんだか……）",
+    "ru": "(Ну и чем он хвастается...)",
+    "en": "(What the hell is this guy bragging about?)",
+    "ids": [
+      "00e40920:192"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "オイ、お前。",
+    "ru": "Эй, ты.",
+    "en": "Hey, you.",
+    "ids": [
+      "00e40920:204"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "ああ？　誰だお前？",
+    "ru": "А? Ты кто?",
+    "en": "Yeah? Who're you?",
+    "ids": [
+      "00e40920:228"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "今の話、耳に入ってしまったんだが、\r\n喧嘩で負けたことがないというのは本当か？",
+    "ru": "Случайно услышал ваш разговор.\r\nПравда, что ни разу не проиграл драку?",
+    "en": "I just overheard you talking. Is it true you never lost a\r\nfight?",
+    "ids": [
+      "00e40920:240"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "な、何？　な、何でテメェにそんなこと\r\n言わなきゃいけねぇんだよ!?",
+    "ru": "Ч-что? Почему я должен <Italic>тебе</Italic>\r\nоб этом рассказывать?!",
+    "en": "Huh? Why should I have to tell <Italic>you</Italic>!?",
+    "ids": [
+      "00e40920:252"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "本当なのか？　どうなんだ？",
+    "ru": "Так правда или нет?",
+    "en": "Just answer me. Is it true, or isn't it?",
+    "ids": [
+      "00e40920:264"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "い、いや……　その……",
+    "ru": "Н-ну... э-э...",
+    "en": "Well... Um...",
+    "ids": [
+      "00e40920:276"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "テメェ！　誰に口利いてんだぁ!?\r\n<Color:7>ストリートバトル５０戦無敗<Color:Default>のノブ君に\r\n向かって何言ってやがる！",
+    "ru": "Эй! Ты знаешь, с кем говоришь? Нобу-кун\r\n<Color:7>провёл пятьдесят уличных боёв без поражений<Color:Default>!",
+    "en": "Hey, who do you think you're talking to!? This is Nobu-kun,\r\nyou know⑬<Color:7>undefeated in fifty street battles<Color:Default>!",
+    "ids": [
+      "00e40920:288"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "<Color:7>ストリートバトル５０戦無敗<Color:Default>……\r\nオイ、本当なのか？",
+    "ru": "<Color:7>Пятьдесят уличных боёв без поражений<Color:Default>...\r\nЭй, это правда?",
+    "en": "<Color:7>Undefeated in fifty street battles<Color:Default>... Is that really true?",
+    "ids": [
+      "00e40920:300"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "あ、ああ……　ま、まぁな。",
+    "ru": "Д-да... Н-ну, вроде.",
+    "en": "Well, I guess you could say that...",
+    "ids": [
+      "00e40920:312"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "では、ぜひ頼みたいことがある。\r\n地下闘技場というところを知っているか？",
+    "ru": "Тогда у меня к тебе просьба.\r\nТы про Подземную арену слышал?",
+    "en": "In that case, I need your help! Do you know the Underground\r\nColiseum?",
+    "ids": [
+      "00e40920:324"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "ち、地下闘技場……？",
+    "ru": "П-Подземная арена?",
+    "en": "Underground Coliseum?",
+    "ids": [
+      "00e40920:336"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "ああ。\r\nそこに私とタッグを組んで出場してほしいのだ。",
+    "ru": "Да. Хочу, чтобы ты выступил там со мной в парном бою.",
+    "en": "Yeah. I want you to join me for a tag match there.",
+    "ids": [
+      "00e40920:348"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "何それ!?\r\nノブ君にぴったりじゃん！\r\nそんなの余裕だよ！　ね？　ノブ君！",
+    "ru": "Что?! Для Нобу-куна в самый раз!\r\nДа это легко! Правда, Нобу-кун?",
+    "en": "What!? Hey, that's perfect! That oughta be easy for you,\r\nNobu-kun! Right?",
+    "ids": [
+      "00e40920:360"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "あ、ああ……　そ、そうだな……\r\nオレが出ればそんなの優勝間違いなしだな。\r\nハハハハハハ……",
+    "ru": "А-ага... Д-да...\r\nЕсли выступлю, конечно, выиграю. Ха-ха-ха-ха...",
+    "en": "Oh, yeah... Easy! I'd be sure to win something like that!\r\nHaha... hahaha...",
+    "ids": [
+      "00e40920:372"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "そうか、では、出てくれるのだな？",
+    "ru": "Вот как. Тогда выступишь со мной?",
+    "en": "Great! Will you enter with me, then?",
+    "ids": [
+      "00e40920:384"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "当たり前じゃね……",
+    "ru": "Само собой...",
+    "en": "Of course he will!",
+    "ids": [
+      "00e40920:396"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "イヤ！\r\nちょっと、急用を思い出した！\r\n悪いな！　また、今度！　それじゃ！",
+    "ru": "Нет!\r\nВспомнил о срочном деле!\r\nИзвини, в другой раз! Пока!",
+    "en": "Wait a sec! I, uh, just remembered I've got an appointment\r\nto get to! Sorry, maybe next time! Bye!",
+    "ids": [
+      "00e40920:432"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "ちょ、ちょっと待ってよ！\r\nノブく～ん！",
+    "ru": "П-постой!\r\nНобу-кун!",
+    "en": "Wait up, Nobu-kun!",
+    "ids": [
+      "00e40920:444"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "……くそ、また、ダメか。",
+    "ru": "...Чёрт, снова мимо.",
+    "en": "Damn. I'll never find anybody.",
+    "ids": [
+      "00e40920:504"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "（ん？　あの男はどこかで……）",
+    "ru": "(Хм? Где-то я видел этого человека...)",
+    "en": "(Hmm? Haven't I seen that guy before...?)",
+    "ids": [
+      "00e40920:516"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "桐生サン！　こんにちは！",
+    "ru": "Кирю-сан! Привет!",
+    "en": "Kiryu-san! Konichiwa!",
+    "ids": [
+      "00e40922:132"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "誰だ？",
+    "ru": "Ты кто?",
+    "en": "Who're you?",
+    "ids": [
+      "00e40922:144"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "私のこと忘れてしまいましたカ？\r\nマクシム・ソルダドフデス！\r\n地下闘技場で桐生さんと戦いましタ！",
+    "ru": "Забыли? Я Максим Солдадов!\r\nМы с вами дрались на Подземной арене!",
+    "en": "Aw, did you forget about me!? It's me, Maxim Soldadov!\r\nWe fought in the Underground Coliseum!",
+    "ids": [
+      "00e40922:156"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "マクシム……　思い出したぞ。\r\nあのボクサーか。",
+    "ru": "Максим... Вспомнил.\r\nТот боксёр.",
+    "en": "Oh, yeah. Maxim. The boxer, right?",
+    "ids": [
+      "00e40922:168"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "そうデ～ス！\r\n思い出してもらえましたカ！？",
+    "ru": "Да! Вы меня <Italic>вспомнили</Italic>?!",
+    "en": "Yeah! That's me! So you <Italic>do</Italic> remember me!",
+    "ids": [
+      "00e40922:180"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "ああ。\r\nそれで一体何の用だ？",
+    "ru": "Ага.\r\nИ что тебе нужно?",
+    "en": "Yeah. So what do you want?",
+    "ids": [
+      "00e40922:192"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "桐生さんにお願いがありマス。",
+    "ru": "У меня просьба к вам, Кирю-сан.",
+    "en": "I have a favor to ask.",
+    "ids": [
+      "00e40922:204"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "お願い？　何だ？",
+    "ru": "Что такое?",
+    "en": "What is it?",
+    "ids": [
+      "00e40922:216"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "私とタッグを組んで地下闘技場の\r\nタッグマッチＧＰに出場して欲しいのデス。",
+    "ru": "Хочу, чтобы вы выступили со мной\r\nв Гран-при парных боёв на Подземной арене.",
+    "en": "I want you to compete in the Tag Match Grand Prix\r\nin the Underground Coliseum with me.",
+    "ids": [
+      "00e40922:228"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "何？　タッグマッチＧＰだと？",
+    "ru": "Что? Гран-при парных боёв?",
+    "en": "The Tag Match Grand Prix?",
+    "ids": [
+      "00e40922:240"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "ハイ！　そうデス！　タッグマッチＧＰデス！",
+    "ru": "Да, именно! Гран-при парных боёв!",
+    "en": "Yes, exactly! The Tag Match Grand Prix!",
+    "ids": [
+      "00e40922:252"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "なぜ、オレと組みたいと思ったんだ？",
+    "ru": "Почему решил выступить со мной?",
+    "en": "Why me, though?",
+    "ids": [
+      "00e40922:264"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "私は本当の強さというものを求めて\r\nウクライナからやって来ましタ。",
+    "ru": "Я приехал из Украины\r\nв поисках настоящей силы.",
+    "en": "I came from the Ukraine in search of true strength.",
+    "ids": [
+      "00e40922:276"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "地下闘技場で桐生サンと戦ったとき、\r\nそれを感じたのデス。",
+    "ru": "Когда мы с вами дрались на Подземной арене,\r\nя почувствовал эту силу.",
+    "en": "I thought back to the last time we fought and realized\r\nthat you definitely have that strength.",
+    "ids": [
+      "00e40922:288"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "本当の強さ……？",
+    "ru": "Настоящая сила…?",
+    "en": "You really think so...?",
+    "ids": [
+      "00e40922:300"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "そうデス！\r\nただ強いだけではない本当の強さ\r\nというものを桐生サンから感じましタ。",
+    "ru": "Да! Не просто физическая сила,\r\nа <Italic>настоящая</Italic>. Я почувствовал её в вас.",
+    "en": "Yeah! And I'm not talking about just physical strength,\r\neither. I mean <Italic>true</Italic> strength. I saw it in you that day.",
+    "ids": [
+      "00e40922:312"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "……",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "00e40922:324"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "それから桐生サンの強さを学びたい、\r\nそう思うようになりましタ。\r\nそんなときタッグマッチＧＰの開催を知りましタ。",
+    "ru": "С тех пор хочу понять, в чём ваша сила.\r\nКак раз тогда узнал о Гран-при парных боёв.",
+    "en": "I decided that I wanted to learn that strength from you...\r\nThat's when I heard about the Tag Match Grand Prix.",
+    "ids": [
+      "00e40922:336"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "桐生サンとタッグマッチＧＰに出場することが\r\n出来れば、一番近くで桐生サンの戦いを\r\n見ることが出来ル。",
+    "ru": "Если выступим вместе в парном Гран-при,\r\nя увижу, как вы сражаетесь, вблизи.",
+    "en": "If we fight together in the Tag Match Grand Prix, I'll get\r\nto see you fight, right up close!",
+    "ids": [
+      "00e40922:348"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "こんなに素晴らしい舞台は他にない……\r\nそう思ったんデス！",
+    "ru": "Лучшего шанса не найти, вот я и подумал!",
+    "en": "It'd be the perfect opportunity!",
+    "ids": [
+      "00e40922:360"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "お願いします！　桐生サン！\r\n私とタッグマッチＧＰに出場してくだサイ！",
+    "ru": "Прошу, Кирю-сан!\r\nВыступите со мной в Гран-при парных боёв!",
+    "en": "Please, Kiryu-san! Join the Tag Match Grand Prix with me!",
+    "ids": [
+      "00e40922:372"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "分かった。　いいだろう。",
+    "ru": "Согласен.",
+    "en": "Okay. Let's do it.",
+    "ids": [
+      "00e40922:396"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "本当ですカ!?\r\nありがとうございマス！　桐生サン！",
+    "ru": "Правда?!\r\nСпасибо, Кирю-сан!",
+    "en": "Really!? Thank you, Kiryu-san!",
+    "ids": [
+      "00e40922:408"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "ああ。\r\nだが、お前の言う本当の強さってもんは\r\n教えてやれるか分からんぞ？",
+    "ru": "Ага.\r\nНо не знаю, смогу ли научить\r\nтебя этой «настоящей силе».",
+    "en": "Sure, but I don't know if I can teach you this \"true\r\nstrength\" you're talking about.",
+    "ids": [
+      "00e40922:420"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "大丈夫デス！　そういうものは\r\n教えられるのではなく盗むものデス！\r\nそれがジャパニーズスタイルデス！",
+    "ru": "Ничего страшного! Такому не учат,\r\nтакое нужно перенимать самому!\r\nЭто по-японски!",
+    "en": "Don't worry about that! It's not something you can teach.\r\nIt's something I can steal from you! Isn't that the\r\nJapanese way? Heh.",
+    "ids": [
+      "00e40922:432",
+      "00e40922:720"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "イヤ～、私はラッキーネ！\r\n桐生サンみたいな強い人とタッグが組めるなんテ！",
+    "ru": "Ух, повезло мне! Выступать в паре\r\nс таким сильным бойцом, как вы!",
+    "en": "Yay! Lucky me! I can't believe you're going to be my\r\npartner!",
+    "ids": [
+      "00e40922:456",
+      "00e40922:744"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "今、地下闘技場のファイター達はタッグ\r\nパートナーを探していて大変みたいですヨ。",
+    "ru": "Говорят, сейчас бойцы Подземной арены\r\nизо всех сил ищут напарников.",
+    "en": "I heard all the Grand Prix fighters are having trouble\r\nfinding partners.",
+    "ids": [
+      "00e40922:468",
+      "00e40922:756"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "そうなのか。",
+    "ru": "Вот как?",
+    "en": "Is that right?",
+    "ids": [
+      "00e40922:480",
+      "00e40922:768"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "共に戦うパートナーはそうそう見つかる\r\nものではないでしょうからネ。",
+    "ru": "Хорошего напарника\r\nведь не так легко найти.",
+    "en": "I guess it's not that easy to find a good tag partner.",
+    "ids": [
+      "00e40922:492",
+      "00e40922:780"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "そうだな。",
+    "ru": "Это да.",
+    "en": "Guess not.",
+    "ids": [
+      "00e40922:504",
+      "00e40922:792"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "では、私は先に地下闘技場に行ってマス。",
+    "ru": "Тогда я пойду на Подземную арену первым.",
+    "en": "Well, I'm going to head over to the Coliseum.",
+    "ids": [
+      "00e40922:516",
+      "00e40922:804"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "ああ。　分かった。",
+    "ru": "Ладно.",
+    "en": "All right.",
+    "ids": [
+      "00e40922:528",
+      "00e40922:816"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "いつでも来て下さいネ！",
+    "ru": "Приходите в любое время!",
+    "en": "Come on by anytime!",
+    "ids": [
+      "00e40922:540",
+      "00e40922:828"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "どうしてですカ？",
+    "ru": "...Почему?",
+    "en": "Why not?",
+    "ids": [
+      "00e40922:624"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "オレはお前が思っているような男ではない。\r\nきっと、後で後悔することになるぞ？",
+    "ru": "Я не такой, как ты думаешь.\r\nМожешь потом пожалеть.",
+    "en": "I'm not the man you think I am. I think you'd eventually\r\nregret teaming up with me.",
+    "ids": [
+      "00e40922:636"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "いいえ！　そんなコトはありまセン！\r\n私は桐生サンがいいのデス！\r\nどんなコトがあっても後悔はしまセン！",
+    "ru": "Нет! Я хочу выступить именно с вами!\r\nИ не пожалею, что бы ни случилось!",
+    "en": "No, I wouldn't! You're the one I want for my partner.\r\nThere's no way I would ever regret it!",
+    "ids": [
+      "00e40922:648"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "どんな事があっても……　か……",
+    "ru": "Что бы ни случилось...?",
+    "en": "You sure about that?",
+    "ids": [
+      "00e40922:660"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "ハイ！\r\n私の決意は固いデス！\r\nお願いしマス！　桐生サン！",
+    "ru": "Да! Я твёрдо решил. Прошу вас, Кирю-сан!",
+    "en": "Absolutely! I'm determined to fight with you! Please,\r\nKiryu-san!",
+    "ids": [
+      "00e40922:672"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "フ～、分かったよ。",
+    "ru": "Фух... Ладно.",
+    "en": "Ugh... all right.",
+    "ids": [
+      "00e40922:684"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "本当ですカ!?",
+    "ru": "Правда?!",
+    "en": "Really!?",
+    "ids": [
+      "00e40922:696"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "ああ。\r\nだが、お前の言う本当の強さってもんは\r\n教えてやれるか分からんぞ？",
+    "ru": "Ага.\r\nНо не знаю, смогу ли научить тебя\r\nэтой «настоящей силе».",
+    "en": "Yeah, but I don't know if I can teach you this \"true\r\nstrength\" you're talking about.",
+    "ids": [
+      "00e40922:708"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "分かった",
+    "ru": "Ладно",
+    "en": "Sure.",
+    "ids": [
+      "00e40922:900"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "おう。　準備ＯＫだぜ。\r\nいつでも声かけてくれや。",
+    "ru": "Ага, всё готово!\r\nЗови в любое время.",
+    "en": "Okay! I'm all set! Just let me know whenever you're ready,\r\ntoo.",
+    "ids": [
+      "00e40c2b:76"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "そうそう、プロレスやってたときの話で\r\n思い出したことがあるんだ。\r\n何かの役に立つかも知れねぇ。",
+    "ru": "Кстати, вспомнил кое-что из времён рестлинга.\r\nМожет пригодиться.",
+    "en": "Oh, by the way, I remembered something from my pro\r\nwrestling days. Maybe it'll help.",
+    "ids": [
+      "00e40c2b:88"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "客の心を掴むには一方的に勝つだけじゃダメだ。\r\nやられそうになって、そっから逆転する。\r\nコレが一番だぜ！",
+    "ru": "Публику не возьмёшь победой в одну калитку.\r\nЛучше быть на волосок от поражения,\r\nа потом вырвать победу. Вот это зрелище!",
+    "en": "An all-out victory is not the way to the audience's heart.\r\nYou've got to almost lose, and then make a comeback. It\r\nnever fails!",
+    "ids": [
+      "00e40c2b:100",
+      "00e40c2b:232"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "どんなに見た目が良くても\r\n出てきて速攻で負けちまったら\r\n客に何の印象も残らねぇ。",
+    "ru": "Как бы эффектно ты ни выглядел, проиграешь\r\nс ходу ⑬ публика тебя и не запомнит.",
+    "en": "However amazing you may look, if you lose the match\r\nright off the bat, the fans will never remember you.",
+    "ids": [
+      "00e40c2b:112",
+      "00e40c2b:244"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "必殺技を喰らわせりゃ、客の心を掴めるだろうが\r\n逆に相手の必殺技を喰らっちゃダメだろうな。\r\n客の関心はみんな相手の方にいっちまうからな。",
+    "ru": "Особый приём привлечёт внимание публики,\r\nно не попадайся под особый приём противника.\r\nТогда всё внимание уйдёт к нему.",
+    "en": "You may impress the fans with a finishing move, but just\r\nmake sure one isn't used on you! All the attention will go\r\nto your opponent.",
+    "ids": [
+      "00e40c2b:124",
+      "00e40c2b:256"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "また、何か思い出したら話してやるよ。",
+    "ru": "Вспомню ещё что-то ⑬ расскажу.",
+    "en": "I'll let you know if I remember anything else.",
+    "ids": [
+      "00e40c2b:136",
+      "00e40c2b:160",
+      "00e40c2b:184",
+      "00e40c2b:268",
+      "00e40c2b:292",
+      "00e40c2b:316"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "まぁ、逆転しようとして負けちまったら\r\n元も子もねぇけどな。",
+    "ru": "Хотя если при попытке отыграться проиграешь,\r\nвсё окажется напрасно.",
+    "en": "Needless to say, though, if you don't end up winning, all\r\nyour effort will have been in vain.",
+    "ids": [
+      "00e40c2b:148",
+      "00e40c2b:280"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "まずは客の目に長く映るってのが\r\n大事なんだよ。",
+    "ru": "Главное ⑬ подольше оставаться\r\nна виду у публики.",
+    "en": "The first rule of thumb is to keep yourself in front of\r\nthe audience for as long as you can.",
+    "ids": [
+      "00e40c2b:172",
+      "00e40c2b:304"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "おう。　準備ＯＫだぜ。\r\nいつでも声かけてくれや。\r\n客を見るとウズウズしてくるぜ。",
+    "ru": "Ага, я готов!\r\nЗови в любое время.\r\nПри виде зрителей руки чешутся!",
+    "en": "Okay! I'm all set! Just let me know whenever you're ready,\r\ntoo. Just seeing the audience gets me all excited!",
+    "ids": [
+      "00e40c2b:196"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "そう言えば、ここは客の人気が高いと\r\n報酬が増えるらしいな。\r\nプロレスも客の人気は一番大事だったな。",
+    "ru": "Здесь за популярность у публики повышают\r\nнаграду. В рестлинге зрители тоже были\r\nсамым главным.",
+    "en": "By the way, the more popular you are with the audience here,\r\nthe higher your reward. Popularity was all-important in\r\npro wrestling, too.",
+    "ids": [
+      "00e40c2b:208"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "そうだ、これはプロレスやってたときの\r\n経験なんだがよ。",
+    "ru": "Вот совет из моего опыта рестлера.",
+    "en": "Oh, yeah. Here's some advice from this old pro wrestler.",
+    "ids": [
+      "00e40c2b:220"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "ハ～イ！　桐生サン！\r\nお元気ですカ～？\r\n私は元気デ～ス！",
+    "ru": "Привет, Кирю-сан!\r\nКак дела?\r\nУ меня всё отлично!",
+    "en": "Hi, Kiryu-san! How are you doing? I'm just great, myself!",
+    "ids": [
+      "00e40c2c:76",
+      "00e40c2c:172"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "そうそう桐生サンに\r\nいいコト教えてあげマス！",
+    "ru": "Кстати, Кирю-сан,\r\nрасскажу кое-что хорошее!",
+    "en": "Oh! I have some special advice for you...",
+    "ids": [
+      "00e40c2c:88"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "ボクシングもそうですがやはりダウンを\r\n奪うのはお客サン一番喜びマス！",
+    "ru": "Как и в боксе, зал больше всего любит,\r\nкогда соперник в нокдауне.",
+    "en": "From my experience as a boxer, I know the crowd loves it\r\nwhen you knock your opponent down.",
+    "ids": [
+      "00e40c2c:100",
+      "00e40c2c:208"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "桐生サンみたいな強い人が簡単に\r\n相手に投げられたらイメージダウンデス！",
+    "ru": "Если соперник легко бросит вас,\r\nКирю-сан, это ударит по вашей репутации!",
+    "en": "If somebody as strong as you was just thrown down, he'd\r\nlose popularity with the crowd pretty fast.",
+    "ids": [
+      "00e40c2c:112",
+      "00e40c2c:220"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "お客サン、桐生サンのこと\r\n興味なくなってしまいマス！\r\nだから、簡単に投げられてはダメですヨ！",
+    "ru": "Публика потеряет к вам интерес!\r\nНе давайте так легко себя бросить!",
+    "en": "So don't succumb to any simple throws, or the audience will\r\nlose all interest in you!",
+    "ids": [
+      "00e40c2c:124",
+      "00e40c2c:232"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "他にもいい情報が\r\nあったら教えてあげマス！",
+    "ru": "Если узнаю ещё что-нибудь полезное,\r\nрасскажу!",
+    "en": "I'll let you know if I remember any other good tips.",
+    "ids": [
+      "00e40c2c:136",
+      "00e40c2c:160",
+      "00e40c2c:244",
+      "00e40c2c:268"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "だから桐生サンもいっぱいダウンを奪って\r\nいっぱいお客サンを喜ばせてあげまショウ！",
+    "ru": "Почаще отправляйте соперника в нокдаун,\r\nКирю-сан. Публика будет довольна!",
+    "en": "So you should try to knock him down as much as possible to\r\nplease the crowd!",
+    "ids": [
+      "00e40c2c:148",
+      "00e40c2c:256"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "そうダ！\r\nここはお客サンの人気があれば\r\nハッピーになれるみたいデス！",
+    "ru": "Кстати! Здесь любовь публики\r\nмного чего даёт!",
+    "en": "By the way, at the Underground Coliseum, if you gain\r\npopularity with the crowd, good things will happen!",
+    "ids": [
+      "00e40c2c:184"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "そこで私、桐生サンにいいこと教えてあげマス！",
+    "ru": "Вот я и решил поделиться советом, Кирю-сан!",
+    "en": "And I'm going to give you tips on how to do it!",
+    "ids": [
+      "00e40c2c:196"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "おう。　調子はどうだ？\r\n私はいつでも出場できるぞ？",
+    "ru": "Ага. Как сам?\r\nЯ в любое время готов выступать!",
+    "en": "Hey, how are you feeling? You know I'm ready to fight any\r\ntime, right?",
+    "ids": [
+      "00e40c2d:76"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "そうだ、いいことを教えてやろう。",
+    "ru": "Вот, расскажу кое-что полезное.",
+    "en": "Oh, by the way, let me give you some good info...",
+    "ids": [
+      "00e40c2d:88"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "たまたま観戦した試合で相手の攻撃を一撃も\r\n受けずに勝利を収めた奴がいたんだ。",
+    "ru": "Видел бой, где один парень выиграл,\r\nне пропустив ни удара.",
+    "en": "I saw a guy win a fight once without ever being hit once.",
+    "ids": [
+      "00e40c2d:100",
+      "00e40c2d:220"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "これは単純なことかもしれないが、\r\nやはり相手の攻撃を受けてダウンしてしまうのは\r\n良くないだろうな。",
+    "ru": "Уж это понятно: не стоит позволять\r\nсопернику отправить тебя в нокдаун.",
+    "en": "This might sound obvious, but it just doesn't look good if\r\nyou get knocked down by an opponent's attack.",
+    "ids": [
+      "00e40c2d:112",
+      "00e40c2d:232"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "客の関心は一気に相手にいってしまうし、\r\n試合の流れも完全に相手ペースになる。",
+    "ru": "Всё внимание публики тут же перейдёт к нему,\r\nда и инициатива будет уже на его стороне.",
+    "en": "The crowd's interest will instantly shift to your opponent,\r\nand the momentum will start flowing in his favor, too.",
+    "ids": [
+      "00e40c2d:124",
+      "00e40c2d:244"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "ダウン狙いの大振りな攻撃はしっかりと防ぐ。\r\n基本だが、大切なことだ。",
+    "ru": "Защищайся от размашистых атак, которыми\r\nтебя хотят сбить с ног. Это важная основа.",
+    "en": "So avoid big, swinging punches meant to knock you down.\r\nSounds basic, I know, but it's key.",
+    "ids": [
+      "00e40c2d:136",
+      "00e40c2d:256"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "また、何かあれば話してやるよ。",
+    "ru": "Если узнаю ещё что-нибудь, расскажу.",
+    "en": "I'll let you know if anything else comes up.",
+    "ids": [
+      "00e40c2d:148",
+      "00e40c2d:184",
+      "00e40c2d:268",
+      "00e40c2d:304"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "目の肥えた地下闘技場の客も\r\nスゴい驚き様だったぞ。",
+    "ru": "Даже бывалые зрители Подземной арены\r\nоторопели.",
+    "en": "It wasn't the first time the crowd had seen a good fighter,\r\nbut, man, were they surprised!",
+    "ids": [
+      "00e40c2d:160",
+      "00e40c2d:280"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "あれぐらいのインパクトがあれば客の心も\r\nしっかりと掴めるだろうな。",
+    "ru": "Таким эффектным боем можно точно\r\nзавоевать публику.",
+    "en": "If you always fight with impact like that, you're sure to\r\nbuild up your popularity.",
+    "ids": [
+      "00e40c2d:172",
+      "00e40c2d:292"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "おう。　調子はどうだ？\r\n私はいつでも大丈夫だ。\r\n共に勝利の喜びを分かち合おう。",
+    "ru": "Здорово. Как сам? Я готов в любой момент.\r\nВместе отпразднуем победу!",
+    "en": "Hey, how are you feeling? You know I'm always ready to\r\nfight. Let's win this thing together!",
+    "ids": [
+      "00e40c2d:196"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "そうだ、ここは客の人気が高い方が\r\n得をするらしいな。\r\n一ついいことを教えてやろう。",
+    "ru": "Кстати, здесь выгодно пользоваться\r\nпопулярностью у зрителей. Подскажу кое-что.",
+    "en": "By the way, the more popular you are with the crowd here,\r\nthe better off you'll be. Let me give you a tip...",
+    "ids": [
+      "00e40c2d:208"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "よう！　調子はどうだ？\r\nオレはいつでも準備ＯＫだぜ。",
+    "ru": "Здорово! Как сам?\r\nЯ в любое время готов!",
+    "en": "Yo! How's your condition? You know I'm always ready!",
+    "ids": [
+      "00e40c2e:76",
+      "00e40c2e:196"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "そうそう、例の地下闘技場の常連に聞いたんだけどよ。",
+    "ru": "Тут один завсегдатай арены рассказал…",
+    "en": "Oh, hey. I got some good info from a Coliseum regular...",
+    "ids": [
+      "00e40c2e:88"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "相手を担いで投げ飛ばしたりなんかしたら\r\n客席はスゲェ盛り上がりらしいぜ。\r\nこれって人気出るきっかけなんじゃねか？",
+    "ru": "Когда подхватываешь соперника и бросаешь,\r\nзал в восторге. Вот как можно\r\nзаработать популярность!",
+    "en": "Picking up your opponent and throwing him apparently\r\nmakes the crowd go crazy! It may be a chance to boost\r\nyour popularity!",
+    "ids": [
+      "00e40c2e:100",
+      "00e40c2e:220"
+    ]
+  },
+  {
+    "i": 278,
+    "ja": "相手がまだ余裕なのにあっさり負けちまったら\r\nそいつのイメージはかなり悪くなるなしいぜ？",
+    "ru": "Если соперник ещё полон сил, а ты уже\r\nпроиграл, считай, репутация подмочена.",
+    "en": "I hear that if you lose without putting up much of a fight,\r\nit'll really damage your reputation.",
+    "ids": [
+      "00e40c2e:112",
+      "00e40c2e:232"
+    ]
+  },
+  {
+    "i": 279,
+    "ja": "タッグマッチのときは一緒に戦っている奴との\r\nコンビネーションも重要みたいだぜ。",
+    "ru": "В парном бою важно сработаться\r\nс напарником.",
+    "en": "In tag matches, it seems pretty important to use\r\ncombinations with your tag partner.",
+    "ids": [
+      "00e40c2e:124",
+      "00e40c2e:244"
+    ]
+  },
+  {
+    "i": 280,
+    "ja": "二人で協力して必殺技を出したりしたら\r\n客の注目を一気に集められるだろうな。",
+    "ru": "Если вдвоём провести особый приём,\r\nвсе зрители сразу обратят внимание!",
+    "en": "I bet working together to execute a finishing move would\r\nreally grab the crowd's attention!",
+    "ids": [
+      "00e40c2e:136",
+      "00e40c2e:256"
+    ]
+  },
+  {
+    "i": 281,
+    "ja": "また、何か聞いたら教えてやるよ。",
+    "ru": "Узнаю что-нибудь ещё ⑬ расскажу.",
+    "en": "I'll tell you if I hear anything else.",
+    "ids": [
+      "00e40c2e:148",
+      "00e40c2e:184",
+      "00e40c2e:268",
+      "00e40c2e:304"
+    ]
+  },
+  {
+    "i": 282,
+    "ja": "試してみなよ。\r\nまた、何か聞いたら教えてやるよ。",
+    "ru": "Попробуй.\r\nУслышу ещё что-то ⑬ сообщу.",
+    "en": "You really ought to try it. I'll tell you if I hear\r\nanything else.",
+    "ids": [
+      "00e40c2e:160",
+      "00e40c2e:280"
+    ]
+  },
+  {
+    "i": 283,
+    "ja": "負けるにしても、最後まで食い下がった方が\r\nいいってことだな。",
+    "ru": "Даже если проигрываешь, стой до конца.",
+    "en": "Even if you end up losing, you should still always fight\r\nit out to the very end.",
+    "ids": [
+      "00e40c2e:172"
+    ]
+  },
+  {
+    "i": 284,
+    "ja": "そう言えば、地下闘技場の常連に聞いたんだけどよ。\r\nここは客からの人気によって報酬が増えるらしいな。\r\nでな。　そいつが言ってたんだけどよ。",
+    "ru": "Кстати, слышал от завсегдатая Подземной арены,\r\nчто от популярности зависит награда за бой.\r\nИ ещё кое-что он сказал.",
+    "en": "Oh, hey. I got some good info from a Coliseum regular...\r\nYour fight money goes up with your popularity. And I heard\r\nanother thing, too...",
+    "ids": [
+      "00e40c2e:208"
+    ]
+  },
+  {
+    "i": 285,
+    "ja": "負けるにしても、最後まで食い下がった方が\r\nいいってことだな。",
+    "ru": "Даже если проигрываешь, стой до конца.",
+    "en": "Even if you end up losing, you should still always fight it\r\nout to the very end.",
+    "ids": [
+      "00e40c2e:292"
+    ]
+  },
+  {
+    "i": 286,
+    "ja": "おう！　桐生さん！\r\nまた、いいこと教えてやるよ！",
+    "ru": "О, Кирю-сан!\r\nЕщё кое-что расскажу!",
+    "en": "Oh, hey, Kiryu-san! I got some more info for you!",
+    "ids": [
+      "00e40c2f:76"
+    ]
+  },
+  {
+    "i": 287,
+    "ja": "やっぱ必殺技みたいな派手な技を\r\n客は見たいらしいぜ。\r\n必殺技が決まったら盛り上がるもんな！",
+    "ru": "Публика хочет зрелищных приёмов.\r\nПроведёшь коронный ⑬ весь зал загудит!",
+    "en": "Everybody apparently wants to see really fancy moves⑬\r\nlike finishing moves. Finishing moves are sure to get\r\nthe crowd goin'!",
+    "ids": [
+      "00e40c2f:88"
+    ]
+  },
+  {
+    "i": 288,
+    "ja": "やっぱ、客の人気を得るためには\r\n魅せる戦いが重要だ。",
+    "ru": "Хочешь, чтобы зал болел за тебя?\r\nПокажи зрелищный бой.",
+    "en": "It's important to make the fight entertaining if you want to\r\nbe a hit with the crowd.",
+    "ids": [
+      "00e40c2f:100"
+    ]
+  },
+  {
+    "i": 289,
+    "ja": "ここに出てる奴らはみんな毎日\r\nハンパじゃないトレーニングを積んでるらいいぜ。\r\nある日、突然強くなって現れるかもしれねぇ。",
+    "ru": "Говорят, здешние бойцы пашут на тренировках\r\nкаждый день. В один прекрасный день\r\nкто-нибудь объявится куда сильнее.",
+    "en": "All the fighters here train like crazy every single day.\r\nSomebody you fought before could come back another\r\ntime a whole new person.",
+    "ids": [
+      "00e40c2f:112",
+      "00e40c2f:232"
+    ]
+  },
+  {
+    "i": 290,
+    "ja": "だから、勝ったことがある奴だからって\r\nナメてると痛い目に合わせれるぜ。",
+    "ru": "Если уже побеждал кого-то, не списывай\r\nего со счетов. Иначе сам получишь!",
+    "en": "So you better not underestimate anybody, and that goes for\r\nfighters you've beaten before.",
+    "ids": [
+      "00e40c2f:124"
+    ]
+  },
+  {
+    "i": 291,
+    "ja": "また、何か分かったら教えやるよ。",
+    "ru": "Узнаю что-нибудь ещё ⑬ расскажу.",
+    "en": "I'll tell you if I get any more info.",
+    "ids": [
+      "00e40c2f:136",
+      "00e40c2f:148",
+      "00e40c2f:172",
+      "00e40c2f:256",
+      "00e40c2f:292",
+      "00e40c2f:340"
+    ]
+  },
+  {
+    "i": 292,
+    "ja": "派手な技を決めるのもいいけど、相手を\r\n挑発するってのも格好良いんじゃねぇか？\r\nまぁ、やり過ぎるのもどうかと思うけどな。",
+    "ru": "Коронные приёмы ⑬ здорово. Но и подразнить\r\nсоперника бывает эффектно.\r\nГлавное, не переборщить.",
+    "en": "Fancy moves are great and all, but it's cool to taunt your\r\nopponent, too. But just remember. Too much taunting\r\nisn't good, either.",
+    "ids": [
+      "00e40c2f:160",
+      "00e40c2f:328"
+    ]
+  },
+  {
+    "i": 293,
+    "ja": "おう！　桐生さん！\r\nここはホント、面白れぇとこだな！\r\n紹介してもらって、マジ良かったよ。",
+    "ru": "О, Кирю-сан! Вот это местечко!\r\nЗдорово, что ты меня сюда привёл.",
+    "en": "Oh hey, Kiryu-san! This place is great, isn't it? Thanks a\r\nmillion for tellin' me about it!",
+    "ids": [
+      "00e40c2f:184"
+    ]
+  },
+  {
+    "i": 294,
+    "ja": "お礼と言っちゃ何だけど、\r\nいいこと教えてやるよ。",
+    "ru": "В благодарность поделюсь кое-чем полезным.",
+    "en": "I'm not sure if this qualifies as a thank-you present,\r\nbut I have some good info for you.",
+    "ids": [
+      "00e40c2f:196"
+    ]
+  },
+  {
+    "i": 295,
+    "ja": "ここは客の人気を得ると色々いいことが\r\nあるみたいなんだ。",
+    "ru": "Слышал, если здесь стать популярным у публики,\r\nполучишь много преимуществ.",
+    "en": "Good things will happen to you if you gain popularity\r\nwith the crowd here.",
+    "ids": [
+      "00e40c2f:208",
+      "00e40c2f:220"
+    ]
+  },
+  {
+    "i": 296,
+    "ja": "だから、勝ったことがある奴だからって\r\nナメてると痛い目にあわせれるぜ。",
+    "ru": "Если уже побеждал кого-то, не списывай\r\nего со счетов. Иначе сам получишь!",
+    "en": "So you better not underestimate anybody, and that goes for\r\nfighters you've beaten before.",
+    "ids": [
+      "00e40c2f:244"
+    ]
+  },
+  {
+    "i": 297,
+    "ja": "それで、どうやったら人気を得ることが\r\n出来るか調べてみたんだ。",
+    "ru": "Вот и разузнал, как\r\nповысить популярность.",
+    "en": "So I did some research on how to get more popular.",
+    "ids": [
+      "00e40c2f:268",
+      "00e40c2f:304"
+    ]
+  },
+  {
+    "i": 298,
+    "ja": "で、やっぱ必殺技みたいな派手な技を\r\n客は見たいらしいぜ。\r\n必殺技が決まったら盛り上がるもんな！",
+    "ru": "Публика любит зрелищные приёмы.\r\nПроведёшь коронный ⑬ весь зал загудит!",
+    "en": "Everybody apparently wants to see really fancy moves⑬\r\nlike finishing moves. Finishing moves are sure to get\r\nthe crowd goin'!",
+    "ids": [
+      "00e40c2f:280"
+    ]
+  },
+  {
+    "i": 299,
+    "ja": "で、やっぱ、客の人気を得るためには\r\n魅せる戦いが重要だ。",
+    "ru": "Хочешь, чтобы зал болел за тебя?\r\nПокажи зрелищный бой.",
+    "en": "It's important to make the fight entertaining if you want to\r\nbe a hit with the crowd.",
+    "ids": [
+      "00e40c2f:316"
+    ]
+  }
+]

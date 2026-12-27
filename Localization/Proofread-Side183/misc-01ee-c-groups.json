@@ -1,0 +1,1787 @@
+[
+  {
+    "i": 0,
+    "ja": "おじさん、遅いよー。\r\n待ちくたびれちゃった。",
+    "ru": "Ну и долго же ты, дядя Кадзу!\nЯ уже ждать устала...",
+    "en": "What took you so long, Uncle Kaz? I was getting tired of waiting...",
+    "ids": [
+      "01ee010c:396"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "兄貴……　遅いッスよぉ。\r\n早く行きましょう。",
+    "ru": "Чего так долго, аники? Пошли уже.",
+    "en": "The hell took so long, Aniki? Let's get movin'.",
+    "ids": [
+      "01ee010c:408"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "叔父貴、先を急ぎましょう。",
+    "ru": "Дядюшка, поспешим.",
+    "en": "Let's get going, sir.",
+    "ids": [
+      "01ee010c:420"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "おじさん、遅いよ……\r\n早く帰ろう！",
+    "ru": "Дядя Кадзу, ты так долго... Пойдём домой!",
+    "en": "Uncle Kaz, can we just go home already?",
+    "ids": [
+      "01ee010c:432"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "おじさん、遅い！\r\n早くアサガオに戻ろう！",
+    "ru": "Дядя Кадзу, ну где ты! Скорее во «Вьюнок»!",
+    "en": "C'mon, Uncle Kaz! I wanna go home!",
+    "ids": [
+      "01ee010c:444"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "おじさん、このお店に入るの？",
+    "ru": "Ты... туда пойдёшь, дядя Кадзу?",
+    "en": "Are you... going in there, Uncle Kaz?",
+    "ids": [
+      "01ee010c:480"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "（遥が一緒だが、どうする…！？）",
+    "ru": "(Харука со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Haruka was with me! What now!?)",
+    "ids": [
+      "01ee010c:492"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "あぁ。\r\nすまないがここで待っていてくれ。",
+    "ru": "Да. Извини, подожди здесь.",
+    "en": "Yeah. Sorry, but I need you to wait out here.",
+    "ids": [
+      "01ee010c:504"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "…分かった。　私、ここで待ってるね。\r\nいってらっしゃい。",
+    "ru": "Ладно. Подожду тебя здесь, дядя Кадзу.",
+    "en": "...Okay. Have fun, Uncle Kaz.",
+    "ids": [
+      "01ee010c:516"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "いや、やめておくよ。",
+    "ru": "Нет, не буду.",
+    "en": "Nah, it can wait.",
+    "ids": [
+      "01ee010c:528"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "いいの？　私の事だったら\r\n気にしないでいいよ？",
+    "ru": "Не думай обо мне.",
+    "en": "Really? I don't mind.",
+    "ids": [
+      "01ee010c:540"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "兄貴、ココ入るんっすか？",
+    "ru": "Аники, туда пойдём?",
+    "en": "We, uh... goin' in, Aniki?",
+    "ids": [
+      "01ee010c:552"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "（力也が一緒だが、どうする…！？）",
+    "ru": "(Рикия со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Rikiya was with me! What now!?)",
+    "ids": [
+      "01ee010c:564"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "あぁ。\r\nお前もくるか？",
+    "ru": "Да. Пойдёшь со мной?",
+    "en": "Yeah. You want to come with?",
+    "ids": [
+      "01ee010c:576"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "いや～……　今は気分じゃないんでいいッス。\r\n俺、ここで待ってますんで。",
+    "ru": "Нет, сейчас не хочется.\r\nЯ подожду здесь.",
+    "en": "Nah, I'm not really in the mood. I'll be chillin' out here\r\nwhen you're done, though. Later, Aniki.",
+    "ids": [
+      "01ee010c:588"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "いや、やめておくよ。",
+    "ru": "Нет, не буду.",
+    "en": "No, I'm okay.",
+    "ids": [
+      "01ee010c:600"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "あれ？　行かないんッスか？",
+    "ru": "А? Передумал?",
+    "en": "Huh? Changed your mind?",
+    "ids": [
+      "01ee010c:612"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "あ、叔父貴、\r\nこの店に入るんッスか？",
+    "ru": "А, дядюшка,\r\nв этот магазин заходите?",
+    "en": "You goin' in there, sir?",
+    "ids": [
+      "01ee010c:624"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "（幹夫が一緒だが、どうする…！？）",
+    "ru": "(Микио со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Mikio was with me! What now!?)",
+    "ids": [
+      "01ee010c:636"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "あぁ。\r\nお前も、一緒に来るか？",
+    "ru": "Да. Ты тоже пойдёшь?",
+    "en": "Naturally. Do you want to join me?",
+    "ids": [
+      "01ee010c:648"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "いえ、俺は遠慮しときます……。",
+    "ru": "Э-э... Нет, воздержусь.",
+    "en": "Uh... Thanks, but no thanks.",
+    "ids": [
+      "01ee010c:660"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "いや、やめておく。",
+    "ru": "Нет, спасибо.",
+    "en": "No, I'm okay.",
+    "ids": [
+      "01ee010c:672",
+      "01ee010c:744"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "あれ？　行かないんですか？\r\n遠慮しなくてもいいのに。",
+    "ru": "Не пойдёте? Не стесняйтесь из-за меня.",
+    "en": "Huh? Don't go changin' your plans on account of me, sir.",
+    "ids": [
+      "01ee010c:684"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "おじさん、このお店に入るの？",
+    "ru": "Дядя Кадзу, зайдёшь в этот магазин?",
+    "en": "Are you going in there, Uncle Kaz?",
+    "ids": [
+      "01ee010c:696"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "（綾子が一緒だが、どうする…！？）",
+    "ru": "(Аяко же со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Ayako was with me! What now!?)",
+    "ids": [
+      "01ee010c:708"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "あぁ。\r\n悪いが、ここでちょっと待っててくれ。",
+    "ru": "Да. Извини, подожди немного здесь.",
+    "en": "Yeah. Think you can wait here for me?",
+    "ids": [
+      "01ee010c:720"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "うん。　分かった。\r\n早く戻ってきてね。",
+    "ru": "Угу, хорошо. Только быстрее возвращайся!",
+    "en": "...Okay, but don't take too long!",
+    "ids": [
+      "01ee010c:732"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "いいの？　私の事だったら\r\n気にしなくていいのに。",
+    "ru": "Точно? Если из-за меня, то не переживай.",
+    "en": "Are you sure? I don't mind, if that's what you're worried\r\nabout.",
+    "ids": [
+      "01ee010c:756"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "おじさん、この店に入るの？\r\n寄り道してる場合じゃないよ！",
+    "ru": "Ты в этот магазин, дядя Кадзу?\r\nНе время заходить куда попало!",
+    "en": "You're going in there, Uncle Kaz!? C'mon, we don't have\r\ntime for that kinda stuff right now!",
+    "ids": [
+      "01ee010c:768"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "（太一が一緒だが、どうする…！？）",
+    "ru": "(Таити со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Taichi was with me! What now!?)",
+    "ids": [
+      "01ee010c:780"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "ああ、太一はここで待っていてくれ。",
+    "ru": "Да, Таити, подожди здесь.",
+    "en": "Sorry, Taichi. I won't be long.",
+    "ids": [
+      "01ee010c:792"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "ええー！？　ちょっとおじさん、急いでよ！\r\nアサガオが大変なんだから！！",
+    "ru": "Что-о?! Дядя Кадзу, поторопись!\r\nВо «Вьюнке» беда!",
+    "en": "Huh!? But Morning Glory's in trouble, Uncle Kaz! C'mon!",
+    "ids": [
+      "01ee010c:804"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "（今は寄り道している場合じゃないな……）",
+    "ru": "(Сейчас и правда не время отвлекаться...)",
+    "en": "(He's right. Now's not the time for this.)",
+    "ids": [
+      "01ee010c:816"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "入店する",
+    "ru": "Всё равно войти",
+    "en": "Go In Anyway",
+    "ids": [
+      "01ee010c:876",
+      "01ee010c:900",
+      "01ee010c:924",
+      "01ee010c:948",
+      "01ee010c:972"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "あきらめる",
+    "ru": "Отказаться",
+    "en": "Forget It",
+    "ids": [
+      "01ee010c:888",
+      "01ee010c:912",
+      "01ee010c:936",
+      "01ee010c:960",
+      "01ee010c:984"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "（もうここに用は無いな……）",
+    "ru": "(Мне здесь больше нечего делать...)",
+    "en": "(Nothing keeping me here now.)",
+    "ids": [
+      "01ee010d:212"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "（キャバ嬢候補をスカウトして来なければ……）",
+    "ru": "(Надо найти кандидаток на работу хостес...)",
+    "en": "(Gotta scout some girls for the club...)",
+    "ids": [
+      "01ee010d:224"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "（今は寄り道している場合では無いな……）",
+    "ru": "(Не время отвлекаться...)",
+    "en": "(Now's not the time for this.)",
+    "ids": [
+      "01ee010d:236",
+      "01ee010d:248"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "（まだ店内の調査をしていないな……）",
+    "ru": "(Ещё не осмотрел заведение...)",
+    "en": "(Whoops, haven't scoped out the club yet...)",
+    "ids": [
+      "01ee010f:284"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "（雑誌が並んでいる。\r\n　何か見てみるか……）",
+    "ru": "(Тут журналы. Может, полистать?)",
+    "en": "(Lots of magazines here. Wonder if there's anything interesting...)",
+    "ids": [
+      "01ee0115:216",
+      "01ee0116:200",
+      "01ee011a:200",
+      "01ee011b:200"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "（やめておくか……）",
+    "ru": "(Может, позже...)",
+    "en": "(Maybe later...)",
+    "ids": [
+      "01ee0115:228",
+      "01ee0116:212"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "（週刊の漫画雑誌だ。\r\n　続きが気になるな……）",
+    "ru": "(Еженедельник с мангой.\r\nИнтересно, что будет дальше...)",
+    "en": "(This weekly manga magazine gets kids hooked so bad they can barely wait for the next issue.)",
+    "ids": [
+      "01ee0115:252",
+      "01ee0116:236",
+      "01ee011a:236",
+      "01ee011b:236"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "（週刊の写真週刊誌だ。\r\n　スクープ記事に定評がある。）",
+    "ru": "(Еженедельник с фотографиями.\r\nСлавится сенсационными материалами)",
+    "en": "(This one's a weekly photo magazine. It's got a reputation for publishing news scoops.)",
+    "ids": [
+      "01ee0115:288",
+      "01ee0116:272",
+      "01ee011a:272",
+      "01ee011b:272"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "（隔週刊の情報誌だ。\r\n　街の流行情報が満載だ。）",
+    "ru": "(Журнал выходит раз в две недели.\r\nПолно сведений о городской моде)",
+    "en": "(I've heard of this biweekly magazine. It's packed with information on urban trends.)",
+    "ids": [
+      "01ee0115:324",
+      "01ee0116:308",
+      "01ee011a:308",
+      "01ee011b:308"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "（月刊の情報誌だ。\r\n　大人の役に立つ情報が満載だ。）",
+    "ru": "(Ежемесячный журнал, полный полезной информации для взрослых)",
+    "en": "(This one's a monthly magazine loaded with useful information for adults.)",
+    "ids": [
+      "01ee0115:360",
+      "01ee0116:344",
+      "01ee011a:344",
+      "01ee011b:344"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "（月刊のファッション誌だ。\r\n　ＯＬや女子大生がターゲットだ。）",
+    "ru": "(Ежемесячный журнал мод для офисных\r\nработниц и студенток)",
+    "en": "(A monthly fashion magazine... Looks like it's for college girls and female office workers.)",
+    "ids": [
+      "01ee0115:396",
+      "01ee0116:380",
+      "01ee011a:380",
+      "01ee011b:380"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "（月刊の女性誌だ。\r\n　豊かなライフスタイルの提案がテーマだ。）",
+    "ru": "(Женский ежемесячник о красивой жизни)",
+    "en": "(Looks like a monthly lifestyle magazine targeting women.)",
+    "ids": [
+      "01ee0115:432",
+      "01ee0116:416",
+      "01ee011a:416",
+      "01ee011b:416"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "（月刊のニュース誌だ。\r\n　世界が日本をどう見ているかを伝えてくれる。）",
+    "ru": "(Ежемесячный новостной журнал.\r\nРассказывает, как мир видит Японию)",
+    "en": "(This monthly news magazine covers Japan from a global perspective.)",
+    "ids": [
+      "01ee0115:468",
+      "01ee0116:452",
+      "01ee011a:452",
+      "01ee011b:452"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "（週刊のコミック誌だ。\r\n　幅広い年齢層に支持されているそうだ。）",
+    "ru": "(Еженедельник с мангой.\r\nГоворят, его любят читатели всех возрастов)",
+    "en": "(This one's a weekly comic magazine. Looks like it targets a broad range of age groups.)",
+    "ids": [
+      "01ee0115:504",
+      "01ee0116:488",
+      "01ee011a:488",
+      "01ee011b:488"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "モーニング",
+    "ru": "Журнал «Morning»",
+    "en": "Morning",
+    "ids": [
+      "01ee0115:528",
+      "01ee0116:512",
+      "01ee011a:512",
+      "01ee011b:512"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "ヤングマガジン",
+    "ru": "Журнал «Young Magazine»",
+    "en": "Young Magazine",
+    "ids": [
+      "01ee0115:540",
+      "01ee0116:524"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "ＦＲＩＤＡＹ",
+    "ru": "Журнал «FRIDAY»",
+    "en": "FRIDAY",
+    "ids": [
+      "01ee0115:552",
+      "01ee0116:536"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "東京１週間",
+    "ru": "«Токио Исюкан»",
+    "en": "Tokyo Ishukan",
+    "ids": [
+      "01ee0115:564"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "おとなの週末",
+    "ru": "Журнал «Otona no Shumatsu»",
+    "en": "Otona no Shumatsu",
+    "ids": [
+      "01ee0115:576",
+      "01ee0116:548",
+      "01ee011a:548",
+      "01ee011b:548"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "クーリエ・ジャポン",
+    "ru": "Журнал «COURRiER Japon»",
+    "en": "COURRiER Japon",
+    "ids": [
+      "01ee0115:588",
+      "01ee0116:560",
+      "01ee011a:560",
+      "01ee011b:560"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "ｗｉｔｈ",
+    "ru": "Журнал «with»",
+    "en": "with",
+    "ids": [
+      "01ee0115:600",
+      "01ee0116:572",
+      "01ee011a:572",
+      "01ee011b:572"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "ＶｉＶｉ",
+    "ru": "Журнал «ViVi»",
+    "en": "ViVi",
+    "ids": [
+      "01ee0115:612",
+      "01ee0116:584",
+      "01ee011a:584",
+      "01ee011b:584"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "やめる",
+    "ru": "Назад",
+    "en": "Don't Play",
+    "ids": [
+      "01ee0115:624",
+      "01ee0116:596"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "（やめておくか……）",
+    "ru": "(Пока не буду...)",
+    "en": "(On second thought... maybe not.)",
+    "ids": [
+      "01ee011a:212",
+      "01ee011b:212"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "ヤングマガジン",
+    "ru": "Журнал «Young Magazine»",
+    "en": "Shonen Five",
+    "ids": [
+      "01ee011a:524",
+      "01ee011b:524"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "ＦＲＩＤＡＹ",
+    "ru": "Журнал «FRIDAY»",
+    "en": "Weekly Photo Magazine",
+    "ids": [
+      "01ee011a:536",
+      "01ee011b:536"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "やめる",
+    "ru": "Назад",
+    "en": "Don't Look at Magazines",
+    "ids": [
+      "01ee011a:596"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "やめる",
+    "ru": "Назад",
+    "en": "Don't Buy Anything",
+    "ids": [
+      "01ee011b:596"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "よし、やるか。",
+    "ru": "Хорошо, попробую.",
+    "en": "All right, let's try it.",
+    "ids": [
+      "01ee011d:76"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "（……しかし、だいぶ飲んでクラクラする……\r\n　今ダーツをしたらかなりキツそうだな……）",
+    "ru": "(Выпил я многовато, голова кружится...\r\nВ таком состоянии трудно играть в дартс)",
+    "en": "(I feel a little dizzy from all that booze. Might be hard to play darts like this.)",
+    "ids": [
+      "01ee011d:100"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "よし、行くか。",
+    "ru": "Хорошо, пойдём.",
+    "en": "Alright, let's go.",
+    "ids": [
+      "01ee011d:208"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "いらっしゃいませ。\r\nご案内いたします。",
+    "ru": "Добро пожаловать! Я провожу вас к столику.",
+    "en": "Welcome. Let me show you to your seats.",
+    "ids": [
+      "01ee012b:260",
+      "01ee012b:584",
+      "01ee012b:908",
+      "01ee012b:1232",
+      "01ee012b:1556",
+      "01ee012b:1880",
+      "01ee012b:2204",
+      "01ee012b:2528",
+      "01ee012b:3752",
+      "01ee012b:4340"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "ではこちらへどうぞ。",
+    "ru": "Прошу сюда.",
+    "en": "Right this way.",
+    "ids": [
+      "01ee012b:272",
+      "01ee012b:596",
+      "01ee012b:920",
+      "01ee012b:1244",
+      "01ee012b:1568",
+      "01ee012b:1892",
+      "01ee012b:2216",
+      "01ee012b:3884",
+      "01ee012b:4460",
+      "01ee0130:288",
+      "01ee0130:552",
+      "01ee0130:816",
+      "01ee0130:1068",
+      "01ee0130:2424"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "いらっしゃいませ。\r\nご注文はお決まりですか？",
+    "ru": "Добро пожаловать! Уже выбрали, что заказать?",
+    "en": "Welcome. Have you decided what you would like?",
+    "ids": [
+      "01ee012b:356",
+      "01ee012b:680",
+      "01ee012b:1004",
+      "01ee012b:1328",
+      "01ee012b:1652",
+      "01ee012b:1976",
+      "01ee012b:2300",
+      "01ee012b:2588",
+      "01ee012b:3944",
+      "01ee012b:4520",
+      "01ee0130:348",
+      "01ee0130:612",
+      "01ee0130:876",
+      "01ee0130:1128"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "（俺がまとめて注文するか…）",
+    "ru": "(Может, заказать на двоих?)",
+    "en": "(Maybe I should order for the both of us.)",
+    "ids": [
+      "01ee012b:368",
+      "01ee012b:692",
+      "01ee012b:1016",
+      "01ee012b:1340",
+      "01ee012b:1664",
+      "01ee012b:1988",
+      "01ee012b:2312",
+      "01ee012b:4532",
+      "01ee0130:360",
+      "01ee0130:624",
+      "01ee0130:888"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "え？　アタシに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "Что, мне выбирать? Кирю-сан, выбирай сам!",
+    "en": "What? You're gonna make me decide? You should choose, Kiryu-san!",
+    "ids": [
+      "01ee012b:428"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "ああ…",
+    "ru": "Ладно...",
+    "en": "All right...",
+    "ids": [
+      "01ee012b:440",
+      "01ee012b:764",
+      "01ee012b:1088",
+      "01ee012b:1412",
+      "01ee012b:1736",
+      "01ee012b:2060",
+      "01ee012b:2384",
+      "01ee0130:432",
+      "01ee0130:696",
+      "01ee0130:960"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "（ふう、食ったな……）",
+    "ru": "(Уф, наелся)",
+    "en": "(Oof. I'm full.)",
+    "ids": [
+      "01ee012b:464",
+      "01ee012b:788",
+      "01ee012b:1112",
+      "01ee012b:1436",
+      "01ee012b:1760",
+      "01ee012b:2084",
+      "01ee012b:2408",
+      "01ee012b:3968",
+      "01ee012b:4556",
+      "01ee0130:456",
+      "01ee0130:720",
+      "01ee0130:984"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "そろそろ行くか。",
+    "ru": "Нам пора.",
+    "en": "We should get going.",
+    "ids": [
+      "01ee012b:476",
+      "01ee012b:800",
+      "01ee012b:1124",
+      "01ee012b:1448",
+      "01ee012b:1772",
+      "01ee012b:2096",
+      "01ee012b:2420"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "お代はこちらになります。",
+    "ru": "Ваш счёт.",
+    "en": "Here is your bill, sir.",
+    "ids": [
+      "01ee012b:536",
+      "01ee012b:860",
+      "01ee012b:1184",
+      "01ee012b:1508",
+      "01ee012b:1832",
+      "01ee012b:2156",
+      "01ee012b:2480",
+      "01ee012b:4232"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "ありがとうございました。\r\nまたよろしくお願いします。",
+    "ru": "Спасибо! Приходите ещё.",
+    "en": "Thank you, sir. Please come again soon.",
+    "ids": [
+      "01ee012b:560",
+      "01ee012b:884",
+      "01ee012b:1208",
+      "01ee012b:1532",
+      "01ee012b:1856",
+      "01ee012b:2180",
+      "01ee012b:2504",
+      "01ee012b:3164",
+      "01ee012b:3728",
+      "01ee012b:4256",
+      "01ee012b:4316",
+      "01ee012b:4724",
+      "01ee012b:4784"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "え？　アタシに選ばせるん？\r\nちゃんと桐生さん選んでや！",
+    "ru": "А? Хочешь, чтобы я выбирала? Не-а, Кирю-сан,\r\nвыбирай ты!",
+    "en": "What? You want me to pick? No way, Kiryu-san! You choose!",
+    "ids": [
+      "01ee012b:752"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "えっ？　私に選ばせるんですか？\r\nちゃんと桐生さんが選んでください。",
+    "ru": "Ой, мне выбирать? Кирю-сан, выберите сами,\r\nпожалуйста.",
+    "en": "Oh... I don't really know what I want. Maybe you should order. Surprise me, Kiryu-san!",
+    "ids": [
+      "01ee012b:1076"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "え？　あたしに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "Я должна выбрать? Кирю-сан, закажи сам!",
+    "en": "Wait, you're gonna, like, make me choose? Don't you know you're supposed to choose for me, Kiryu-san?",
+    "ids": [
+      "01ee012b:1400"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "え？　わたしに選ばせるの？\r\nちゃんと桐生さん選んでください。",
+    "ru": "Мне выбирать? Кирю-сан, выберите сами.",
+    "en": "Wait, you want me to choose? Kiryu-san, you should decide.",
+    "ids": [
+      "01ee012b:1724"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "え？　わたしに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "А? Мне выбирать? Кирю-сан, ну выбери ты!",
+    "en": "Huh? You're gonna make me pick? Can't you decide for us, Kiryu-san?",
+    "ids": [
+      "01ee012b:2048"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "えー？　あたしに選ばせるわけ？\r\n桐生さんが選んでよねー！",
+    "ru": "Ну-у, мне, что ли, выбирать?\r\nКирю-сан, давай ты!",
+    "en": "What? Oh, come on, you're not gonna make me choose, are you? I want you to pick for me!",
+    "ids": [
+      "01ee012b:2372"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "おじさん、「<Color:8>カルビ<Color:Default>」\r\n食べたいな～！",
+    "ru": "Дядя Кадзу, <Color:8>кальби<Color:Default>!",
+    "en": "Uncle Kaz, I want some <Color:8>Kalbi<Color:Default>!",
+    "ids": [
+      "01ee012b:2612"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "（遥が「<Color:8>カルビ<Color:Default>」を\r\n　食べたがっているな……）",
+    "ru": "(Харука хочет <Color:8>кальби<Color:Default>…)",
+    "en": "(Haruka wants to eat <Color:8>Kalbi<Color:Default>...)",
+    "ids": [
+      "01ee012b:2624"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "やったあ！　いただきまーす！",
+    "ru": "Ура! Давай есть!",
+    "en": "Yay! Let's eat!",
+    "ids": [
+      "01ee012b:2648",
+      "01ee012b:2900",
+      "01ee0130:1188",
+      "01ee0130:1440"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "ん～⑮　おいしかったあ～！\r\nごちそうさまでした！",
+    "ru": "М-м, ⑮ как вкусно! Спасибо за угощение!",
+    "en": "Mmm. ⑮ That was super good! Thanks for the meal!",
+    "ids": [
+      "01ee012b:2708",
+      "01ee012b:2960"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "（遥は喜んでいるな……）",
+    "ru": "(Харука, похоже, довольна...)",
+    "en": "(Haruka seems happy...)",
+    "ids": [
+      "01ee012b:2720",
+      "01ee012b:2972"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "勘定をしてもらおうか。",
+    "ru": "Счёт, пожалуйста.",
+    "en": "I'd like the check, please.",
+    "ids": [
+      "01ee012b:2732",
+      "01ee012b:2984",
+      "01ee012b:3980",
+      "01ee012b:4568",
+      "01ee0130:468",
+      "01ee0130:732",
+      "01ee0130:996",
+      "01ee0130:1272",
+      "01ee0130:1524",
+      "01ee0130:2652"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "はい、ではレジまでお願いします。",
+    "ru": "Конечно. Оплатите на кассе, пожалуйста.",
+    "en": "Of course. Please pay at the register.",
+    "ids": [
+      "01ee012b:2744",
+      "01ee012b:2996",
+      "01ee012b:3992",
+      "01ee012b:4580",
+      "01ee0130:1284",
+      "01ee0130:1536"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "すまない、急用が出来た。\r\n失礼する。",
+    "ru": "Простите, мне срочно пора.",
+    "en": "Sorry. I have some urgent business to attend to.",
+    "ids": [
+      "01ee012b:2792",
+      "01ee012b:3044",
+      "01ee012b:4148"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "そうですか。\r\nまたご利用下さい。",
+    "ru": "Хорошо. Приходите ещё.",
+    "en": "All right. Please come again.",
+    "ids": [
+      "01ee012b:2804",
+      "01ee012b:3056",
+      "01ee012b:4160"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "「<Color:8>カルビ<Color:Default>」食べたかったな……",
+    "ru": "Но я хотела <Color:8>кальби<Color:Default>…",
+    "en": "But I wanted <Color:8>Kalbi<Color:Default>...",
+    "ids": [
+      "01ee012b:2816"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "おじさん、「<Color:8>石焼きビビンパ<Color:Default>」\r\n食べたいな～！",
+    "ru": "Дядя Кадзу, я хочу <Color:8>пибимпап в каменной чаше<Color:Default>!",
+    "en": "Uncle Kaz, I want some <Color:8>Stone-Roasted Bibimbap<Color:Default>!",
+    "ids": [
+      "01ee012b:2864"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "（遥が「<Color:8>石焼きビビンパ<Color:Default>」を\r\n　食べたがっているな……）",
+    "ru": "(Харука хочет <Color:8>пибимпап в каменной чаше<Color:Default>…)",
+    "en": "(Haruka wants to eat <Color:8>Stone-Roasted Bibimbap<Color:Default>...)",
+    "ids": [
+      "01ee012b:2876"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "「<Color:8>石焼きビビンパ<Color:Default>」食べたかったな……",
+    "ru": "Но я хотела <Color:8>пибимпап в каменной чаше<Color:Default>…",
+    "en": "But I wanted <Color:8>Stone-Roasted Bibimbap<Color:Default>...",
+    "ids": [
+      "01ee012b:3068"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "ありがとうございます。\r\nお会計、%sになります。",
+    "ru": "Ваш счёт: %s.",
+    "en": "Your bill comes to %s.",
+    "ids": [
+      "01ee012b:3152"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "ありがとうおじさん！\r\nお礼に、これあげる！",
+    "ru": "Спасибо, дядя Кадзу! Вот тебе подарок!",
+    "en": "Thanks a ton, Uncle Kaz! I have a present for you!",
+    "ids": [
+      "01ee012b:3212",
+      "01ee012b:3320",
+      "01ee012b:3380",
+      "01ee012b:3440",
+      "01ee012b:3500",
+      "01ee012b:3560",
+      "01ee012b:3620",
+      "01ee0130:1752",
+      "01ee0130:1860",
+      "01ee0130:1920",
+      "01ee0130:1980",
+      "01ee0130:2040",
+      "01ee0130:2100",
+      "01ee0130:2160"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "「<Color:8>遥のネックレス<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>ожерелье Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Necklace<Color:Default>.",
+    "ids": [
+      "01ee012b:3224",
+      "01ee0130:1764"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "ありがとうおじさん！\r\n今度丁半やる時は私も連れて行ってね！",
+    "ru": "Спасибо, дядя Кадзу! В следующий раз\r\nвозьми меня с собой на чёт-нечёт!",
+    "en": "Thanks a ton, Uncle Kaz! I wanna come with you to play\r\ncho-han with you next time, okay?",
+    "ids": [
+      "01ee012b:3272",
+      "01ee0130:1812"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "丁半博打でまれに遥が\r\n予想をしてくれるようになりました。",
+    "ru": "Харука иногда будет предсказывать\r\nисход игры «Чёт-нечёт».",
+    "en": "Haruka will now occasionally predict the outcome of a round\r\nwhen you are playing cho-han.",
+    "ids": [
+      "01ee012b:3284",
+      "01ee0130:1824"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "「<Color:8>遥のお弁当<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>бэнто Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Bento<Color:Default>.",
+    "ids": [
+      "01ee012b:3332",
+      "01ee0130:1872"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "「<Color:8>遥の救急箱<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>аптечка Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's First-Aid Kit<Color:Default>.",
+    "ids": [
+      "01ee012b:3392",
+      "01ee0130:1932"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "「<Color:8>赤い宝石<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>красный самоцвет<Color:Default>.",
+    "en": "You got a <Color:8>Red Jewel<Color:Default>.",
+    "ids": [
+      "01ee012b:3452",
+      "01ee0130:1992"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "「<Color:8>遥の御守り<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>амулет Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Amulet<Color:Default>.",
+    "ids": [
+      "01ee012b:3512",
+      "01ee0130:2052"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "「<Color:8>遥のチョコレート<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>шоколад Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Chocolate<Color:Default>.",
+    "ids": [
+      "01ee012b:3572",
+      "01ee0130:2112"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "「<Color:8>遥の飴玉<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>конфета Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Candy<Color:Default>.",
+    "ids": [
+      "01ee012b:3632",
+      "01ee0130:2172"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "（手持ちが無いな……）",
+    "ru": "(У меня нет денег...)",
+    "en": "(I don't have the cash...)",
+    "ids": [
+      "01ee012b:3812",
+      "01ee012b:4388",
+      "01ee0130:2352"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "（今は食う必要はないな……）",
+    "ru": "(Сейчас я есть не хочу...)",
+    "en": "(I'm not hungry right now...)",
+    "ids": [
+      "01ee012b:3836",
+      "01ee012b:4412"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "すまない、急用を思い出した。",
+    "ru": "Извините, мне срочно пора.",
+    "en": "Sorry. There's somewhere else I've gotta be.",
+    "ids": [
+      "01ee012b:3848",
+      "01ee012b:4424"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "そうですか。\r\nまたのご来店をお待ちしています。",
+    "ru": "Хорошо. Приходите ещё.",
+    "en": "All right. Please come again.",
+    "ids": [
+      "01ee012b:3860",
+      "01ee012b:4436"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "いつも、ありがとうございます。",
+    "ru": "Спасибо, что заходите!",
+    "en": "Thank you for your business!",
+    "ids": [
+      "01ee012b:4052"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "ウチのキムチは\r\n韓国産の唐辛子を使って漬けた\r\n本格キムチなんですよ。",
+    "ru": "Мы готовим настоящее кимчи:\r\nмаринуем его с перцем из Кореи.",
+    "en": "Our kimchi is made from authentic pickled Korean chili peppers. It's the real deal.",
+    "ids": [
+      "01ee012b:4064"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "唐辛子のカプサイシンは、\r\n脂質を分解する効果があるらしいんです。",
+    "ru": "Говорят, капсаицин в перце\nможет расщеплять жиры.",
+    "en": "The capsaicin in peppers can apparently break down fats.",
+    "ids": [
+      "01ee012b:4076"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "お肉と一緒に食べると、\r\n脂を分解してくれて、太りにくくなるんですよ。",
+    "ru": "С мясом его едят, чтобы расщепить жир\r\nи меньше поправляться.",
+    "en": "If you eat it with meat, the capsaicin can prevent your body from absorbing some of the fat.",
+    "ids": [
+      "01ee012b:4088"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "キムチ効果。\r\n韓国に美人が多いのは、\r\nキムチのおかげかもしれませんね。",
+    "ru": "Вот что может кимчи. Может, поэтому в Корее\r\nтак много красавиц?",
+    "en": "That's the magic of kimchi. In fact, I'd even go as far as saying kimchi might be the reason why there are so many beautiful people in Korea!",
+    "ids": [
+      "01ee012b:4100"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "（キムチ効果か……\r\n　キャバクラで話したら、ウケるかもな）",
+    "ru": "(Кимчи и стройность… В клубе хостес\r\nтакой разговор зайдёт)",
+    "en": "(The magic of kimchi... I should bring this up at the hostess club.)",
+    "ids": [
+      "01ee012b:4112"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "（いや、何か注文しよう。）",
+    "ru": "(Нет, лучше что-нибудь заказать)",
+    "en": "(No, maybe I should order something.)",
+    "ids": [
+      "01ee012b:4616"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "ありがとうございます。",
+    "ru": "Спасибо, что выслушали.",
+    "en": "Thank you for listening.",
+    "ids": [
+      "01ee012b:4700"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "はい、いらっしゃい。\r\nお席に案内しますね。",
+    "ru": "Добро пожаловать. Провожу вас до столика.",
+    "en": "Welcome, sir. How are you feeling today? I'll show you to your seats.",
+    "ids": [
+      "01ee0130:264"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "ああ。",
+    "ru": "Конечно.",
+    "en": "Sure.",
+    "ids": [
+      "01ee0130:276",
+      "01ee0130:540",
+      "01ee0130:804"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "え？　さーやに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "А? Сая должна выбирать? Кирю-сан, выбирай ты!",
+    "en": "Wait, wait, you're not gonna make me decide, are you? Aww, come on, Kiryu-san!",
+    "ids": [
+      "01ee0130:420"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "そうですか、ありがとう。",
+    "ru": "Понятно, спасибо.",
+    "en": "Okay, one moment please.",
+    "ids": [
+      "01ee0130:480",
+      "01ee0130:744",
+      "01ee0130:1008"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "ありがとね。\r\nまた来てな。",
+    "ru": "Спасибо. Приходите ещё!",
+    "en": "Thank you. Come again!",
+    "ids": [
+      "01ee0130:504",
+      "01ee0130:768",
+      "01ee0130:1032",
+      "01ee0130:1704"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "はい、いらっしゃい。\r\nお席に案内しますね。",
+    "ru": "Добро пожаловать. Провожу вас до столика.",
+    "en": "Welcome, sir. I'll show you to your seats.",
+    "ids": [
+      "01ee0130:528",
+      "01ee0130:792",
+      "01ee0130:1056"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "え？　わたしに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "Мне выбирать? Ну же, Кирю-сан, выбирай сам!",
+    "en": "Huh? You want me to decide? I think you should do the honors, Kiryu-san.",
+    "ids": [
+      "01ee0130:684"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "え？　あたしに選ばせるの？\r\nちゃんと桐生さん選んでよ！",
+    "ru": "Мне выбирать? Нет уж, Кирю-сан, выбирай ты!",
+    "en": "Oh, you want me to decide? Come on, Kiryu-san! You should pick!",
+    "ids": [
+      "01ee0130:948"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "おじさん、「<Color:8>ゴーヤーチャンプルー<Color:Default>」\r\n食べたいな～！",
+    "ru": "Дядя Кадзу, хочу <Color:8>гоя-тямпуру<Color:Default>!",
+    "en": "Uncle Kaz, I want some <Color:8>Goya Champloo<Color:Default>!",
+    "ids": [
+      "01ee0130:1152"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "（遥が「<Color:8>ゴーヤーチャンプルー<Color:Default>」を\r\n　食べたがっているな……）",
+    "ru": "(Харука хочет <Color:8>гоя-тямпуру<Color:Default>...)",
+    "en": "(Haruka wants to eat <Color:8>Goya Champloo<Color:Default>...)",
+    "ids": [
+      "01ee0130:1164"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "ん～⑮　お腹いっぱい！\r\nごちそうさまでした！",
+    "ru": "М-м, ⑮ наелась! Спасибо!",
+    "en": "Mmm. ⑮ I'm so full! Thanks for the meal!",
+    "ids": [
+      "01ee0130:1248",
+      "01ee0130:1500"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "（遥は喜んでいるな……）",
+    "ru": "(Похоже, Харука довольна...)",
+    "en": "(Haruka seems happy...)",
+    "ids": [
+      "01ee0130:1260",
+      "01ee0130:1512"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "すまない、急用が出来た。\r\n失礼する。",
+    "ru": "Простите, мне срочно пора.",
+    "en": "Sorry. I have some urgent business to attend to. I have to step out for a while.",
+    "ids": [
+      "01ee0130:1332",
+      "01ee0130:1584",
+      "01ee0130:2712"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "あら、残念。\r\nまた来て下さいな。",
+    "ru": "Ой, жаль. Приходите ещё.",
+    "en": "Oh, that's too bad. Come back again.",
+    "ids": [
+      "01ee0130:1344",
+      "01ee0130:1596"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "「<Color:8>ゴーヤーチャンプルー<Color:Default>」\r\n食べたかったな……",
+    "ru": "А я хотела <Color:8>гоя-тямпуру<Color:Default>...",
+    "en": "But I wanted to eat some <Color:8>Goya Champloo<Color:Default>...",
+    "ids": [
+      "01ee0130:1356"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "おじさん、「<Color:8>ジーマミー豆腐<Color:Default>」\r\n食べたいな～！",
+    "ru": "Дядя Кадзу, хочу <Color:8>арахисовый тофу дзимами<Color:Default>!",
+    "en": "Uncle Kaz, I want some <Color:8>Jimami Tofu<Color:Default>!",
+    "ids": [
+      "01ee0130:1404"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "（遥が「<Color:8>ジーマミー豆腐<Color:Default>」を\r\n　食べたがっているな……）",
+    "ru": "(Харука хочет <Color:8>арахисовый тофу дзимами<Color:Default>...)",
+    "en": "(Haruka wants to eat <Color:8>Jimami Tofu<Color:Default>...)",
+    "ids": [
+      "01ee0130:1416"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "「<Color:8>ジーマミー豆腐<Color:Default>」\r\n食べたかったな……",
+    "ru": "А я хотела <Color:8>арахисовый тофу дзимами<Color:Default>...",
+    "en": "But I wanted to eat some <Color:8>Jimami Tofu<Color:Default>...",
+    "ids": [
+      "01ee0130:1608"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "お会計、%sになりますね。",
+    "ru": "Ваш счёт: %s.",
+    "en": "Your bill comes to %s.",
+    "ids": [
+      "01ee0130:1692"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "また来て下さいな。",
+    "ru": "Приходите ещё.",
+    "en": "Come back again.",
+    "ids": [
+      "01ee0130:2268"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "いらっしゃいませ。\r\nお席に案内しますね。",
+    "ru": "Добро пожаловать. Провожу вас до столика.",
+    "en": "Welcome. I'll show you to your seats.",
+    "ids": [
+      "01ee0130:2292"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "（今は食う必要はないな……）",
+    "ru": "(Сейчас мне есть не нужно)",
+    "en": "(I don't need to eat right now.)",
+    "ids": [
+      "01ee0130:2376"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "すまない、急用を思い出した。",
+    "ru": "Извините, мне срочно пора.",
+    "en": "Sorry. There's somewhere else I've got to be.",
+    "ids": [
+      "01ee0130:2388"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "あら、そうですか？\r\nまた来て下さいね。",
+    "ru": "Ой, вот как? Приходите ещё!",
+    "en": "I understand completely. Please come again!",
+    "ids": [
+      "01ee0130:2400"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "いらっしゃいませ。\r\nまずは、お飲み物はどうでしょう？",
+    "ru": "Добро пожаловать. Для начала что будете пить?",
+    "en": "Welcome. First, what would you like to drink?",
+    "ids": [
+      "01ee0130:2484"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "（ちょっと飲み過ぎているな……）",
+    "ru": "(Уже перебрал с выпивкой...)",
+    "en": "(I've already had too much to drink, so...)",
+    "ids": [
+      "01ee0130:2508"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "いや、飲み物はいい。",
+    "ru": "Нет, пить не буду.",
+    "en": "No, nothing to drink right now.",
+    "ids": [
+      "01ee0130:2520"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "ではご注文はお決まりですか？",
+    "ru": "Тогда определились с заказом?",
+    "en": "Okay, then, may I take your order?",
+    "ids": [
+      "01ee0130:2556"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "ご注文はお決まりですか？",
+    "ru": "Определились с заказом?",
+    "en": "Have you decided what you would like?",
+    "ids": [
+      "01ee0130:2592"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "（ふう……）",
+    "ru": "(Фух...)",
+    "en": "(Oof...)",
+    "ids": [
+      "01ee0130:2640"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "はい、わかりました！",
+    "ru": "Да, хорошо!",
+    "en": "Of course, sir!",
+    "ids": [
+      "01ee0130:2664"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "ありがとうございます。\r\nまた来てくださいね！",
+    "ru": "Спасибо. Приходите ещё!",
+    "en": "Thank you. Please come again!",
+    "ids": [
+      "01ee0130:2688"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "それは、残念ですね。\r\nまた来て下さい。",
+    "ru": "Жаль. Приходите ещё.",
+    "en": "Oh, I'm sorry to hear that. Please come again.",
+    "ids": [
+      "01ee0130:2724"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "どうするよ？",
+    "ru": "Что будешь делать?",
+    "en": "What would you like to do?",
+    "ids": [
+      "01ee0130:2760"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "食うだけ",
+    "ru": "Только поесть",
+    "en": "Just Eat",
+    "ids": [
+      "01ee0130:2868"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "飲むだけ",
+    "ru": "Только выпить",
+    "en": "Just Drink",
+    "ids": [
+      "01ee0130:2880"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "食って飲む",
+    "ru": "Поесть, затем выпить",
+    "en": "Eat, Then Drink",
+    "ids": [
+      "01ee0130:2892"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "飲んで食う",
+    "ru": "Выпить, затем поесть",
+    "en": "Drink, Then Eat",
+    "ids": [
+      "01ee0130:2904"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "食事演出",
+    "ru": "Сцена с едой",
+    "en": "Dinner Show",
+    "ids": [
+      "01ee0130:2916"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "食事演出バー",
+    "ru": "Сцена в баре",
+    "en": "Bar Show",
+    "ids": [
+      "01ee0130:2928"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "おじさん、イージーコースで\r\n１０００点以上取ってよぉ！",
+    "ru": "Дядя Кадзу! На лёгком уровне набери\r\nхотя бы 1000 очков!",
+    "en": "Uncle Kaz! Get at least 1,000 points in an Easy Game! I know you can do it!",
+    "ids": [
+      "01ee0135:208"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "（イージーコースで１０００点以上か……\r\n　１回３００円のようだ。　挑戦してみようか？）",
+    "ru": "(На лёгком уровне нужно хотя бы 1000 очков.\r\nПопытка ⑬ 300 иен. Сыграть?)",
+    "en": "(At least 1,000 points in an Easy Game... One play is 300 yen. Should I give it a try?)",
+    "ids": [
+      "01ee0135:220"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "よし、やってみるか。",
+    "ru": "Хорошо, попробую.",
+    "en": "Okay, I'll give it a try.",
+    "ids": [
+      "01ee0135:232"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "おじさん、頑張って！",
+    "ru": "Удачи, дядя Кадзу!",
+    "en": "Good luck, Uncle Kaz!",
+    "ids": [
+      "01ee0135:244"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "（いや、やめておこう。）",
+    "ru": "(Нет, пока не буду)",
+    "en": "(No, maybe not.)",
+    "ids": [
+      "01ee0135:268",
+      "01ee0135:388"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "ええ～!?　やってみてよぉ～！",
+    "ru": "Ну-у?! Пожалуйста, сыграй!",
+    "en": "Aww! You should play!",
+    "ids": [
+      "01ee0135:280",
+      "01ee0135:304"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "（イージーコース、１回３００円のようだが\r\n　手持ちが無いな……）",
+    "ru": "(Попытка на лёгком уровне стоит 300 иен,\r\nа денег не хватает…)",
+    "en": "(One Easy Game is 300 yen. I don't have enough money, though...)",
+    "ids": [
+      "01ee0135:292",
+      "01ee0135:436"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "バッティングマシーンが投げるボールに\r\nタイミングよく<Action:Button_Cross@Battingcenter>ボタンを入力することで、\r\nボールを打ち返し、打球をマトに当てるゲームです。",
+    "ru": "Нажмите <Action:Button_Cross@Battingcenter> вовремя, чтобы отбить\r\nмяч из автомата и попасть в мишень.",
+    "en": "Hit the pitched balls by pressing <Action:Button_Cross@Battingcenter> at the right time.",
+    "ids": [
+      "01ee0135:316",
+      "01ee0135:412"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "マトに打球を当てると得点を得ることができ、\r\nその得点を競います。\r\n\r\nマトをよく狙ってハイスコアを目指してください！",
+    "ru": "За попадания в мишени дают очки.\r\nЦельтесь точнее и постарайтесь побить рекорд!",
+    "en": "Hit the home run target to earn points. Aim carefully and try for a high score!",
+    "ids": [
+      "01ee0135:328",
+      "01ee0135:424"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "（イージーコース、１回３００円のようだ。\r\n　やっていくか？）",
+    "ru": "(Лёгкий уровень, 300 иен\nза попытку. Попробовать?)",
+    "en": "(Hmm... The Easy Game is 300 yen. Maybe I should give it a try.)",
+    "ids": [
+      "01ee0135:352"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "（よし、やっていこう。）",
+    "ru": "(Ну что, сыграю)",
+    "en": "(Okay, I'll try it.)",
+    "ids": [
+      "01ee0135:364"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "挑戦する",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "01ee0135:460"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "やらない",
+    "ru": "Не играть",
+    "en": "Don't Play",
+    "ids": [
+      "01ee0135:472"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "ルールを確認する",
+    "ru": "Прочитать правила",
+    "en": "Read the Rules",
+    "ids": [
+      "01ee0135:484",
+      "01ee0135:520"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "やっていく",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "01ee0135:496"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "やめる",
+    "ru": "Отказаться",
+    "en": "Never Mind",
+    "ids": [
+      "01ee0135:508"
+    ]
+  }
+]

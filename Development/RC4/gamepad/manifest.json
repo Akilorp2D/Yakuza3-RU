@@ -1,0 +1,29 @@
+{
+  "version": "RC4 gamepad R6 - full clean background atlas static candidate",
+  "exe": "8d0ff71602c497dbb07b007c136a2c3ac69e34d3f4bb6e9dbffd451e146bc00b",
+  "scope": "one splash texture only; actual game NOT TESTED",
+  "targets": [
+    {
+      "path": "data/2d/first_load_picture_en.par",
+      "variants": [
+        {
+          "kind": "members",
+          "source_size": 15480832,
+          "before": "ee66fa77434c7383b9b5714f7997cdb12f37fe42aa51b85e4208eaa9e0543da6",
+          "after": "0120b188c41165009e75e27df04d9ab922f83151880d0b0f8c88bd90039da6e2",
+          "members": [
+            {
+              "name": "./firstload_yakuza_pad.dds",
+              "before": "1befc1b1c8552db1688632303746e0ecdb3a98458036d21dae7d267d08312164",
+              "after": "8c6ccb3e8034b077406201a68ee1a87f5f39f9846d119389f860a8d8debb705f",
+              "flags": 0,
+              "length": 8388736,
+              "size": 8388736,
+              "payload": "payload/firstload_yakuza_pad.dds"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

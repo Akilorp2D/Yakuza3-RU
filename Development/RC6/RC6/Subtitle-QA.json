@@ -1,0 +1,12 @@
+{
+  "changed_cues": 48,
+  "timing_and_control_cues_verified": 3190,
+  "terminal_crlf_verified": 149,
+  "unchanged_members": 131,
+  "max_changed_line_chars": 44,
+  "forward_reverse": true,
+  "exact_source": "e3b9fc4fc93b6307c2af249fbacf31795fbb78aeb8218a2ec0e196441c77155e",
+  "exact_target": "092d453d38d70fd42045579a3ae3f9c76a0190c6eaddf84c7a653c0ec446b5c2",
+  "windows_runtime": "NOT TESTED",
+  "transaction_tests_synthetic": "13 PASS"
+}

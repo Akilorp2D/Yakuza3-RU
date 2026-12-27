@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "data/bootpar/boot_en.par": 19,
+    "data/pausepar/pause_en.par": 3,
+    "data/db.ogre3/en/msg.bin": 1,
+    "data/db.ogre3/en/msg_replacer.bin": 8,
+    "data/scenario_en/mail.bin": 11
+  },
+  "targets": {
+    "data/bootpar/boot_en.par": {
+      "before": "a6f17b497e048c4f07a4186b7378b449e7fad2c47b1f25aa60ce24dcd77a06ea",
+      "after": "3c29a7180bc13d6b020d56aefd9ec322890f68b5dd8c4fcb43609df03d90d2f3",
+      "size": 2834432
+    },
+    "data/pausepar/pause_en.par": {
+      "before": "b9fe8046c5725ef363901347ff466dfc4ba223f9e64d1167d5338ed6284421fc",
+      "after": "9600af6d4f8ad2cfb68b777e3c771ae824e64fb41a7a1bb730acc109df916e77",
+      "size": 21307392
+    },
+    "data/db.ogre3/en/msg.bin": {
+      "before": "d59b81e0d180e2dd35496a1d448b2d26bc2009e5d5d6c09fc8ac88e02791bd11",
+      "after": "01e464bcdf412164100c0f2de9e4ed2b9345cf8cff54eebe2c84e27a0a877057",
+      "size": 198157
+    },
+    "data/db.ogre3/en/msg_replacer.bin": {
+      "before": "38d1e58269e92c6469da91aff1f8ba012cefbe709ceab7c6fe96ebd7e3c37aa6",
+      "after": "1e28af3fce60e47bdcca14746cab8c040a816122262bcca89fabcedeb47eef05",
+      "size": 888487
+    },
+    "data/scenario_en/mail.bin": {
+      "before": "90e7a96c501a52c141fe739d6c909cb8381373217457216e4364067a8402f959",
+      "after": "b2f1e6cf94ce70e64f48efd40bd3f24494633c67ee4309219bef75e80a122476",
+      "size": 113780
+    }
+  }
+}

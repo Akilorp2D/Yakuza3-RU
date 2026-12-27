@@ -1,0 +1,1826 @@
+[
+  {
+    "i": 0,
+    "ja": "お……お母さん!?\r\nお母さん!!　お母さん!!　お母さん!!",
+    "ru": "М-мама?! Мама! Мама! Мама!",
+    "en": "Mommy!? You... *sniffle* You really came to find me!?",
+    "ids": [
+      "0126026e:60"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "マサくん!!\r\nあなた、一人でこんなところまで……",
+    "ru": "Маса-кун! Ты один сюда дошёл…",
+    "en": "Of course I did! But Masa-kun... How did you get here all by yourself?",
+    "ids": [
+      "0126026e:72"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "平気だよ。\r\nボク、赤い風船を持ってきたもん。\r\n赤い風船があれば、絶対にお母さん来てくれるもん。",
+    "ru": "Я не боялся! Я взял красный шарик.\r\nС ним мама за мной обязательно придёт.",
+    "en": "It was easy. I had the red balloon, so I knew you'd come to get me, just like you promised!",
+    "ids": [
+      "0126026e:84"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "……どういうことだ？",
+    "ru": "О чём он?",
+    "en": "What is he talking about?",
+    "ids": [
+      "0126026e:96"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "実は、私……去年、離婚して……\r\nマサくんは父親が引き取ることになったんです。",
+    "ru": "Мы с мужем развелись в прошлом году.\r\nМаса остался с отцом.",
+    "en": "Well, my husband and I went through a divorce last year, and\r\nmy ex was given custody of our son, Masa-kun.",
+    "ids": [
+      "0126026e:108"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "離婚の時の条件として……\r\n私、マサくんとは会ってはいけないことに……",
+    "ru": "По условиям развода... мне больше\r\nнельзя было видеться с сыном.",
+    "en": "As a condition of the divorce... I was never allowed to see\r\nmy son again.",
+    "ids": [
+      "0126026e:120"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "お母さん……",
+    "ru": "Мама…",
+    "en": "Mommy... I'm so happy to see you...",
+    "ids": [
+      "0126026e:132"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "街に遊びに行くときはいつも赤い風船を持たせて、\r\n迷子になった時の目印にしていたんです。",
+    "ru": "Когда мы ходили в город, я всегда давала ему\r\nкрасный шарик. Чтобы найти, если потеряется.",
+    "en": "Whenever we went into town, I always used to give him a\r\nred balloon so I could find him if he ever got lost.",
+    "ids": [
+      "0126026e:144"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "赤い風船を持っていれば、\r\nどんなところにいても、迎えに行くからねって……",
+    "ru": "Я обещала: если у него красный шарик,\r\nя за ним приду, где бы он ни был.",
+    "en": "I told him that as long as he held onto it, he'd never be far away from me. That he could always see me again, no matter how scary things got.",
+    "ids": [
+      "0126026e:156"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "そういうことか……",
+    "ru": "Так вот в чём дело...",
+    "en": "So that's what this is about...",
+    "ids": [
+      "0126026e:168"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "マサくん、会いたかった……\r\nごめんね……お母さんのせいで……",
+    "ru": "Ох, как же я по тебе скучала,\r\nродной... Мама во всём виновата.",
+    "en": "Oh, I missed you so much, sweetheart... This is all Mommy's\r\nfault.",
+    "ids": [
+      "0126026e:180"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "お母さん、泣いてるの……？",
+    "ru": "Мама, ты... плачешь?",
+    "en": "Mommy, are you... crying?",
+    "ids": [
+      "0126026e:192"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "ううん……\r\nほら、嬉しいときもね……\r\n涙が出ることがあるでしょ？",
+    "ru": "Это от радости, милый.",
+    "en": "Well, these are happy tears, sweetie.",
+    "ids": [
+      "0126026e:204"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "0126026e:216"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "本当は会っちゃいけないんだろうけどよ……\r\n今日は“たまたま”会っちまったんだ。",
+    "ru": "Вам, вообще-то, нельзя видеться…\r\nНо сегодня вы встретились случайно.",
+    "en": "At the same time, you're not legally allowed to see him.\r\nSo let's just say you two met up by chance today and leave it at that.",
+    "ids": [
+      "0126026e:228"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "子供を一人で帰らせるのも物騒だ。\r\nせめて、この子の家の近くまで\r\n送っていってやったらどうだ？",
+    "ru": "Одного ребёнка отпускать опасно.\r\nМожет, проводите его хотя бы до дома?",
+    "en": "After all, you can't let a child go home alone in a city\r\nlike this. How about you take him most of the way?",
+    "ids": [
+      "0126026e:240"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "あ……",
+    "ru": "Ох...",
+    "en": "Oh...",
+    "ids": [
+      "0126026e:252"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "それぐらい、いいだろう？",
+    "ru": "Не думаю, что с этим будут проблемы.",
+    "en": "I doubt there'd be a problem with that.",
+    "ids": [
+      "0126026e:264"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "は……はい。\r\n本当にありがとうございました。",
+    "ru": "Да, вы правы. Большое спасибо, господин.",
+    "en": "Yes, you're right. Thank you so much, sir.",
+    "ids": [
+      "0126026e:276"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "あ、そうだ……これ、\r\n貰いもので悪いんですけど……\r\nよかったらもらってください。",
+    "ru": "Ах, да… Неудобно передаривать чужое,\r\nно, если хотите, возьмите.",
+    "en": "Oh, and here's something for all you've done. I'm sorry it's\r\nnot in the best of shape, but I hope you can find it useful.",
+    "ids": [
+      "0126026e:288"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "「<Color:8>キャビアスキンバッグ<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>сумка из фактурной кожи<Color:Default>.",
+    "en": "You got a <Color:8>Caviar Skin Bag<Color:Default>.",
+    "ids": [
+      "0126026e:300"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "それでは……失礼します。",
+    "ru": "Ну, до свидания...",
+    "en": "Well, so long...",
+    "ids": [
+      "0126026e:324"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "バイバイ、おじさん。\r\nお母さん連れてきてくれて、ホントにありがとう！",
+    "ru": "Пока! Спасибо, что привели маму!",
+    "en": "Bye, mister. Thanks for finding my mommy!",
+    "ids": [
+      "0126026e:336"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "経験値　８０００　を手に入れた。",
+    "ru": "Получено 8 000 очков опыта.",
+    "en": "You got 8,000 EXP.",
+    "ids": [
+      "0126026e:408",
+      "0126026f:216"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "すまない……\r\n風船、飛んで行っちまった。",
+    "ru": "Прости, малыш. Шарик всё-таки улетел.",
+    "en": "Sorry, little guy. It ended up getting away.",
+    "ids": [
+      "0126026f:60"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "ひぐっ……\r\nボク、お母さんには……会えないのかなぁ……",
+    "ru": "А я… так и не увижу маму?..",
+    "en": "*sniff* So then... I can't ever see my mommy again?",
+    "ids": [
+      "0126026f:72"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "どうしましたか？",
+    "ru": "У вас тут всё в порядке?",
+    "en": "Is everything all right over here?",
+    "ids": [
+      "0126026f:96"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "迷子のようなんだ。\r\nすまないが、面倒をみてもらえないか。",
+    "ru": "Похоже, мальчик потерялся.\r\nНе могли бы за ним присмотреть?",
+    "en": "Not exactly. This kid got separated from his mother. Would you mind looking after him?",
+    "ids": [
+      "0126026f:108"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "あ、わかりました。\r\nそれじゃ、ボク……おじさんと一緒に行こうか。\r\n交番に行けば、お母さんに会えるから。",
+    "ru": "А, понял. Ну что, пойдём со мной?\r\nВ полицейском участке и маму найдём.",
+    "en": "Is that right? Well, how about you come along with me, son?\r\nI'll get you back to the station so we can find your mom.\r\nHopefully she didn't go too far.",
+    "ids": [
+      "0126026f:120"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "ううん……いい。\r\n自分で家に帰れるから……",
+    "ru": "Нет... Всё хорошо. Я сам найду дорогу домой.",
+    "en": "No... I'm okay. I can find my own way home.",
+    "ids": [
+      "0126026f:132"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "おじさん……\r\n風船、追いかけてくれて、ありがとう……",
+    "ru": "Спасибо, что побежали\nза моим шариком, дяденька...",
+    "en": "Thanks for chasing after my balloon, mister...",
+    "ids": [
+      "0126026f:144"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "あ、桐生さん！",
+    "ru": "О, Кирю-сан!",
+    "en": "Oh, Kiryu-san!",
+    "ids": [
+      "01260270:76",
+      "01260271:76"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "どうでした？\r\nやっぱりストーカーでしたか？",
+    "ru": "Что случилось? Я была права? За мной следили?",
+    "en": "What happened? Was I right? Was I being stalked?",
+    "ids": [
+      "01260270:88",
+      "01260271:88"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "いや、勘違いだ。\r\nストーカーじゃなかった。",
+    "ru": "Нет. Просто недоразумение.",
+    "en": "Nope. It was all a misunderstanding.",
+    "ids": [
+      "01260270:100"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "そうですか……\r\nありがとうござ……",
+    "ru": "Понятно... Большое вам...",
+    "en": "I see... Thank you very...",
+    "ids": [
+      "01260270:112"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "……ん？",
+    "ru": "Хм?",
+    "en": "Hmm?",
+    "ids": [
+      "01260270:124",
+      "01260271:148"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "どうした？",
+    "ru": "Что случилось?",
+    "en": "What's wrong?",
+    "ids": [
+      "01260270:136",
+      "01260271:160"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "いえ……\r\nまだ、誰かに見られてる感じがして……",
+    "ru": "Ой, нет, просто... Всё ещё кажется, что за мной\r\nнаблюдают.",
+    "en": "Oh no, it's just... I still feel like somebody's\r\nwatching me.",
+    "ids": [
+      "01260270:148"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "何？",
+    "ru": "Что?",
+    "en": "What?",
+    "ids": [
+      "01260270:160",
+      "01260271:184"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "あ、でも大丈夫です。\r\nきっと私の勘違いだと思いますから！\r\nありがとうございました。",
+    "ru": "Но ничего, наверное, мне кажется.\r\nСпасибо вам.",
+    "en": "But it's okay! I'm sure it's just my imagination running wild! Thank you so much.",
+    "ids": [
+      "01260270:172",
+      "01260271:196"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "これ、お礼です。",
+    "ru": "Вот за беспокойство.",
+    "en": "Here's for your trouble.",
+    "ids": [
+      "01260270:184"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "「<Color:8>１万円<Color:Default>」を受け取った",
+    "ru": "Получено <Color:8>10 000 иен<Color:Default>.",
+    "en": "You got <Color:8>10,000 yen<Color:Default>.",
+    "ids": [
+      "01260270:196",
+      "01260270:352",
+      "01260271:220",
+      "01260271:376"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "（少し気になるが、\r\n　あやしい奴は見当たらんな）",
+    "ru": "(Тревожно, но никого подозрительного не вижу)",
+    "en": "(Can't help but still feel worried about her, but what else\r\ncan I do? I didn't find anyone who fit the bill.)",
+    "ids": [
+      "01260270:208",
+      "01260271:232"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "経験値　５０００　を手に入れた。",
+    "ru": "Получено 5 000 очков опыта.",
+    "en": "You got 5,000 EXP.",
+    "ids": [
+      "01260270:232",
+      "01260270:388",
+      "01260271:256",
+      "01260271:412"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "あ……桐生さん！\r\nどうでした？",
+    "ru": "Привет, Кирю-сан! Что произошло?",
+    "en": "Hi, Kiryu-san! What happened?",
+    "ids": [
+      "01260270:292"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "あやしいヤツを追っていたんだが……\r\nすまん、見失った。",
+    "ru": "Пошёл за подозрительным типом,\r\nно упустил его. Извини.",
+    "en": "I was following a guy who looked pretty suspicious...\r\nbut I lost him. Sorry.",
+    "ids": [
+      "01260270:304"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "そうですか……\r\nでも、気にしないでください。",
+    "ru": "Ой... Ну, не переживайте.",
+    "en": "Oh... Well, don't worry about it.",
+    "ids": [
+      "01260270:316"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "ストーカーは私の勘違いかもしれないですし、\r\nこれ以上、桐生さんに\r\nご迷惑をおかけするのも悪いですから。",
+    "ru": "Может, я просто вообразила всю\r\nисторию с преследователем. И не хочу\r\nдальше тратить ваше время, Кирю-сан.",
+    "en": "Maybe I'm just imagining this whole \"stalker\" thing. And I\r\nwouldn't want to waste any more of your time, Kiryu-san.",
+    "ids": [
+      "01260270:328"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "これ、お礼です。\r\nありがとうございました！",
+    "ru": "Примите за беспокойство. Ещё раз спасибо!",
+    "en": "Take this for the trouble. Thank you again!",
+    "ids": [
+      "01260270:340"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "（少し気がかりだが、\r\n　本人が言うならよしとするか）",
+    "ru": "(Всё ещё тревожно, но раз она так говорит,\r\nне буду вмешиваться)",
+    "en": "(I'm still a little worried about her, but if\r\nshe says she's okay, I'll leave it at that.)",
+    "ids": [
+      "01260270:364",
+      "01260271:388"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "ああ。\r\nそれらしい奴はいたな。",
+    "ru": "Да. Один похожий тип был.",
+    "en": "Yeah, I found a guy who sure seemed like he fit the bill.",
+    "ids": [
+      "01260271:100"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "本当ですか!?\r\nや、やっぱり……",
+    "ru": "Правда?! Так и знала...",
+    "en": "Really!? I knew it...",
+    "ids": [
+      "01260271:112"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "心配しなくていい。\r\n話をつけてきたからな。",
+    "ru": "Но не волнуйся. Я с ним поговорил.",
+    "en": "But don't worry about it. I had a talk with him.",
+    "ids": [
+      "01260271:124"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "そうですか……\r\nありがとうござ……",
+    "ru": "О, правда...? Большое вам...",
+    "en": "Oh, you did...? Thank you very...",
+    "ids": [
+      "01260271:136"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "いえ……\r\nまだ、誰かに見られてる感じがして……",
+    "ru": "Ой, нет, просто... Мне всё ещё\r\nкажется, будто кто-то наблюдает...",
+    "en": "Oh no, it's just... I still feel like someone's watching\r\nme...",
+    "ids": [
+      "01260271:172"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "これ、お礼です。",
+    "ru": "Вот, за беспокойство.",
+    "en": "Here, for your trouble.",
+    "ids": [
+      "01260271:208"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "あ……桐生さん！\r\nどうでした？",
+    "ru": "Здравствуйте, Кирю-сан! Всё в порядке?",
+    "en": "Hi, Kiryu-san! Is everything all right?",
+    "ids": [
+      "01260271:316"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "あやしいヤツを追っていたんだが……\r\nすまん、見失った。",
+    "ru": "Подозрительный тип был…\r\nИзвини, упустил его.",
+    "en": "I was following a suspicious-looking guy, but\r\nI lost him.",
+    "ids": [
+      "01260271:328"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "そうですか……\r\nでも、気にしないでください。",
+    "ru": "А, вот как?.. Не переживайте.",
+    "en": "Oh, you did...? Don't worry about it, though.",
+    "ids": [
+      "01260271:340"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "ストーカーは私の勘違いかもしれないですし、\r\nこれ以上、桐生さんに\r\nご迷惑をおかけするのも悪いですから。",
+    "ru": "Может, мне просто мерещится,\r\nчто за мной следят... Не хочу больше\nотнимать у вас время, Кирю-сан.",
+    "en": "Maybe I'm just imagining this whole \"stalker\" thing... and\r\nI wouldn't want to waste any more of your time, Kiryu-san.",
+    "ids": [
+      "01260271:352"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "これ、お礼です。\r\nありがとうございました！",
+    "ru": "Вот, за хлопоты. Огромное спасибо!",
+    "en": "Here, for your trouble. Thank you so much!",
+    "ids": [
+      "01260271:364"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "（なんだ、あの男。\r\n　俺のことを見ているのか？）",
+    "ru": "(Что за тип? Он на меня смотрит?)",
+    "en": "(What's his problem? Is he staring at me? Looks like he's heading outside.)",
+    "ids": [
+      "01260287:60",
+      "01260289:60",
+      "0126028b:60",
+      "0126028d:60"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "お前……\r\n俺になにか用があるのか？",
+    "ru": "Тебе что-то нужно?",
+    "en": "Do you need something?",
+    "ids": [
+      "0126028e:60",
+      "01260291:60",
+      "0126029a:60"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "じ、実は……\r\nこの記事を読んで……",
+    "ru": "Д-дело в этой статье…",
+    "en": "Oh, no⑬I was just reading this article...",
+    "ids": [
+      "0126028e:72",
+      "01260291:72",
+      "0126029a:72"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "（２年前の古い写真週刊誌か……\r\n　ミレニアムタワー爆破事件？\r\n　俺について書いてあるのか）",
+    "ru": "(Журнал двухлетней давности… Взрыв\r\nв Башне Тысячелетия? Это про меня?)",
+    "en": "(The Millennium Tower bombing? That magazine must be three years old. Looks like I'm in it...)",
+    "ids": [
+      "0126028e:96",
+      "01260291:96"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "俺か……\r\nこれがどうした。",
+    "ru": "Да, это я. И что?",
+    "en": "Yeah. That's me, all right. What of it?",
+    "ids": [
+      "0126028e:108",
+      "01260291:108",
+      "0126029a:108"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "いえ、あなたではなく、\r\nこっちの……\r\n後ろに写っている人を捜しているんです。",
+    "ru": "Нет, ну, дело не в вас... Я ищу этого мужчину. Того, что стоит позади вас на снимке.",
+    "en": "No, well, it's not you... I'm looking for this man. The one behind you in this picture.",
+    "ids": [
+      "0126028e:120",
+      "01260291:120",
+      "0126029a:120"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "実はこの人……\r\n１３年前から失踪している私の父なんです！",
+    "ru": "Это мой отец… Он пропал тринадцать лет назад!",
+    "en": "He's my father... and he's been gone for fourteen years!",
+    "ids": [
+      "0126028e:144",
+      "01260291:144"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "私の父は神室町で金融会社を経営していたのですが、\r\n１３年前に突然、自分の会社をたたんで、\r\n行方をくらましてしまい……",
+    "ru": "У отца была кредитная контора в Камурочо.\r\nТринадцать лет назад он вдруг её закрыл\r\nи исчез…",
+    "en": "He used to run a money-lending company in Kamurocho. But fourteen years ago, he shut it all down and went into hiding...",
+    "ids": [
+      "0126028e:156",
+      "01260291:156"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "それ以来、\r\nずっと父の行方を捜しているんです。",
+    "ru": "С тех пор я его ищу.",
+    "en": "I've been looking for him ever since.",
+    "ids": [
+      "0126028e:168",
+      "01260291:168",
+      "0126029a:168"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "お前の父親がこの男……か。",
+    "ru": "Так это твой отец?",
+    "en": "So that's your dad?",
+    "ids": [
+      "0126028e:180",
+      "01260291:180",
+      "0126029a:180"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "はい……そうです。\r\n２年前に、たまたま写真週刊誌の記事を見たら、\r\n父が写っていて……",
+    "ru": "Да… Два года назад мне случайно\r\nпопалась эта статья. И там был он.",
+    "en": "Yeah... I couldn't believe it when I first saw this article, a couple years back. It's him, all right.",
+    "ids": [
+      "0126028e:192",
+      "01260291:192"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "神室町のどこかにいるのかもと、\r\n父の行方を捜しているのですが……\r\n誰も父の行方を知る人がいなくて。",
+    "ru": "Думал, он ещё где-то в Камурочо,\r\nно никто не знает, где он.",
+    "en": "I thought he might be somewhere in Kamurocho, so I came here, but... so far, nobody's recognized him.",
+    "ids": [
+      "0126028e:204",
+      "01260291:204"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "そしたら、父と一緒に写真に写っていたあなたを\r\n偶然、コンビニで見かけたもので……",
+    "ru": "А потом мы случайно встретились в магазине. Вы на фотографии с моим отцом…",
+    "en": "Then I saw you at this convenience store⑬the man in the picture with my father...",
+    "ids": [
+      "0126028e:216",
+      "01260291:216",
+      "0126029a:216"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "（この写真の男……\r\n　どこかで見た覚えがあるが……）",
+    "ru": "(Мужчина на фотографии\nи правда кажется знакомым...)",
+    "en": "(The guy in this photo does look kind of familiar...)",
+    "ids": [
+      "0126028e:228",
+      "01260291:228",
+      "0126029a:228"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "どうしたんですか？",
+    "ru": "Что-то не так?",
+    "en": "Is something wrong?",
+    "ids": [
+      "0126028e:240",
+      "01260291:240",
+      "0126029a:240"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "いや……\r\nこの写真を撮った人間に\r\n直接、話を聞いたほうがいいんじゃないのか？",
+    "ru": "Да вот думаю. Можешь попробовать спросить у того, кто сделал этот снимок.",
+    "en": "Just thinking. You could try asking the person who took this photo.",
+    "ids": [
+      "0126028e:252",
+      "01260291:252",
+      "0126029a:252"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "あ……\r\n確かに……確かに、そうですね！\r\nでも、どうすれば……",
+    "ru": "Ох... Вы, наверное, правы!\nНо как с ним связаться?",
+    "en": "Oh... You might be right! But how would I reach them?",
+    "ids": [
+      "0126028e:264",
+      "01260291:264",
+      "0126029a:264"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "写真週刊誌の編集部に電話して、\r\n聞けばいいだろう。",
+    "ru": "Просто позвони в редакцию\nжурнала. Там должны знать.",
+    "en": "Just call the magazine's editorial desk. They should know.",
+    "ids": [
+      "0126028e:276",
+      "01260291:276",
+      "0126029a:276"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "あ……そうか。",
+    "ru": "А, точно... Конечно.",
+    "en": "Oh, right... Of course.",
+    "ids": [
+      "0126028e:288",
+      "01260291:288",
+      "0126029a:288"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "ん……あれ？\r\nバッテリーがきれてる……",
+    "ru": "А? Блин... Батарея села.",
+    "en": "Huh? Ah, crap... The battery's dead.",
+    "ids": [
+      "0126028e:312",
+      "01260291:312",
+      "0126029a:312"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "もういい……\r\n俺が電話してやるから、その写真週刊誌を貸せ。",
+    "ru": "Ладно... Я позвоню. Давай журнал.",
+    "en": "Fine... I can make the call. Pass that magazine.",
+    "ids": [
+      "0126028e:324",
+      "01260291:324",
+      "0126029a:324"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "はい、こちら写真週刊誌の編集部です。",
+    "ru": "Редакция. Чем могу помочь?",
+    "en": "Editorial desk. How can I help you?",
+    "ids": [
+      "01260292:108",
+      "01260295:108",
+      "0126029d:108"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "すまない、あんたのとこの記事で、\r\n聞きたいことがあるんだが……",
+    "ru": "Я хотел спросить об одной вашей статье…",
+    "en": "Yeah, I had a question about one of your old articles...",
+    "ids": [
+      "01260292:120"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "はい……\r\nどのようなご用件でしょうか？",
+    "ru": "Понимаю. Спрашивайте.",
+    "en": "I see. Go ahead.",
+    "ids": [
+      "01260292:132",
+      "01260295:132",
+      "0126029d:132"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "２年前の記事なんだが……\r\n神室町でミレニアムタワーが爆破された事件の\r\n記事を書いた記者に聞きたいことがあるんだ。",
+    "ru": "Два года назад вы писали о взрыве\r\nв Башне Тысячелетия в Камурочо.\r\nИщу автора.",
+    "en": "About three years back, you printed an article on the Millennium Tower bombing in Kamurocho. Who wrote that piece?",
+    "ids": [
+      "01260292:144"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "２年前のミレニアムタワー爆破事件……",
+    "ru": "Два года назад… Взрыв в Башне Тысячелетия?",
+    "en": "Three years back? Oh, the Millennium Tower story...",
+    "ids": [
+      "01260292:156"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "あぁ、はい。\r\nあの記事を書いたのは私ですけど……",
+    "ru": "А, да. Это я написал…",
+    "en": "And you want the author, huh? Well, you're talking to him.",
+    "ids": [
+      "01260292:168"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "あの記事の写真に写っている男を\r\n捜しているんだが……",
+    "ru": "Я пытаюсь найти мужчину на фотографии к статье.",
+    "en": "I'm trying to find the man in that article's picture.",
+    "ids": [
+      "01260292:180",
+      "01260295:180",
+      "0126029d:180"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "えっと……確か、『堂島の龍』とかいう\r\n極道さんの写真でしたよね。その人なら……",
+    "ru": "Помню, на снимке был якудза по прозвищу\r\nДракон Додзимы. Если вы про него…",
+    "en": "Gosh, let's see... Pretty sure that's a bigtime yakuza. They call him the Dragon of Dojima, I think.",
+    "ids": [
+      "01260292:192"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "いや、ちがう。\r\n捜しているのは、その男の後ろに写っている\r\nホームレス風の男だ。",
+    "ru": "Нет, не этот. Мне нужен мужчина позади него. Похож на бездомного.",
+    "en": "No, don't worry about that guy. I need the one behind him. Kind of homeless-looking?",
+    "ids": [
+      "01260292:204",
+      "01260295:204",
+      "0126029d:204"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "だったらわからないですね。\r\n２年も前の記事ですし……",
+    "ru": "Тогда не знаю. Статья двухлетней давности…",
+    "en": "That I don't know. We don't exactly keep track of all the random people in our pictures.",
+    "ids": [
+      "01260292:216"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "さすがに、背景に写っている人のことまでは……",
+    "ru": "Кто на заднем плане, не помню…",
+    "en": "Besides, that was three whole years ago.",
+    "ids": [
+      "01260292:228"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "どうしてもわからないか？",
+    "ru": "И никак не выяснить?",
+    "en": "And there's no way to find out?",
+    "ids": [
+      "01260292:240",
+      "01260295:240",
+      "0126029d:240"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "まぁ、その写真を撮ったカメラマンに聞けば、\r\nなにかわかるかもしれませんね。",
+    "ru": "Пожалуй, можете спросить фотографа. Может, он что-нибудь знает.",
+    "en": "You could ask the photographer, I guess? He might know something.",
+    "ids": [
+      "01260292:252",
+      "01260295:252",
+      "0126029d:252"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "カメラマン？",
+    "ru": "Фотографа?",
+    "en": "One of your staff?",
+    "ids": [
+      "01260292:264",
+      "01260295:264",
+      "0126029d:264"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "その写真は弊社と仕事をしている\r\nフリーのカメラマンが撮ったものでして。",
+    "ru": "Снимал внештатный фотограф,\r\nкоторый с нами работает.",
+    "en": "Actually, that specific photo we got from a contract photographer. Freelancer type.",
+    "ids": [
+      "01260292:276"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "直接、写真を撮ったカメラマンと\r\nお話をしてもらったほうがいいでしょうね。",
+    "ru": "Наверное, больше шансов будет,\nесли сами его спросите.",
+    "en": "You'll probably have better luck asking him yourself.",
+    "ids": [
+      "01260292:288",
+      "01260295:288",
+      "0126029d:288"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "そのカメラマンには、\r\nどこに行けば会えるんだ？",
+    "ru": "Как с ним связаться?",
+    "en": "How can I get in touch with him, then?",
+    "ids": [
+      "01260292:300",
+      "01260295:300",
+      "0126029d:300"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "柳井ってカメラマンです。",
+    "ru": "Его зовут Янаи.",
+    "en": "His name's Yanai, and at this time of day, let's see...",
+    "ids": [
+      "01260292:312"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "この時間ならチャンピオン街のシェラックって店で\r\n飲んでるはずですよ。",
+    "ru": "Наверное, выпивает в квартале\nЧемпионов. В баре «Шеллак».",
+    "en": "He'd be out drinking in the Champion District. A place called Shellac.",
+    "ids": [
+      "01260292:324",
+      "01260295:324",
+      "0126029d:324"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "わかった。\r\n世話になったな。",
+    "ru": "Хорошо. Спасибо за помощь.",
+    "en": "All right. Thanks for your help.",
+    "ids": [
+      "01260292:336",
+      "01260295:336",
+      "0126029d:336"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "その写真を撮ったカメラマン、\r\nチャンピオン街のシェラックにいるらしいぞ。",
+    "ru": "Фотограф, похоже, в баре «Шеллак»,\r\nв квартале Чемпионов.",
+    "en": "The guy you want is at Shellac. A bar in the Champion District.",
+    "ids": [
+      "01260292:384"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "カメラマン……",
+    "ru": "Вы про фотографа?",
+    "en": "The photographer, you mean?",
+    "ids": [
+      "01260292:396",
+      "01260295:396",
+      "0126029d:396"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "柳井って名前らしい。",
+    "ru": "Его зовут Янаи.",
+    "en": "Name's Yanai.",
+    "ids": [
+      "01260292:408"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "シェラックって店に、\r\nこの写真を撮ったカメラマンが……\r\nやっと手がかりをつかんだ……",
+    "ru": "Значит, фотограф в «Шеллаке»…\r\nНаконец-то зацепка.",
+    "en": "And he's at Shellac... After all these years, I've finally got a lead.",
+    "ids": [
+      "01260292:420"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "ありがとうございます。\r\nこれで……「アイツ」を見つけることができますよ。",
+    "ru": "Спасибо вам. Теперь я смогу его найти…",
+    "en": "Thank you so much. Now... I'm a step closer to finding that bastard.",
+    "ids": [
+      "01260292:432"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "アイツ……？\r\n父親じゃないのか？",
+    "ru": "Его?.. Речь не об отце?",
+    "en": "\"That bastard\"? What, your dad?",
+    "ids": [
+      "01260292:444"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "やっとアイツに復讐が……",
+    "ru": "Наконец-то ему отомщу…",
+    "en": "He's finally going to get what's coming to him...",
+    "ids": [
+      "01260292:456"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "おい……\r\n何を言ってるんだ？",
+    "ru": "Эй... Ты о чём?",
+    "en": "Hey... What are you talking about?",
+    "ids": [
+      "01260292:468",
+      "01260295:468",
+      "0126029d:468"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "とにかく、ありがとうございました。\r\nそれではこれで。",
+    "ru": "В любом случае спасибо вам. До свидания.",
+    "en": "Doesn't matter. Thanks again for everything... See you around.",
+    "ids": [
+      "01260292:480"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "（復讐とか言ってたような……\r\n　俺もシェラックに向かうか）",
+    "ru": "(Он сказал «отомщу»? Тоже зайду в «Шеллак»)",
+    "en": "(He'll \"get what's coming to him\"? Maybe I should check out Shellac myself.)",
+    "ids": [
+      "01260292:516"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "すまない、あんたのとこの記事で、\r\n聞きたいことがあるんだが……",
+    "ru": "Да, я хотел спросить насчёт одной из ваших старых статей...",
+    "en": "Yeah, I had a question about one of your old articles...",
+    "ids": [
+      "01260295:120",
+      "0126029d:120"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "２年前の記事なんだが……\r\n神室町でミレニアムタワーが爆破された事件の\r\n記事を書いた記者に聞きたいことがあるんだ。",
+    "ru": "Два года назад писали о взрыве\r\nв Башне Тысячелетия. Хочу поговорить с автором.",
+    "en": "About three years back, you printed an article on the Millennium Tower bombing in Kamurocho. Who wrote that piece?",
+    "ids": [
+      "01260295:144",
+      "0126029d:144"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "２年前のミレニアムタワー爆破事件……",
+    "ru": "Взрыв в Башне Тысячелетия... два года назад...",
+    "en": "Three years back? Oh, the Millennium Tower story...",
+    "ids": [
+      "01260295:156",
+      "0126029d:156"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "あぁ、はい。\r\nあの記事を書いたのは私ですけど……",
+    "ru": "Да, эту статью написал я.",
+    "en": "And you want the author, huh? Well, you're talking to him.",
+    "ids": [
+      "01260295:168",
+      "0126029d:168"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "えっと……確か、『堂島の龍』とかいう\r\n極道さんの写真でしたよね。その人なら……",
+    "ru": "Там был снимок якудза, «Дракона Додзимы».\r\nЕсли вы о нём...",
+    "en": "Gosh, let's see... Pretty sure that's a bigtime yakuza. They call him the Dragon of Dojima, I think.",
+    "ids": [
+      "01260295:192",
+      "0126029d:192"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "だったらわからないですね。\r\n２年も前の記事ですし……",
+    "ru": "Тогда не знаю. Статья двухлетней давности...",
+    "en": "That I don't know. We don't exactly keep track of all the random people in our pictures.",
+    "ids": [
+      "01260295:216",
+      "0126029d:216"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "さすがに、背景に写っている人のことまでは……",
+    "ru": "Людей на фоне не знаем.",
+    "en": "Besides, that was three whole years ago.",
+    "ids": [
+      "01260295:228",
+      "0126029d:228"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "その写真は弊社と仕事をしている\r\nフリーのカメラマンが撮ったものでして。",
+    "ru": "На самом деле именно этот снимок прислал фотограф по договору. Фрилансер.",
+    "en": "Actually, that specific photo we got from a contract photographer. Freelancer type.",
+    "ids": [
+      "01260295:276",
+      "0126029d:276"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "柳井ってカメラマンです。",
+    "ru": "Фотографа зовут Янай.",
+    "en": "His name's Yanai, and at this time of day, let's see...",
+    "ids": [
+      "01260295:312",
+      "0126029d:312"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "その写真を撮ったカメラマン、\r\nチャンピオン街のシェラックにいるらしいぞ。",
+    "ru": "Тот, кто тебе нужен, в «Шеллаке». Это бар в квартале Чемпионов.",
+    "en": "The guy you want is at Shellac. A bar in the Champion District.",
+    "ids": [
+      "01260295:384",
+      "0126029d:384"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "柳井って名前らしい。",
+    "ru": "Его зовут Янай.",
+    "en": "Name's Yanai.",
+    "ids": [
+      "01260295:408",
+      "0126029d:408"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "シェラックって店に、\r\nこの写真を撮ったカメラマンが……\r\nやっと手がかりをつかんだ……",
+    "ru": "И он в «Шеллаке»... После стольких лет у меня наконец есть зацепка.",
+    "en": "And he's at Shellac... After all these years, I've finally got a lead.",
+    "ids": [
+      "01260295:420",
+      "0126029d:420"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "ありがとうございます。\r\nこれで……「アイツ」を見つけることができますよ。",
+    "ru": "Спасибо большое! Теперь я смогу его найти...",
+    "en": "Thank you so much. Now... I'm a step closer to finding that bastard.",
+    "ids": [
+      "01260295:432",
+      "0126029d:432"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "アイツ……？\r\n父親じゃないのか？",
+    "ru": "Его?.. Ты не отца ищешь?",
+    "en": "\"That bastard\"? What, your dad?",
+    "ids": [
+      "01260295:444",
+      "0126029d:444"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "やっとアイツに復讐が……",
+    "ru": "Наконец-то отомщу ему...",
+    "en": "He's finally going to get what's coming to him...",
+    "ids": [
+      "01260295:456",
+      "0126029d:456"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "とにかく、ありがとうございました。\r\nそれではこれで。",
+    "ru": "Неважно. Ещё раз спасибо за всё... До встречи.",
+    "en": "Doesn't matter. Thanks again for everything... See you around.",
+    "ids": [
+      "01260295:480",
+      "0126029d:480"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "（復讐とか言ってたような……\r\n　俺もシェラックに向かうか）",
+    "ru": "(Он говорил о мести...\nНадо тоже зайти в «Шеллак»)",
+    "en": "(He'll \"get what's coming to him\"? Maybe I should check out Shellac myself.)",
+    "ids": [
+      "01260295:516",
+      "0126029d:516"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "（２年前の古い写真週刊誌か……\r\n　ミレニアムタワー爆破事件？\r\n　俺について書いてあるのか）",
+    "ru": "(Старый журнал, два года назад...\r\nВзрыв Башни Тысячелетия? Это обо мне)",
+    "en": "(The Millennium Tower bombing? That magazine must be three years old. Looks like I'm in it...)",
+    "ids": [
+      "0126029a:96"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "実はこの人……\r\n１３年前から失踪している私の父なんです！",
+    "ru": "Это мой отец... Он пропал тринадцать лет назад!",
+    "en": "He's my father... and he's been gone for fourteen years!",
+    "ids": [
+      "0126029a:144"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "私の父は神室町で金融会社を経営していたのですが、\r\n１３年前に突然、自分の会社をたたんで、\r\n行方をくらましてしまい……",
+    "ru": "Он управлял финансовой компанией\r\nв Камурочо, но тринадцать лет\nназад внезапно закрыл её и исчез.",
+    "en": "He used to run a money-lending company in Kamurocho. But fourteen years ago, he shut it all down and went into hiding...",
+    "ids": [
+      "0126029a:156"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "はい……そうです。\r\n２年前に、たまたま写真週刊誌の記事を見たら、\r\n父が写っていて……",
+    "ru": "Да. Два года назад случайно увидел его\r\nна фотографии в журнале.",
+    "en": "Yeah... I couldn't believe it when I first saw this article, a couple years back. It's him, all right.",
+    "ids": [
+      "0126029a:192"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "神室町のどこかにいるのかもと、\r\n父の行方を捜しているのですが……\r\n誰も父の行方を知る人がいなくて。",
+    "ru": "Я подумал, что он может быть где-то в Камурочо, и приехал сюда, но... пока никто его не узнал.",
+    "en": "I thought he might be somewhere in Kamurocho, so I came here, but... so far, nobody's recognized him.",
+    "ids": [
+      "0126029a:204"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "……桐生だ。",
+    "ru": "Это Кирю.",
+    "en": "It's Kiryu.",
+    "ids": [
+      "012602a5:96"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "俺だ、写真週刊誌と仕事をしている\r\nカメラマンの柳井だ。",
+    "ru": "Привет, это Янай. Фотограф-фрилансер, помнишь?",
+    "en": "Hey, it's Yanai. The freelance photographer, remember?",
+    "ids": [
+      "012602a5:108"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "柳井……\r\nあぁ、平田の親子の時のカメラマンか。",
+    "ru": "Янай... Фотограф семьи Хирата.",
+    "en": "Yanai... Oh, yeah. From the Hirata case.",
+    "ids": [
+      "012602a5:120"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "あの時の平田の親子の写真、記事になったぜ。\r\n来週発売の写真週刊誌に載る。",
+    "ru": "Редакции снимки понравились. Пойдут в выпуск на следующей неделе.",
+    "en": "The papers loved the shots. They're gonna be in next week's edition.",
+    "ids": [
+      "012602a5:132"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "来週号のためし刷りができたから、\r\nあの時のバー「シェラック」に届けといた。",
+    "ru": "Напечатали несколько пробных экземпляров, один послал тебе в тот бар. В «Шеллак», то есть.",
+    "en": "They've printed off a few proofs, so I sent one to that bar for you. Shellac, I mean.",
+    "ids": [
+      "012602a5:144"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "まぁ、読んでみてくれ。\r\nそれじゃあな。",
+    "ru": "Может, стоит почитать, если есть время. Пока.",
+    "en": "Might be worth reading, if you've got time. See you.",
+    "ids": [
+      "012602a5:156"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "（平田親子の記事か……\r\n　あとで、「シェラック」に行ってみるか）",
+    "ru": "(Статья про семью Хирата, да...? Надо как-нибудь заглянуть в «Шеллак»)",
+    "en": "(An article about the Hiratas, huh...? Guess I should head over to Shellac sooner or later.)",
+    "ids": [
+      "012602a5:204"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "（しまった、見失ったか）",
+    "ru": "(Чёрт. Упустил его)",
+    "en": "(Dammit. I lost him.)",
+    "ids": [
+      "012602b7:60"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "（一旦絵美のところに戻るか……）",
+    "ru": "(Вернусь к Эми)",
+    "en": "(I better check in with Emi.)",
+    "ids": [
+      "012602b7:72"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "レッドピン、おめでとう。\r\nご褒美にプレゼントを用意してるんですよ。\r\nはい……これ。",
+    "ru": "Сбил красную кеглю, поздравляю! Заслужил награду. Вот!",
+    "en": "You got the red pin. Congrats! You've earned yourself a little reward. Here you go!",
+    "ids": [
+      "012602bc:120"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "「<Color:8>タフネスＺＺ<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>Таффнесс Зет-Зет<Color:Default>.",
+    "en": "You got a <Color:8>Toughness ZZ<Color:Default>.",
+    "ids": [
+      "012602bc:228",
+      "012602bc:1140",
+      "012602bc:1596"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "それじゃ……アタシはこれで。\r\nまた、呼んでくださいね。",
+    "ru": "Что ж, мне пора. Только позвони ещё, ладно?",
+    "en": "Well, that's about it for me, but call me again soon, okay?",
+    "ids": [
+      "012602bc:252",
+      "012602bc:348",
+      "012602bc:444",
+      "012602bc:504"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "「<Color:8>フランス製男性用香水<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>Французский одеколон<Color:Default>.",
+    "en": "You got a <Color:8>French Cologne<Color:Default>.",
+    "ids": [
+      "012602bc:324",
+      "012602bc:1236",
+      "012602bc:1692"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "「<Color:8>スイス製高級腕時計<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>Швейцарские часы<Color:Default>.",
+    "en": "You got <Color:8>Swiss Watch<Color:Default>.",
+    "ids": [
+      "012602bc:420"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "レッドピン、おめでとうございます。\r\nご褒美にプレゼントがあるんですよ～♪\r\nはい……これです。",
+    "ru": "Молодец, сбил красную кеглю! Заслужил награду. Вот, держи.",
+    "en": "Nice work getting that red pin. You've earned yourself a little reward. Here, this is for you.",
+    "ids": [
+      "012602bc:576"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "「<Color:8>タフネスＺＺ<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>Таффнесс Зет-Зет<Color:Default>.",
+    "en": "You got <Color:8>Toughness ZZ<Color:Default>.",
+    "ids": [
+      "012602bc:684"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "それじゃ……これで失礼します。\r\nなにかあったら、また呼んでくださいね。",
+    "ru": "Ну, пора идти. Надеюсь, ещё позвонишь, когда захочешь компании.",
+    "en": "Well, I better get going. I hope you'll call me again when you want company.",
+    "ids": [
+      "012602bc:708",
+      "012602bc:804",
+      "012602bc:900",
+      "012602bc:960"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "「<Color:8>フランス製男性用香水<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>Французский одеколон<Color:Default>.",
+    "en": "You got <Color:8>French Cologne<Color:Default>.",
+    "ids": [
+      "012602bc:780"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "「<Color:8>スイス製高級腕時計<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>Швейцарские часы<Color:Default>.",
+    "en": "You got a <Color:8>Swiss Watch<Color:Default>.",
+    "ids": [
+      "012602bc:876",
+      "012602bc:1332",
+      "012602bc:1788"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "レッドピン、やったやん!!\r\nご褒美にプレゼント用意してるねん♪\r\nコレ、あげるわ。",
+    "ru": "Сбил красную кеглю! Заслужил награду. Держи!",
+    "en": "You totally got that red pin! You've earned yourself a little reward. Here, it's all yours.",
+    "ids": [
+      "012602bc:1032"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "それじゃ……アタシはもう行くから。\r\nなにかあったら、連絡してな。",
+    "ru": "Ладно, мне пора. Звони,\nесли захочешь ещё погулять!",
+    "en": "Okay, time for me to go. Call me if you wanna hang out again!",
+    "ids": [
+      "012602bc:1164",
+      "012602bc:1260",
+      "012602bc:1356",
+      "012602bc:1416"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "スゴッ!!　レッドピン、倒したんや。\r\nご褒美にプレゼント用意してるねんで。\r\nはい……コレあげる。",
+    "ru": "Ого! Сбил красную кеглю! Заслужил маленький приз. Вот!",
+    "en": "Wow! You knocked down that red pin! Guess you've earned a little prize. Here you go!",
+    "ids": [
+      "012602bc:1488"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "じゃ……りな、もう行くな。\r\nまた誘ってな～♪",
+    "ru": "Ну, мне пора, но приглашай снова, ладно? ♪",
+    "en": "Well, I gotta head out, but you'd better ask me out again soon, okay? ♪",
+    "ids": [
+      "012602bc:1620",
+      "012602bc:1716",
+      "012602bc:1812",
+      "012602bc:1872"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "あなたを男と見込んで、頼ンます!!\r\n俺を助けてください!!",
+    "ru": "Ты вроде хороший парень. Помоги!",
+    "en": "You look like a good guy. Lend me a hand!",
+    "ids": [
+      "012602e5:104"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "な、なんだ!?",
+    "ru": "Что происходит?",
+    "en": "What's going on?",
+    "ids": [
+      "012602e5:116"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "田舎から婆ちゃんが出てくるんス！",
+    "ru": "Ко мне бабуля из деревни едет!",
+    "en": "My granny's coming up from the sticks!",
+    "ids": [
+      "012602e5:128"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "俺……婆ちゃんに神室町で\r\n社長になったって、ウソついちゃって……",
+    "ru": "Я ей как бы сказал, что управляю компанией в Камурочо… А это как бы… неправда.",
+    "en": "I kinda told her I was a company president here in Kamurocho... which is kinda... not true.",
+    "ids": [
+      "012602e5:140"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "頼ンます!!\r\n俺の部下ってことにして、\r\n俺のウソに付き合ってくださいっ!!",
+    "ru": "Прошу тебя! Сделай вид, что ты мой подчинённый. Подыграй мне!",
+    "en": "So I'm begging you⑬please! Pretend you work for me so I can keep up the lie!",
+    "ids": [
+      "012602e5:152"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "大体……\r\nどうして、俺がそんなこと……",
+    "ru": "С чего мне это делать?",
+    "en": "Why should I have to do that?",
+    "ids": [
+      "012602e5:164"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "婆ちゃん、身体が弱くてそろそろヤバイんで、\r\n元気になってもらおうと思って……\r\n社長になったってウソついちゃったんです。",
+    "ru": "Бабушка слаба здоровьем. Я хотел её подбодрить\r\nи соврал, что стал директором.",
+    "en": "Granny's getting frail and was in a bad place for a while there. I thought I'd cheer her up by telling her I was a big corporate hotshot.",
+    "ids": [
+      "012602e5:176"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "ガキのころから、悪いことばっかりしてたから、\r\n一人前になったねって……\r\nすごく喜んでくれて……",
+    "ru": "С детства столько плохого творил...\r\nОна так обрадовалась, что я стал человеком.",
+    "en": "I've been nothing but trouble since I was a little kid, so hearing I'd become an upstanding member of society thrilled her to no end.",
+    "ids": [
+      "012602e5:188"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "婆ちゃん、やっと退院することができたんで、\r\nそれで、俺の様子を見に東京に来るって……",
+    "ru": "Теперь её выписали из больницы, и она едет посмотреть, как у меня дела.",
+    "en": "Now she's out of the hospital and on her way here to see how I've been doing.",
+    "ids": [
+      "012602e5:200"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "でも……俺がウソついてたなんて知ったら……",
+    "ru": "Но если узнает, что я наврал…",
+    "en": "But if she found out I was lying...",
+    "ids": [
+      "012602e5:212"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "事情はわかったが、正直に話したほうがいい。",
+    "ru": "Понимаю, зачем ты это сделал,\nно лучше скажи ей правду.",
+    "en": "I get where you're coming from, but you should just be honest with her.",
+    "ids": [
+      "012602e5:224"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "それは正論なんすけど……\r\n俺は、人間どうしても\r\nウソつかなきゃならない時があると思うんです。",
+    "ru": "Вы правы. Но порой надо лгать.",
+    "en": "Yeah, I know... but I think there are times where a lie is justified⑬necessary, even.",
+    "ids": [
+      "012602e5:236"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "婆ちゃんのために……\r\n俺のウソにつきあってください!!",
+    "ru": "Ну пожалуйста… подыграй мне! Ради бабушки!",
+    "en": "So please... back me up on this! For my granny's sake!",
+    "ids": [
+      "012602e5:248"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "そこまで腹決まってんなら、\r\n絶対にバレないよう嘘を突き通す必要があるな。",
+    "ru": "Раз так решил, придётся довести ложь до конца,\r\nчтобы не раскрылась.",
+    "en": "Well, if you're that dead set on the idea, we'll have to make sure your lie is airtight.",
+    "ids": [
+      "012602e5:260"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "覚悟はできてます。\r\nお願いします!!",
+    "ru": "Я готов. Пожалуйста!",
+    "en": "Don't worry. I'm ready to take anything she throws at me. So what do you say?",
+    "ids": [
+      "012602e5:272"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "やはり気乗りしないな。\r\nそんな茶番に付き合う気はない。",
+    "ru": "Не по душе мне это. Не хочу в этом участвовать.",
+    "en": "No, I'm not interested. I won't be part of some farce that involves duping old women.",
+    "ids": [
+      "012602e5:284"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "で、でも……",
+    "ru": "Но...",
+    "en": "But...",
+    "ids": [
+      "012602e5:296"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "婆ちゃんが大事なら、\r\n一緒に田舎に帰って親孝行してやれ。",
+    "ru": "Если бабушка тебе так важна, возвращайся домой и заботься о ней.",
+    "en": "If your grandmother's that important to you, go back home and take care of her.",
+    "ids": [
+      "012602e5:308"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "うぅ……\r\nそうですか……分かりました。",
+    "ru": "Ох... Я понял.",
+    "en": "Okay... Thanks anyway.",
+    "ids": [
+      "012602e5:320"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "よし。\r\nそれじゃお前の一世一代の芝居に乗ってやろう。\r\nお前の婆ちゃんのためだぞ。",
+    "ru": "Ладно, подыграю тебе в этом спектакле. Но только ради твоей бабушки.",
+    "en": "Okay. I suppose I'll take a supporting role in the performance of your lifetime⑬for your grandmother's sake, you understand.",
+    "ids": [
+      "012602e5:380"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "ありがとうございますーっ!!\r\nマジ、助かりました!!",
+    "ru": "Ох, огромное спасибо! Вы даже не представляете, как это мне поможет!",
+    "en": "Oh, thank you so much! You don't know how much this'll help me!",
+    "ids": [
+      "012602e5:392"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "コッチに来てください。\r\n婆ちゃん、待ってますんで。",
+    "ru": "Идёмте сюда. Бабушка ждёт.",
+    "en": "Come over this way. Granny's waiting.",
+    "ids": [
+      "012602e5:404"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "チンピラの手助けをする",
+    "ru": "Помочь ему",
+    "en": "Help Him Out",
+    "ids": [
+      "012602e5:428"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "ほうっておく",
+    "ru": "Оставить его в покое",
+    "en": "Leave Him Be",
+    "ids": [
+      "012602e5:440"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "もしもし？　おじさん!!",
+    "ru": "Алло, дядя Кадзу?",
+    "en": "Yo, Uncle Kaz!",
+    "ids": [
+      "012602e8:96"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "太一か。どうしたんだ？",
+    "ru": "Привет, Таити. Что такое?",
+    "en": "Hey, Taichi. What's up?",
+    "ids": [
+      "012602e8:108"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "泉がヒマだって、ダダこねててさ。",
+    "ru": "Ой, ничего. Идзуми всё жалуется, что скучно.",
+    "en": "Oh, nothing. Izumi just keeps complaining she's bored.",
+    "ids": [
+      "012602e8:120"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "時間があったらでいいんだけど、\r\nアサガオに戻ってきてくれないかなぁ。",
+    "ru": "Было бы здорово, если бы ты ненадолго вернулся во «Вьюнок». Ну, если есть время.",
+    "en": "If you could come back to Morning Glory for a bit, that'd be real great. If, y'know, you have the time.",
+    "ids": [
+      "012602e8:132"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "そうは言ってもな……",
+    "ru": "Думаю, можно...",
+    "en": "That should be fine...",
+    "ids": [
+      "012602e8:144"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "ま、無理にとは言わないけどさ。\r\n変なお願いしてゴメン。",
+    "ru": "Не настаиваю, конечно.\nПрости за странную просьбу.",
+    "en": "No pressure, though. I know you're out there doing your thing, whatever it is.",
+    "ids": [
+      "012602e8:156"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "それじゃあね、おじさん。",
+    "ru": "Ну, пока, дядя Кадзу!",
+    "en": "Hope to see you soon, Uncle Kaz.",
+    "ids": [
+      "012602e8:168"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "（アサガオか……\r\n　神室町に行く前に、顔を出してもいいかもな）",
+    "ru": "(Во «Вьюнок», значит... Можно заглянуть туда\r\nперед отъездом в Камурочо)",
+    "en": "(Maybe I'd better stop by Morning Glory before I head out to Kamurocho... Those kids need me.)",
+    "ids": [
+      "012602e8:216"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "４４番のコインロッカーの中身が気になるな。\r\nとりあえず開けてみるか……",
+    "ru": "(Интересно, что в ячейке 44?\r\nДля начала открою её)",
+    "en": "What's in that locker, anyway? Guess there's only one way to\r\nfind out...",
+    "ids": [
+      "012602ed:60"
+    ]
+  }
+]

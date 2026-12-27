@@ -1,0 +1,2557 @@
+[
+  {
+    "i": 0,
+    "ja": "あたしのお金返して！",
+    "ru": "Верните деньги!",
+    "en": "Give us back our money!",
+    "ids": [
+      "00020782:60"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "あ？\r\nだから、どなた様ですか？",
+    "ru": "А? Погодите, а вы кто вообще?",
+    "en": "Huh? Hold up, who are you again?",
+    "ids": [
+      "00020782:72"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "イスタンブール行きの滞在費、\r\n８００万、振り込んでるでしょ？",
+    "ru": "Я перевела восемь миллионов иен\r\nна проживание в Стамбуле!",
+    "en": "My friend and I gave you eight million yen for a trip to Istanbul!",
+    "ids": [
+      "00020782:84"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "イスタンブール？\r\n何ですか、それは？",
+    "ru": "Простите? О какой поездке\nв Стамбул вы говорите?",
+    "en": "Pardon? What is this \"trip to Istanbul\" you speak of?",
+    "ids": [
+      "00020782:96"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "もう！\r\nしらばっくれないでよ！",
+    "ru": "Да ладно вам! Не делайте вид, что не знаете!",
+    "en": "Ugh, come on! Don't pretend like you don't know!",
+    "ids": [
+      "00020782:108"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "ええっと…\r\nうちは、出版関係のエージェントですよ？",
+    "ru": "Мы вообще-то издательский агент, девушка.",
+    "en": "Um, miss? We're a publishing company, not a travel agency...",
+    "ids": [
+      "00020782:120"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "どこかと勘違いしてるようで……\r\nお引取りください～。",
+    "ru": "Думаю, вы ошиблись адресом. Простите, но попрошу вас уйти.",
+    "en": "I think you're at the wrong office. I'm sorry, but I do have to ask you to leave.",
+    "ids": [
+      "00020782:132"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "こんなの詐欺よ！\r\n警察に通報してやるんだから！",
+    "ru": "Да вы мошенники! Я сейчас вызову полицию!",
+    "en": "You guys are total scam artists! I'm so calling the cops on you!",
+    "ids": [
+      "00020782:144"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "おい、こらぁ……\r\nてめえ、ここがどこだか分かってんだろな？",
+    "ru": "Эй, ты вообще знаешь, куда пришла?",
+    "en": "Hold it, pumpkin. Do you have any idea who you're dealin' with here?",
+    "ids": [
+      "00020782:156"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "え？",
+    "ru": "А?",
+    "en": "Huh?",
+    "ids": [
+      "00020782:168"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "…何日も監禁して、\r\n…死ぬ思いさせてやろうか？",
+    "ru": "Запереть тебя на пару дней, чтоб дошло?",
+    "en": "How's about we keep you holed up for a few days and put a little proper respect into ya?",
+    "ids": [
+      "00020782:180"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "き、桐生さん！",
+    "ru": "Кирю-сан!",
+    "en": "Kiryu-san!",
+    "ids": [
+      "00020782:192"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "き、きき、き…",
+    "ru": "Ки… Ки…",
+    "en": "Ki... Ki...",
+    "ids": [
+      "00020782:252"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "き、ききりゅうぅぅううううさん!?",
+    "ru": "Кирю-сан?!",
+    "en": "Kiryu-san!?",
+    "ids": [
+      "00020782:264"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "ああ……",
+    "ru": "Верно.",
+    "en": "That's right.",
+    "ids": [
+      "00020782:276"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "お、お前！\r\nこの方とどういう関係なんだ？",
+    "ru": "Эй! Ты откуда его знаешь, чёрт возьми?!",
+    "en": "Hey! How the hell do you know this guy!?",
+    "ids": [
+      "00020782:288"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "……桐生さんは、知り合いだけど、\r\nあたしのお金とは関係ない！",
+    "ru": "Кирю-сан мой знакомый, деньги тут ни при чём!",
+    "en": "Kiryu-san is like, a friend of mine... But he's got nothing to do with my money!",
+    "ids": [
+      "00020782:300"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "早くお金返してよ！",
+    "ru": "А теперь верни их!",
+    "en": "Now, give it back!",
+    "ids": [
+      "00020782:312"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "あ、そ、そうですか～。\r\nなら仕方ないですよね？",
+    "ru": "А, э… Конечно! Выбора-то у меня всё равно нет…",
+    "en": "Oh, uh, yes. Of course! I don't really have a choice, now, do I...",
+    "ids": [
+      "00020782:324"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "あは、あはは。",
+    "ru": "А-ха-ха… ха…",
+    "en": "Ahaha... ha...",
+    "ids": [
+      "00020782:336"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "……",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "00020782:348"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "桐生さんの女なら、\r\nそう言ってくれれば良かったのに～。",
+    "ru": "Ты бы сразу сказала, что ты девушка Кирю-сана!",
+    "en": "Man, you should've told me you were Kiryu-san's girl!",
+    "ids": [
+      "00020782:360"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "今、キャッシュ用意しますね～。",
+    "ru": "Сейчас же приготовлю деньги.\nНаличными подойдёт?",
+    "en": "I'll get that money ready for you right away. Is cash okay?",
+    "ids": [
+      "00020782:372"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "あ、桐生さん！　いらっしゃいませ。\r\nオーナーになにか用事ですか？",
+    "ru": "Привет, Кирю-сан! Хотели\nо чём-то поговорить с Кадзуки?",
+    "en": "Hey, Kiryu-san! Did you wanna talk to Kazuki-san about something?",
+    "ids": [
+      "000207ac:132"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "いや……\r\nちょっと顔を見せに寄っただけだ。",
+    "ru": "Да нет, просто зашёл поздороваться.",
+    "en": "Actually, I just dropped in to say hello.",
+    "ids": [
+      "000207ac:144"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "そうですか。\r\nすみません、ちょっと今俺、重要な話してるんで、\r\nお相手できないんですがいいですか？",
+    "ru": "Понятно. Надеюсь, не обидитесь,\nно у меня сейчас важное дело.\nМожет, поговорим в другой раз?",
+    "en": "Gotcha. Hope you don't mind, but I've got some important business to deal with right now. Think we could chat some other time?",
+    "ids": [
+      "000207ac:156"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "あ、ああ……分かった。",
+    "ru": "Без проблем. Извини, что помешал.",
+    "en": "No problem. Sorry to interrupt.",
+    "ids": [
+      "000207ac:168"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "で、さっきの話だけど、\r\n何が言いたいんだ、エイジ。",
+    "ru": "Говори прямо, Эйдзи. К чему ты клонишь?",
+    "en": "Tell it to me straight, Eiji. Just what is it you're getting at?",
+    "ids": [
+      "000207ac:180"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "だから、オレは、今のスターダストには、\r\n絶対“二号店”が必要だ、って言ってるんですよ!!",
+    "ru": "Я говорю: «Стардасту» совершенно необходим\r\nвторой клуб!",
+    "en": "I'm saying you have to open up a second club to keep the Stardust image hot!",
+    "ids": [
+      "000207ac:192"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "ここは攻めしかないですよ、ユウヤさん！\r\n神室町の一号店のオーナーは一輝さん、",
+    "ru": "Пора наступать, Юя-сан!\r\nКадзуки ⑬ владелец клуба в Камурочо.",
+    "en": "It's now or never, Yuya-san! Kazuki-san could stay here in Kamurocho...",
+    "ids": [
+      "000207ac:204"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "横浜の二号店は\r\nユウヤさんが“オーナー”として仕切る。\r\nこれがベストです!!",
+    "ru": "А вы станете владельцем второго клуба в Йокогаме! Всем будет хорошо!",
+    "en": "And you could be the owner of the second club in Yokohama! It'd be great for everybody!",
+    "ids": [
+      "000207ac:216"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "俺は、この店の“店長”だ。\r\n今俺が居なくなったら、この店はどうなるんだ。",
+    "ru": "Но я здесь управляющий. Что станет с этим клубом без меня?",
+    "en": "But I'm the manager here. What would happen to this club without me?",
+    "ids": [
+      "000207ac:228"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "そんなの一輝さんが何とかしますよ！",
+    "ru": "Уверен, Кадзуки-сан справится!",
+    "en": "I'm sure Kazuki-san can handle it!",
+    "ids": [
+      "000207ac:240"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "それより、今必要なのはユウヤさんが\r\n一輝さんから独立して、二号店のオーナーとして\r\n一本立ちすることですって!!",
+    "ru": "Говорю же, пора отделиться от Кадзуки-сана и стать самостоятельным. Вам так не кажется?",
+    "en": "I'm telling you, man. You gotta break away from Kazuki-san and be your own man. Don't you think it's time by now?",
+    "ids": [
+      "000207ac:252"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "もうやめろ、エイジ。\r\nお前は入ってきたばっかりで知らないかもしれんが\r\nオーナーの決定に間違いはない。",
+    "ru": "Хватит, Эйдзи. Ты здесь недавно и, возможно, не знаешь: что скажет Кадзуки, то и будет.",
+    "en": "That's enough, Eiji. You might not know, since you haven't been here long, but what Kazuki-san says is what goes.",
+    "ids": [
+      "000207ac:264"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "オーナーは二号店は出さないって言ってるんだ。\r\n納得しろ。",
+    "ru": "Он сказал, что второго клуба не будет, и на этом разговор окончен.",
+    "en": "And he says we're not opening a second club, so that's the end of this discussion.",
+    "ids": [
+      "000207ac:276"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "でも……",
+    "ru": "Но...",
+    "en": "But...",
+    "ids": [
+      "000207ac:288"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "話があるならあとで聞いてやるから\r\n今は自分の仕事をしろ。",
+    "ru": "Продолжим как-нибудь потом.\nВозвращайся к работе.",
+    "en": "We can continue this discussion some other time. You need to get back to work.",
+    "ids": [
+      "000207ac:300"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "ちぇっ……",
+    "ru": "Хмф...",
+    "en": "Hmph...",
+    "ids": [
+      "000207ac:312"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "すみませんでした。\r\nあの京極って男が二号店の話を持ってきてから、\r\nみんな浮き足立っちゃって……",
+    "ru": "Извините за это. Кёгоку всех взбудоражил идеей второго клуба...",
+    "en": "Sorry about that. Kyogoku's got everybody all worked up about opening a second club...",
+    "ids": [
+      "000207ac:336"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "まあ気持ちは分からなくも無い。\r\n自分たちの仕事が大きくなるかどうかという\r\n話だからな。",
+    "ru": "Понятно. Такое расширение бизнеса многое изменило бы.",
+    "en": "That's understandable. Expanding the business like that would be a big change.",
+    "ids": [
+      "000207ac:348"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "そうですね……\r\nでも……今の俺たちは、\r\n目の前の仕事をキッチリこなさないと。",
+    "ru": "Да, но сейчас нам надо\nхорошо делать свою работу.",
+    "en": "You got that right. But we've got enough to worry about just trying to keep this place on top...",
+    "ids": [
+      "000207ac:360"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "桐生さん、ゆっくりしていってくださいね。\r\nすみませんが、俺、まだ仕事があるんで。",
+    "ru": "В общем, чувствуйте себя как дома, Кирю-сан. Мне ещё надо поработать... Прошу прощения.",
+    "en": "Anyway, please make yourself at home, Kiryu-san. I still have some work to take care of, so... Sorry about that.",
+    "ids": [
+      "000207ac:372"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "すんません、桐生さん……\r\nわざわざ来てもらって。",
+    "ru": "Извините, Кирю-сан, что пришлось прийти.",
+    "en": "Kiryu-san, thanks for taking the time to meet up with us like this.",
+    "ids": [
+      "000207b7:88"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "どうもっす……",
+    "ru": "Спасибо…",
+    "en": "Yeah, we really appreciate it.",
+    "ids": [
+      "000207b7:100"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "こいつは……エイジです。\r\n前に会いましたよね。",
+    "ru": "Это Эйдзи. Кажется, вы уже встречались?",
+    "en": "This is Eiji. I think you met before, right?",
+    "ids": [
+      "000207b7:112"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "あぁ、そうだな。\r\nそれで……相談したいことってのはなんだ？",
+    "ru": "Да. Так о чём хотели поговорить?",
+    "en": "Right. So what did you wanna talk to me about?",
+    "ids": [
+      "000207b7:124"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "実は……二号店の件なんですけど、\r\n桐生さんから、オーナーに話をしてもらえませんか？",
+    "ru": "Это насчёт второго клуба…\r\nКирю-сан, можете поговорить с Кадзуки?",
+    "en": "Well, it's about the second club. We're wondering if you could talk to Kazuki-san about it... Maybe help him see a different point of view?",
+    "ids": [
+      "000207b7:136"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "俺が二号店の面倒を見るかどうかは別として、\r\nやっぱり俺、スターダストという看板を\r\n今より大きくしたいんです。",
+    "ru": "Неважно, кто будет управлять вторым клубом. Я\r\nхочу, чтобы о «Стардасте» узнало больше людей.",
+    "en": "Whether I'd be the manager of the new club or not, I really just wanna get the Stardust name out there... That's all I've ever been after.",
+    "ids": [
+      "000207b7:148"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "ハコは京極さんが用意してくれるって話ですし……\r\n二号店に必要なスタッフも、京極さんのグループから\r\n回してもらえるってことになってます。",
+    "ru": "Кёгоку-сан найдёт помещение,\r\nа его группа пришлёт людей для нового клуба.",
+    "en": "Kyogoku-san said he can get us a building, too, and his group is even willing to provide us with any kind of staff we need.",
+    "ids": [
+      "000207b7:160"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "俺……\r\nこのチャンスを逃がしたくないんですよ。",
+    "ru": "Очень не хочу упускать этот шанс.",
+    "en": "I mean, it'd be huge! How can I pass up a chance like this?",
+    "ids": [
+      "000207b7:172"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "一輝には話したのか？",
+    "ru": "Ты поговорил с Кадзуки?",
+    "en": "Did you talk to Kazuki about it?",
+    "ids": [
+      "000207b7:184"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "オーナーは取り合ってくれませんでした。\r\n二号店は出さないの一点張りで……",
+    "ru": "Он даже слушать не стал. Считает, что о втором клубе и речи быть не может.",
+    "en": "He wouldn't even listen to me. A second club is out of the question, as far as he's concerned.",
+    "ids": [
+      "000207b7:196"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "だったら、俺が口を出すことはないな。",
+    "ru": "Тогда я не буду вмешиваться.",
+    "en": "Then I've got nothing to say to him.",
+    "ids": [
+      "000207b7:208"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "ユウヤさんならできますよ。\r\n今まで神室町ナンバーワンの店、\r\nスターダストで店長を務めていたんですから!!",
+    "ru": "Юя-сан, вы справитесь! Вы же управляли\r\n«Стардастом», лучшим клубом Камурочо!",
+    "en": "But I just know you can do it, Yuya-san! You've been the manager of Kamurocho's hottest club forever now!",
+    "ids": [
+      "000207b7:220"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "だから……\r\n絶対にいい“オーナー”になれます！",
+    "ru": "Поэтому... и отличный\nвладелец из вас получится!",
+    "en": "So... I think you'd be a great owner, too!",
+    "ids": [
+      "000207b7:232"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "俺はユウヤさんについて行くつもりです！！\r\n他にもユウヤさんについて二号店へ行きたいと\r\n思ってるホストは、結構いるはずです。",
+    "ru": "Я пойду за вами, Юя-сан! И многие хосты\r\nзахотят перейти с вами во второй клуб.",
+    "en": "I'd follow you there, bro! And I bet there's a lot of other hosts who'd love to work in Yokohama if you were the boss, too.",
+    "ids": [
+      "000207b7:244"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "ユウヤ……店のことはお前たちが決めることだ。\r\n一輝も考えがあってのことだろう。",
+    "ru": "Юя, только вам решать, как вести дела клуба.\r\nУ Кадзуки наверняка есть свои причины.",
+    "en": "Yuya, club affairs are your business, not mine. Kazuki must have his reasons for saying no.",
+    "ids": [
+      "000207b7:256"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "わかりました……\r\nもう一度、オーナーと話をしてきます。",
+    "ru": "Наверное, вы правы. Попробую\nсам ещё раз с ним поговорить.",
+    "en": "I guess you're right. I'll go have another talk with him myself.",
+    "ids": [
+      "000207b7:268"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "なにしてるんだ、お前たち。",
+    "ru": "Что здесь происходит?",
+    "en": "What's going on here?",
+    "ids": [
+      "000207b9:88"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "あ、ああ、桐生さん……",
+    "ru": "А… Кирю-сан…",
+    "en": "Oh... Hey, Kiryu-san.",
+    "ids": [
+      "000207b9:100"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "揉め事か？",
+    "ru": "Что-то случилось?",
+    "en": "Is there a problem?",
+    "ids": [
+      "000207b9:112"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "いや、今ちょっと\r\n例の二号店の話をしていたんです。\r\nでも……",
+    "ru": "Нет-нет. Просто говорим о втором клубе. Но...",
+    "en": "No, no. We're just talking about the second club. But...",
+    "ids": [
+      "000207b9:124"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "一輝さんは、ユウヤさんの提案に、\r\n耳を貸してもくれないんです！！",
+    "ru": "Кадзуки-сан даже слушать Юю-сана не хочет!",
+    "en": "Kazuki-san won't listen to any of Yuya-san's ideas!",
+    "ids": [
+      "000207b9:136"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "そうなのか？　一輝。",
+    "ru": "Это правда, Кадзуки?",
+    "en": "Is that true, Kazuki?",
+    "ids": [
+      "000207b9:148"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "いや、そういう訳ではないんですが。",
+    "ru": "Нет, дело не в этом.",
+    "en": "Well, I wouldn't exactly put it like that.",
+    "ids": [
+      "000207b9:160"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "一輝さん!!\r\nあなた、ユウヤさんがこの店から一本立ちして、\r\n店を持つってのがイヤなだけなんじゃないですか!?",
+    "ru": "Кадзуки-сан, вам просто не нравится, что Юя-сан\r\nуйдёт из клуба и откроет своё заведение, да?!",
+    "en": "What are you talking about!? It's obvious you don't want Yuya-san to branch out and do his own thing! Instead, all you're doing is keeping him on a leash.",
+    "ids": [
+      "000207b9:172"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "そうは言ってない！\r\n店を新たに出すっていうのは、\r\nそんなに簡単じゃないんだ。",
+    "ru": "Ничего подобного я не говорил!\nПросто... открыть новое заведение\nне так легко, как тебе кажется.",
+    "en": "I never said anything like that! It's just that... opening a new place isn't as easy as you might think.",
+    "ids": [
+      "000207b9:184"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "それに神室町ならまだしも、\r\n右も左もわからない横浜に店を出すなんて\r\nリスクが高すぎる。",
+    "ru": "Камурочо мы знаем, а Йокогаму нет.\r\nСлишком рискованно открываться там.",
+    "en": "And we don't know a thing about Yokohama. Opening a club there would be way too risky.",
+    "ids": [
+      "000207b9:196"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "ビジネスするのだって、\r\n攻めるときに攻めてかないと、頂点とれないっスよ！",
+    "ru": "Но если не рисковать, когда есть\nвозможность, никогда не выбьетесь\nвперёд! Так устроен бизнес!",
+    "en": "But if you don't take your chances while they're there, you'll never get to the top! That's how business works!",
+    "ids": [
+      "000207b9:208"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "そんなんじゃ、\r\nこの神室町でもやっていけなくなるっスよ!!",
+    "ru": "С таким подходом и этот клуб загнётся!",
+    "en": "With your way of thinking, even the club you have now's gonna go under!",
+    "ids": [
+      "000207b9:220"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "いい加減にしろ！\r\n夜の街でホストクラブというビジネスを成り立たせる\r\n難しさを知らないお前らに何が分かる！",
+    "ru": "Хватит трепаться! Что вы оба вообще понимаете в управлении хост-клубом?",
+    "en": "That's enough of you running your mouth! What would either of you know about running a host club anyway?",
+    "ids": [
+      "000207b9:232"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "納得がいかないのなら、スターダストから出て行け！",
+    "ru": "Не согласны ⑬ уходите из «Стардаста»!",
+    "en": "If you don't like doing things my way, there's the door!",
+    "ids": [
+      "000207b9:244"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "んだよ。結局はそれかよ！！\r\n行きましょう、ユウヤさん。\r\nこんなんじゃ今日は仕事にならないっスよ。",
+    "ru": "А, понятно, опять за своё! Идёмте, Юя-сан.\r\nСегодня уже не до работы.",
+    "en": "There he goes with that \"there's the door\" thing again! Let's get outta here, Yuya-san. He can't expect us to work like this.",
+    "ids": [
+      "000207b9:256"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "……あ、ああ。そうだな。",
+    "ru": "Да... Пожалуй...",
+    "en": "Yeah... I guess so...",
+    "ids": [
+      "000207b9:268"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "すみません……\r\nお恥ずかしいところを見せてしまいまして。",
+    "ru": "Простите за эту сцену.",
+    "en": "...Sorry you had to see that.",
+    "ids": [
+      "000207bb:104"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "いや……",
+    "ru": "Обо мне не переживай.",
+    "en": "Don't worry about me.",
+    "ids": [
+      "000207bb:116"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "桐生さん……\r\nこの後、お時間いただいてもいいですか？\r\nすこし聞いていただきたい話があります。",
+    "ru": "Кирю-сан, найдёте время потом?\r\nХочу поговорить с вами.",
+    "en": "Kiryu-san... Are you busy after this? There's something I need to come clean about.",
+    "ids": [
+      "000207bb:128"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "ああ。構わないぜ",
+    "ru": "Да, конечно.",
+    "en": "Sure. I've got plenty of time.",
+    "ids": [
+      "000207bb:140"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "有難うございます。では申し訳ないんですが、\r\n喫茶アルプスで待っていてもらえますか？\r\nちょっと店内で話せるようなことじゃないんで。",
+    "ru": "Спасибо. Подождите меня в кафе «Альпс». Здесь я не могу об этом говорить.",
+    "en": "I appreciate that. Could you wait for me at Café Alps, then? It's something I can't really discuss here.",
+    "ids": [
+      "000207bb:152"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "あぁ、わかった。",
+    "ru": "Понимаю. Тогда до встречи.",
+    "en": "I understand. I'll see you there, then.",
+    "ids": [
+      "000207bb:164"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "私はスタッフを落ち着かせたら、すぐに行きます。\r\nそれでは後ほど。",
+    "ru": "До встречи. Приду, как\nтолько успокою сотрудников.",
+    "en": "See you in a bit. I'll be there as soon as I calm the staff down.",
+    "ids": [
+      "000207bb:176"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "エイジから聞き出しました。\r\n京極の事務所はこっちです。",
+    "ru": "Эйдзи сказал, где у Кёгоку контора.\r\nЭто сюда.",
+    "en": "This is Kyogoku's office. I managed to drag the location out of Eiji... Well, beat it out of him's more like it.",
+    "ids": [
+      "000207da:60"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "お前が明彦か？",
+    "ru": "Ты Акихико?",
+    "en": "Are you Akihiko?",
+    "ids": [
+      "000207ec:76"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "え……そ、そうだけど。\r\nおじさん、誰？",
+    "ru": "А? Ой, э-э... да, это я. А вы кто, дяденька?",
+    "en": "Huh? Oh, uh... yes, that's me. Who're you, mister?",
+    "ids": [
+      "000207ec:88"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "アサガオって養護施設をしている桐生という者だ。\r\nちょっと聞きたいことがあるんだが……",
+    "ru": "Я Кирю. Руковожу приютом «Вьюнок». Можно тебя кое о чём спросить?",
+    "en": "I'm Kiryu, I run the Morning Glory Orphanage. Listen, can I ask you something?",
+    "ids": [
+      "000207ec:100"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "このビン……\r\n見覚えがないか？",
+    "ru": "Ты раньше видел такую бутылку?",
+    "en": "You ever seen a bottle like this before?",
+    "ids": [
+      "000207ec:112"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "あ……それは、\r\nこの前、ボクが買ったビンだと思うけど……\r\nそれがどうかしたの？",
+    "ru": "А… Я недавно такую купил, кажется.\r\nА что с ней?",
+    "en": "Oh, yeah... It looks like the one I bought. Why're you so interested in it, mister?",
+    "ids": [
+      "000207ec:124"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "この手紙について、\r\nなにか知らないか？",
+    "ru": "Что-нибудь знаешь об этом письме?",
+    "en": "Would you happen to know anything about this letter, then?",
+    "ids": [
+      "000207ec:136"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "ヤスくん……？\r\n結婚式……？",
+    "ru": "Ясу-кун? Свадьба?",
+    "en": "Yasu-kun? Wedding?",
+    "ids": [
+      "000207ec:148"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "も……\r\nもしかして、これって……",
+    "ru": "Ого... Погодите, кажется, это...",
+    "en": "Whoa... Wait, I think this is...",
+    "ids": [
+      "000207ec:160"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "オッチャン、ゴメン。\r\n勝負はまた今度な。\r\nボク、ちょっと行くとこできた！",
+    "ru": "Дяденька, прости! Доиграем в другой раз.\r\nНадо кое-куда сходить!",
+    "en": "Sorry, mister. We'll play a round some other time. There's someone I gotta find!",
+    "ids": [
+      "000207ec:172"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "桐生さんだっけ？\r\nボクについて来て。",
+    "ru": "Кирю-сан, да? Идёмте за мной!",
+    "en": "Kiryu-san, right? C'mon, follow me!",
+    "ids": [
+      "000207ec:184"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "おい、ちょっと待て……",
+    "ru": "Эй, погоди...",
+    "en": "Hey, hold on...",
+    "ids": [
+      "000207ec:208"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "うーん……\r\nここは待ちかなぁ。",
+    "ru": "Хм... Тут, пожалуй, лучше ход не делать...",
+    "en": "Hmm... Probably shouldn't make a move here...",
+    "ids": [
+      "000207ec:256"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "（将棋道場にいる子ども……\r\n　この男の子しかいないようだな）",
+    "ru": "(В клубе сёги только один мальчик…)",
+    "en": "(A kid this young at a shogi hall? This has got to be our boy.)",
+    "ids": [
+      "000207ec:268"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "こっちこっち！",
+    "ru": "Сюда! Скорее!",
+    "en": "This way! Hurry!",
+    "ids": [
+      "000207f3:60"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "おい、待てっ！",
+    "ru": "Эй, помедленнее!",
+    "en": "Hey, slow down!",
+    "ids": [
+      "000207f3:72"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "（……駅の方に行くつもりなのか？）",
+    "ru": "(Он бежит к станции?)",
+    "en": "(Is he headed for the station?)",
+    "ids": [
+      "000207f3:84"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "桐生さん、コッチ。\r\nこっからモノレールに乗って、浜辺まで行くんだ。",
+    "ru": "Кирю-сан, сюда! Поедем на монорельсе к пляжу!",
+    "en": "Kiryu-san, over here! Let's take the monorail over to the beach!",
+    "ids": [
+      "000207fa:60"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "あぁ、わかった。",
+    "ru": "Понял.",
+    "en": "You got it.",
+    "ids": [
+      "000207fa:72"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "アサガオの前じゃないか。",
+    "ru": "Эй, мы же прямо у «Вьюнка»...",
+    "en": "Hey, we're right in front of Morning Glory...",
+    "ids": [
+      "000207fb:60"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "こっちだよ、こっち。",
+    "ru": "Идёмте, сюда!",
+    "en": "C'mon, this way!",
+    "ids": [
+      "000207fb:72"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "（ビンを投げた……\r\n　もしかして、あの女が……）",
+    "ru": "(Бутылку бросила… Неужели это она…)",
+    "en": "(She just tossed a bottle in the ocean... Could that be the person he's here for?)",
+    "ids": [
+      "00020804:84"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "母さん!!",
+    "ru": "Мама!",
+    "en": "Mom!",
+    "ids": [
+      "00020804:96"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "明彦……\r\nお前、どうしてここに？",
+    "ru": "Акихико… Ты как здесь оказался?",
+    "en": "Akihiko! Sweetheart, what are you doing here?",
+    "ids": [
+      "00020804:108"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "あのね、このおじさんが\r\n昔、母さんが投げた手紙を拾ったって。",
+    "ru": "Этот дяденька говорит, что нашёл письмо,\r\nкоторое ты давно бросила в море.",
+    "en": "This man says he found a letter in a bottle and I think it's the one you tossed into the ocean a long time ago!",
+    "ids": [
+      "00020804:120"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "え……\r\nほ、本当に……",
+    "ru": "П-правда?..",
+    "en": "Oh... Is that so?",
+    "ids": [
+      "00020804:132"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "あぁ、これだ。\r\n俺の家の近くの浜辺に流れついたんだ。",
+    "ru": "Вот оно. Его прибило к берегу возле моего дома.",
+    "en": "Yeah. Here it is. I found it washed up on the shore near my place.",
+    "ids": [
+      "00020804:144"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "これは……\r\nあの時の……",
+    "ru": "Это… То самое письмо…",
+    "en": "Oh my goodness... This is from all the way back then...",
+    "ids": [
+      "00020804:156"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "この手紙を読んだときは遺書かと思ったが……\r\nアンタ、無事だったんだな。",
+    "ru": "Когда я прочёл, подумал, что это предсмертная\r\nзаписка… Как хорошо, что вы живы.",
+    "en": "When I read it, I figured it might have been a suicide note. I'm glad to see you're alive and well, though.",
+    "ids": [
+      "00020804:168"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "はい……もう１０年も前のことです。\r\nこの手紙を海に投げた入れた後……\r\n私もここから飛び込んで死のうと思いましたが……",
+    "ru": "Да… Это было десять лет назад.\r\nЯ бросила письмо в море и хотела\r\nпрыгнуть следом, чтобы умереть.",
+    "en": "It was a suicide note, yes, one I wrote ten years ago. I had planned to throw myself into the ocean along with the letter and the bottle.",
+    "ids": [
+      "00020804:180"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "その時……\r\nこの子がお腹にいることがわかって……",
+    "ru": "Но тогда я узнала, что беременна Акихико…",
+    "en": "But before I could take the jump... I felt Akihiko kick inside of me.",
+    "ids": [
+      "00020804:192"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "あの人が……\r\n康明が生きろって言ってくれた気がして……",
+    "ru": "Словно Ясуаки сказал мне: «Живи».",
+    "en": "It was like Yasuaki was shouting at me from beyond the grave. \"Live, dammit!\"",
+    "ids": [
+      "00020804:204"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "そうだったのか……",
+    "ru": "Вот как…",
+    "en": "Wow...",
+    "ids": [
+      "00020804:216"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "それから……",
+    "ru": "С тех самых пор...",
+    "en": "Ever since that moment...",
+    "ids": [
+      "00020804:228"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "毎年この子の誕生日に、\r\nこの崖からあの人に手紙を送っているんです。",
+    "ru": "Каждый год в день рождения Акихико\nя прихожу на этот обрыв и отправляю\nЯсу-куну очередное письмо.",
+    "en": "Every year, on Akihiko's birthday, I come to this cliff to send Yasu-kun another letter.",
+    "ids": [
+      "00020804:240"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "それじゃ、このビンを買ったのが\r\nこの子だっていうのは……",
+    "ru": "Так вот почему бутылку купил Акихико…",
+    "en": "So that's why he bought this particular bottle...",
+    "ids": [
+      "00020804:252"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "うん、ボクが母さんのために、\r\nビンを買いに行ってたんだ。",
+    "ru": "Ага. Для мамы.",
+    "en": "Uh-huh. It was for my mom.",
+    "ids": [
+      "00020804:264"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "そういうことか……\r\nこの手紙を読んだときは、みんなビックリしたぞ。",
+    "ru": "Вот оно что… Мы все так удивились,\r\nкогда прочли это письмо.",
+    "en": "It all makes sense now. We were pretty shocked when we read the letter. Thought we might have to plan a rescue.",
+    "ids": [
+      "00020804:276"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "お騒がせしました……\r\n今はこの子がいるから、もう大丈夫です。",
+    "ru": "Простите, что напугала…\r\nТеперь со мной Акихико. Всё хорошо.",
+    "en": "I'm sorry about that. You don't have to worry about that. I have my son now, and he's my world.",
+    "ids": [
+      "00020804:288"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "そうか……",
+    "ru": "Рад это слышать.",
+    "en": "Good to hear.",
+    "ids": [
+      "00020804:300"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "ね、明彦。",
+    "ru": "Да, Акихико?",
+    "en": "Isn't that right, Akihiko?",
+    "ids": [
+      "00020804:312"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "うん。\r\nボクが母さんのこと、守ってあげるよ。",
+    "ru": "Да. Я тебя защищу, мама.",
+    "en": "Yeah. I'll watch out for you too, Mom.",
+    "ids": [
+      "00020804:324"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "明彦……\r\n父さんの代わりに、しっかりと守ってやれよ。",
+    "ru": "Береги маму за папу.",
+    "en": "Take good care of your mother, Akihiko.",
+    "ids": [
+      "00020804:336"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "うん！",
+    "ru": "Да!",
+    "en": "Don't worry, I will!",
+    "ids": [
+      "00020804:348"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "ふふふふふ……\r\nお願いね。",
+    "ru": "Хе-хе… Береги.",
+    "en": "Aww, thank you, sweetheart.",
+    "ids": [
+      "00020804:360"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "よし……　これ以上、邪魔したら悪いだろう。\r\n俺はもう行くよ。",
+    "ru": "Ну, не буду вам больше мешать. Пойду.",
+    "en": "All right, then, I'll stop bothering you and head out on my way.",
+    "ids": [
+      "00020804:372"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "これ……　もらってもらえますか？\r\nあの人が好きだったお菓子です。\r\n今日、あなたと出会えたのも何かの縁でしょうから。",
+    "ru": "Вот, возьмите. Ясуаки любил эти сладости.\r\nВидно, не просто так мы сегодня встретились.",
+    "en": "Wait... Here, will you take some of these with you? They were Yasu-kun's favorite. I don't think you came here today by chance.",
+    "ids": [
+      "00020804:384"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "「<Color:8>サーターアンダギー<Color:Default>」をもらった",
+    "ru": "Получено: <Color:8>сата андаги<Color:Default>.",
+    "en": "You got a <Color:8>Sata Andagi<Color:Default>.",
+    "ids": [
+      "00020804:396"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "アサガオの子供たちと食べさせてもらうよ。\r\n……それじゃあな。",
+    "ru": "Поедим с ребятами из «Вьюнка».\r\nСпасибо. До свидания.",
+    "en": "The kids at Morning Glory will love these, thanks. Take care.",
+    "ids": [
+      "00020804:420"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "経験値　３０００　を手に入れた。",
+    "ru": "Получено 3 000 очков опыта.",
+    "en": "You got 3,000 EXP.",
+    "ids": [
+      "00020804:444"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "いらっしゃいませ。\r\nようこそスターダストへ。",
+    "ru": "Добро пожаловать\r\nв «Стардаст».",
+    "en": "Welcome to Stardust. Please allow us to give you the\r\nfive-star treatment you deserve.",
+    "ids": [
+      "0002084d:88"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "力也お兄ちゃんとおでかけ？\r\nいってらっしゃい～！",
+    "ru": "Ты с Рикией куда-то идёшь?\r\nСчастливо!",
+    "en": "Are you going out with Uncle Rikiya? Okay, see you later!",
+    "ids": [
+      "00020866:176",
+      "0002086b:176"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "おじさん、でかけるの？",
+    "ru": "Дядя Кадзу, ты уходишь?",
+    "en": "Going somewhere, Uncle Kaz?",
+    "ids": [
+      "00020866:188",
+      "0002086b:188"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "ああ。",
+    "ru": "Да.",
+    "en": "Looks like it, yeah.",
+    "ids": [
+      "00020866:200",
+      "0002086b:200"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "いいなあ。　私も行きたい。\r\nねえ、一緒に行っていい？",
+    "ru": "Здорово, я тоже хочу.\r\nМожно с тобой?",
+    "en": "I wanna go, too! Can I come with you?",
+    "ids": [
+      "00020866:212",
+      "0002086b:212"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "ダメだ。",
+    "ru": "Нет.",
+    "en": "Sorry, Haruka. Not this time.",
+    "ids": [
+      "00020866:224",
+      "0002086b:224"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "ちぇっ。　今度連れてってね。",
+    "ru": "Эх. Тогда в следующий раз возьмёшь меня?",
+    "en": "Oh... Then promise you'll take me next time!",
+    "ids": [
+      "00020866:236",
+      "0002086b:236"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "ああ、いいぜ。",
+    "ru": "Да, пойдём вместе.",
+    "en": "All right, sure.",
+    "ids": [
+      "00020866:248",
+      "00020867:248",
+      "0002086a:248",
+      "0002086b:248"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "やったあ！　じゃあどこ行こうか？",
+    "ru": "Ура! Так куда пойдём?",
+    "en": "Hurray! So where're we going?",
+    "ids": [
+      "00020866:260",
+      "0002086b:260"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "ダメだ",
+    "ru": "Нет",
+    "en": "Sorry, not this time.",
+    "ids": [
+      "00020866:308",
+      "0002086b:308"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "いいぜ",
+    "ru": "Да, пойдём вместе",
+    "en": "All right, sure.",
+    "ids": [
+      "00020866:320",
+      "0002086b:320"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "遥ちゃんと、おでかけッスか！\r\n気をつけて行ってきてください。",
+    "ru": "Вы с Харукой гулять идёте?\r\nНу, счастливого пути.",
+    "en": "Goin' somewhere with Haruka-chan? Be careful out there!",
+    "ids": [
+      "00020867:176",
+      "0002086a:176"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "兄貴、どこかへおでかけですか？",
+    "ru": "Аники, куда-то собрались?",
+    "en": "Goin' somewhere, Aniki?",
+    "ids": [
+      "00020867:188",
+      "0002086a:188"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "ああ。",
+    "ru": "Ага.",
+    "en": "Yeah.",
+    "ids": [
+      "00020867:200",
+      "0002086a:200"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "俺、兄貴のボディガードとして付いて行きますよ！",
+    "ru": "Я с вами пойду, буду вашим телохранителем!",
+    "en": "I'll come along as your bodyguard if you want!",
+    "ids": [
+      "00020867:212",
+      "0002086a:212"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "必要ない。",
+    "ru": "Не нужно.",
+    "en": "I think I'll be all right on my own. Thanks anyway, Rikiya.",
+    "ids": [
+      "00020867:224",
+      "0002086a:224"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "え？　……兄貴冷たいッス。\r\nまた声かけてくださいよ！",
+    "ru": "Ну вы и строгий, аники…\r\nПозовите в следующий раз!",
+    "en": "Oh... That's kinda cold, Aniki. Well, lemme know if you change your mind!",
+    "ids": [
+      "00020867:236",
+      "0002086a:236"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "うっし！　じゃあ、行きましょう、兄貴!!",
+    "ru": "Вот это дело! Пойдёмте, аники!!",
+    "en": "Yes! Well, what're we waitin' for!? Let's go!",
+    "ids": [
+      "00020867:260",
+      "0002086a:260"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "必要ない",
+    "ru": "Не нужно",
+    "en": "No need.",
+    "ids": [
+      "00020867:308",
+      "0002086a:308"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "いいぜ",
+    "ru": "Пойдём",
+    "en": "Sure, let's go.",
+    "ids": [
+      "00020867:320",
+      "0002086a:320"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "桐生さん。　いらっしゃい。\r\nあら？　なんだか疲れてるみたいね。\r\n夕方まで奥で休んでいらしたら？",
+    "ru": "Кирю-сан, здравствуйте. Вы устали?\r\nМожет, отдохнёте до вечера в задней комнате?",
+    "en": "You look a little tired, Kiryu-san. Do you want to rest in the back until dusk?",
+    "ids": [
+      "00020868:308"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "（夕方まで、休むか……）",
+    "ru": "(Отдохнуть до вечера?..)",
+    "en": "(That does sound kinda nice...)",
+    "ids": [
+      "00020868:320",
+      "0002086d:352",
+      "0002086f:424"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "いや、大丈夫だ。",
+    "ru": "Нет, всё в порядке.",
+    "en": "No, I think I'll be fine.",
+    "ids": [
+      "00020868:332",
+      "00020868:416",
+      "00020868:500"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "そう。　たまにはゆっくり飲んでいってね。",
+    "ru": "Понятно. Тогда не спешите, выпейте спокойно.",
+    "en": "If you say so. Stick around for some drinks sometime, okay?",
+    "ids": [
+      "00020868:344",
+      "00020868:428",
+      "00020868:512"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "ああ、少し休んでいこう。",
+    "ru": "Да, я немного отдохну.",
+    "en": "Yeah, I think I'll kick back for a while.",
+    "ids": [
+      "00020868:356",
+      "00020868:440",
+      "00020868:524",
+      "0002086e:400",
+      "0002086e:496",
+      "0002086e:592",
+      "0002086f:460",
+      "0002086f:568",
+      "0002086f:676"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "それがいいわ。　奥でゆっくりしていって。",
+    "ru": "Хорошо. Отдохните в задней комнате.",
+    "en": "Sure thing. Feel free to relax as long as you want.",
+    "ids": [
+      "00020868:368",
+      "00020868:452",
+      "00020868:536"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "桐生さん。　いらっしゃい。\r\nあら？　なんだか疲れてるみたいね。\r\n夜まで奥で休んでいらしたら？",
+    "ru": "Кирю-сан, здравствуйте. Вы устали?\r\nМожет, отдохнёте до ночи в задней комнате?",
+    "en": "You look a little tired, Kiryu-san. Do you want to rest in the back until evening?",
+    "ids": [
+      "00020868:392"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "（夜まで、休むか……）",
+    "ru": "(Отдохнуть до ночи?..)",
+    "en": "(That does sound kinda nice...)",
+    "ids": [
+      "00020868:404",
+      "0002086d:424",
+      "0002086f:532"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "桐生さん。　いらっしゃい。\r\nあら？　なんだか疲れてるみたいね。\r\n朝まで奥で休んでいらしたら？",
+    "ru": "Кирю-сан, здравствуйте. Вы устали?\r\nМожет, отдохнёте до утра в задней комнате?",
+    "en": "You look a little tired, Kiryu-san. Do you want to rest in the back until morning?",
+    "ids": [
+      "00020868:476"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "（朝まで、休むか……）",
+    "ru": "(Отдохнуть до утра?..)",
+    "en": "(That does sound kinda nice...)",
+    "ids": [
+      "00020868:488",
+      "0002086d:496",
+      "0002086e:556",
+      "0002086f:640"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "休まない",
+    "ru": "Не отдыхать",
+    "en": "Don't Rest",
+    "ids": [
+      "00020868:560",
+      "00020868:584",
+      "00020868:608",
+      "0002086d:544",
+      "0002086d:568",
+      "0002086d:592",
+      "0002086e:628",
+      "0002086e:652",
+      "0002086e:676",
+      "0002086f:712",
+      "0002086f:736",
+      "0002086f:760"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "休む",
+    "ru": "Отдохнуть",
+    "en": "Rest Until Dusk",
+    "ids": [
+      "00020868:572",
+      "0002086d:556",
+      "0002086e:640",
+      "0002086f:724"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "休む",
+    "ru": "Отдохнуть",
+    "en": "Rest Until Evening",
+    "ids": [
+      "00020868:596",
+      "0002086f:748"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "休む",
+    "ru": "Отдохнуть",
+    "en": "Rest Until Morning",
+    "ids": [
+      "00020868:620",
+      "0002086d:604",
+      "0002086e:688",
+      "0002086f:772"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "よう、桐生。\r\n自由気ままに楽しんでるか？",
+    "ru": "Здорово, Кирю.\r\nНу как, гуляешь в своё удовольствие?",
+    "en": "Hey, Kiryu. Been painting the town red out there?",
+    "ids": [
+      "00020869:188"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "ああ。",
+    "ru": "Да.",
+    "en": "Something like that.",
+    "ids": [
+      "00020869:200"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "もし、今の状態を引き継いで本編を\r\nプレイしたかったら俺がなんとかしてやるよ。",
+    "ru": "Если захочешь пройти сюжет с тем,\r\nчто у тебя сейчас есть, я помогу.",
+    "en": "Glad to hear it. By the way, if you wanna replay the main story with the stats you've got now, I can set that up for you.",
+    "ids": [
+      "00020869:212"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "PREMIUM ADVENTUREでの状態を引き継いだ\r\n「クリアデータ」を作成できます。",
+    "ru": "Можно создать данные пройденной игры,\r\nсохранив текущее состояние «Свободной игры».",
+    "en": "Taking advantage of this option will allow you to create clear data carrying over your play data from Premium Adventure.",
+    "ids": [
+      "00020869:224",
+      "0002086c:156"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "ご注意ください！\r\n\r\nこの行為は通常のセーブとは異なります。\r\n<Color:255,255,0,255>ここで作成したデータでPREMIUM NEW GAMEを始めても<Color:Default>\r\n<Color:255,255,0,255>「能力」「アイテム」「所持金」以外の項目は引き継がれません。<Color:Default>",
+    "ru": "Внимание!\r\n\r\nЭто не обычное сохранение.\r\n<Color:255,255,0,255>Если начать «Новую игру+» с этих данных, перенесутся<Color:Default>\r\n<Color:255,255,0,255>только способности, предметы и деньги.<Color:Default>",
+    "en": "Caution! This differs from an ordinary gamesave.\r\n\r\n<Color:255,255,0,255>Starting New Game+ with the data created here will only<Color:Default>\r\n<Color:255,255,0,255>allow you to transfer your abilities, items, and money.<Color:Default>",
+    "ids": [
+      "00020869:236",
+      "0002086c:168"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "また、「はい」を選択すると\r\nPREMIUM ADVENTUREは一旦そこで終了となり、\r\n<Color:255,255,0,255>必ずタイトル画面へ戻ることになります<Color:Default>。\r\n\r\n作成したクリアデータで、再びPREMIUM ADVENTUREを\r\n始める場合は全ての要素の引継ぎが可能です。",
+    "ru": "Если выбрать «Да»,\r\nтекущая «Свободная игра» завершится,\r\n<Color:255,255,0,255>а игра вернётся в главное меню<Color:Default>.\r\n\r\nЕсли заново открыть «Свободную игру»\r\nс этих данных, перенесётся весь прогресс.",
+    "en": "Additionally, selecting \"Yes\" will end Premium\r\nAdventure and <Color:255,255,0,255>return you to the title screen<Color:Default>.\r\n\r\nStarting Premium Adventure with clear data will\r\nallow you to transfer all elements from your story,\r\nincluding inventory, substories finished, and more.",
+    "ids": [
+      "00020869:248",
+      "0002086c:180"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "クリアデータを作成しますか？",
+    "ru": "Создать данные пройденной игры?",
+    "en": "Create clear data and return to the title screen?",
+    "ids": [
+      "00020869:260",
+      "0002086c:192"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "いいえ",
+    "ru": "Нет",
+    "en": "No",
+    "ids": [
+      "00020869:296",
+      "0002086c:228"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "はい",
+    "ru": "Да",
+    "en": "Yes",
+    "ids": [
+      "00020869:308",
+      "0002086c:240"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "おう、兄弟！\r\n自由気ままに街をうろついているかい？",
+    "ru": "Здорово, брат!\r\nНу как, гуляешь по городу в своё удовольствие?",
+    "en": "Well if it isn't my favorite sworn brother! Been livin' it up around town, I hope?",
+    "ids": [
+      "0002086c:132"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "もし、今の状態を引き継いで\r\n本編をプレイしたかったら俺がなんとかするぜ。",
+    "ru": "Если захочешь заново пройти сюжет с тем,\r\nчего уже добился, я помогу.",
+    "en": "By the way, lemme know if you wanna replay the main story with your current stats. I can make that happen for you!",
+    "ids": [
+      "0002086c:144"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "あ、桐生のおじさん。",
+    "ru": "О, дядя Кирю.",
+    "en": "Oh, Uncle Kiryu!",
+    "ids": [
+      "0002086d:268",
+      "0002086d:328",
+      "0002086d:400",
+      "0002086d:472"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "おじさん、ちょっと疲れてるみたい。\r\n朝まで休んだほうがいいんじゃないかな？",
+    "ru": "Дядя Кадзу, ты выглядишь уставшим.\r\nМожет, отдохнёшь до утра?",
+    "en": "You look kinda tired. Maybe you should lie down until tomorrow morning?",
+    "ids": [
+      "0002086d:280",
+      "0002086d:484"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "（セレナのママが月島に襲われているかもしれない。\r\n　今は休んでいる場合じゃないな。\r\n　セレナへ急ごう。）",
+    "ru": "(Цукисима мог напасть на хозяйку «Серены».\r\nСейчас не время отдыхать.\r\nНадо скорее в «Серену»)",
+    "en": "(This is no time to relax. I need to get over to Serena, quick.)",
+    "ids": [
+      "0002086d:304",
+      "0002086e:304",
+      "0002086f:364"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "（月島の後を追った伊達さんが心配だ。\r\n　今は休んでいる場合じゃないな。\r\n　神室町へ戻ろう。）",
+    "ru": "(Датэ пошёл за Цукисимой. Я за него волнуюсь.\r\nСейчас не время отдыхать.\r\nНадо вернуться в Камурочо)",
+    "en": "(This is no time to relax. I need to get back to Kamurocho and check on Date, quick.)",
+    "ids": [
+      "0002086d:316",
+      "0002086e:316"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "おじさん、ちょっと疲れてるみたい。\r\n夕方まで休んだほうがいいんじゃないかな？",
+    "ru": "Дядя Кадзу, ты выглядишь уставшим.\r\nМожет, отдохнёшь до вечера?",
+    "en": "You look kinda tired. Maybe you should lie down until dusk?",
+    "ids": [
+      "0002086d:340"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "いや、大丈夫だ。\r\n心配してくれてありがとうな。",
+    "ru": "Нет, всё хорошо.\r\nСпасибо, что волнуешься за меня.",
+    "en": "No, I think I'll be fine. Thanks for looking out for me, Saki.",
+    "ids": [
+      "0002086d:364",
+      "0002086d:436",
+      "0002086d:508"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "ああ、少し休むよ。\r\n心配してくれてありがとうな。",
+    "ru": "Да, отдохну немного.\r\nСпасибо, что волнуешься за меня.",
+    "en": "Okay, I think I will. Thanks for looking out for me, Saki.",
+    "ids": [
+      "0002086d:376",
+      "0002086d:448",
+      "0002086d:520"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "おじさん、ちょっと疲れてるみたい。\r\n夜まで休んだほうがいいんじゃないかな？",
+    "ru": "Дядя Кадзу, ты выглядишь уставшим.\r\nМожет, отдохнёшь до ночи?",
+    "en": "You look kinda tired. Maybe you should lie down until evening?",
+    "ids": [
+      "0002086d:412"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "休む",
+    "ru": "Отдохнуть",
+    "en": "Rest",
+    "ids": [
+      "0002086d:580",
+      "0002086e:664"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "あ、桐生の叔父貴。\r\nどうですか、朝までここで休んでいきませんか？",
+    "ru": "О, Кирю-сан!\r\nМожет, отдохнёте тут до утра?",
+    "en": "Hey, sir. How about resting here till tomorrow morning?",
+    "ids": [
+      "0002086e:268",
+      "0002086e:532"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "俺だけ留守番で淋しいんですよ……",
+    "ru": "Мне одному тут скучно сидеть, пока все ушли…",
+    "en": "Besides, I get kinda lonely here all by myself.",
+    "ids": [
+      "0002086e:280",
+      "0002086e:340",
+      "0002086e:448",
+      "0002086e:544"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "あ、桐生の叔父貴。\r\nどうですか、夕方までここで休んでいきませんか？",
+    "ru": "О, Кирю-сан!\r\nМожет, отдохнёте тут до вечера?",
+    "en": "Hey, sir. How about resting here till dusk?",
+    "ids": [
+      "0002086e:328"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "（夕方まで、休むか……）",
+    "ru": "(Отдохнуть до вечера?..)",
+    "en": "(I guess that does sound kinda nice...)",
+    "ids": [
+      "0002086e:352"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "いや、急いでいるんでな。　またな、幹夫。",
+    "ru": "Нет, я спешу. Увидимся, Микио.",
+    "en": "Sorry, Mikio. There are places I need to be.",
+    "ids": [
+      "0002086e:364",
+      "0002086e:472",
+      "0002086e:568"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "ええ～、ちょっとは相手してくださいよ～。",
+    "ru": "Эх, ну побудьте со мной хоть чуть-чуть…",
+    "en": "Aw, c'mon. Hang out with me for a while.",
+    "ids": [
+      "0002086e:376",
+      "0002086e:484",
+      "0002086e:580"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "そうっすか！　じゃあ今、お茶いれますね。",
+    "ru": "Правда?! Сейчас чай заварю!",
+    "en": "Sweet! I'll go whip up some tea.",
+    "ids": [
+      "0002086e:412",
+      "0002086e:508",
+      "0002086e:604"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "あ、桐生の叔父貴。\r\nどうですか、夜までここで休んでいきませんか？",
+    "ru": "О, Кирю-сан!\r\nМожет, отдохнёте тут до ночи?",
+    "en": "Hey, sir. How about resting here till evening?",
+    "ids": [
+      "0002086e:436"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "（夜まで、休むか……）",
+    "ru": "(Отдохнуть до ночи?..)",
+    "en": "(Maybe I should rest until tonight.)",
+    "ids": [
+      "0002086e:460"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "あ、桐生の叔父貴！",
+    "ru": "О, Кирю-сан!",
+    "en": "Oh, Kiryu-san!",
+    "ids": [
+      "0002086f:256",
+      "0002086f:316",
+      "0002086f:388",
+      "0002086f:496",
+      "0002086f:604"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "叔父貴、何もない所ですが、\r\n朝まで休んでいってください。",
+    "ru": "Кирю-сан, удобств тут немного,\nно оставайтесь отдыхать до утра.",
+    "en": "I don't have much in terms of accommodations to offer you, but you're free to rest here until tomorrow morning if you want.",
+    "ids": [
+      "0002086f:268"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "（……伊達さんと一緒だし、\r\n　今はゆっくりしてる場合じゃないな。\r\n　ひとまずセレナに向かおう……）",
+    "ru": "(Со мной Датэ,\r\nнекогда сейчас отдыхать.\r\nСначала надо добраться до «Серены»…)",
+    "en": "(Probably shouldn't. Not when I have Date-san with me, at least. We better head over to Serena.)",
+    "ids": [
+      "0002086f:280"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "いや、急いでるんだ。　またな。",
+    "ru": "Нет, я спешу. Увидимся.",
+    "en": "No thanks, Nishida. Maybe next time.",
+    "ids": [
+      "0002086f:292",
+      "0002086f:436",
+      "0002086f:544",
+      "0002086f:652"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "はい、いつでもどうぞ！",
+    "ru": "Хорошо, заходите в любое время!",
+    "en": "Okay, you're welcome here anytime!",
+    "ids": [
+      "0002086f:304",
+      "0002086f:448",
+      "0002086f:556",
+      "0002086f:664"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "西田か。　元気か？",
+    "ru": "Нисида? Как дела?",
+    "en": "Nishida. How have you been?",
+    "ids": [
+      "0002086f:328",
+      "0002086f:400",
+      "0002086f:508",
+      "0002086f:616"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "はい、おかげさまで！\r\n叔父貴、何もない所ですが、\r\n朝まで休んでいってください。",
+    "ru": "Хорошо, спасибо! Кирю-сан, тут всё скромно,\r\nно можете отдохнуть до утра.",
+    "en": "Oh just great, thanks for asking! I don't have much in terms of accommodations to offer you, but you're free to rest here until tomorrow morning if you want.",
+    "ids": [
+      "0002086f:340",
+      "0002086f:628"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "（月島の後を追った伊達さんが心配だ。\r\n　今は休んでいる場合じゃないな。）",
+    "ru": "(Датэ пошёл за Цукисимой. Я за него волнуюсь.\r\nСейчас не время отдыхать)",
+    "en": "(This is no time to relax. I need to get back to Kamurocho and check on Date, quick.)",
+    "ids": [
+      "0002086f:376"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "はい、おかげさまで！\r\n叔父貴、何もない所ですが、\r\n夕方まで休んでいってください。",
+    "ru": "Хорошо, спасибо! Кирю-сан, тут всё скромно,\r\nно можете отдохнуть до вечера.",
+    "en": "Oh just great, thanks for asking! I don't have much in terms of accommodations to offer you, but you're free to rest here until dusk if you want.",
+    "ids": [
+      "0002086f:412"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "殺風景なプレハブですが、どうぞ！",
+    "ru": "У нас тут простенькая бытовка, но проходите!",
+    "en": "It's just a barebones prefab, but it's yours!",
+    "ids": [
+      "0002086f:472",
+      "0002086f:580",
+      "0002086f:688"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "はい、おかげさまで！\r\n叔父貴、何もない所ですが、\r\n夜まで休んでいってください。",
+    "ru": "Хорошо, спасибо! Кирю-сан, тут всё скромно,\r\nно можете отдохнуть до ночи.",
+    "en": "Oh just great, thanks for asking! I don't have much in terms of accommodations to offer you, but you're free to rest here until evening if you want.",
+    "ids": [
+      "0002086f:520"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "まあた、お前かぁ！\r\n切り刻んでナマスにしてやるよ！",
+    "ru": "Снова ты?!\r\nСейчас нашинкую тебя в салат!",
+    "en": "You again!? I'm gonna tear you a new one!",
+    "ids": [
+      "000208e5:60"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "桐生ぅ……！\r\nお前の強さ、見せてもらおうじゃねぇか。",
+    "ru": "Кирю-у…\r\nНу-ка, покажи, чего ты стоишь.",
+    "en": "Show me what you got, Kiryu!",
+    "ids": [
+      "000208e7:60"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "今度こそブッ殺したるわあ！　桐生！\r\n来んかい！　ボケェ！！",
+    "ru": "Теперь-то я тебя прикончу, Кирю!\r\nДавай, иди сюда, урод!!",
+    "en": "I'm gonna tear through you like wet paper, Kiryu! Get the\r\nfuck over here!",
+    "ids": [
+      "000208e9:60"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "よく来たな一馬。\r\nお前に俺の真の強さを教えてやろう。",
+    "ru": "Хорошо, что ты пришёл, Кадзума.\r\nСейчас я покажу тебе, что такое настоящая сила.",
+    "en": "Good to see you again, Kazuma. It's time I show you just how\r\nstrong I really am.",
+    "ids": [
+      "000208ed:60"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "ＨａＨａＨａＨａＨａ……！\r\nＫｉｒｙｕ……　Ｔｈｅ　Ｄｅｍｏｎ　ｉｓ\r\nＷａｉｔｉｎｇ　ｆｏｒ　Ｙｏｕ！！",
+    "ru": "Ха-ха-ха-ха!!\r\nКирю… Демон ждёт тебя!!",
+    "en": "The devil's waiting for you, Kiryu... In hell!",
+    "ids": [
+      "000208ef:60"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "私に勝つことができればこのゲームは終了です。",
+    "ru": "Победите меня, и игра закончится.",
+    "en": "Defeat me, and it will all be over.",
+    "ids": [
+      "000208f3:60"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "しかし……　愚かな人だ。\r\n本当に私に勝てると思っているのですか？",
+    "ru": "Но… как же вы глупы.\r\nВы правда думаете, что можете меня победить?",
+    "en": "But are you so foolish to believe you can actually do it?",
+    "ids": [
+      "000208f3:72"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "まあ、いいでしょう。\r\n手加減はしませんよ、桐生さん。",
+    "ru": "Ну что ж.\r\nПоддаваться не буду, Кирю.",
+    "en": "I suppose you're welcome to try either way. But let it be\r\nknown: I won't be pulling any punches.",
+    "ids": [
+      "000208f3:84"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "気をつけてね、おじさん。",
+    "ru": "Береги себя, дядя Кадзу.",
+    "en": "Be careful out there, Uncle Kaz.",
+    "ids": [
+      "000208f4:60"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "ああ。　夜には戻るよ。",
+    "ru": "Хорошо. К вечеру вернусь.",
+    "en": "I will. Be back tonight.",
+    "ids": [
+      "000208f4:72"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "<Color:7>琉球街の交差点近くにある服屋<Color:Default>さんが\r\nおすすめだと、近所の奥様が\r\nおっしゃってましたよ。",
+    "ru": "Соседка советует <Color:7>магазин одежды\r\nу перекрёстка в Рюкю<Color:Default>.",
+    "en": "The resident neighborhood housewives seemed quite keen\r\non the store <Color:7>right near the big intersection<Color:Default>. I suggest you\r\ntake a peek in there, Kiryu-san!",
+    "ids": [
+      "0002092a:76"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "おじさん！\r\n頼んでた「ファイブ」買ってきてくれた？",
+    "ru": "Дядя Кадзу! Ты купил мне «Сёнэн Файв»?!",
+    "en": "Uncle Kaz! Did you buy my Shonen Five!?",
+    "ids": [
+      "00020930:160",
+      "00020930:388"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "ああ、ちゃんと買ってきたぞ。",
+    "ru": "Да, купил.",
+    "en": "Yeah, I got it.",
+    "ids": [
+      "00020930:172",
+      "00020930:400"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "わぁ～い！　早くちょーだい。",
+    "ru": "Ура! Давай сюда!",
+    "en": "Woohoo! Gimme!",
+    "ids": [
+      "00020930:184",
+      "00020930:412"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "いや、ちょっと待て。",
+    "ru": "Погоди секунду.",
+    "en": "Hold on a sec.",
+    "ids": [
+      "00020930:196"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "ん？",
+    "ru": "А?",
+    "en": "Huh?",
+    "ids": [
+      "00020930:208"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "（……確かあの少年ファイブの編集者が\r\n　「ＯＰＡ」前で待っていると言っていたな）",
+    "ru": "(...Редактор «Сёнэн Файв» сказал,\r\nчто будет ждать меня у здания OPA)",
+    "en": "(...That Shonen Five editor said he'd wait for me in\r\nfront of the OPA building.)",
+    "ids": [
+      "00020930:220"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "（もしもの時の為に、\r\n　広野の描いた作品が載ってるこの号は、\r\n　持っていたほうがよさそうだな）",
+    "ru": "(В этом выпуске манга Хирано.\r\nОставлю пока у себя, вдруг пригодится)",
+    "en": "(Just to be safe, I should probably hold onto this issue.\r\nIt's got Hirano's work in it, after all. Might be useful\r\n later.)",
+    "ids": [
+      "00020930:232"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "どうしたの、おじさん早く!!",
+    "ru": "Ну же! Давай!",
+    "en": "C'mon! Lemme have it!",
+    "ids": [
+      "00020930:244"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "ちょっと、待ってくれ。",
+    "ru": "Тебе придётся ещё немного подождать.",
+    "en": "You're gonna have to wait a little longer.",
+    "ids": [
+      "00020930:256"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "え～、なんで!?",
+    "ru": "Погоди, почему?! Ну пожалуйста!",
+    "en": "Wait, why!? Come on!",
+    "ids": [
+      "00020930:268"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "太一より先に貸さなきゃいけない人がいるんだ。\r\nすぐに返してもらうから、少し待ってくれ。",
+    "ru": "Мне надо сначала дать журнал кое-кому.\r\nЗаберу его сразу, ты немного подожди.",
+    "en": "I have to show this magazine to someone else first. I'll\r\nbe back with it as soon as I'm done, I swear.",
+    "ids": [
+      "00020930:280"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "そんなぁ～。",
+    "ru": "Ну-у-у!",
+    "en": "Awww!",
+    "ids": [
+      "00020930:292"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "その代わり、\r\n漫画の代金は俺が払ってやる。",
+    "ru": "Заплачу за мангу сам,\nраз тебе приходится ждать.",
+    "en": "I'll pay for the manga to make up for the added wait.",
+    "ids": [
+      "00020930:304"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "うーん……",
+    "ru": "М-м-м...",
+    "en": "Mngh...",
+    "ids": [
+      "00020930:316"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "ちょっとだけだ。\r\n終わったらすぐに、お前に渡してやるから。",
+    "ru": "Я ненадолго. Закончу и сразу отдам тебе.",
+    "en": "I won't be long. I'll come right back when it's done,\r\nand it'll be all yours.",
+    "ids": [
+      "00020930:328"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "分かった……\r\nでもホント早く返してもらってきてよね!!",
+    "ru": "Ладно... Только быстро, хорошо?!",
+    "en": "Fine... But make it quick, okay!?",
+    "ids": [
+      "00020930:340"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "ああ。",
+    "ru": "Обещаю.",
+    "en": "I promise.",
+    "ids": [
+      "00020930:352"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "……こんなの、いらないよぉ～！！\r\nねぇ、「ファイブ」は？\r\n本当に買ってきてくれたの？",
+    "ru": "Не хочу этот! А где «Сёнэн Файв»?\r\nТы точно его купил?",
+    "en": "...wait, this isn't it! I wanted Shonen Five! Did you\r\nforget to buy it for me?",
+    "ids": [
+      "00020930:436"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "ああ、今のは冗談だ。\r\nちょっと待ってろ。",
+    "ru": "Да нет, я просто пошутил. Принесу его.",
+    "en": "Nah, I was just messing with you. I'll be back with it.",
+    "ids": [
+      "00020930:448"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "悪い……　今は持ってないんだ。",
+    "ru": "Извини, сейчас у меня его нет.",
+    "en": "Sorry, I don't have it right now.",
+    "ids": [
+      "00020930:460"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "えぇ!?　本当に買ってきてくれたの？",
+    "ru": "Что?! Ты точно его купил?",
+    "en": "Wait, what!? You were supposed to buy it, though!",
+    "ids": [
+      "00020930:472"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "ああ、ちょっと待っててくれ。",
+    "ru": "Да. Подожди немного.",
+    "en": "I will, just give me a little more time.",
+    "ids": [
+      "00020930:484"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "これだろう？",
+    "ru": "Это он, да?",
+    "en": "This is it, right?",
+    "ids": [
+      "00020930:496"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "「<Color:8>少年ファイブ<Color:Default>」を渡した",
+    "ru": "Передано: <Color:8>«Сёнэн Файв»<Color:Default>.",
+    "en": "You handed over the <Color:8>Shonen Five<Color:Default>.",
+    "ids": [
+      "00020930:508"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "そうそう！　これだよ、おじさん！\r\nありがとうね！！！",
+    "ru": "Ага, как раз то, что хотел!\nСпасибо, дядя Кадзу!",
+    "en": "Yeah, just what I wanted! Thanks, Uncle Kaz!",
+    "ids": [
+      "00020930:532"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "広野さんの実家の薬局は、\r\n近くのアーケードの中にあるそうです。",
+    "ru": "Аптека семьи Хирано-сана находится\r\nв торговой галерее неподалёку.",
+    "en": "Hirano-san's family pharmacy is located inside a nearby\r\nshopping arcade.",
+    "ids": [
+      "00020932:92"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "私は広野さんを探します。\r\n桐生さんは、広野さんの親御さんへの説明、\r\nお願いします!!",
+    "ru": "Я поищу Хирано-сана. А вы, Кирю-сан,\r\nобъясните всё его родителям! Спасибо!",
+    "en": "I'll go look for Hirano-san. You try to explain the whole\r\nsituation to his parents, Kiryu-san! Thanks!",
+    "ids": [
+      "00020932:104"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "ああ、桐生さん、来てくれたんですね!!\r\nわたしです、少年ファイブの編集です!!",
+    "ru": "Кирю-сан, вы всё-таки пришли!\r\nЭто я, редактор «Сёнэн Файв»!",
+    "en": "Kiryu-san! Oh, I'm so glad you showed up! Remember me?\r\nI'm the editor from Shonen Five!",
+    "ids": [
+      "00020932:128"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "あんた、まさか本当に待ってるとはな。",
+    "ru": "Привет. Удивлён, что вы\nи правда меня тут ждёте.",
+    "en": "Hey. Kind of surprised you really are waiting here for me.",
+    "ids": [
+      "00020932:140"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "いやぁ、うっかり\r\n携帯番号とか聞くの忘れちゃいましたよ。\r\nもう会えないかと思いました。",
+    "ru": "Забыл взять ваш номер телефона.\r\nУж думал, больше не увижу вас.",
+    "en": "Man, I can't believe I forgot to ask for your cell phone\r\nnumber. Silly me! I was starting to give up hope on ever\r\nseeing you again.",
+    "ids": [
+      "00020932:152"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "それで、あの漫画家の広野ってヤツの\r\n実家の住所は分かったのか？",
+    "ru": "Ну что, как наш мангака? Узнали адрес Хирано?",
+    "en": "So, how's our manga artist? Did you find Hirano's address?",
+    "ids": [
+      "00020932:164"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "ええ、分かりました。\r\nでも、それが……",
+    "ru": "Да, только... есть одна проблема.",
+    "en": "I did, there's just... one problem.",
+    "ids": [
+      "00020932:176"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "どうしたんだ？",
+    "ru": "Какая?",
+    "en": "What is it?",
+    "ids": [
+      "00020932:188"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "広野さんのご実家、\r\nお医者さんじゃなくて“薬局”だったんです。",
+    "ru": "Семья Хирано-сана не врачи.\r\nОни держат аптеку.",
+    "en": "Hirano-san's relatives aren't famous doctors, but\r\nfamous pharmacists.",
+    "ids": [
+      "00020932:200"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "薬局？\r\n医者って言ってなかったか？",
+    "ru": "Аптеку? Вы же про врачей?",
+    "en": "Guess you had some wrong information, then.",
+    "ids": [
+      "00020932:212"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "ええ、そうなんです。\r\n広野さんの実家の薬局が、\r\n近くのアーケードの中にあるそうなんですが……",
+    "ru": "Да, я так и думал.\r\nАптека семьи Хирано в торговой галерее\r\nнеподалёку, но…",
+    "en": "Yeah, for sure. In any case, the Hirano family pharmacy is in that nearby shopping arcade, but we may not want to head there just yet...",
+    "ids": [
+      "00020932:224"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "何だ、問題でもあるのか？",
+    "ru": "Почему? Что-то случилось?",
+    "en": "Why, is there some sort of problem?",
+    "ids": [
+      "00020932:236"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "いや、実はさっき、\r\nあそこの駅前で\r\n広野さんを見かけたような気がするんですよ。",
+    "ru": "Мне показалось, я только что видел\r\nХирано-сана у станции.",
+    "en": "Well, earlier, I thought I saw Hirano-san standing\r\nin front of the train station. I think he's here in Okinawa.",
+    "ids": [
+      "00020932:248"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "広野を……？\r\n本当か？",
+    "ru": "Хирано?.. Правда?",
+    "en": "You sure it was him, and not someone who just looks\r\nlike him?",
+    "ids": [
+      "00020932:260"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "ええ。\r\nずっとここで桐生さんのこと待ってたんで、\r\n追おうにも追えなかったんですが……",
+    "ru": "Да. Я вас здесь ждал,\r\nпоэтому не мог пойти за ним…",
+    "en": "I'm sure of it. I wish I could've chased after him, but I\r\nhad to wait here, in case you showed up...",
+    "ids": [
+      "00020932:272"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "いつもの大きなリュックサックを持ってましたし、\r\n広野さんに間違いないと思うんです。",
+    "ru": "На нём был тот огромный рюкзак, с которым\r\nон вечно ходит. Тут не ошибёшься.",
+    "en": "He was wearing that giant backpack he always wears.\r\nThere's no mistaking that.",
+    "ids": [
+      "00020932:284"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "そのリュックを背負っていたヤツが広野だとして、\r\nなぜアイツは沖縄に？",
+    "ru": "Ладно. Но даже если это правда\r\nХирано, что он делает на Окинаве?",
+    "en": "Fine, but even if that guy with the backpack was Hirano,\r\nwhat's he doing in Okinawa?",
+    "ids": [
+      "00020932:296"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "分かりません。\r\nでも、思いつめた感じだったんで、\r\nどうにも気になってしまって……",
+    "ru": "Не знаю, но выглядел он несчастным.\r\nЯ ещё больше за него забеспокоился...",
+    "en": "I don't know, but he didn't look happy. I couldn't help\r\nfeeling even more worried about him...",
+    "ids": [
+      "00020932:308"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "すみません、桐生さん。\r\n申し訳ないんですが、広野さんのご実家には\r\nお一人で行ってもらえませんか？",
+    "ru": "Простите, Кирю-сан, не могли бы вы\r\nсами сходить к семье Хирано-сана?",
+    "en": "I feel terrible asking you to do this, Kiryu-san, but\r\nplease, would you go meet with Hirano-san's family?",
+    "ids": [
+      "00020932:320"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "広野を探すつもりか？",
+    "ru": "Значит, вы пойдёте за Хирано?",
+    "en": "Does that mean you're going after Hirano?",
+    "ids": [
+      "00020932:332"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "桐生さんに、広野さんを探してもらったほうが\r\nいいんでしょうけど……\r\n編集者として、放っておけなくて。",
+    "ru": "Наверное, правильнее попросить вас его найти,\r\nно... Я его редактор. Я должен помочь!",
+    "en": "I know I should probably ask you to find Hirano-san, but...\r\nI'm his editor. I've got to help him!",
+    "ids": [
+      "00020932:344"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "もし広野さんの身に何かあったら、\r\n親御さんの説得どころじゃないですからね。",
+    "ru": "Если с Хирано-саном случится что-то страшное,\r\nмы уже ни в чём его родителей не убедим.",
+    "en": "I don't think we could convince his parents of anything\r\nif something terrible happened to Hirano-san.",
+    "ids": [
+      "00020932:356"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "あんたは広野の漫画が掲載されることの方が\r\n重要じゃないのか？",
+    "ru": "Разве вас не больше волнует, чтобы манга Хирано\r\nвыходила в «Сёнэн Файв»?",
+    "en": "Shouldn't you be more worried about getting Hirano-san's\r\nmanga serialized in Shonen Five?",
+    "ids": [
+      "00020932:368"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "私は編集である前に、\r\n一人の男として言ってるんです。",
+    "ru": "Я сейчас говорю не как редактор,\r\nа как человек.",
+    "en": "I'm more than just an editor, I'm a human being! And as a\r\nhuman being, I've got to look out for one of my own!",
+    "ids": [
+      "00020932:380"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "少なくとも、広野さんを\r\n漫画の世界に引き込もうとしたのは私なんです。",
+    "ru": "Это я пытался втянуть Хирано-сана\r\nв мир манги.",
+    "en": "Besides, I'm the one who brought Hirano-san into the\r\nwonderful world of manga.",
+    "ids": [
+      "00020932:392"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "広野さんの身に何かあったら……\r\n私はこの仕事を続けていくことは出来ません。",
+    "ru": "Если с ним что-то случится... Не думаю,\r\nчто смогу дальше работать редактором.",
+    "en": "If something happened to Hirano-san... I don't think I\r\ncould ever be an editor again.",
+    "ids": [
+      "00020932:404"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "あんた仕事一筋かと思っていたが、\r\n案外、男気あるんじゃねえか。",
+    "ru": "Чёрт. Думал, тебя волнует только\nработа. А ты настоящий мужик.",
+    "en": "Damn. I thought you were only worried about your job, but\r\nunderneath all that, your spirit is manly as hell.",
+    "ids": [
+      "00020932:416"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "私は広野さんを探します。",
+    "ru": "Я поищу Хирано-сана.",
+    "en": "I'll look for Hirano-san.",
+    "ids": [
+      "00020932:428"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "桐生さんは、広野さんの親御さんへの説明、\r\nお願いします!!",
+    "ru": "Пожалуйста, объясните всё\nродителям Хирано-сана!",
+    "en": "Please explain the whole situation to Hirano-san's parents!",
+    "ids": [
+      "00020932:440"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "ああ、分かった。",
+    "ru": "Хорошо, объясню.",
+    "en": "All right, I will.",
+    "ids": [
+      "00020932:452"
+    ]
+  }
+]

@@ -1,0 +1,795 @@
+{
+  "format": 1,
+  "asset": "data/auth/subtitle.par",
+  "source_sha256": "e3b9fc4fc93b6307c2af249fbacf31795fbb78aeb8218a2ec0e196441c77155e",
+  "target_sha256": "092d453d38d70fd42045579a3ae3f9c76a0190c6eaddf84c7a653c0ec446b5c2",
+  "source_en_sha256": "91effad57f2c6558b55b7172976d8925c77ce2ba0c0476d426eae9f185382dee",
+  "member_count": 149,
+  "unchanged_members": 131,
+  "changes": [
+    {
+      "member": "./C01_0030.csv",
+      "start_tick": "5074",
+      "end_tick": "5310",
+      "source_en": "I need to make sure nobody thinks they can\\nagree to this Okinawa deal behind my back.",
+      "old_ru": "Надо пресечь любые попытки\\nпровернуть сделку за моей спиной.",
+      "new_ru": "Сейчас важнее сплотить клан, чтобы никто\\nсамовольно не скупал землю на Окинаве.",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C01_0060.csv",
+      "start_tick": "1343",
+      "end_tick": "1482",
+      "source_en": "Guy came in, shot him right in the stomach.",
+      "old_ru": "Кто-то вошёл и выстрелил ему в живот.",
+      "new_ru": "В босса, похоже, несколько раз\\nвыстрелили в живот…",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C01_0140.csv",
+      "start_tick": "2794",
+      "end_tick": "2872",
+      "source_en": "Gonna rule the fuckin' world!",
+      "old_ru": "Подомнёт под себя весь чёртов мир!",
+      "new_ru": "Ну что, за дело!",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C01_0140.csv",
+      "start_tick": "2999",
+      "end_tick": "3202",
+      "source_en": "But hey, Kiryu-chan beat me fair n' square.\\nGuess I gotta go full throttle!",
+      "old_ru": "Но Кирю-тян победил меня честно.\\nПридётся выложиться на полную!",
+      "new_ru": "Но я обещал Кирю-тян.\\nНичего не поделаешь.",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C02_0010.csv",
+      "start_tick": "668",
+      "end_tick": "761",
+      "source_en": "Uncle Kaz! I thought curry\\nwas supposed to be easy!",
+      "old_ru": "Дядя Кадзу! Я думал,\\nкарри готовить легко!",
+      "new_ru": "Дядя Кадзу! Еда ещё не готова?!",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C02_0090.csv",
+      "start_tick": "2242",
+      "end_tick": "2326",
+      "source_en": "I might be an old Okinawan fart...",
+      "old_ru": "Может, я и старый окинавский хрыч…",
+      "new_ru": "Я родился на Окинаве шестьдесят лет назад…",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C03_0010.csv",
+      "start_tick": "3929",
+      "end_tick": "4183",
+      "source_en": "The unannounced nature of the two ministers' visits\\nhas fueled speculation that both men will attempt to...",
+      "old_ru": "Визиты министров не были объявлены заранее,\\nчто вызвало предположения:",
+      "new_ru": "Из-за внезапного визита оппозиция считает,\\nчто Тамия использует проект Судзуки…",
+      "event": 73,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C03_0010.csv",
+      "start_tick": "4184",
+      "end_tick": "4384",
+      "source_en": "Push their respective proposals through the National Diet\\nat some point in the coming weeks and months.",
+      "old_ru": "оба попытаются провести проекты через парламент\\nв ближайшие недели или месяцы.",
+      "new_ru": "…чтобы силой протолкнуть закон\\nо расширении американских баз.",
+      "event": 73,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C03_0010.csv",
+      "start_tick": "4594",
+      "end_tick": "4707",
+      "source_en": "But a resort? Now that's something\\nI might be able to get behind.",
+      "old_ru": "А вот курорт? Такое я бы поддержал.",
+      "new_ru": "Если курорт принесёт Окинаве достаток,\\nпочему бы и нет?",
+      "event": 73,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C03_0080.csv",
+      "start_tick": "1770",
+      "end_tick": "1949",
+      "source_en": "C'mon, just let it slide!\\nI respect your strength, that's all!",
+      "old_ru": "Да брось! Я просто уважаю твою силу!",
+      "new_ru": "Да брось! Я восхищаюсь твоей силой и честью!",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C03_0130.csv",
+      "start_tick": "2474",
+      "end_tick": "2540",
+      "source_en": "I don't want her.",
+      "old_ru": "Она мне не нужна.",
+      "new_ru": "Какая ещё дочь…",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C03_0130.csv",
+      "start_tick": "2542",
+      "end_tick": "2610",
+      "source_en": "Just like she doesn't want me.",
+      "old_ru": "Как и я ей.",
+      "new_ru": "Какая ещё мать…",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C03_0130.csv",
+      "start_tick": "2947",
+      "end_tick": "3063",
+      "source_en": "From the moment she was born,\\neverything was about her!",
+      "old_ru": "Как она родилась, так всё вокруг неё и крутилось!",
+      "new_ru": "Она мне мешала с самого рождения!",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C04_0050.csv",
+      "start_tick": "1539",
+      "end_tick": "1650",
+      "source_en": "She's been through a lot,\\nso she has some trouble talking.",
+      "old_ru": "Она многое пережила,\\nпоэтому ей трудно говорить.",
+      "new_ru": "По ряду причин она сейчас не может говорить.",
+      "event": 143,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C04_0060.csv",
+      "start_tick": "1409",
+      "end_tick": "1523",
+      "source_en": "He wants to arrange a meeting\\nof the clan leadership.",
+      "old_ru": "Он хочет собрать руководство клана.",
+      "new_ru": "Он просит срочно собрать\\nруководство клана.",
+      "event": 147,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C04_0060.csv",
+      "start_tick": "2086",
+      "end_tick": "2146",
+      "source_en": "Understood, sir.",
+      "old_ru": "Понял.",
+      "new_ru": "Будет сделано.",
+      "event": 147,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C05_0060.csv",
+      "start_tick": "4723",
+      "end_tick": "4974",
+      "source_en": "If we fail to recruit Kiryu-san at this vital moment,\\nwe risk the entire organization crumbling to pieces.",
+      "old_ru": "Если сейчас не привлечь Кирю-сана,\\nвесь клан рискует развалиться.",
+      "new_ru": "Если 99 прямых семей не сплотить вокруг\\nи. о. главы Кирю-сана, клан распадётся.",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C09_0070.csv",
+      "start_tick": "3840",
+      "end_tick": "4002",
+      "source_en": "And besides. Kazama-san's brother and I\\nhave some unfinished business.",
+      "old_ru": "К тому же у нас с братом Кадзамы-сана\\nесть незавершённое дело.",
+      "new_ru": "К тому же у меня долг перед\\nбратом Кадзамы-сана.",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "3708",
+      "end_tick": "3768",
+      "source_en": "Then let's go.",
+      "old_ru": "Тогда едем.",
+      "new_ru": "Понятно.",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "267.71",
+      "end_tick": "276.62",
+      "source_en": "Hey, dad!",
+      "old_ru": "О, пап!",
+      "new_ru": "О, дядя!",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "498",
+      "end_tick": "685",
+      "source_en": "Oh, that's all it was?\\nAnd here I was worrying you'd run away.",
+      "old_ru": "Вот оно что. А я уж боялся, что ты сбежал.",
+      "new_ru": "Вот оно что. Ты так поздно вернулся,\\nя уж волновался!",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "686",
+      "end_tick": "839",
+      "source_en": "Hey, and listen to this! I got the best\\ngrade in my class on our test today!",
+      "old_ru": "А ещё я сегодня лучше всех\\nв классе написал контрольную!",
+      "new_ru": "Дядя, слушай! Сегодня я лучше всех\\nнаписал контрольную!",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "1282",
+      "end_tick": "1391",
+      "source_en": "There's no room in our game for poor orphanage trash!",
+      "old_ru": "Нищим сиротам в нашей команде не место!",
+      "new_ru": "Мы с нищими не играем!",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "1557",
+      "end_tick": "1605",
+      "source_en": "Dad!",
+      "old_ru": "Папа!",
+      "new_ru": "Дядя!",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "1606",
+      "end_tick": "1687",
+      "source_en": "Get up, please!",
+      "old_ru": "Встань, пожалуйста!",
+      "new_ru": "Ну же, встань! Не умирай!",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "1747",
+      "end_tick": "1794",
+      "source_en": "Dad!",
+      "old_ru": "Папа!",
+      "new_ru": "Дядя!",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "2156",
+      "end_tick": "2226",
+      "source_en": "Don't put that brain to waste.",
+      "old_ru": "Не загуби свой талант.",
+      "new_ru": "Учись как следует.",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "2345",
+      "end_tick": "2405",
+      "source_en": "Dad...",
+      "old_ru": "Папа...",
+      "new_ru": "Дядя…",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "2595",
+      "end_tick": "2725",
+      "source_en": "I can't... be there for you...",
+      "old_ru": "Я больше... не смогу быть рядом...",
+      "new_ru": "Что не смог тебя защитить…",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "2760",
+      "end_tick": "2820",
+      "source_en": "Dad!",
+      "old_ru": "Папа!",
+      "new_ru": "Дядя!",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0040.csv",
+      "start_tick": "2198",
+      "end_tick": "2384",
+      "source_en": "The island's future is brighter than ever!\\nEveryone's gonna remember the legend of Toma!",
+      "old_ru": "У острова теперь светлое будущее!\\nЛегенду о Томе запомнят все!",
+      "new_ru": "Я сделаю Окинаву великой!\\nВсе за мной!",
+      "event": 322,
+      "runtime_RU_frame": 1980,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C11_0060.csv",
+      "start_tick": "1624",
+      "end_tick": "1794",
+      "source_en": "They'll be at the bullring\\nright outside downtown Ryukyu, right?",
+      "old_ru": "Они на арене боёв быков за городом, да?",
+      "new_ru": "На арене для боёв быков\\nна окраине Рюкю, верно?",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C11_0060.csv",
+      "start_tick": "1795",
+      "end_tick": "1972",
+      "source_en": "Yup. Tamashiro's been usin' it\\nas a hideout for a year or so now.",
+      "old_ru": "Ага. Тамасиро там уже около года\\nпрячется.",
+      "new_ru": "Да. Уже год семья Тамасиро\\nиспользует её как свою базу.",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C11_0080.csv",
+      "start_tick": "9337",
+      "end_tick": "9404",
+      "source_en": "Just don't go!",
+      "old_ru": "Только не уходи!",
+      "new_ru": "Понял, только не умирай…",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C11_0080.csv",
+      "start_tick": "9405",
+      "end_tick": "9477",
+      "source_en": "Please, Rikiya!",
+      "old_ru": "Пожалуйста, Рикия!",
+      "new_ru": "Не умирай, Рикия!",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0060.csv",
+      "start_tick": "2409",
+      "end_tick": "2497",
+      "source_en": "My entire life, nobody believed in me.",
+      "old_ru": "За всю мою жизнь никто в меня не верил.",
+      "new_ru": "Он — единственный в моей жизни,",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0060.csv",
+      "start_tick": "2506",
+      "end_tick": "2648",
+      "source_en": "Not until the sixth chairman came along, that is.",
+      "old_ru": "Пока не появился шестой глава.",
+      "new_ru": "кто поверил в меня как в человека.",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0060.csv",
+      "start_tick": "9422",
+      "end_tick": "9614",
+      "source_en": "If Daigo-san were still alive right now,\\nI never would have gotten involved.",
+      "old_ru": "Будь Дайго-сан сейчас жив,\\nя бы ни во что не ввязался.",
+      "new_ru": "Будь Дайго-сан «жив», я бы\\nбез всяких условий отступил.",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0060.csv",
+      "start_tick": "10843",
+      "end_tick": "10942",
+      "source_en": "He's nothing more than a tangle of tubes now.",
+      "old_ru": "От него остались одни трубки.",
+      "new_ru": "Тот, чью жизнь поддерживают эти трубки…",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0060.csv",
+      "start_tick": "11007",
+      "end_tick": "11064",
+      "source_en": "That's not a life worth living.",
+      "old_ru": "Разве это жизнь?",
+      "new_ru": "…уже не человек.",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0060.csv",
+      "start_tick": "15711",
+      "end_tick": "15797",
+      "source_en": "That's why you've always been alone.",
+      "old_ru": "Вот почему ты всегда был один.",
+      "new_ru": "Вот почему тебя никто не любит.",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0060.csv",
+      "start_tick": "15846",
+      "end_tick": "16021",
+      "source_en": "Even so, Daigo always viewed you as his equal.",
+      "old_ru": "А Дайго всё равно всегда\\nсчитал тебя равным себе.",
+      "new_ru": "Приняв тебя, Дайго поверил в тебя\\nкак в человека.",
+      "event": null,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0070.csv",
+      "start_tick": "1382",
+      "end_tick": "1512",
+      "source_en": "Chairman, I've been so worried about⑬",
+      "old_ru": "Глава, я так за вас переживал⑬",
+      "new_ru": "Глава, я не знаю, как быть⑬",
+      "event": 371,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0070.csv",
+      "start_tick": "1585",
+      "end_tick": "1704",
+      "source_en": "You know... Katase.",
+      "old_ru": "Знаешь... Катасэ.",
+      "new_ru": "Только ты...",
+      "event": 371,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0070.csv",
+      "start_tick": "1714",
+      "end_tick": "1774",
+      "source_en": "You're the only one...",
+      "old_ru": "Ты единственный, кто...",
+      "new_ru": "...обо мне...",
+      "event": 371,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0070.csv",
+      "start_tick": "1796",
+      "end_tick": "1911",
+      "source_en": "I need your advice, sir.\\nPlease.",
+      "old_ru": "Скажите, как быть. Прошу вас.",
+      "new_ru": "Не могу принять решение без вас.\\nКак мне быть?",
+      "event": 371,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0070.csv",
+      "start_tick": "2067",
+      "end_tick": "2275",
+      "source_en": "Our European creditors have requested a meeting\\nwith you after hearing the news, and...",
+      "old_ru": "Узнав об этом, европейские кредиторы\\nпопросили о встрече с вами, и...",
+      "new_ru": "Западные фонды, узнав об этом,\\nнаперебой просят о встрече с вами…",
+      "event": 371,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C12_0070.csv",
+      "start_tick": "2996",
+      "end_tick": "3107",
+      "source_en": "Chairman, this deal could bring you billions!",
+      "old_ru": "Глава, эта сделка принесёт вам миллиарды!",
+      "new_ru": "Глава, это сделка на сотни миллиардов иен!",
+      "event": 371,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    }
+  ],
+  "ranges": [
+    {
+      "offset": 9988,
+      "length": 8,
+      "payload_offset": 0,
+      "before_sha256": "5381a5160cc04d67cd45b0327b9441cd1925a037bd7f9f4ac0c9dc923abaa961",
+      "after_sha256": "10aa97a1a520f2c6d94270efe98a09b7c5122744795c6e712e8fc7cd03ce72dc"
+    },
+    {
+      "offset": 10084,
+      "length": 8,
+      "payload_offset": 8,
+      "before_sha256": "be3e92fa1a1d17a5f830b89c56e4740710d628e76fed66f81dd10426dfdf985c",
+      "after_sha256": "3acbe162193d98245d88bea9ea37d62ff8129ece9800910da2d7de2ec4f801d9"
+    },
+    {
+      "offset": 10340,
+      "length": 8,
+      "payload_offset": 16,
+      "before_sha256": "1b330c0a14a151b9d5eee89e6fec5800daa0ba066ca9c8b9e6dc5c8ccb41c88f",
+      "after_sha256": "15a3593f5c7d41d49c45a65888873fa7ac2be716742deaafae90123d9e8c6608"
+    },
+    {
+      "offset": 10372,
+      "length": 8,
+      "payload_offset": 24,
+      "before_sha256": "267d43707b17307978bb30bd826d3d86bcdcc0c0946b9e3f91627c52e64a921c",
+      "after_sha256": "98e409585c83c51247b8438ef366d51cb3fd1e6d85c64c5d7ff10b4b2b3d6886"
+    },
+    {
+      "offset": 10628,
+      "length": 8,
+      "payload_offset": 32,
+      "before_sha256": "9033f13ee0cd043e3ab92023dbbec0be55e67feba64b994373ebc23ce94ebd30",
+      "after_sha256": "3a3b6cafd81e0bfd76784f84bad28388e8fb82de7a35f7c0c7e8c4b8d5faead4"
+    },
+    {
+      "offset": 10660,
+      "length": 8,
+      "payload_offset": 40,
+      "before_sha256": "1a128cabe27b1cf6ca4403bcb2f7d43afddf73f631efc510e2647c56842ac7d9",
+      "after_sha256": "d53ac3e7ac91159a8c335608732b24755ea0745b303a809f70ba6ddbd3c76537"
+    },
+    {
+      "offset": 10724,
+      "length": 8,
+      "payload_offset": 48,
+      "before_sha256": "c62f9bdf6d490963d9e95ed24b9cd28d837dec836f8d19583daab789b3cdfa43",
+      "after_sha256": "45bba26b2d6e54351e0d2b4af293866badc1144e40029575b20b274683e46ca8"
+    },
+    {
+      "offset": 10884,
+      "length": 8,
+      "payload_offset": 56,
+      "before_sha256": "ecb8d949222d78af4facc2cb839b407f810293e224cb5fa1fa1f6cb301e80818",
+      "after_sha256": "994ee0a45a1c5b3cfbb3b43c2ad095c8ef25b103a27d12b329b5831824f04e4a"
+    },
+    {
+      "offset": 11108,
+      "length": 8,
+      "payload_offset": 64,
+      "before_sha256": "34700ee811e695e4f17cad41eb96788849a4f7e3f95f322cc309adc01604b5fe",
+      "after_sha256": "4184d6551e385dd74e7fc7f1d7af788ae02acfb78fae3dec732f6c9254003655"
+    },
+    {
+      "offset": 11140,
+      "length": 8,
+      "payload_offset": 72,
+      "before_sha256": "2742183659f80bca33ca35c980cddcf07551ee55b02ff042eb1807992a2e6161",
+      "after_sha256": "1b1a753db35a214d85d2e3beb54dfe33159e3203a0041df71017845ec3ee03cf"
+    },
+    {
+      "offset": 11556,
+      "length": 8,
+      "payload_offset": 80,
+      "before_sha256": "2bc59324ec92a61b0e6c9e60352325759d74b14a786960a6b5d623577f2792b0",
+      "after_sha256": "c2ffd6ee2ca8a646b812404155dea19066913adb379b1eba1dde53c8f7a653fb"
+    },
+    {
+      "offset": 12452,
+      "length": 8,
+      "payload_offset": 88,
+      "before_sha256": "a52cfaa8568203d8e5d8b76db1a648afebd0f6ff4cafccfacfd38dc03de0490c",
+      "after_sha256": "55b4035b8aa064c8f4e563890a1d112027c69b051a598b1484c1f32e496de076"
+    },
+    {
+      "offset": 12516,
+      "length": 8,
+      "payload_offset": 96,
+      "before_sha256": "a6fcdf7e91e363fc35ecd2c9b31a6d2307243ea9b9d85a70d0c367e59f3460f6",
+      "after_sha256": "082b156e994d5507d6a891cb7b6c13bcd2f3ed4bac778156f68e8e27378ca316"
+    },
+    {
+      "offset": 12612,
+      "length": 8,
+      "payload_offset": 104,
+      "before_sha256": "e113d21f53d5df187ab5acfc78161ca0005b6ae3b5ffffd4a63517e2e81239c3",
+      "after_sha256": "d6018665961dd2ebf1ce9d5cbad5e2b7287754cf7b352c6c76e4b8df586049aa"
+    },
+    {
+      "offset": 12836,
+      "length": 8,
+      "payload_offset": 112,
+      "before_sha256": "ab55f1a9a8b7ea1bcb284c2b13b58cabf915bb547f4c88af2ff49ca2a8d29f1b",
+      "after_sha256": "5c0b2cd7392521546f41adeb81788059b4227686f72355c9e9bb17d601856805"
+    },
+    {
+      "offset": 12900,
+      "length": 8,
+      "payload_offset": 120,
+      "before_sha256": "592f2187397779f8bcc1de4dc4931d19f6249be1652f87947fb0f87c79803343",
+      "after_sha256": "be316902ed565a42b142dd0be8db9977537d68714a38ccbfeb50f8bb7088fd8b"
+    },
+    {
+      "offset": 13124,
+      "length": 8,
+      "payload_offset": 128,
+      "before_sha256": "5f79c1fb62cf247e76d32086f45bbc196f46089333c0186aa4b4ef13ac0f7d02",
+      "after_sha256": "f8b73d4c035d5f26cda3511ca744c82275981a1b903f3fe630173716469ae801"
+    },
+    {
+      "offset": 13156,
+      "length": 8,
+      "payload_offset": 136,
+      "before_sha256": "c4a6022a9884abe0e314f7eeb677f1cb90c4e3e56d865f8cbf0b1c3e6acc325d",
+      "after_sha256": "f48db6b3dbdb8ea68ebdc78b3edf926729f053748eda2bdea62f732090360e8e"
+    },
+    {
+      "offset": 915456,
+      "length": 2770,
+      "payload_offset": 144,
+      "before_sha256": "ed779f8e76cd1979be6c65ed3eab5c375897fe0a4ee3fbc4d4531fac590882a0",
+      "after_sha256": "37b6194408e2f8bd6a815eb36c3cb5ccce4145c678db5341a9889003db57d834"
+    },
+    {
+      "offset": 923648,
+      "length": 2004,
+      "payload_offset": 2914,
+      "before_sha256": "8e267410888824e557a71abf298350124c26ecc8df27e42544548819f6352443",
+      "after_sha256": "591f81f1455ac0242d6a5b634e0414f23bd61bccba46ade55afb2069c2051310"
+    },
+    {
+      "offset": 940032,
+      "length": 1574,
+      "payload_offset": 4918,
+      "before_sha256": "4b2616d4c038a884fa5fdc3a2e97c3e23541c7385d99742d8c17c32c2d6050a2",
+      "after_sha256": "d4b9f6e4f44b0445ab5ff9c173dd1189726074c61e2f6b645633461f0d9b1721"
+    },
+    {
+      "offset": 942080,
+      "length": 524,
+      "payload_offset": 6492,
+      "before_sha256": "d788e0dbb70700c82c28cb424a349bd6d51ace2ecaf4cc82fa126bc3a0918430",
+      "after_sha256": "278a770d19bba3be37d7e6a3abf691e44be220b5fbddf90ef4d7d2625577ee4f"
+    },
+    {
+      "offset": 958464,
+      "length": 2366,
+      "payload_offset": 7016,
+      "before_sha256": "a2b657ae19eb882eb505b4bad473771fad095667ab108ad2a83cd540baa003f6",
+      "after_sha256": "008f0868cbc5ac1d75eb5de423f3241aead8f2959b6801d76e1c037c7e74558f"
+    },
+    {
+      "offset": 962560,
+      "length": 4980,
+      "payload_offset": 9382,
+      "before_sha256": "b553e26f8409a3232f3d6990f83919a391cc08488bbe523ab011bad5fd2ed067",
+      "after_sha256": "39c9c7b26be1e8b0f6dd93f874cb54ef31bacdf4fc4151f8843d4401d3004776"
+    },
+    {
+      "offset": 970752,
+      "length": 1642,
+      "payload_offset": 14362,
+      "before_sha256": "3e9cec605bdfb5decbc78486d046958345b37aae3a19535504c866a5503e3572",
+      "after_sha256": "e49154e86f87a47bcad3e804b3525166b99fb1d334350d31e85ab3b1c18f9901"
+    },
+    {
+      "offset": 980992,
+      "length": 2728,
+      "payload_offset": 16004,
+      "before_sha256": "1beb05756afd7d52a69e6b7bd0504c020bbe8adc139884705ad3e466a6456ba7",
+      "after_sha256": "f6677133382189ee29c04a978cabaca1b00e9caca2504d12b32acac555ac27de"
+    },
+    {
+      "offset": 995328,
+      "length": 1292,
+      "payload_offset": 18732,
+      "before_sha256": "ffabc2195b745c7a4e8147286070d183ee4e9e12c5ce304a7c66aca182d1f25d",
+      "after_sha256": "05f68fa95df7c89685ce377ffb1b798a5ce4f9101991191846768b07f9651196"
+    },
+    {
+      "offset": 997376,
+      "length": 654,
+      "payload_offset": 20024,
+      "before_sha256": "be46dc4ebb384b152b815ff2982af7c18af4b0d86700ba4e5dc3ac50f6b9179f",
+      "after_sha256": "a9427a383a7c96bcddb78d1189f912ae0077000d2703d2a9c743e8dd3f5a5386"
+    },
+    {
+      "offset": 1026048,
+      "length": 7972,
+      "payload_offset": 20678,
+      "before_sha256": "7c1a575f58b586f47b31bdfb6ca1815cecafae0902c36c150af2fe19234d4d06",
+      "after_sha256": "b79eeacbf4d10ffd3194fdf87831da69e1a01bae6f024b63129853ef8cc33c92"
+    },
+    {
+      "offset": 1095680,
+      "length": 6024,
+      "payload_offset": 28650,
+      "before_sha256": "4c1074824b682c5427e65bc8f02480975c21ff1d94d16e1bb0f6ee97a7cc98ef",
+      "after_sha256": "f0449aea9af771b7c3af03c81f56c396c18432552338170baf00cfd2577901e6"
+    },
+    {
+      "offset": 1138688,
+      "length": 2658,
+      "payload_offset": 34674,
+      "before_sha256": "fb90afdefd97fe078f26343a94d33f8225564715917d421d1d050ad7307e590b",
+      "after_sha256": "9e4bf61b3ec8a0c7b991c1c97d3efaf4db3ed7ced9e4d2fa7a629c79606b731f"
+    },
+    {
+      "offset": 1146880,
+      "length": 3748,
+      "payload_offset": 37332,
+      "before_sha256": "0acab8064a2681ff7cec1af388f459655ae0d13b05fd0fbf1e012b378caec971",
+      "after_sha256": "f2ca1d099a424e22844193fd31eb033413c0899e24d1d8aa26521dfb38bad72e"
+    },
+    {
+      "offset": 1163264,
+      "length": 2572,
+      "payload_offset": 41080,
+      "before_sha256": "fd0000fe65c7f9c4f6fdc79994fe5375d8093a6cc647408e4bb3b67288192706",
+      "after_sha256": "707e44f9868b1579898566b67fddbe1fe48683ee7db7d3c2a7a1cf66ca8e060a"
+    },
+    {
+      "offset": 1173504,
+      "length": 3282,
+      "payload_offset": 43652,
+      "before_sha256": "11c4a18c4159c7fdca18b3be25bc5bad0bbdfe59d1b8a583d04eafd1b89b2dce",
+      "after_sha256": "c3097b9cc0314c6831f68e54bd4a4da5c36fcf745f11b5e2c074f8fd12afd751"
+    },
+    {
+      "offset": 1189888,
+      "length": 11622,
+      "payload_offset": 46934,
+      "before_sha256": "733492771382efe751ba75ac39f7df32f0e6b86e07fd3897b50c40d6da21bf3e",
+      "after_sha256": "5ae3da9f8acb87e8d93881fca79d5d445676f7bce4066ae667bb058421d47e0e"
+    },
+    {
+      "offset": 1202176,
+      "length": 7010,
+      "payload_offset": 58556,
+      "before_sha256": "ed81a8daf057aaba6139a1c8f8d44c702a936b688148638244c5a407de9f8225",
+      "after_sha256": "86496151c4ca020de00e87c7b1fdae2a806ff1dedaaa677a08939ba2243c1185"
+    }
+  ],
+  "payload_sha256": "7078c0e05c13aa143ed697cdea439d647b03507c7b6cd6ea99014c466fe629d4",
+  "runtime": "NOT TESTED"
+}

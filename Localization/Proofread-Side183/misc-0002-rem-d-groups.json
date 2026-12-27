@@ -1,0 +1,1269 @@
+[
+  {
+    "i": 0,
+    "ja": "何しているんだ。",
+    "ru": "Что ты делаешь?",
+    "en": "What are you doing?",
+    "ids": [
+      "00020935:208"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "あ、神室町で助けてくれた……",
+    "ru": "А, вы тот человек, который\nпомог мне в Камурочо...",
+    "en": "Oh, you're the guy who helped me in Kamurocho...",
+    "ids": [
+      "00020935:220"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "お前、沖縄までわざわざ、\r\nそのリュックを捨てに来たのか。",
+    "ru": "Ты приехал на Окинаву только затем,\r\nчтобы выбросить этот рюкзак?",
+    "en": "Did you seriously come all the way to Okinawa just to\r\nthrow the stuff in your backpack into this river?",
+    "ids": [
+      "00020935:232"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "何を言ってるんですか、桐生さん！\r\nリュックを捨てに来たって何の話ですか。",
+    "ru": "Погодите, о чём вы, Кирю-сан? Что он собирается\r\nвыбросить?",
+    "en": "Wait, what are you talking about, Kiryu-san? What's he\r\ngoing to throw away?",
+    "ids": [
+      "00020935:244"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "広野のそのでかいリュックの中には、\r\n何十冊という少年ファイブが入っているんだよ。",
+    "ru": "В рюкзаке Хирано десятки «Сёнэн Файв».",
+    "en": "Hirano's backpack is packed full of copies of Shonen Five.",
+    "ids": [
+      "00020935:256"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "え!?\r\n……そ、そうなの、広野さん!?",
+    "ru": "Что?! Х-Хирано-сан, это правда?!",
+    "en": "What!? Is that⑬ Is that true, Hirano-san!?",
+    "ids": [
+      "00020935:268"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "00020935:280",
+      "00020935:628",
+      "0002093d:204",
+      "0002093d:252"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "言っておくが……\r\n昔みたいにこの川から漫画を捨てても、\r\nお前の未練は断ち切れないぜ。",
+    "ru": "Как и тогда, можешь выбросить мангу\r\nв эту реку. А мечту так не похоронишь.",
+    "en": "You know, no matter how many times you throw your manga\r\ninto this river, you won't be able to get over your pain and regret.",
+    "ids": [
+      "00020935:292"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "ど、どうしてその話を……",
+    "ru": "Откуда вы знаете про...",
+    "en": "How do you know about...",
+    "ids": [
+      "00020935:304"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "お前の親父さんから聞いた。",
+    "ru": "Твой отец рассказал.",
+    "en": "I heard it from your old man.",
+    "ids": [
+      "00020935:316"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "クソッ……\r\nどうなってんだ。",
+    "ru": "Чёрт... Да что здесь происходит?",
+    "en": "Shit... What the hell is happening here?",
+    "ids": [
+      "00020935:328"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "広野さん！\r\nどうして、捨てるためなんかに\r\n少年ファイブをそんなにたくさん買ったんですか!?",
+    "ru": "Хирано-сан! Вы скупили все эти «Сёнэн Файв»\r\nтолько затем, чтобы их выбросить?! Зачем?!",
+    "en": "Hirano-san! You bought all those Shonen Fives, just to\r\nthrow them away!? Why!?",
+    "ids": [
+      "00020935:340"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "じゃあ、どうして捨てるためなんかに\r\n少年ファイブをそんなにたくさん買ったんですか!?",
+    "ru": "Зачем покупать столько выпусков «Сёнэн\r\nФайв», чтобы потом все выбросить?!",
+    "en": "So why would you buy so many Shonen Fives, just to throw\r\nthem all away!?",
+    "ids": [
+      "00020935:352"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "多分、親父さんに知られないようにするためだ。",
+    "ru": "Наверное, не хотел, чтобы отец узнал.",
+    "en": "He probably didn't want his dad to know about it.",
+    "ids": [
+      "00020935:364"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "自分が漫画を描いていたことを\r\n親父さんが読まないようにするために……",
+    "ru": "Чтоб отец не прочитал его мангу…",
+    "en": "His dad might've recognized his manga in the magazine...",
+    "ids": [
+      "00020935:376"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "自分の漫画が載っている\r\n少年ファイブを全部買い占めて、捨てる気だったんだ。",
+    "ru": "Вот он и скупил сколько мог выпусков «Сёнэн\r\nФайв», чтобы разом от них избавиться.",
+    "en": "That's why he bought all the copies of Shonen Five he\r\ncould, to throw them all away at once.",
+    "ids": [
+      "00020935:388"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "でも……\r\nそれなら、わざわざ神室町の少年ファイブまで、\r\n買い占める必要はないのでは……",
+    "ru": "Не сходится... Зачем тогда было\r\nскупать «Сёнэн Файв» в Камурочо?",
+    "en": "That doesn't make sense... Why would he buy up all the\r\nShonen Fives in Kamurocho, then?",
+    "ids": [
+      "00020935:400"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "……それもそうだな。",
+    "ru": "...Тоже верно.",
+    "en": "...You've got a point there.",
+    "ids": [
+      "00020935:412"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "広野さん、どうなんですか？\r\nお父さんに知られたくなくて、\r\n少年ファイブを捨てようとしてるんですか!?",
+    "ru": "Это правда, Хирано-сан? Вы хотели\r\nвыбросить журналы, чтобы отец не узнал?",
+    "en": "Is that right, Hirano-san? You were going to throw away\r\nthese magazines to keep your father from finding out?",
+    "ids": [
+      "00020935:424"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "ぼくが漫画を描いていたことを\r\n親父に知られたくないのは確かだけど……",
+    "ru": "Ну да, я не хотел, чтобы\nотец узнал про мангу...",
+    "en": "I mean, yeah, I didn't want my father to know about the\r\nmanga thing...",
+    "ids": [
+      "00020935:436"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "でも……\r\nそんなことじゃないんだ……",
+    "ru": "Но... Купил я их не поэтому...",
+    "en": "But... that's not why I bought them...",
+    "ids": [
+      "00020935:448"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "少年ファイブが嫌いになったんだろ。",
+    "ru": "Разонравился тебе «Сёнэн Файв», да?",
+    "en": "He just really hates Shonen Five.",
+    "ids": [
+      "00020935:472"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "適当なこと言わないでください!!\r\nそんなわけないでしょう！",
+    "ru": "Чушь! Я совсем не поэтому, вовсе нет!",
+    "en": "That's ridiculous! That's not why I'm doing this, not\r\nat all!",
+    "ids": [
+      "00020935:484"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "少年ファイブで連載するのが、\r\nぼくの夢だったんだ……\r\n嫌いになるわけないじゃないですか！",
+    "ru": "Мечтал печататься в «Сёнэн Файв»!\r\nКак он мог разонравиться?",
+    "en": "It's been my dream to have a series published in Shonen\r\nFive... Why would I ever hate it!?",
+    "ids": [
+      "00020935:496"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "だったら、どうして少年ファイブを捨てようとする。",
+    "ru": "Если так, зачем вы выбрасываете журналы?",
+    "en": "If that's the case, then why are you throwing them away?",
+    "ids": [
+      "00020935:508"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "そ、それは……",
+    "ru": "Ну...",
+    "en": "Well...",
+    "ids": [
+      "00020935:520"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "広野さん、答えてください。\r\nどうなんですか!?",
+    "ru": "Хирано-сан, пожалуйста, скажите! Зачем?!",
+    "en": "Hirano-san, please, tell us! Why!?",
+    "ids": [
+      "00020935:532"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "ちがう……\r\nそんなことじゃないんだ……",
+    "ru": "Нет, дело... дело не в этом...",
+    "en": "No, that's... that's not it...",
+    "ids": [
+      "00020935:544"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "漫画家になる夢を諦めるためだ。",
+    "ru": "Он отказывается от мечты стать мангакой.",
+    "en": "He's giving up on his dream of being a manga artist.",
+    "ids": [
+      "00020935:568"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "え？",
+    "ru": "А?",
+    "en": "Huh?",
+    "ids": [
+      "00020935:580",
+      "0002093d:564"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "本当なら賞をとって、\r\n広野は最高に嬉しかったはずなんだ。",
+    "ru": "Хирано ведь должен был быть\r\nна седьмом небе от награды.",
+    "en": "Hirano should've been over the moon to win that award.\r\nInstead, he only felt conflicted.",
+    "ids": [
+      "00020935:592"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "でも、広野は医者にならなければならない、\r\n親の期待に背くわけにはいかないと思い込んで、\r\n何とかその感情を抑えようとしていた。",
+    "ru": "Но он убедил себя, что должен стать врачом,\r\nчтобы не разочаровать родителей.\r\nВот и пытался заглушить радость.",
+    "en": "He thought he had to become a doctor to fulfill his\r\nfamily's expectations of him and tried to suppress his\r\ndesire to go pro with his manga.",
+    "ids": [
+      "00020935:604"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "広野、そうなんだろ？",
+    "ru": "Так ведь, Хирано?",
+    "en": "Isn't that right, Hirano?",
+    "ids": [
+      "00020935:616"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "だから自分の感情を殺すため、\r\n自分の漫画の載った少年ファイブを何冊も買い込み……",
+    "ru": "Чтобы заглушить это чувство, он скупил\r\nвыпуски «Сёнэн Файв» со своей мангой…",
+    "en": "So, to get rid of the conflict he was feeling, he bought as\r\nmany issues of Shonen Five as he could...",
+    "ids": [
+      "00020935:640"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "それを捨てることで、\r\n自分で罪を背負おうとしたんだ。",
+    "ru": "…и решил их выбросить,\r\nвзять этот грех на себя.",
+    "en": "...and tried to absolve himself of his self-perceived\r\n\"sin\" by throwing them away.",
+    "ids": [
+      "00020935:652"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "罪……",
+    "ru": "Он считал это грехом?..",
+    "en": "He thought it was a sin...?",
+    "ids": [
+      "00020935:664"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "自分が心から大切にしているものを、\r\n捨てるってことは、\r\n広野にとっては罪なんだよ。",
+    "ru": "Выбросить то, что так любишь,\r\nдля Хирано всё равно что согрешить.",
+    "en": "Throwing away something you love so dearly is something\r\nHirano considers to be a sin.",
+    "ids": [
+      "00020935:676"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "罪の意識を持つことで、\r\n無理矢理、自分の夢を諦めようとしたんだ。",
+    "ru": "Он хотел, чтобы вина заставила его\r\nотречься от мечты.",
+    "en": "Because of this \"sin\" of his, he felt he had to force\r\nhimself to give up on his dream.",
+    "ids": [
+      "00020935:688"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "そうです……\r\n桐生さんの言うとおり……罪なんです。\r\nぼくは漫画なんか描いちゃいけないんです……",
+    "ru": "Вы правы... Всё так, как вы сказали, Кирю-сан.\r\nЭто грех. У меня нет права рисовать мангу...",
+    "en": "You're right... It's just as you said, Kiryu-san. It's a sin.\r\nI don't have the right to draw manga...",
+    "ids": [
+      "00020935:700"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "漫画を描くことが罪って……",
+    "ru": "Но почему рисовать мангу ⑬ грех?..",
+    "en": "But why would drawing manga be a sin...?",
+    "ids": [
+      "00020935:712"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "ぼくは漫画を捨てたくない……\r\nでも、医者になるためには漫画を……",
+    "ru": "Я не хочу отказываться от манги...\r\nНо придётся, если собираюсь стать врачом...",
+    "en": "I don't want to give up on my manga... But I have to, if I'm\r\ngoing to become a doctor in the future...",
+    "ids": [
+      "00020935:724"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "広野さん……",
+    "ru": "Хирано-сан...",
+    "en": "Hirano-san...",
+    "ids": [
+      "00020935:736"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "諦める必要はないんだ。",
+    "ru": "Тебе не нужно отказываться от мечты.",
+    "en": "You don't need to give up on your dream.",
+    "ids": [
+      "00020935:760"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "ツトム……\r\n漫画家になる夢を諦める必要はないんだ。",
+    "ru": "Цутому… Не бросай мечту\r\nстать мангакой.",
+    "en": "Tsutomu... You don't need to throw your dream away.",
+    "ids": [
+      "00020935:820"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "オ、オヤジ……",
+    "ru": "Папа...",
+    "en": "Dad...",
+    "ids": [
+      "00020935:832"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "おとう……さん？",
+    "ru": "Папа?..",
+    "en": "Dad...?",
+    "ids": [
+      "00020935:844"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "ツトム、私が悪かった。",
+    "ru": "Прости меня, Цутому.",
+    "en": "I'm so sorry, Tsutomu.",
+    "ids": [
+      "00020935:856"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "まさかお前が、自分の実家は医者だなどと、\r\nウソをつくほど、お前を追い込んでいたとは。",
+    "ru": "Не думал, что так на тебя давлю.\r\nРаз уж ты соврал, что у нас семья врачей…",
+    "en": "I had no idea you were pushing yourself so hard, you were\r\nlying to people about being from a family of doctors...",
+    "ids": [
+      "00020935:868"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "諦めないでいいって……\r\nどういうことだよ。",
+    "ru": "Погоди... Мне не нужно отказываться\r\nот мечты? Что ты имеешь в виду, папа?",
+    "en": "Wait... I don't have to give up on my dream? What do you\r\nmean, Dad?",
+    "ids": [
+      "00020935:880"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "漫画家を、目指しなさい。",
+    "ru": "Стремись стать мангакой.",
+    "en": "You should become a professional manga artist.",
+    "ids": [
+      "00020935:892"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "オ、オヤジ……どうして……",
+    "ru": "Папа... Но почему?..",
+    "en": "Dad... But, why...?",
+    "ids": [
+      "00020935:904"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "ツトム。\r\n昔、私がどうしてお前から\r\n漫画を切り離したか、知ってるか？",
+    "ru": "Цутому... Знаешь, почему я заставил тебя\r\nвыбросить всю мангу столько лет назад?",
+    "en": "Tsutomu... Do you know why I made you get rid of all your\r\nmanga, all those years ago?",
+    "ids": [
+      "00020935:916"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "べ、勉強のため……じゃないのか？",
+    "ru": "Хотел, чтобы я сосредоточился на учёбе, да?",
+    "en": "You wanted me to focus on studying, right?",
+    "ids": [
+      "00020935:928"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "それもある。\r\nだが、本当は……\r\n私と同じ失敗をさせないためだったんだ。",
+    "ru": "Отчасти. Но, по правде говоря...\r\nЯ боялся, что ты повторишь мои ошибки.",
+    "en": "That was part of it, but to tell you the truth... I was\r\nafraid you'd make the same mistakes that I did.",
+    "ids": [
+      "00020935:940"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "え……？",
+    "ru": "Что?..",
+    "en": "What...?",
+    "ids": [
+      "00020935:952"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "どうして私がお前に漫画を買い与えていたのか……\r\nそれは私が誰よりも漫画が好きだったからなんだ。",
+    "ru": "Я покупал тебе столько манги,\r\nкогда ты был маленьким... потому\nчто сам люблю её больше всех.",
+    "en": "The reason I bought you so much manga when you were young...\r\nis because I love manga more than anyone.",
+    "ids": [
+      "00020935:964"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "オ、オヤジが……!?",
+    "ru": "Т-ты, папа?!",
+    "en": "Wait, you do!?",
+    "ids": [
+      "00020935:976"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "私は漫画家になりたかった。\r\nだが、到底プロになれる才能なんかなかった。",
+    "ru": "Я всегда мечтал стать мангакой, но таланта для\r\nпрофессиональной работы мне не хватило.",
+    "en": "I always wanted to be a manga artist, but I never had the\r\ntalent to go pro.",
+    "ids": [
+      "00020935:988"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "「ファイブ賞」など夢のまた夢。\r\n私もいろんな漫画の賞に、\r\n何回も応募しては落選したんだ……",
+    "ru": "Я столько раз отправлял мангу\r\nна конкурсы и ни разу не прошёл.\r\nО премии «Файв» и мечтать не мог…",
+    "en": "I submitted my work to dozens of manga contests, but I never\r\nwon a single award. Hell, the Shonen Five contest was\r\nso out of my league, I never even considered it an option.",
+    "ids": [
+      "00020935:1000"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "オヤジ……",
+    "ru": "Папа...",
+    "en": "Dad...",
+    "ids": [
+      "00020935:1012"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "私は、漫画ばかり描いて、\r\n医者になるための勉強をおろそかにしてしまった。",
+    "ru": "Я только и делал, что рисовал,\r\nа учёбу на врача запустил.",
+    "en": "Despite that, I kept drawing my manga, to the point of\r\nshirking my studies to become a doctor.",
+    "ids": [
+      "00020935:1024"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "結局、漫画家にも……医者にもなれず……\r\n実家の薬局を継ぐことになったんだ。",
+    "ru": "В итоге ни одной цели не достиг...\r\nТак и унаследовал семейную аптеку.",
+    "en": "In the end, I couldn't fulfill either goal... That's how I\r\nended up inheriting the family pharmacy.",
+    "ids": [
+      "00020935:1036"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "私は、お前にはそうなって欲しくなかったんだよ。",
+    "ru": "Не хотел, чтобы с тобой случилось то же самое.",
+    "en": "I didn't want the same thing happening to you.",
+    "ids": [
+      "00020935:1048"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "じゃ、じゃあ……",
+    "ru": "Погоди, то есть...",
+    "en": "Wait, so you mean...",
+    "ids": [
+      "00020935:1060"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "お前にはプロの漫画家になる才能がある。",
+    "ru": "У тебя есть талант стать мангакой.",
+    "en": "You've got what it takes to be a professional manga artist.",
+    "ids": [
+      "00020935:1072"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "かつて、プロの漫画家を夢見た人間からすれば、\r\nそれを捨てることは贅沢なことなんだ。",
+    "ru": "Я сам мечтал стать мангакой.\r\nГрех с таким талантом бросать мечту.",
+    "en": "As someone who once dreamed of becoming just that, I know\r\njust how wasteful it would be to throw it all away.",
+    "ids": [
+      "00020935:1084"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "お父さん、それじゃツトムさんが\r\n漫画家になるのを認めてくださるんですか!?",
+    "ru": "Погодите, так вы поддержите Цутому-сана в его\r\nстремлении стать мангакой?!",
+    "en": "Wait, so you'll support Tsutomu-san's efforts to become\r\na manga artist!?",
+    "ids": [
+      "00020935:1096"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "当然です。\r\nツトムが漫画を描きたいと言うのなら……\r\n親としては、息子を信じて応援するだけです。",
+    "ru": "Разумеется. Если Цутому хочет рисовать\r\nмангу... Мой отцовский долг ⑬ верить в него\r\nи поддерживать во всём, в чём я могу.",
+    "en": "Of course I will. If Tsutomu wants to be a manga artist...\r\nThen it's my duty as his father to believe in him and give\r\nhim all the support he needs.",
+    "ids": [
+      "00020935:1108"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "あなたは……少年ファイブの編集の方ですね？",
+    "ru": "Вы редактор «Сёнэн Файв», верно?",
+    "en": "You're an editor for Shonen Five, right?",
+    "ids": [
+      "00020935:1120"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "どうかツトムのこと、よろしくお願いいたします。",
+    "ru": "Пожалуйста, позаботьтесь о Цутому.",
+    "en": "I trust you will help my son down the path he's chosen.",
+    "ids": [
+      "00020935:1132"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "も……もちろんですとも!!",
+    "ru": "Разумеется. Сделаю всё, что смогу!",
+    "en": "Of course, I'll do my best!",
+    "ids": [
+      "00020935:1144"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "やりましたね、広野さん!!\r\nこれでまた漫画ができるんですよ!!　広野さん!!",
+    "ru": "Вот это чудесно, Хирано-сан! Теперь ничто не\r\nмешает вам рисовать мангу, которую вы любите!",
+    "en": "This is fantastic, Hirano-san! Now nothing's stopping\r\nyou from making the manga you love!",
+    "ids": [
+      "00020935:1156"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "早速、新連載について打ち合わせしましょう!!\r\nきっと最高の作品になりますよ！",
+    "ru": "Давайте сразу обсудим новую серию!\r\nУверен, это будет ваша лучшая работа!",
+    "en": "Let's get right to business and start talking about your\r\nnew series! I'm sure it'll be your greatest work yet!",
+    "ids": [
+      "00020935:1168"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "オ、オヤジ……ありがとう……",
+    "ru": "Папа... Огромное спасибо...",
+    "en": "Dad... Thank you so much...",
+    "ids": [
+      "00020935:1180"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "自分で選んだ道だ。\r\nがんばるんだぞ、ツトム。",
+    "ru": "Ты выбрал этот путь. Теперь выкладывайся на полную, Цутому.",
+    "en": "You've chosen this path. Now give it your all, Tsutomu.",
+    "ids": [
+      "00020935:1192"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "あぁ、がんばる……\r\n少年ファイブで……漫画家としてデビューするよ。",
+    "ru": "Буду. Клянусь... Я дебютирую\r\nкак мангака в «Сёнэн Файв»!",
+    "en": "I will. I swear I will... I'll make my debut as an artist in\r\nShonen Five!",
+    "ids": [
+      "00020935:1204"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "桐生さん、ありがとうございました……\r\n本当にお世話になりました。",
+    "ru": "Огромное спасибо, Кирю-сан... Вы столько\r\nсделали для моего сына и всей нашей семьи.",
+    "en": "Thank you so much, Kiryu-san... You've done so much for\r\nmy son, and our family.",
+    "ids": [
+      "00020935:1216"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "あぁ。",
+    "ru": "Не за что.",
+    "en": "Don't mention it.",
+    "ids": [
+      "00020935:1228"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "あ、あの……\r\nこの少年ファイブ、よかったら貰ってもらえませんか？",
+    "ru": "Эм... Вот. Возьмите мои журналы.",
+    "en": "Um... Here. Have my magazines.",
+    "ids": [
+      "00020935:1240"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "ぼくの描いたマンガが載ってますから、\r\nみんなで読んでください。",
+    "ru": "Здесь моя манга. Почитайте все вместе.",
+    "en": "The manga I created is in this issue. Please read it,\r\nand show it to everyone you know.",
+    "ids": [
+      "00020935:1252"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "「<Color:8>少年ファイブ５０冊<Color:Default>」をもらった",
+    "ru": "Получено: стопка из <Color:8>50 выпусков «Сёнэн Файв»<Color:Default>.",
+    "en": "Received a stack of <Color:8>50 Issues of Shonen Five<Color:Default>.",
+    "ids": [
+      "00020935:1264"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "あぁ……ありがとうよ。\r\n親父さんのためにも、\r\n漫画家としてがんばるんだぞ。",
+    "ru": "Спасибо. Старайся, стань хорошим мангакой.\r\nВ том числе и ради отца.",
+    "en": "Thanks, I will. Good luck with your career, I hear being a\r\nmanga artist is pretty tough. Give it your all, both for\r\nyourself and that dad of yours.",
+    "ids": [
+      "00020935:1288"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "経験値　１００００　を手に入れた。",
+    "ru": "Получено 10 000 очков опыта.",
+    "en": "You got 10,000 EXP.",
+    "ids": [
+      "00020935:1312"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "親父さんに知られないようにするためだ",
+    "ru": "Не хотел, чтобы отец узнал",
+    "en": "He didn't want his father to know.",
+    "ids": [
+      "00020935:1360",
+      "00020935:1396"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "漫画家になる夢を諦めるためだ",
+    "ru": "Отказывается от мечты",
+    "en": "He's giving up on his dream.",
+    "ids": [
+      "00020935:1372",
+      "00020935:1408"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "ファイブが嫌いになったんだろ",
+    "ru": "Ненавидит «Сёнэн Файв»",
+    "en": "He hates Shonen Five.",
+    "ids": [
+      "00020935:1384",
+      "00020935:1420"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "いらっしゃいませ。\r\nどこか悪いところでも？",
+    "ru": "Здравствуйте. Что-нибудь болит?",
+    "en": "Welcome. What can I get for you?",
+    "ids": [
+      "0002093d:60"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "いや、ちがうんだ。\r\n実は、あんたの息子のことで話があって来たんだ。",
+    "ru": "О, мне ничего не нужно. Я\r\nпришёл поговорить о вашем сыне.",
+    "en": "Oh, no, I don't need anything. I'm here to talk to you about\r\nyour son.",
+    "ids": [
+      "0002093d:72"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "息子……\r\nツトム……のことですか？",
+    "ru": "О сыне?.. О Цутому?",
+    "en": "My son? You know my son, Tsutomu?",
+    "ids": [
+      "0002093d:84"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "ああ。\r\nあんたの息子、東京でスゴイことになっているんだ。",
+    "ru": "Да. Ваш сын кое-чего добился в Токио.",
+    "en": "Yeah, I do. Truth is, something crazy happened to him in\r\nTokyo.",
+    "ids": [
+      "0002093d:96"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "どうしたんですか！\r\nツトムの身に何かあったんですか!?",
+    "ru": "Необычная?! С Цутому всё\nв порядке?! Что случилось?!",
+    "en": "Something crazy!? Is Tsutomu alright!? What happened!?",
+    "ids": [
+      "0002093d:108"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "いや、本来なら嬉しいはずの知らせなんだが……",
+    "ru": "Нет, это вообще-то хорошая новость…",
+    "en": "He's fine. Some people would think this is good news, actually.",
+    "ids": [
+      "0002093d:120"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "……そうでしたか。\r\nツトムが、あの「ファイブ賞」の大賞を\r\nとったんですか……",
+    "ru": "Значит, он взял главный приз «Файв»?",
+    "en": "...He won the Shonen Five grand prize?",
+    "ids": [
+      "0002093d:180"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "漫画を認めないあんたには、\r\n分からないかもしれないが凄いことだ。",
+    "ru": "Вы мангу всерьёз не принимаете,\r\nможет, и не поймёте. Но это достижение.",
+    "en": "I know you might not think it's a great accomplishment,\r\nbut in the manga world, this is a really big deal.",
+    "ids": [
+      "0002093d:192"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "俺もそれほど漫画には詳しくないが……",
+    "ru": "Я не очень разбираюсь в манге, но вот что знаю.",
+    "en": "I don't know that much about manga, but I do know this.",
+    "ids": [
+      "0002093d:216"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "漫画家を目指している人間がたくさんいる中で\r\nあんたの息子が描いた作品が評価されるというのは、\r\n素晴らしいことじゃないか。",
+    "ru": "Столько людей мечтают стать мангаками.\r\nА признали именно работу вашего сына.\r\nРазве это не замечательно?",
+    "en": "There are hundreds of thousands of people aspiring to become\r\nprofessional manga artists. It's incredible that your son and\r\nhis manga were chosen, out of the many hopefuls.",
+    "ids": [
+      "0002093d:228"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "俺が面倒をみている子供も、\r\n少年ファイブが早く読みたくて、\r\n東京に行った俺のところに電話してきたぐらいだ。",
+    "ru": "Один из ребят, за которыми я присматриваю,\r\nтак хотел свежий «Сёнэн Файв», что позвонил\r\nмне в Токио и попросил купить.",
+    "en": "Hell, even the kids I'm looking after read Shonen Five.\r\nOne of them wanted to read it so badly, he asked me to pick\r\nup his copy while I was in Tokyo so he could read it early.",
+    "ids": [
+      "0002093d:240"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "だが、あんたの息子は、\r\n漫画家になるという夢を、\r\nあんたのために、無理やり捨てようとしている。",
+    "ru": "А ваш сын через силу отказывается\r\nот мечты стать мангакой. Ради вас.",
+    "en": "Despite that, your son is trying to throw away his dream\r\nof becoming a manga artist because of what you might think.",
+    "ids": [
+      "0002093d:264"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "医者になるってのも良いことだが、\r\n漫画家ってのも夢があって良いもんだと思うけどな。",
+    "ru": "Хотеть стать врачом ⑬ ничего плохого.\r\nНо мечта рисовать мангу ничуть не хуже.",
+    "en": "There's nothing wrong with wanting to be a doctor, but his\r\ndream of becoming a manga artist is just as good.",
+    "ids": [
+      "0002093d:276"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "……ツトムを追い込んだのは私です。",
+    "ru": "...Это моя вина. Я слишком на него давил.",
+    "en": "...It's my fault. I put so much pressure on him.",
+    "ids": [
+      "0002093d:288"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "医者にさせたかったんだろ？",
+    "ru": "Вы хотели, чтобы он стал врачом, да?",
+    "en": "You wanted him to be a doctor, right?",
+    "ids": [
+      "0002093d:300"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "ええ……私の家は代々、\r\n薬剤師や看護師、薬品メーカーの研究員など\r\n医療関係の仕事に就いてきました。",
+    "ru": "Да… У нас в семье из поколения в поколение\r\nработали в медицине: кто фармацевтом,\r\nкто медсестрой, кто в лаборатории.",
+    "en": "That's right. For generations, every member of our family\r\nhas followed a career in medicine, whether that meant\r\nbeing pharmacists, nurses, or medical researchers.",
+    "ids": [
+      "0002093d:312"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "ですが……\r\nまだ医者になれた者は一人もいなかったんです。",
+    "ru": "И всё же... никто из нас так и не стал врачом.",
+    "en": "Despite that... not one of us has ever become a doctor.",
+    "ids": [
+      "0002093d:324"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "息子を医者にするのは、\r\nあんたの悲願だったってことか。",
+    "ru": "Значит, вы мечтали сделать сына врачом?",
+    "en": "So that's why you were hoping your son would become\r\na doctor.",
+    "ids": [
+      "0002093d:336"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "ツトムには医者になれるだけの成績と資質があった。",
+    "ru": "У Цутому были и оценки, и способности.",
+    "en": "Tsutomu had the grades and the potential to become a doctor.",
+    "ids": [
+      "0002093d:348"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "だから子供の頃から学業に集中させようと、\r\n遊びを奪ってしまっていたのです。",
+    "ru": "Я хотел, чтобы он с детства учился.\r\nВот и отнял у него все развлечения.",
+    "en": "I made sure he wasn't distracted by anything silly when he\r\nwas young. He needed to focus on his studies, after all.",
+    "ids": [
+      "0002093d:360"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "漫画もその一つだったって事か。",
+    "ru": "И мангу тоже?",
+    "en": "And manga was one of those silly things?",
+    "ids": [
+      "0002093d:372"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "ええ。\r\nツトムは子供の頃から漫画が大好きでした。\r\n私も沢山買ってあげました。",
+    "ru": "Да. Цутому с детства любил читать мангу.\r\nЧестно говоря, я сам покупал ему\nмного манги, пока он был маленьким.",
+    "en": "That's right. Tsutomu always loved to read manga. Truth\r\nbe told, I bought him lots of manga when he was a child.",
+    "ids": [
+      "0002093d:384"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "でも、ツトムが中学に入るとき、\r\n私は何百冊というその漫画を捨てさせたんです。",
+    "ru": "Но как только он пошёл в среднюю\r\nшколу, я заставил его выбросить всю\nколлекцию. У него были сотни томов.",
+    "en": "But as soon as he started junior high, I made him throw away\r\nhis entire collection. He had hundreds of manga volumes.",
+    "ids": [
+      "0002093d:396"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "捨てさせた？",
+    "ru": "Заставили выбросить?",
+    "en": "And you made him throw every last one in the garbage?",
+    "ids": [
+      "0002093d:408"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "ええ。\r\n窪地川にむかって投げ捨てさせました。",
+    "ru": "Да. В реку Куботи.",
+    "en": "Not the garbage... I made him throw them into the Kubochi\r\nRiver.",
+    "ids": [
+      "0002093d:420"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "そうすれば、ツトムの漫画への愛着も断ち切れ、\r\n勉強に打ち込めると思ったんです。",
+    "ru": "Думал, так он перестанет тянуться\r\nк манге и займётся учёбой.",
+    "en": "I thought that doing so would make him hate manga and focus\r\nmore on his studies.",
+    "ids": [
+      "0002093d:432"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "そうか、そんなことが……",
+    "ru": "Вот оно что…",
+    "en": "No surprise he's reacting the way he is now...",
+    "ids": [
+      "0002093d:444"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "もし今、ツトムが掴みかけたチャンスを捨ててまで\r\n医者になろうとしているのなら……\r\nそれは私のせいです。",
+    "ru": "Если Цутому откажется от такого шанса,\r\nчтобы стать врачом, то это моя вина.",
+    "en": "If Tsutomu really is going to throw away this amazing\r\nopportunity... then it's all my fault.",
+    "ids": [
+      "0002093d:456"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "あんたの気持ちも分からないではない。",
+    "ru": "Понимаю, что вы чувствовали.",
+    "en": "I can see where you're coming from.",
+    "ids": [
+      "0002093d:468"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "息子に自分の夢を背負わせるのは、\r\n男親なら誰でもしたいことだと思う。",
+    "ru": "Любому отцу хочется, чтобы сын осуществил\r\nмечту, которую сам он осуществить не смог.",
+    "en": "Any father would want their son to fulfill the dreams\r\nhe couldn't fulfill himself.",
+    "ids": [
+      "0002093d:480"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "違うんです！\r\n私の本当の夢は……夢は……",
+    "ru": "Нет! На самом деле я мечтал… мечтал…",
+    "en": "It's not like that! My lifelong dream was... It was...",
+    "ids": [
+      "0002093d:492"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "どうした？\r\n夢はなんなんだ？",
+    "ru": "А? Вы в порядке? Какая у вас была мечта?",
+    "en": "Huh? You okay? What was your dream?",
+    "ids": [
+      "0002093d:504"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "いや……\r\n私の夢なんてどうでもいい……",
+    "ru": "Ничего. Моя мечта неважна.",
+    "en": "It's nothing. My dream doesn't matter.",
+    "ids": [
+      "0002093d:516"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "ツトムが漫画家になる夢を諦めきれずにいるのなら、\r\n私はツトムに夢を諦めないでほしい……",
+    "ru": "Если Цутому всё ещё хочет стать мангакой,\r\nя не хочу, чтобы он бросал мечту…",
+    "en": "If Tsutomu wants to follow his dream of becoming a manga artist\r\nthen I don't want him to give it up for nothing...",
+    "ids": [
+      "0002093d:528"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "あの子が自分で見た夢があるのなら……\r\n諦めずに、追いかけて欲しいんだ……",
+    "ru": "Если у него есть мечта... я хочу, чтобы он за ней пошёл.",
+    "en": "If he's got a dream... I want him to chase after it.",
+    "ids": [
+      "0002093d:540"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "……まだ間に合うかもしれないぜ。",
+    "ru": "...Может, вы ещё успеете.",
+    "en": "...You might be able to make it in time.",
+    "ids": [
+      "0002093d:552"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "多分、あいつは沖縄に来ている。\r\n大きなリュックを担いでな。",
+    "ru": "Он, похоже, на Окинаве.\r\nДобрался сюда с огромным рюкзаком.",
+    "en": "I think he's here in Okinawa. Someone saw a guy carrying\r\nthat huge backpack of his.",
+    "ids": [
+      "0002093d:576"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "リュック？",
+    "ru": "Рюкзаком?",
+    "en": "A backpack?",
+    "ids": [
+      "0002093d:588"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "あんたの話を聞いてわかった。",
+    "ru": "Пока мы говорили, мне кое-что пришло в голову.",
+    "en": "I thought of something while we were talking.",
+    "ids": [
+      "0002093d:600"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "恐らくあいつは、一度掴んだ夢を、\r\n昔のあんたがしたみたいに\r\n“川”に流して捨てるつもりなんだ。",
+    "ru": "Похоже, он решил бросить мечту в реку,\r\nкак вы когда-то заставили его\r\nвыбросить туда мангу.",
+    "en": "I think he's going to use the same method you made him use when he had to throw away all his manga: he's going to toss his dreams in the river.",
+    "ids": [
+      "0002093d:612"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "窪地川に……捨てる？",
+    "ru": "Нет... В реку Куботи?",
+    "en": "No... in the Kubochi River?",
+    "ids": [
+      "0002093d:624"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "ああ。",
+    "ru": "Скорее всего.",
+    "en": "More than likely.",
+    "ids": [
+      "0002093d:636"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "こうしてはいられない！\r\n私はツトムを探してきます!!",
+    "ru": "И чего я тут стою?! Надо найти Цутому!",
+    "en": "What am I standing around here for, then!? I've got to find\r\nTsutomu!",
+    "ids": [
+      "0002093d:648"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "ただいま準備中となっております。",
+    "ru": "Мы пока готовимся к открытию.",
+    "en": "We're getting everything set up right now.",
+    "ids": [
+      "000209ad:60"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "おじさん！！！",
+    "ru": "Дядя Кадзу!",
+    "en": "Uncle Kaz!",
+    "ids": [
+      "00020a01:60"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "は、遥……　ど、どうしたんだ？",
+    "ru": "Х-Харука… Ч-что случилось?",
+    "en": "Haruka. Is... something wrong?",
+    "ids": [
+      "00020a01:72"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "どうしたじゃないわよ！\r\n太一を放ったらかしでどこ行ってたの！？",
+    "ru": "Как это «что случилось»?!\r\nКуда ты ушёл? Таити остался один!",
+    "en": "What do you mean, \"is something wrong\"!?\r\nHow could you abandon Taichi like that!?",
+    "ids": [
+      "00020a01:84"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "す、すまん……　ちょっと急用があってな……",
+    "ru": "П-прости… Возникло срочное дело…",
+    "en": "...Sorry. Something came up.",
+    "ids": [
+      "00020a01:96"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "急用って何！\r\n太一が大変なのに、それ以上に大事な事なの！？",
+    "ru": "Какое ещё дело?! Разве может быть\r\nчто-то важнее, когда Таити так плохо?!",
+    "en": "Something more important than one of your kids collapsed on\r\nthe beach!?",
+    "ids": [
+      "00020a01:108"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "い、いや……　その……",
+    "ru": "Н-нет… То есть…",
+    "en": "Well, uh...",
+    "ids": [
+      "00020a01:120"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "どうせどこかで遊んでたんでしょ！\r\nおじさん、最低っ！！！",
+    "ru": "Ты наверняка просто где-то развлекался!\r\nКак ты мог, дядя Кадзу?!",
+    "en": "Ugh! You're the worst, Uncle Kaz!",
+    "ids": [
+      "00020a01:132"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "力也お兄ちゃんに運んでもらったんだから！\r\nお医者さんが話があるって言ってるから、\r\n早く来て！",
+    "ru": "Рикия отнёс Таити к врачу!\r\nДоктор хочет поговорить.\r\nСкорее идём!",
+    "en": "Uncle Rikiya brought him inside while you were gone. Oh, and\r\nthe doctor wants to talk to you, so don't go wandering off\r\nagain!",
+    "ids": [
+      "00020a01:144"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "あ、ああ……",
+    "ru": "Хорошо...",
+    "en": "Okay...",
+    "ids": [
+      "00020a01:156"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "俺は泉と一緒に琉球通りの方を\r\n捜してきますから、\r\n叔父貴は初町の方を捜してください。",
+    "ru": "Мы с Идзуми поищем\r\nна улице Рюкю.\r\nДядя Кирю, а вы поищите в Хацумати.",
+    "en": "How 'bout me and Izumi go take a peek over on Ryuku\r\nBoulevard. Why don't you look around Hatsumachi,\r\nsir?",
+    "ids": [
+      "00020a09:88"
+    ]
+  }
+]

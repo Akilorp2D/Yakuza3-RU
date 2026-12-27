@@ -1,0 +1,4 @@
+RC2 EXE SHA256: 675ced6e752fd94a24a1d39baaf0fb99bd8c8bb59a27fda784ce61824540c32a
+Payload SHA256: 248f58a3243b4d6a2fd59e3876b145e7a6fdeefd3682a1637ee5eb545c527a7d
+Manifest SHA256: 495e1a1dbfd0f3429b21c640a18680ede0fc450ae4f8e3aae6e11b32c40acd0d
+QA: 302 model test invocations PASS (including repeated base tests), 18 native source anchors matched. Windows runtime RC2 NOT TESTED.

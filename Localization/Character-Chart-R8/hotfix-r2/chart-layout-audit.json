@@ -1,0 +1,1403 @@
+{
+  "relations": [
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0028",
+      "source": "Father and Daughter",
+      "old": "Как родные",
+      "new": "Как родные",
+      "changed": false,
+      "estimated_width_px": 182,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 17,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0029",
+      "source": "Mutual Understanding",
+      "old": "Взаимопонимание",
+      "new": "Понимание",
+      "changed": true,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "002a",
+      "source": "Trusts",
+      "old": "Доверяет",
+      "new": "Доверяет",
+      "changed": false,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "002b",
+      "source": "Seeking Eviction",
+      "old": "Требует съехать",
+      "new": "Выселение",
+      "changed": true,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "002c",
+      "source": "Sworn Brothers",
+      "old": "Названые братья",
+      "new": "Побратимы",
+      "changed": true,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "002d",
+      "source": "Aids the Tojo Clan",
+      "old": "Просит помочь Тодзё",
+      "new": "Помогает\nТодзё",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "002e",
+      "source": "Seeks Conclusion",
+      "old": "Ищет развязки",
+      "new": "Ищет\nразвязки",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "002f",
+      "source": "Manages",
+      "old": "Руководит",
+      "new": "Руководит",
+      "changed": false,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0030",
+      "source": "Live Together",
+      "old": "Живут вместе",
+      "new": "Живут\nвместе",
+      "changed": true,
+      "estimated_width_px": 110,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 89,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0031",
+      "source": "Live Together",
+      "old": "Живут вместе",
+      "new": "Живут\nвместе",
+      "changed": true,
+      "estimated_width_px": 110,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 89,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0032",
+      "source": "Owns Deed to Land",
+      "old": "Владеет землёй",
+      "new": "Владеет\nземлёй",
+      "changed": true,
+      "estimated_width_px": 128,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 71,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0033",
+      "source": "Owned Deed to Land",
+      "old": "Владел землёй",
+      "new": "Владел\nземлёй",
+      "changed": true,
+      "estimated_width_px": 110,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 89,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0034",
+      "source": "Trusts",
+      "old": "Доверяет",
+      "new": "Доверяет",
+      "changed": false,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0036",
+      "source": "Works For",
+      "old": "Начальник",
+      "new": "Начальник",
+      "changed": false,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0037",
+      "source": "On Good Terms?",
+      "old": "Ладят?",
+      "new": "Ладят?",
+      "changed": false,
+      "estimated_width_px": 110,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 89,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0039",
+      "source": "Ex-Colleagues",
+      "old": "Экс-коллеги",
+      "new": "Экс-коллеги",
+      "changed": false,
+      "estimated_width_px": 201,
+      "comparison_width_px": 448,
+      "estimated_margin_px": 247,
+      "runtime": "MEASURED_ON_SCREEN"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "003a",
+      "source": "Trusts",
+      "old": "Доверяет",
+      "new": "Доверяет",
+      "changed": false,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "003b",
+      "source": "Likes",
+      "old": "Симпатия",
+      "new": "Симпатия",
+      "changed": false,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "003c",
+      "source": "Employs",
+      "old": "Подчинённый",
+      "new": "Нанимает",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "003d",
+      "source": "Fostering",
+      "old": "Удочеряет",
+      "new": "Удочеряет",
+      "changed": false,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "003e",
+      "source": "Father and\nDaughter",
+      "old": "Как родные",
+      "new": "Как родные",
+      "changed": false,
+      "estimated_width_px": 182,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 17,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "003f",
+      "source": "Enemies",
+      "old": "Враги",
+      "new": "Враги",
+      "changed": false,
+      "estimated_width_px": 91,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 108,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0040",
+      "source": "Commands",
+      "old": "Младший в семье",
+      "new": "Командует",
+      "changed": true,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0041",
+      "source": "Admires",
+      "old": "Кумир",
+      "new": "Кумир",
+      "changed": false,
+      "estimated_width_px": 91,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 108,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0042",
+      "source": "Dislikes",
+      "old": "Не любит",
+      "new": "Не любит",
+      "changed": false,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0043",
+      "source": "Adores",
+      "old": "Дорожит",
+      "new": "Дорожит",
+      "changed": false,
+      "estimated_width_px": 128,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 71,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0045",
+      "source": "Doghouse Built By",
+      "old": "Построил будку",
+      "new": "Построил\nбудку",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0046",
+      "source": "Supports",
+      "old": "Помогает",
+      "new": "Помогает",
+      "changed": false,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0047",
+      "source": "Trusts",
+      "old": "Доверяет",
+      "new": "Доверяет",
+      "changed": false,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0048",
+      "source": "Work Together",
+      "old": "Сотрудничают",
+      "new": "Работают\nвместе",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0049",
+      "source": "Incites War",
+      "old": "Грозит войной",
+      "new": "Разжигает\nвойну",
+      "changed": true,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "004a",
+      "source": "Aiming to Succeed",
+      "old": "Метит в главы",
+      "new": "Метит\nв главы",
+      "changed": true,
+      "estimated_width_px": 128,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 71,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "004b",
+      "source": "Funds",
+      "old": "Финансирует",
+      "new": "Спонсирует",
+      "changed": true,
+      "estimated_width_px": 182,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 17,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "004c",
+      "source": "Fed Up With",
+      "old": "Сводит счёты",
+      "new": "Сыт по\nгорло",
+      "changed": true,
+      "estimated_width_px": 110,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 89,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "004d",
+      "source": "Employs",
+      "old": "Подчинённый",
+      "new": "Нанимает",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "004e",
+      "source": "Loyal To",
+      "old": "Предан",
+      "new": "Предан",
+      "changed": false,
+      "estimated_width_px": 110,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 89,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0050",
+      "source": "Aiming to Succeed",
+      "old": "Метит в главы",
+      "new": "Метит\nв главы",
+      "changed": true,
+      "estimated_width_px": 128,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 71,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0051",
+      "source": "Orders to Take Land",
+      "old": "Велит выкупить землю",
+      "new": "Взять\nземлю!",
+      "changed": true,
+      "estimated_width_px": 110,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 89,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0052",
+      "source": "Commissions Land Purchase",
+      "old": "Просит выкупить землю",
+      "new": "Выкуп\nземли",
+      "changed": true,
+      "estimated_width_px": 91,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 108,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0053",
+      "source": "Aiming to Succeed",
+      "old": "Метит в главы",
+      "new": "Метит\nв главы",
+      "changed": true,
+      "estimated_width_px": 128,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 71,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0054",
+      "source": "Introduced Resort Plan",
+      "old": "Предложил курорт",
+      "new": "Предложил\nкурорт",
+      "changed": true,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0055",
+      "source": "Cooperates With",
+      "old": "Сотрудничает",
+      "new": "Союзники",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0056",
+      "source": "Revenge for Lau's Death",
+      "old": "Мстит за смерть Лау",
+      "new": "Мстит за\nгибель Лау",
+      "changed": true,
+      "estimated_width_px": 182,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 17,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0057",
+      "source": "Commissions Land Purchase",
+      "old": "Просит выкупить землю",
+      "new": "Выкуп\nземли",
+      "changed": true,
+      "estimated_width_px": 91,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 108,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0058",
+      "source": "Destroys",
+      "old": "Разрушает",
+      "new": "Разрушает",
+      "changed": false,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0059",
+      "source": "Employs",
+      "old": "Подчинённый",
+      "new": "Нанимает",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "005a",
+      "source": "Worried About",
+      "old": "Беспокоится",
+      "new": "Тревожится",
+      "changed": true,
+      "estimated_width_px": 182,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 17,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "005b",
+      "source": "Trusts",
+      "old": "Доверяет",
+      "new": "Доверяет",
+      "changed": false,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "005c",
+      "source": "Rival Candidates\nfor Prime Minister",
+      "old": "Соперники за пост\nпремьера",
+      "new": "Пост\nпремьера",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "005d",
+      "source": "Best Friends",
+      "old": "Лучшие друзья",
+      "new": "Лучшие\nдрузья",
+      "changed": true,
+      "estimated_width_px": 110,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 89,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "005e",
+      "source": "Sells Information",
+      "old": "Продаёт сведения",
+      "new": "Продаёт\nсведения",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "005f",
+      "source": "Observed",
+      "old": "Не мешал\nради плана",
+      "new": "Не мешал\nради плана",
+      "changed": false,
+      "estimated_width_px": 182,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 17,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0060",
+      "source": "Colleague",
+      "old": "Коллега",
+      "new": "Коллега",
+      "changed": false,
+      "estimated_width_px": 128,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 71,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0061",
+      "source": "Silenced",
+      "old": "Хочет заставить\nзамолчать",
+      "new": "Заставил\nзамолчать",
+      "changed": true,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_diagram.bin",
+      "id": "0062",
+      "source": "Murdered",
+      "old": "Убил",
+      "new": "Убил",
+      "changed": false,
+      "estimated_width_px": 73,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 126,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_mm_diagram.bin",
+      "id": "0009",
+      "source": "Murder",
+      "old": "Убийство",
+      "new": "Убийство",
+      "changed": false,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_mm_diagram.bin",
+      "id": "000a",
+      "source": "Lover",
+      "old": "Любовник",
+      "new": "Любовник",
+      "changed": false,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_mm_diagram.bin",
+      "id": "000b",
+      "source": "Witnessed at Scene of Crime",
+      "old": "Видел на месте преступления",
+      "new": "Видел на\nместе",
+      "changed": true,
+      "estimated_width_px": 146,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 53,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_mm_diagram.bin",
+      "id": "000c",
+      "source": "Arrested",
+      "old": "Арестовал",
+      "new": "Арестовал",
+      "changed": false,
+      "estimated_width_px": 164,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 35,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_mm_diagram.bin",
+      "id": "000d",
+      "source": "Siblings",
+      "old": "Брат и сестра",
+      "new": "Брат и\nсестра",
+      "changed": true,
+      "estimated_width_px": 110,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 89,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_mm_diagram.bin",
+      "id": "000e",
+      "source": "Cheating",
+      "old": "Измена",
+      "new": "Измена",
+      "changed": false,
+      "estimated_width_px": 110,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 89,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_mm_diagram.bin",
+      "id": "000f",
+      "source": "Stole from",
+      "old": "Обокрал",
+      "new": "Обокрал",
+      "changed": false,
+      "estimated_width_px": 128,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 71,
+      "runtime": "NOT TESTED"
+    },
+    {
+      "bank": "correlation_mm_diagram.bin",
+      "id": "0010",
+      "source": "Married",
+      "old": "Супруги",
+      "new": "Супруги",
+      "changed": false,
+      "estimated_width_px": 128,
+      "comparison_width_px": 199,
+      "estimated_margin_px": 71,
+      "runtime": "NOT TESTED"
+    }
+  ],
+  "nameplates": [
+    {
+      "bank": "correlation_person.bin",
+      "id": "0000",
+      "short": "Кирю",
+      "full": "Кадзума Кирю",
+      "width_est_px": 78,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "00a4",
+      "short": "Харука",
+      "full": "Харука Савамура",
+      "width_est_px": 119,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "00da",
+      "short": "Саяма",
+      "full": "Каору Саяма",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "MEASURED_SAFE"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "00e3",
+      "short": "Судо",
+      "full": "Дзюнъити Судо",
+      "width_est_px": 78,
+      "portrait_width_px": 171,
+      "status": "MEASURED_SAFE"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "00e6",
+      "short": "Датэ",
+      "full": "Макото Датэ",
+      "width_est_px": 78,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "010b",
+      "short": "Вакадзо",
+      "full": "Вакадзо",
+      "width_est_px": 140,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0115",
+      "short": "Эмото",
+      "full": "Эмото",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0117",
+      "short": "Мама",
+      "full": "Мама",
+      "width_est_px": 78,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0122",
+      "short": "Юя",
+      "full": "Юя",
+      "width_est_px": 36,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0129",
+      "short": "Кадзуки",
+      "full": "Кадзуки",
+      "width_est_px": 140,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0131",
+      "short": "Цветочник",
+      "full": "Цветочник из Сай",
+      "width_est_px": 182,
+      "portrait_width_px": 171,
+      "status": "RUNTIME_CHECK_REQUIRED"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0136",
+      "short": "Тайти",
+      "full": "Тайти",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "015e",
+      "short": "Кодзи",
+      "full": "Кодзи",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "017b",
+      "short": "Мицуо",
+      "full": "Мицуо",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "01a1",
+      "short": "Сиро",
+      "full": "Сиро",
+      "width_est_px": 78,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "01c2",
+      "short": "Аяко",
+      "full": "Аяко",
+      "width_est_px": 78,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "01e2",
+      "short": "Идзуми",
+      "full": "Идзуми",
+      "width_est_px": 119,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "020b",
+      "short": "Риона",
+      "full": "Риона",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0225",
+      "short": "Эри",
+      "full": "Эри",
+      "width_est_px": 57,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "023c",
+      "short": "Накахара",
+      "full": "Сигэру Накахара",
+      "width_est_px": 161,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0248",
+      "short": "Рикия",
+      "full": "Рикия Симабукуро",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "02af",
+      "short": "Микио",
+      "full": "Микио",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "02e2",
+      "short": "Саки",
+      "full": "Саки",
+      "width_est_px": 78,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "02f9",
+      "short": "Тамасиро",
+      "full": "Тэцуо Тамасиро",
+      "width_est_px": 161,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0301",
+      "short": "Дайго",
+      "full": "Дайго Додзима",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "030b",
+      "short": "Мадзима",
+      "full": "Горо Мадзима",
+      "width_est_px": 140,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0317",
+      "short": "Касиваги",
+      "full": "Осаму Касиваги",
+      "width_est_px": 161,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "031c",
+      "short": "Канда",
+      "full": "Цуёси Канда",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0325",
+      "short": "Хасэбэ",
+      "full": "Хасэбэ",
+      "width_est_px": 119,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0329",
+      "short": "Минэ",
+      "full": "Ёситака Минэ",
+      "width_est_px": 78,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0335",
+      "short": "Хамадзаки",
+      "full": "Го Хамадзаки",
+      "width_est_px": 182,
+      "portrait_width_px": 171,
+      "status": "RUNTIME_CHECK_REQUIRED"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "033b",
+      "short": "Тамия",
+      "full": "Рюдзо Тамия",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0347",
+      "short": "Судзуки",
+      "full": "Ёсинобу Судзуки",
+      "width_est_px": 140,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "034e",
+      "short": "Тома",
+      "full": "Сёё Тома",
+      "width_est_px": 78,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0358",
+      "short": "Незнакомец",
+      "full": "Незнакомец",
+      "width_est_px": 202,
+      "portrait_width_px": 171,
+      "status": "RUNTIME_CHECK_REQUIRED"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "035a",
+      "short": "Иностранец",
+      "full": "Иностранец",
+      "width_est_px": 202,
+      "portrait_width_px": 171,
+      "status": "RUNTIME_CHECK_REQUIRED"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "035d",
+      "short": "Кадзама",
+      "full": "Дзёдзи Кадзама",
+      "width_est_px": 140,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0363",
+      "short": "Агент ЦРУ",
+      "full": "Агент ЦРУ",
+      "width_est_px": 182,
+      "portrait_width_px": 171,
+      "status": "RUNTIME_CHECK_REQUIRED"
+    },
+    {
+      "bank": "correlation_person.bin",
+      "id": "0369",
+      "short": "Лау",
+      "full": "Лау Ка Лон",
+      "width_est_px": 57,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_mm_person.bin",
+      "id": "0000",
+      "short": "Акэти",
+      "full": "Юити Акэти",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_mm_person.bin",
+      "id": "0003",
+      "short": "Ода",
+      "full": "Кадзуо Ода",
+      "width_est_px": 57,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_mm_person.bin",
+      "id": "0006",
+      "short": "Усами",
+      "full": "Савако Усами",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_mm_person.bin",
+      "id": "000a",
+      "short": "Киносита",
+      "full": "Масару Киносита",
+      "width_est_px": 161,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_mm_person.bin",
+      "id": "000f",
+      "short": "Асаи",
+      "full": "Соитииро Асаи",
+      "width_est_px": 78,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_mm_person.bin",
+      "id": "0014",
+      "short": "Имагава",
+      "full": "Тадаси Имагава",
+      "width_est_px": 140,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_mm_person.bin",
+      "id": "0018",
+      "short": "Нодзоми",
+      "full": "Нодзоми Акэти",
+      "width_est_px": 140,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_mm_person.bin",
+      "id": "001a",
+      "short": "Юко",
+      "full": "Юко Киносита",
+      "width_est_px": 57,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    },
+    {
+      "bank": "correlation_mm_person.bin",
+      "id": "001d",
+      "short": "Маэда",
+      "full": "Дзюндзи Маэда",
+      "width_est_px": 98,
+      "portrait_width_px": 171,
+      "status": "ESTIMATED_FIT"
+    }
+  ],
+  "groups": [
+    {
+      "bank": "correlation_group.bin",
+      "id": "0000",
+      "label": "Кирю",
+      "layout": "1",
+      "width_est_px": 125,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0001",
+      "label": "Харука",
+      "layout": "1",
+      "width_est_px": 167,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0002",
+      "label": "Саяма",
+      "layout": "1",
+      "width_est_px": 146,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0003",
+      "label": "Семья Мадзимы",
+      "layout": "1",
+      "width_est_px": 312,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0004",
+      "label": "Клан Тодзё",
+      "layout": "1",
+      "width_est_px": 250,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0006",
+      "label": "Семья Мадзимы",
+      "layout": "1",
+      "width_est_px": 312,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "000b",
+      "label": "Семья Хамадзаки",
+      "layout": "1",
+      "width_est_px": 354,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "000e",
+      "label": "Семья Кадзамы",
+      "layout": "1",
+      "width_est_px": 312,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0010",
+      "label": "Клан Хакухо",
+      "layout": "1",
+      "width_est_px": 271,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0013",
+      "label": "Семья Нисикиямы",
+      "layout": "1",
+      "width_est_px": 354,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0016",
+      "label": "Полиция Токио",
+      "layout": "2",
+      "width_est_px": 312,
+      "status": "MEASURED_SAFE"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0019",
+      "label": "Жители Камурочо",
+      "layout": "1",
+      "width_est_px": 354,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "001f",
+      "label": "Вьюнок",
+      "layout": "2,2,2,2",
+      "width_est_px": 167,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0020",
+      "label": "Семья Рюдо",
+      "layout": "2",
+      "width_est_px": 250,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0024",
+      "label": "Семья Тамасиро",
+      "layout": "1",
+      "width_est_px": 333,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0027",
+      "label": "Либеральная гражданская партия",
+      "layout": "2",
+      "width_est_px": 666,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "0029",
+      "label": "Триада \"Змеиный цветок\"",
+      "layout": "1",
+      "width_est_px": 520,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "002b",
+      "label": "Неизвестный",
+      "layout": "1",
+      "width_est_px": 271,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_group.bin",
+      "id": "002d",
+      "label": "ЦРУ",
+      "layout": "2",
+      "width_est_px": 104,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_mm_group.bin",
+      "id": "0000",
+      "label": "Подозреваемый",
+      "layout": "1",
+      "width_est_px": 312,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_mm_group.bin",
+      "id": "0001",
+      "label": "Жертва",
+      "layout": "1",
+      "width_est_px": 167,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_mm_group.bin",
+      "id": "0002",
+      "label": "Сотрудники \"Альпс\"",
+      "layout": "2,2",
+      "width_est_px": 416,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_mm_group.bin",
+      "id": "0003",
+      "label": "Сестра Акэти",
+      "layout": "1",
+      "width_est_px": 292,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_mm_group.bin",
+      "id": "0004",
+      "label": "Жена Киноситы",
+      "layout": "1",
+      "width_est_px": 312,
+      "status": "ESTIMATE_ONLY"
+    },
+    {
+      "bank": "correlation_mm_group.bin",
+      "id": "0005",
+      "label": "Ведущий следователь",
+      "layout": "1",
+      "width_est_px": 437,
+      "status": "ESTIMATE_ONLY"
+    }
+  ],
+  "source_screenshot": {
+    "relationship_letter_advance_px": 18.2,
+    "name_letter_advance_px": 20.8,
+    "narrow_measured_span_px": 199,
+    "portrait_width_px": 171
+  },
+  "limitations": "Relation labels use conservative horizontal estimate; actual chart node positions, vertical spacing and name autosizing depend on engine. Other than measured screenshot entries, runtime NOT TESTED. Technical identifiers and graph topology unchanged."
+}

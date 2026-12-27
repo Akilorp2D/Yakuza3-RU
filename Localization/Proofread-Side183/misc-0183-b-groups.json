@@ -1,0 +1,2011 @@
+[
+  {
+    "i": 0,
+    "ja": "おじさん、アサガオのみんなに\r\n「<Color:8>ちんすこうセット<Color:Default>」買っていきたいな。",
+    "ru": "Дядя Кадзу, давай ребятам из «Вьюнка»\r\nпривезём <Color:8>набор печенья «тинсуко»<Color:Default>?",
+    "en": "Uncle Kaz, I want to get some <Color:8>Assorted Chinsuko Cookies<Color:Default> for everybody back at Morning Glory. Wouldn't that be a nice souvenir?",
+    "ids": [
+      "0183053c:232"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "おじさん、アサガオのみんなに\r\n「<Color:8>シークヮーサーあめ<Color:Default>」買ってあげたいな……",
+    "ru": "Дядя Кадзу, я хочу купить всем во «Вьюнке»\r\n<Color:8>леденцы с сиквасой<Color:Default>…",
+    "en": "Uncle Kaz, I want to get some <Color:8>Shikwasa Candy<Color:Default> for everyone back at Morning Glory. I'm sure they'd love it!",
+    "ids": [
+      "0183053c:256"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "おじさん、\r\n「<Color:8>ソーキそば<Color:Default>」食べたいよ！",
+    "ru": "Дядя Кадзу, хочу <Color:8>соки-собу<Color:Default>!",
+    "en": "Uncle Kaz, let's get some <Color:8>Soki Soba<Color:Default>! I don't know why more people don't put ribs in soba. The Okinawans are doing it right!",
+    "ids": [
+      "0183053f:232"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "おじさん、\r\n「<Color:8>沖縄そば<Color:Default>」食べたい！",
+    "ru": "Дядя Кадзу, хочу <Color:8>окинавскую собу<Color:Default>!",
+    "en": "Uncle Kaz, have you tried <Color:8>Okinawan Soba<Color:Default>? I love the Okinawan spin on classic soba. Can we get some while we're here?",
+    "ids": [
+      "0183053f:256"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "おじさん、\r\n「<Color:8>チョコレートココア<Color:Default>」飲みたいよ～！",
+    "ru": "Дядя Кадзу, я хочу <Color:8>горячее какао<Color:Default>!",
+    "en": "Nothing says winter like <Color:8>Chocolate Delight<Color:Default>, don't you think? Let's get some so we can warm up!",
+    "ids": [
+      "01830542:232"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "おじさん、\r\n「<Color:8>パールミルクティー<Color:Default>」飲みたい！",
+    "ru": "Дядя Кадзу, я хочу <Color:8>молочный\nчай с шариками тапиоки<Color:Default>!",
+    "en": "Uncle Kaz, a nice <Color:8>Boba Milk Tea<Color:Default> would be really refreshing right now. Wanna hop into Quickly real... quickly? Hehe.",
+    "ids": [
+      "01830542:256"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "おじさん、アイス食べたいよ～！",
+    "ru": "Дядя Кадзу, хочу мороженое!",
+    "en": "We should get some gelato!",
+    "ids": [
+      "018305d1:232"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "おじさん！\r\nアイス食べたいよ～！",
+    "ru": "Дядя Кадзу, хочу мороженое!",
+    "en": "Uncle Kaz! We should get some gelato!",
+    "ids": [
+      "018305d1:256"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "ありがとう、おじさん！",
+    "ru": "Спасибо, дядя Кадзу!",
+    "en": "Thanks, Uncle Kaz!",
+    "ids": [
+      "018305d2:184",
+      "0183065f:184"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "冷たくておいしいっ！",
+    "ru": "Холодное и такое вкусное!",
+    "en": "So cold and refreshing and tasty!",
+    "ids": [
+      "018305d2:196"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "食べたかったのに……",
+    "ru": "А я хотела попробовать…",
+    "en": "But I wanted that...",
+    "ids": [
+      "018305d2:220"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "おじさん、\r\n「<Color:8>ゴーヤー<Color:Default>」食べたいな～！",
+    "ru": "Дядя Кадзу, я хочу <Color:8>гою<Color:Default>!",
+    "en": "Uncle Kaz, let's get some <Color:8>Goya<Color:Default>! It's an Okinawan specialty!",
+    "ids": [
+      "018305d2:244"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "おじさん！\r\n「<Color:8>紅イモ<Color:Default>」食べたーい！",
+    "ru": "Дядя Кадзу, я хочу <Color:8>фиолетовый батат<Color:Default>!",
+    "en": "Uncle Kaz, let's get a <Color:8>Sweet Potato<Color:Default>! We can't leave Okinawa without trying one!",
+    "ids": [
+      "018305d2:268"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "おじさん、ここ入ろうよ～！",
+    "ru": "Дядя Кадзу, давай сюда зайдём!",
+    "en": "Uncle Kaz, let's go in here!",
+    "ids": [
+      "018305d5:232",
+      "018305d5:256"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "お腹いっぱい～！",
+    "ru": "Я наелась!",
+    "en": "I'm stuffed!",
+    "ids": [
+      "018305d6:184",
+      "0183065f:196"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "食べたかったな……",
+    "ru": "А я так хотела попробовать…",
+    "en": "But I wanted that...",
+    "ids": [
+      "018305d6:208",
+      "0183065f:220"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "おじさん、\r\n「<Color:8>ゴーヤーバーガーセット<Color:Default>」食べたいな……",
+    "ru": "Дядя Кадзу, хочу <Color:8>набор с гоя-бургером<Color:Default>…",
+    "en": "Uncle Kaz, they've got some crazy fusion food at Smile Burger. Let's get a <Color:8>Goya Burger Set<Color:Default>! I want to see what it tastes like!",
+    "ids": [
+      "018305d6:232"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "おじさん！\r\n「<Color:8>海ぶどうシェイク<Color:Default>」飲みたーい！",
+    "ru": "Дядя Кадзу, хочу <Color:8>коктейль с морским виноградом<Color:Default>!",
+    "en": "Uncle Kaz, do sea grapes taste like land grapes? Let's get a <Color:8>Sea Grape Shake<Color:Default> and find out! Mm, sounds delicious!",
+    "ids": [
+      "018305d6:256"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "おじさん、\r\n「<Color:8>ジーマミー豆腐<Color:Default>」食べたいよ～！",
+    "ru": "Дядя Кадзу, я хочу <Color:8>арахисовый тофу «дзимами»<Color:Default>!",
+    "en": "Uncle Kaz, I want some <Color:8>Jimami Tofu<Color:Default>!",
+    "ids": [
+      "018305d7:232"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "おじさん、\r\n「<Color:8>ゴーヤーチャンプルー<Color:Default>」食べたいな……",
+    "ru": "Дядя Кадзу, я хочу <Color:8>гоя-тямпуру<Color:Default>…",
+    "en": "Uncle Kaz, let's get some <Color:8>Goya Champloo<Color:Default>! It's an Okinawan specialty!",
+    "ids": [
+      "018305d7:256"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "おい！　桐生！\r\n今どこにいるんだ！",
+    "ru": "Эй, Кирю! Ты где?!",
+    "en": "Kiryu! Where the heck did you go?",
+    "ids": [
+      "018305db:96"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "伊達さんか……　すまない、はぐれたみたいだ。",
+    "ru": "Датэ-сан? Извини, мы разминулись.",
+    "en": "My bad, Date-san. I didn't realize we got separated.",
+    "ids": [
+      "018305db:108"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "全く……　居場所を教えるから、早く来い！",
+    "ru": "Ну и ну… Сейчас скажу, где я. Поторопись!",
+    "en": "Just get over here, okay?",
+    "ids": [
+      "018305db:120"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "ああ……",
+    "ru": "Ладно…",
+    "en": "All right, I'll be there soon...",
+    "ids": [
+      "018305db:132"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "やれやれ……　ほら、急ぐぞ。",
+    "ru": "Ох… Ну, пошли скорее.",
+    "en": "C'mon, we need to hurry.",
+    "ids": [
+      "018305db:240"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "ひいい、な、なんなんやコイツ～",
+    "ru": "А-а-а! Да кто он такой?!",
+    "en": "Aaagh! Who is this guy!?",
+    "ids": [
+      "018305dc:76"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "やれやれ……　相変わらずだな、この街は。\r\n大丈夫か？　遥。",
+    "ru": "Да уж, этот район не меняется.\r\nТы в порядке, Харука?",
+    "en": "This town never changes. You okay, Haruka?",
+    "ids": [
+      "018305dc:100"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "うん！　護ってくれて、ありがとうおじさん。\r\nでもあんまり無茶しないでね？",
+    "ru": "Ага! Спасибо, что защитил меня, дядя Кадзу.\r\nТолько ты больше так не рискуй, ладно?",
+    "en": "Yep! Thanks for protecting me, Uncle Kaz! But don't overdo it, okay?",
+    "ids": [
+      "018305dc:112"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "ふっ。　ああ、心配するな。",
+    "ru": "Не волнуйся, со мной всё хорошо.",
+    "en": "Heh. I'll be fine.",
+    "ids": [
+      "018305dc:124"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "（遥は喜んでいるな……）",
+    "ru": "(Похоже, Харука довольна...)",
+    "en": "(Haruka seems happy...)",
+    "ids": [
+      "018305dc:136",
+      "018305f3:160",
+      "0183060e:396",
+      "0183062b:384",
+      "0183063e:384",
+      "0183067c:360",
+      "0183067c:396",
+      "0183067c:432",
+      "01830685:296",
+      "01830685:332"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "ありがとうおじさん！\r\nお礼に、これあげる！",
+    "ru": "Спасибо, дядя Кадзу! Вот тебе подарок!",
+    "en": "Thanks a ton, Uncle Kaz! I have a present for you!",
+    "ids": [
+      "018305dc:184",
+      "018305dc:292",
+      "018305dc:352",
+      "018305dc:412",
+      "018305dc:472",
+      "018305dc:532",
+      "018305dc:592",
+      "018305f3:208",
+      "018305f3:316",
+      "018305f3:376",
+      "018305f3:436",
+      "018305f3:496",
+      "018305f3:556",
+      "018305f3:616",
+      "0183060e:444",
+      "0183060e:552",
+      "0183060e:612",
+      "0183060e:672",
+      "0183060e:732",
+      "0183060e:792",
+      "0183060e:852",
+      "0183062b:432",
+      "0183062b:540",
+      "0183062b:600",
+      "0183062b:660",
+      "0183062b:720",
+      "0183062b:780",
+      "0183062b:840",
+      "0183063e:432",
+      "0183063e:540",
+      "0183063e:600",
+      "0183063e:660",
+      "0183063e:720",
+      "0183063e:780",
+      "0183063e:840",
+      "0183067c:588",
+      "0183067c:696",
+      "0183067c:756",
+      "0183067c:816",
+      "0183067c:876",
+      "0183067c:936",
+      "0183067c:996",
+      "01830685:404",
+      "01830685:512",
+      "01830685:572",
+      "01830685:632",
+      "01830685:692",
+      "01830685:752",
+      "01830685:812"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "「<Color:8>遥のネックレス<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>ожерелье Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Necklace<Color:Default>.",
+    "ids": [
+      "018305dc:196",
+      "018305f3:220",
+      "0183060e:456",
+      "0183062b:444",
+      "0183063e:444",
+      "0183067c:600",
+      "01830685:416"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "ありがとうおじさん！\r\n今度丁半やる時は私も連れて行ってね！",
+    "ru": "Спасибо, дядя Кадзу! В следующий раз\r\nвозьми меня с собой на чёт-нечёт!",
+    "en": "Thanks a ton, Uncle Kaz! I wanna come with you to play\r\ncho-han with you next time, okay?",
+    "ids": [
+      "018305dc:244",
+      "018305f3:268",
+      "0183060e:504",
+      "0183062b:492",
+      "0183063e:492",
+      "0183067c:648",
+      "01830685:464"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "丁半博打でまれに遥が\r\n予想をしてくれるようになりました。",
+    "ru": "Харука иногда будет предсказывать\r\nисход игры «Чёт-нечёт».",
+    "en": "Haruka will now occasionally predict the outcome of a round\r\nwhen you are playing cho-han.",
+    "ids": [
+      "018305dc:256",
+      "018305f3:280",
+      "0183060e:516",
+      "0183062b:504",
+      "0183063e:504",
+      "0183067c:660",
+      "01830685:476"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "「<Color:8>遥のお弁当<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>бэнто Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Bento<Color:Default>.",
+    "ids": [
+      "018305dc:304",
+      "018305f3:328",
+      "0183060e:564",
+      "0183062b:552",
+      "0183063e:552",
+      "0183067c:708",
+      "01830685:524"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "「<Color:8>遥の救急箱<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>аптечка Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's First-Aid Kit<Color:Default>.",
+    "ids": [
+      "018305dc:364",
+      "018305f3:388",
+      "0183060e:624",
+      "0183062b:612",
+      "0183063e:612",
+      "0183067c:768",
+      "01830685:584"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "「<Color:8>赤い宝石<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>красный самоцвет<Color:Default>.",
+    "en": "You got a <Color:8>Red Jewel<Color:Default>.",
+    "ids": [
+      "018305dc:424",
+      "018305f3:448",
+      "0183060e:684",
+      "0183062b:672",
+      "0183063e:672",
+      "0183067c:828",
+      "01830685:644"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "「<Color:8>遥の御守り<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>амулет Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Amulet<Color:Default>.",
+    "ids": [
+      "018305dc:484",
+      "018305f3:508",
+      "0183060e:744",
+      "0183062b:732",
+      "0183063e:732",
+      "0183067c:888",
+      "01830685:704"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "「<Color:8>遥のチョコレート<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>шоколад Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Chocolate<Color:Default>.",
+    "ids": [
+      "018305dc:544",
+      "018305f3:568",
+      "0183060e:804",
+      "0183062b:792",
+      "0183063e:792",
+      "0183067c:948",
+      "01830685:764"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "「<Color:8>遥の飴玉<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>конфета Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Candy<Color:Default>.",
+    "ids": [
+      "018305dc:604",
+      "018305f3:628",
+      "0183060e:864",
+      "0183062b:852",
+      "0183063e:852",
+      "0183067c:1008",
+      "01830685:824"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "お～うおうおう、ちょい待てやオッサン。\r\nめんこいガキ連れとるやんけ～。",
+    "ru": "Эй-эй, погоди, дядь.\r\nКакая у тебя девчушка хорошенькая.",
+    "en": "Hey, just a minute, pops. Where ya goin' with that little girl?",
+    "ids": [
+      "018305dc:664"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "ったく最近の親はなっとらんのぉ～。\r\nこないな物騒な街にガキ連れて来たらアカンやろ～。",
+    "ru": "Ну и родители пошли. Кто ж ребёнка\r\nв такой опасный район тащит?",
+    "en": "What is it with parents these days? This ain't no place to bring a kid, ya know.",
+    "ids": [
+      "018305dc:676"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "嬢ちゃんコンニチハ～？\r\nおっちゃんともっとええトコいかへんか～？\r\nグフグフ。",
+    "ru": "Привет, малышка. Не хочешь с дядей\r\nв местечко получше сходить? Хе-хе.",
+    "en": "Hey there, li'l lady. You wanna go someplace nice with me? Hehe...",
+    "ids": [
+      "018305dc:688"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "きゃあっ！",
+    "ru": "Помогите!",
+    "en": "Help!",
+    "ids": [
+      "018305dc:700"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "……さっさと消えろ。\r\nお前等に構ってる暇はねえんだ。",
+    "ru": "Проваливайте. Некогда мне с вами возиться.",
+    "en": "Get lost. I don't have time to mess with filth like you.",
+    "ids": [
+      "018305dc:712"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "ああん！？　なにスカしとんじゃコラァ！\r\n国に代わってワシらが育児指導したるわァ！",
+    "ru": "Чего?! Сейчас мы за государство\r\nнаучим тебя детей воспитывать!",
+    "en": "What!? Who do ya think you're talkin' to!? Looks like I'm givin' some parenting lessons!",
+    "ids": [
+      "018305dc:724"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "ぐっ……　な、なんだよこいつ……",
+    "ru": "Ух… Да кто он такой…",
+    "en": "Nnngh... Who the hell is this guy...?",
+    "ids": [
+      "018305f3:76"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "おいおい、年上には敬語を使うんじゃなかったのか？",
+    "ru": "Что же вы? Сами говорили, что\r\nсо старшими надо на «вы».",
+    "en": "How can you tell someone to respect their elders when you won't do the same?",
+    "ids": [
+      "018305f3:88"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "あ、いやその……\r\nす、すんませんでした～！",
+    "ru": "А, ну мы… П-простите нас!",
+    "en": "We, uh... We're sorry!",
+    "ids": [
+      "018305f3:100"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "おじさん、ごめんね。\r\n私がよけいなこと言っちゃったから……",
+    "ru": "Прости, дядя Кадзу. Я зря им это сказала…",
+    "en": "I'm sorry, Uncle Kaz. I shouldn't have said anything...",
+    "ids": [
+      "018305f3:124"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "ふっ。　遥の言ったことは間違ってない。\r\nだから気にするな。",
+    "ru": "Ты ничего плохого не сказала,\nХарука. Не переживай.",
+    "en": "You didn't do anything wrong. Don't worry about it.",
+    "ids": [
+      "018305f3:136"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "……うん。　ありがとう、おじさん。",
+    "ru": "…Угу. Спасибо, дядя Кадзу.",
+    "en": "Okay. Thanks, Uncle Kaz.",
+    "ids": [
+      "018305f3:148"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "おぉ？",
+    "ru": "А?",
+    "en": "Huh?",
+    "ids": [
+      "018305f3:688"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "ちょっとちょっと、ちょっと待てよ。",
+    "ru": "Эй-эй, стой, куда пошёл?",
+    "en": "Hold it right there.",
+    "ids": [
+      "018305f3:700"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "オッサン、ナイスタイミングだわ。\r\nウチら今金無いのよ。　ちょっとお金ちょ～だい。",
+    "ru": "Слушай, дядь, ты как раз вовремя.\r\nУ нас деньги кончились. Отсыпь немного.",
+    "en": "Perfect timing, old man. We just ran out of money. Give us some of yours.",
+    "ids": [
+      "018305f3:748"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "もう、なに言ってるの！",
+    "ru": "Да что вы такое говорите?!",
+    "en": "Leave us alone, you jerks!",
+    "ids": [
+      "018305f3:760"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "あぁ？　ガキがなに説教くれちゃってんの～？",
+    "ru": "А? Ты чего вздумала нас поучать, мелкая?",
+    "en": "Hey, you tryin' to talk back to us, kid?",
+    "ids": [
+      "018305f3:772"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "年上には敬語を使えよコラァ！",
+    "ru": "Со старшими вежливее разговаривай!",
+    "en": "You oughta have more respect for your elders.",
+    "ids": [
+      "018305f3:784"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "痛い目見たくなかったら、それ以上近づくな。",
+    "ru": "Не подходи, если не хочешь получить.",
+    "en": "Don't come any closer if you value your life.",
+    "ids": [
+      "018305f3:796"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "んだとォコラァ！　ぶっ殺してやる！",
+    "ru": "Ты чё сказал?! Прибью!",
+    "en": "What!? I'm gonna kick your ass!",
+    "ids": [
+      "018305f3:808"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "ゲホゲホ……\r\nなにモンじゃあお前……！？",
+    "ru": "Кхе-кхе…\r\nДа кто ты такой?!",
+    "en": "Ugh... Who the hell are you, anyway!?",
+    "ids": [
+      "0183060e:180"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "フン、３人がかりでこんなもんか。\r\nさっさと失せろ。",
+    "ru": "Хм. Это всё, что вы втроём можете?\r\nНу, проваливайте.",
+    "en": "That's the best the three of you could do? Go on, get out of here.",
+    "ids": [
+      "0183060e:192"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "くそっ、覚えとれ！",
+    "ru": "Чёрт! Я тебе это припомню!",
+    "en": "We'll get you for this!",
+    "ids": [
+      "0183060e:204"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "おじいさん、大丈夫ですか？",
+    "ru": "Дедушка, вы в порядке?",
+    "en": "Are you okay, Mister?",
+    "ids": [
+      "0183060e:312"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "ああ……　ありがとうよお嬢ちゃん。\r\nお陰で助かったわい。",
+    "ru": "Да. Спасибо, девочка. Ты меня выручила.",
+    "en": "Yes. Thank you, young lady. If it wasn't for you...",
+    "ids": [
+      "0183060e:324"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "私はなにも……　おじさんがいてくれたから。",
+    "ru": "Я ничего не сделала. Это всё дядя Кадзу.",
+    "en": "I didn't do anything. It was all Uncle Kaz.",
+    "ids": [
+      "0183060e:336"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "ほっほっほ……　そうかそうか。",
+    "ru": "Хо-хо… Вот как, понятно.",
+    "en": "Haha. Well, if you say so, little miss.",
+    "ids": [
+      "0183060e:348"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "旦那、助かりました。\r\nではワシはこれで失礼しますじゃ。",
+    "ru": "Спасибо, что выручили, господин.\r\nНу, позвольте откланяться.",
+    "en": "Thank you both very much. I guess I better be going.",
+    "ids": [
+      "0183060e:360"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "じゃあね！",
+    "ru": "До свидания!",
+    "en": "Bye!",
+    "ids": [
+      "0183060e:372",
+      "0183062b:360"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "おじさん、ありがとうね！",
+    "ru": "Спасибо, дядя Кадзу!",
+    "en": "Thanks, Uncle Kaz!",
+    "ids": [
+      "0183060e:384",
+      "0183062b:372"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "ひいい……",
+    "ru": "А-а-а-а!",
+    "en": "Aaaaagh!",
+    "ids": [
+      "0183060e:948",
+      "0183060e:1128"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "おじさん……！",
+    "ru": "Дядя Кадзу!..",
+    "en": "Uncle Kaz...!",
+    "ids": [
+      "0183060e:960",
+      "0183060e:1176",
+      "0183062b:948",
+      "0183062b:1212"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "（……遥は助けてやりたいようだが……）",
+    "ru": "(Похоже, Харука хочет ему помочь…)",
+    "en": "(Haruka wants me to help...)",
+    "ids": [
+      "0183060e:972",
+      "0183060e:1188",
+      "0183062b:960",
+      "0183063e:960",
+      "0183063e:1176"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "（……俺には関係ないな。）",
+    "ru": "(…Это не моё дело)",
+    "en": "(This has nothing to do with us.)",
+    "ids": [
+      "0183060e:984",
+      "0183060e:1200",
+      "0183062b:972",
+      "0183062b:1236",
+      "0183063e:972",
+      "0183063e:1188"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "遥、さあ行こう。",
+    "ru": "Пойдём, Харука.",
+    "en": "Let's go, Haruka.",
+    "ids": [
+      "0183060e:996",
+      "0183060e:1212",
+      "0183062b:984",
+      "0183062b:1248",
+      "0183063e:984",
+      "0183063e:1200"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "お、おじさん……",
+    "ru": "Дядя Кадзу...",
+    "en": "Uncle Kaz...",
+    "ids": [
+      "0183060e:1008",
+      "0183060e:1224",
+      "0183062b:996",
+      "0183062b:1260",
+      "0183063e:996",
+      "0183063e:1212"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "遥、お前はさがっていろ。",
+    "ru": "Харука, отойди.",
+    "en": "Stand back, Haruka.",
+    "ids": [
+      "0183060e:1020",
+      "0183060e:1236"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "う、うん。",
+    "ru": "Ладно.",
+    "en": "Okay.",
+    "ids": [
+      "0183060e:1032",
+      "0183060e:1248"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "……おい、そのくらいにしておけ。",
+    "ru": "Эй, хватит с него.",
+    "en": "That's enough!",
+    "ids": [
+      "0183060e:1044",
+      "0183060e:1260"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "あ～ん！？　んだテメエは？\r\nこっちはお取り込み中なんですよ～？",
+    "ru": "А?! Ты ещё кто такой?\r\nНе видишь, мы заняты?",
+    "en": "Huh? What the hell do you want!? Can't you see we're busy!?",
+    "ids": [
+      "0183060e:1056",
+      "0183060e:1272"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "そんな爺さんを３人でいたぶって楽しいのか？\r\n……暇なやつらだ。",
+    "ru": "Весело вам втроём измываться над стариком?\r\nЗаняться больше нечем?",
+    "en": "Three young guys ganging up on an old man? You're pathetic.",
+    "ids": [
+      "0183060e:1068",
+      "0183060e:1284"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "んだとコラァ！！",
+    "ru": "Что?!",
+    "en": "What!?",
+    "ids": [
+      "0183060e:1080",
+      "0183060e:1296",
+      "0183062b:1116",
+      "0183062b:1380"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "じゃあリクエストにお応えして\r\nオメエを３人でいたぶってやるよ！",
+    "ru": "Ладно, раз просишь, тогда\nвтроём поколотим <Italic>тебя</Italic>!",
+    "en": "All right, then. We'll fight <Italic>you</Italic> instead! The three of us are gonna kick your ass!",
+    "ids": [
+      "0183060e:1092",
+      "0183060e:1308"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "！　おじさん！",
+    "ru": "Дядя Кадзу!",
+    "en": "Uncle Kaz!",
+    "ids": [
+      "0183060e:1116"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "くせえ～っ！　くせえんだよコラァ！",
+    "ru": "Фу, как от тебя воняет!",
+    "en": "Eww! You stink!",
+    "ids": [
+      "0183060e:1140"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "公共の場で寝泊りしてんじゃねえぞコラァ！",
+    "ru": "Нечего тут спать у всех на виду!",
+    "en": "You can't just sleep out in public!",
+    "ids": [
+      "0183060e:1152"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "くせえんだよコラァ！",
+    "ru": "Воняет от тебя, слышишь?!",
+    "en": "Why don't you go take a shower!?",
+    "ids": [
+      "0183060e:1164"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "助ける",
+    "ru": "Помочь ему",
+    "en": "Help Him",
+    "ids": [
+      "0183060e:1332",
+      "0183060e:1356",
+      "0183063e:1320",
+      "0183063e:1344"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "放っておく",
+    "ru": "Не вмешиваться",
+    "en": "Stay Out of It",
+    "ids": [
+      "0183060e:1344"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "放っておく",
+    "ru": "Не вмешиваться",
+    "en": "Stay Out Of It",
+    "ids": [
+      "0183060e:1368",
+      "0183062b:1428",
+      "0183062b:1452",
+      "0183063e:1332",
+      "0183063e:1356"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "ひいい～！\r\nなんでこんな目に～！？",
+    "ru": "А-а-а! За что мне это?!",
+    "en": "Aaagh! Why'd this have to happen to me!?",
+    "ids": [
+      "0183062b:180"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "……自業自得だろう。\r\nさっさと失せろ。",
+    "ru": "Сам напросился. А теперь проваливай.",
+    "en": "You got yourself into this. Now, get out of here.",
+    "ids": [
+      "0183062b:192"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "うわあ～ん！",
+    "ru": "А-а-а!",
+    "en": "Waaaagh!",
+    "ids": [
+      "0183062b:204"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "助かりました……\r\nほんとうに、ありがとうございました。",
+    "ru": "Вы меня выручили… Большое спасибо!",
+    "en": "You really saved my behind. Thank you very much!",
+    "ids": [
+      "0183062b:324"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "ああ……",
+    "ru": "Ага.",
+    "en": "Yeah.",
+    "ids": [
+      "0183062b:336"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "では、これで失礼します。",
+    "ru": "Ну, я тогда пойду.",
+    "en": "Well, if you'll excuse me, I'd better be going.",
+    "ids": [
+      "0183062b:348"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "だ、誰か……！！",
+    "ru": "П-помогите кто-нибудь!",
+    "en": "Help...!",
+    "ids": [
+      "0183062b:936",
+      "0183062b:1200"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "……任せておけ。",
+    "ru": "Я разберусь.",
+    "en": "Leave this to me.",
+    "ids": [
+      "0183062b:1056",
+      "0183062b:1320"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "……うん。",
+    "ru": "Да...",
+    "en": "Yeah...",
+    "ids": [
+      "0183062b:1068",
+      "0183062b:1332",
+      "0183063e:1236"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "おい。",
+    "ru": "Эй.",
+    "en": "Hey.",
+    "ids": [
+      "0183062b:1080",
+      "0183062b:1344"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "あ？　誰あんた。\r\n知らないおじさんとは口きくなって\r\nママから言われてるの。　あっち行ってろよ！",
+    "ru": "А? Ты кто вообще? Мама велела мне\r\nс незнакомыми дядями не разговаривать. Свали.",
+    "en": "Huh? Who are you? My mother told me not to talk to strange men. Get lost!",
+    "ids": [
+      "0183062b:1092",
+      "0183062b:1356"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "徒党を組んでおいてナンパもできねえのか？\r\n……みっともねえ。",
+    "ru": "Вас целая толпа, а с девушкой даже\r\nзаговорить не умеете. Жалкое зрелище.",
+    "en": "I guess she didn't teach you to respect women... You're pathetic.",
+    "ids": [
+      "0183062b:1104",
+      "0183062b:1368"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "女の前でカッコつけてんじゃねえぞ！\r\n泣かしてやる！！",
+    "ru": "Не выпендривайся перед девушкой!\r\nСейчас у меня заплачешь!",
+    "en": "You're just showing off in front of the girl... I'll make you cry!",
+    "ids": [
+      "0183062b:1128"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "おじさん！　あれ……",
+    "ru": "Дядя Кадзу! Смотри…",
+    "en": "Uncle Kaz! Look!",
+    "ids": [
+      "0183062b:1152",
+      "0183063e:1104"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "ねぇ～遊びいこうよ～？\r\nいいじゃん減るもんじゃあるまいし～。",
+    "ru": "Ну давай погуляем? Что тебе, жалко, что ли?",
+    "en": "Hey, baby. Let's go out. You don't have anything better to do, right?",
+    "ids": [
+      "0183062b:1164"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "い、いやです……",
+    "ru": "Н-нет, спасибо…",
+    "en": "No, thank you.",
+    "ids": [
+      "0183062b:1176"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "んだとォ？　お高くとまってんじゃねえぞ……！？",
+    "ru": "Чего?! Ишь какая гордая!",
+    "en": "What!? You stuck-up bitch!",
+    "ids": [
+      "0183062b:1188"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "（……遥は助けてやりたいようだが……）",
+    "ru": "(Похоже, Харука хочет ей помочь…)",
+    "en": "(Haruka wants me to help...)",
+    "ids": [
+      "0183062b:1224"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "女の前でカッコつけてんじゃねえぞ！\r\n泣かしてやる！！",
+    "ru": "Не выпендривайся перед девушкой!\r\nСейчас заплачешь!",
+    "en": "You're just showing off in front of the girl! Well, I'll show her what you're really made of!",
+    "ids": [
+      "0183062b:1392"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "助ける",
+    "ru": "Помочь",
+    "en": "Help Them",
+    "ids": [
+      "0183062b:1416",
+      "0183062b:1440"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "あわわわわ……\r\nな、なにモンだてめえ……",
+    "ru": "Ох-х… Да кто ты такой?!",
+    "en": "Nnnnngh... Who the hell are you!?",
+    "ids": [
+      "0183063e:180"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "……お前らごときに名乗るつもりはねえよ。\r\nさっさと消えろ。",
+    "ru": "Перед такими, как вы, я представляться\r\nне собираюсь. Проваливайте.",
+    "en": "I don't tell my name to pieces of dirt like you. Now, get out of here.",
+    "ids": [
+      "0183063e:192"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "ち、ちくしょう～！",
+    "ru": "Ч-чёрт!",
+    "en": "Damn it!",
+    "ids": [
+      "0183063e:204"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "なんとお礼を言ったらいいか……\r\nほんとうに、ありがとうございました。",
+    "ru": "Даже не знаю, как вас отблагодарить…\r\nБольшое вам спасибо.",
+    "en": "I don't know what to say... Thank you very much!",
+    "ids": [
+      "0183063e:288"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "あまり不用意に店に入るもんじゃない。\r\nこんなんじゃ済まない場合だってあるぞ？",
+    "ru": "Не заходите куда попало.\r\nМожет кончиться и хуже.",
+    "en": "You should pick your clubs more carefully. It might not end so well next time.",
+    "ids": [
+      "0183063e:300"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "はい……　いやもう、身に沁みました。\r\nこれからはまっすぐ家に帰ります。",
+    "ru": "Да уж, мне урок на всю жизнь.\r\nТеперь буду сразу домой идти.",
+    "en": "I've learned my lesson, believe me. I'll go straight home from now on.",
+    "ids": [
+      "0183063e:312"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "少なくて申し訳ありませんが、\r\nお礼をさせてください。",
+    "ru": "Тут немного, простите. Но примите, пожалуйста, в знак благодарности.",
+    "en": "I'm sorry it isn't more, but please take this with my thanks.",
+    "ids": [
+      "0183063e:324"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "「<Color:8>２万円<Color:Default>」を受け取った",
+    "ru": "Получено <Color:8>20 000 иен<Color:Default>.",
+    "en": "You got <Color:8>20,000 yen<Color:Default>.",
+    "ids": [
+      "0183063e:336"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "気をつけて帰ってね！",
+    "ru": "Осторожнее по дороге домой!",
+    "en": "Be careful on the way home!",
+    "ids": [
+      "0183063e:348"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "はは……　こんな小さい子にまで心配されちゃ、\r\nいよいよ情けないなあ。　ありがとう、お嬢ちゃん。",
+    "ru": "Ха… Стыдно, что обо мне уже и дети беспокоятся.\r\nНо спасибо тебе, девочка.",
+    "en": "Haha... It's kind of sad to have a little girl giving me advice like that, but thanks!",
+    "ids": [
+      "0183063e:360"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "ありがとうね、おじさん！",
+    "ru": "Спасибо, дядя Кадзу!",
+    "en": "Thanks, Uncle Kaz!",
+    "ids": [
+      "0183063e:372"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "ひ、ひええ……",
+    "ru": "А-а...",
+    "en": "I... I...",
+    "ids": [
+      "0183063e:936"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "おじさん……",
+    "ru": "Дядя Кадзу...",
+    "en": "Uncle Kaz...",
+    "ids": [
+      "0183063e:948",
+      "0183063e:1164"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "……しょうがないな。　遥はここで待ってるんだ。",
+    "ru": "Ладно, ничего не поделаешь.\nХарука, подожди здесь.",
+    "en": "Oh, all right. You stay here, Haruka.",
+    "ids": [
+      "0183063e:1008"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "……うん。",
+    "ru": "Хорошо...",
+    "en": "Okay...",
+    "ids": [
+      "0183063e:1020"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "おい。",
+    "ru": "Эй!",
+    "en": "Hey.",
+    "ids": [
+      "0183063e:1032",
+      "0183063e:1248"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "なあに？　もしかしてこの人のお友達？\r\nならアンタでもいいや。　２０万円払ってよ。",
+    "ru": "А ты кто, его приятель?\r\nТогда можешь сам заплатить. Двести тысяч иен.",
+    "en": "Are you friends with this deadbeat? You can pay instead if you've got 200,000 yen...",
+    "ids": [
+      "0183063e:1044",
+      "0183063e:1260"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "カタギ相手にしけた商売しやがって……\r\n性根までチンピラだな。",
+    "ru": "На обычных людях наживаетесь…\r\nСразу видно, что вы мелкие жулики.",
+    "en": "Taking advantage of innocent people like this... You're just a little punk.",
+    "ids": [
+      "0183063e:1056",
+      "0183063e:1272"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "あああ！？\r\n俺らに説教くれちゃってんの？",
+    "ru": "Чего?! Ты нас поучать вздумал?",
+    "en": "Huh!? You're gonna lecture us on morality!?",
+    "ids": [
+      "0183063e:1068",
+      "0183063e:1284"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "お礼にボッコボコにしてやるよ！！",
+    "ru": "В благодарность мы тебя отделаем!",
+    "en": "Let me thank you by beating the shit out of you!",
+    "ids": [
+      "0183063e:1080",
+      "0183063e:1296"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "ちょっとちょっと～？\r\n払えないってことはないでしょ、お客さん？",
+    "ru": "Минуточку! Не хотите же вы сказать,\r\nчто не можете заплатить?",
+    "en": "Hey, wait a minute! Don't tell me you can't pay!",
+    "ids": [
+      "0183063e:1116"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "そ、そんな最初は１万円ポッキリだって……",
+    "ru": "Н-но вы же сначала сказали, что всё будет стоить ровно десять тысяч…",
+    "en": "But you said it was gonna be 10,000 yen...",
+    "ids": [
+      "0183063e:1128"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "言ってませんねえ～。　全然覚えがありませ～ん。\r\nお会計２０万円ちょうどになりまーす。\r\nお支払いくださァァ～い。",
+    "ru": "Ничего такого не говорил. Не помню.\r\nС вас ровно двести тысяч иен. Платите.",
+    "en": "I don't recall saying any such thing. Your bill comes to 200,000 yen. Now, pay up!",
+    "ids": [
+      "0183063e:1140"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "そ、そんな……",
+    "ru": "Но...",
+    "en": "But...",
+    "ids": [
+      "0183063e:1152"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "……しょうがないな。　遥はここで待ってるんだ。",
+    "ru": "Ладно, ничего не поделаешь.\nХарука, подожди здесь.",
+    "en": "All right. You stay here, Haruka.",
+    "ids": [
+      "0183063e:1224"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "おじさん、ここ入ろうよ！",
+    "ru": "Дядя Кадзу, давай сюда зайдём!",
+    "en": "Uncle Kaz, let's go in here!",
+    "ids": [
+      "0183065c:232"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "お腹減ったよ～！",
+    "ru": "Я так проголодалась!",
+    "en": "I'm starving!",
+    "ids": [
+      "0183065c:244"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "おじさん、お腹減ったよ～！",
+    "ru": "Дядя Кадзу, я проголодалась!",
+    "en": "Uncle Kaz, I'm starving!",
+    "ids": [
+      "0183065c:268"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "おじさん、\r\n「<Color:8>新鮮なホタテ貝柱と車海老<Color:Default>」\r\n食べたいよ～！",
+    "ru": "Дядя Кадзу, хочу <Color:8>свежих гребешков и креветок<Color:Default>!",
+    "en": "Uncle Kaz! Can I have some <Color:8>Fresh Scallops & Prawns<Color:Default>?",
+    "ids": [
+      "0183065f:244"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "おじさん、\r\n「<Color:8>テンダーロインステーキ　サムズカット<Color:Default>」\r\n食べたいよ～！",
+    "ru": "Дядя Кадзу, хочу <Color:8>стейк из вырезки «Сэмс Кат»<Color:Default>!",
+    "en": "Uncle Kaz! I'm hungry for a <Color:8>Sam's Cut Tenderloin Steak<Color:Default>!",
+    "ids": [
+      "0183065f:268"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "おじさん、\r\nここ入ろうよ！",
+    "ru": "Дядя Кадзу, давай сюда зайдём!",
+    "en": "Uncle Kaz, let's go in here!",
+    "ids": [
+      "01830662:232"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "お腹減ったよ～",
+    "ru": "Я проголодалась!",
+    "en": "I'm starving!",
+    "ids": [
+      "01830662:244",
+      "01830663:244"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "おじさん、\r\nここ入ろうよ～！",
+    "ru": "Дядя Кадзу, давай сюда зайдём!",
+    "en": "Uncle Kaz, let's go in here!",
+    "ids": [
+      "01830662:268"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "ごちそうさまでした～！",
+    "ru": "Спасибо!",
+    "en": "Thanks!",
+    "ids": [
+      "01830663:184"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "え～！　食べていこうよ～！",
+    "ru": "Ну как же так? Давай поедим!",
+    "en": "What!? We're not going to eat?",
+    "ids": [
+      "01830663:208"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "おじさん！\r\n「<Color:8>ローマ風ピザマルゲリータ<Color:Default>」食べたいよ！",
+    "ru": "Дядя Кадзу, хочу <Color:8>римскую пиццу «Маргарита»<Color:Default>!",
+    "en": "Mamma mia, Uncle Kaz! I think it's time for a nice pizza pie! How about some <Color:8>Margherita Roman Pizza<Color:Default>?",
+    "ids": [
+      "01830663:232"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "おじさん！\r\n「<Color:8>トマトとモッツァレラのサラダ<Color:Default>」\r\n食べたいな。",
+    "ru": "Дядя Кадзу, давай возьмём <Color:8>салат\nс помидорами и моцареллой<Color:Default>?",
+    "en": "Uncle Kaz! Let's get some <Color:8>Tomato Mozzarella Salad<Color:Default>!",
+    "ids": [
+      "01830663:268"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "～チュートリアル～\r\nビリヤードの遊び方",
+    "ru": "Обучение\r\nКак играть в бильярд",
+    "en": "Tutorial:\r\nHow to Play Pool",
+    "ids": [
+      "01830669:60"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "ビリヤードは、\r\n手球をキューと呼ばれる棒で撞（つ）き\r\n盤上の的球をポケットに落としてゆくゲームです。",
+    "ru": "В бильярде игрок бьёт кием по белому шару (битку)\r\nи с его помощью загоняет другие шары в лузы.",
+    "en": "Pool is a game where the player uses a cue stick to strike\r\na white (cue) ball and knock other balls into the pockets.",
+    "ids": [
+      "01830669:72"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "～バンキング～\r\n始めに、先攻後攻を決めます。",
+    "ru": "Розыгрыш первого удара\r\nСначала определите, кто будет бить первым.",
+    "en": "Banking:\r\nBefore playing, you must decide who goes first.",
+    "ids": [
+      "0183066b:60"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "お互いに手球を撞き、相手より手前に\r\n手球を止めた方が先攻です。",
+    "ru": "Игроки бьют по своим биткам. Первым ходит тот,\r\nчей шар ближе к исходному борту.",
+    "en": "Each player strikes the cue ball. The player whose ball\r\nstops closest to them goes first.",
+    "ids": [
+      "0183066b:72"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "ただし、必ず１回は向かい側のクッションに\r\nぶつけないといけません。",
+    "ru": "Чтобы удар засчитали, шар должен хотя бы раз\r\nкоснуться противоположного борта.",
+    "en": "However, the ball must hit the opposing cushion once in\r\norder to be counted.",
+    "ids": [
+      "0183066b:84"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "おじさん、ボウリングやってよ～！",
+    "ru": "Дядя Кадзу, сыграй в боулинг!",
+    "en": "Uncle Kaz, let's go bowling!",
+    "ids": [
+      "0183066d:320"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "おじさん、ボウリングしようよ！\r\n今度は負けないよ！",
+    "ru": "Дядя Кадзу, давай сыграем в боулинг!\r\nВ этот раз я не проиграю!",
+    "en": "Uncle Kaz, let's go bowling! You won't beat me this time!",
+    "ids": [
+      "0183066d:344",
+      "0183067c:1296"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "おじさん！\r\n一緒にボウリングしようよ！",
+    "ru": "Дядя Кадзу, давай вместе сыграем в боулинг!",
+    "en": "Uncle Kaz! Let's go bowling together!",
+    "ids": [
+      "0183066d:368",
+      "0183067c:1320"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "～ショットの操作～\r\n<Action:Button_RS_Down@Billard>を手前に倒すことで\r\nキューを引きます。",
+    "ru": "Управление ударом\r\nОтклоните <Action:Button_RS_Down@Billard> на себя, чтобы отвести кий.",
+    "en": "Shot Controls\r\nMove back the <Action:Button_RS_Down@Billard> to draw back the cue stick.",
+    "ids": [
+      "0183066e:60"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "キューを引く加減は\r\nショットの強さに影響するので\r\n慎重に操作しましょう。",
+    "ru": "Отвод кия задаёт силу удара. Будьте точны.",
+    "en": "Drawing the cue stick back further will increase the\r\npower of the shot.",
+    "ids": [
+      "0183066f:60"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "<Action:Button_RS_Up@Billard>を前方に倒してショットします。",
+    "ru": "Отклоните <Action:Button_RS_Up@Billard> вперёд, чтобы ударить.",
+    "en": "Move the <Action:Button_RS_Up@Billard> forward to execute the shot.",
+    "ids": [
+      "01830670:60"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "～撞く方向を決める～\r\nまず、どの方向から手球を撞くかを\r\n決めます。",
+    "ru": "Направление удара\r\nСначала выберите, куда направить биток.",
+    "en": "Shot Angle\r\nFirst, choose the angle to strike the cue ball.",
+    "ids": [
+      "01830671:60"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "<Action:Button_LS_Up@Billard><Action:Button_LS_Down@Billard><Action:Button_LS_Left@Billard><Action:Button_LS_Right@Billard>で方向を調整できます。",
+    "ru": "<Action:Button_LS_Up@Billard><Action:Button_LS_Down@Billard><Action:Button_LS_Left@Billard><Action:Button_LS_Right@Billard> меняют направление удара.",
+    "en": "Use <Action:Button_LS_Up@Billard><Action:Button_LS_Down@Billard><Action:Button_LS_Left@Billard><Action:Button_LS_Right@Billard> to adjust the angle.",
+    "ids": [
+      "01830671:72"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "～視点の変更～\r\nショットの角度を決めながら<Action:Button_RS_Up@Billard><Action:Button_RS_Down@Billard><Action:Button_RS_Left@Billard><Action:Button_RS_Right@Billard>で視点を\r\n変更することができます。",
+    "ru": "Камера\r\nПри прицеливании <Action:Button_RS_Up@Billard><Action:Button_RS_Down@Billard><Action:Button_RS_Left@Billard><Action:Button_RS_Right@Billard> меняют ракурс.",
+    "en": "Camera Angle:\r\nUse the <Action:Button_RS_Up@Billard><Action:Button_RS_Down@Billard><Action:Button_RS_Left@Billard><Action:Button_RS_Right@Billard> to change the camera angle while\r\ndeciding on a striking angle.",
+    "ids": [
+      "01830673:60"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "<Action:Button_Triangle@Billard>で上方からの視点に\r\n切り替えることもできます。",
+    "ru": "Нажмите <Action:Button_Triangle@Billard>, чтобы посмотреть на стол сверху.",
+    "en": "Press <Action:Button_Triangle@Billard> for an overhead view.",
+    "ids": [
+      "01830674:60"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "視点を切り替えることで\r\nベストなショット方向を見つけてください。",
+    "ru": "Меняйте ракурс, чтобы лучше прицелиться.",
+    "en": "Adjust the camera angle to find the best possible shot\r\nangle.",
+    "ids": [
+      "01830675:60"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "～ショットする～\r\nショットする方向を決めたら\r\n<Action:Button_Cross@Billard>を押してショットモードに移ります。",
+    "ru": "Удар\r\nВыберите направление и нажмите <Action:Button_Cross@Billard> для перехода в режим удара.",
+    "en": "Shooting\r\nAfter choosing an angle, press <Action:Button_Cross@Billard> to enter shot mode.",
+    "ids": [
+      "01830676:60"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "先ほどやってみたように、\r\n<Action:Button_RS_Down@Billard>でショットの強さを調整します。",
+    "ru": "Как и раньше, сила удара задаётся с помощью <Action:Button_RS_Down@Billard>.",
+    "en": "Just like before, adjust the shot power with the <Action:Button_RS_Down@Billard>.",
+    "ids": [
+      "01830677:60"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "<Action:Button_RS_Down@Billard>をまっすぐ手前に倒すことが\r\n正確なショットのコツです。",
+    "ru": "Чтобы ударить точно, отклоняйте <Action:Button_RS_Down@Billard> строго на себя.",
+    "en": "Moving <Action:Button_RS_Down@Billard> straight back towards you is the key to making\r\naccurate shots.",
+    "ids": [
+      "01830677:72"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "ショットモードでは、<Action:Button_LS_Up@Billard><Action:Button_LS_Down@Billard><Action:Button_LS_Left@Billard><Action:Button_LS_Right@Billard>で\r\n撞点を調整できます。",
+    "ru": "В режиме удара <Action:Button_LS_Up@Billard><Action:Button_LS_Down@Billard><Action:Button_LS_Left@Billard><Action:Button_LS_Right@Billard> меняют точку удара по битку.",
+    "en": "In shot mode, you can use <Action:Button_LS_Up@Billard><Action:Button_LS_Down@Billard><Action:Button_LS_Left@Billard><Action:Button_LS_Right@Billard> to adjust\r\nthe impact point.",
+    "ids": [
+      "01830678:60"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "撞点を調整することで手球にスピンがかかります。\r\n必要に応じて使ってみるといいでしょう。",
+    "ru": "Если ударить не по центру битка, он закрутится.",
+    "en": "If the impact point is off center, the strike will put a\r\nspin on the ball.",
+    "ids": [
+      "01830679:60"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "～ローテーションのルール～",
+    "ru": "Правила ротации",
+    "en": "How to Play Eight-ball",
+    "ids": [
+      "0183067a:60"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "１～１５番ボールを使用します。",
+    "ru": "В ротации играют шарами с номерами от 1 до 15.",
+    "en": "Eight-ball uses balls number 1 through 15.",
+    "ids": [
+      "0183067a:72"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "盤上にある的球の中で\r\n最も数の小さいものから\r\nポケットしていきます。",
+    "ru": "Забивайте прицельные шары по порядку, начиная\r\nс шара с наименьшим номером на столе.",
+    "en": "Pocket the object balls in order, starting with the lowest\r\nnumber, by hitting them with the cue ball.",
+    "ids": [
+      "0183067a:84"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "的球をポケットすると、\r\n的球の番号と同じだけの\r\n点数を獲得します。",
+    "ru": "За забитый шар начисляется столько очков,\r\nсколько указано на нём.",
+    "en": "Pocketing a ball awards the player with the same number\r\nof points as the number on the ball.",
+    "ids": [
+      "0183067a:96"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "合計点数が先に\r\n６１点を超えたほうが勝者です。",
+    "ru": "Побеждает тот, кто первым наберёт больше 61 очка.",
+    "en": "The first player to exceed 61 points wins.",
+    "ids": [
+      "0183067a:108"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "～ファウルについて～",
+    "ru": "Нарушения",
+    "en": "Fouls",
+    "ids": [
+      "0183067a:120"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "手球をポケットしてしまったり\r\n手球がどの的球にも当たらないと\r\nファウルとなります。",
+    "ru": "Нарушение засчитывается, если биток упал в лузу\r\nили не задел ни одного прицельного шара.",
+    "en": "A foul results if the cue ball falls into a pocket or does\r\nnot strike an object ball.",
+    "ids": [
+      "0183067a:132",
+      "0183067b:120"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "ファイルされた相手は盤上の好きなところに\r\n手球を置いてショットできます。",
+    "ru": "После нарушения соперник может поставить биток\r\nв любом месте стола и ударить.",
+    "en": "The opposing player may then take a shot by placing the cue\r\nball anywhere on the table.",
+    "ids": [
+      "0183067a:144",
+      "0183067b:132"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "それでは実際にやってみましょう。",
+    "ru": "А теперь попробуем на практике.",
+    "en": "Now, let's give it a try.",
+    "ids": [
+      "0183067a:156",
+      "0183067b:144"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "～ナインボールのルール～",
+    "ru": "Правила «девятки»",
+    "en": "How to Play Nine-ball",
+    "ids": [
+      "0183067b:60"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "これから行うナインボールは、盤上にある\r\n的球のうち、一番数字の小さいものから\r\n手球を撞いてポケットしてゆきます。",
+    "ru": "Биток должен сначала коснуться шара\r\nс наименьшим номером на столе.",
+    "en": "Pocket the object balls in order, starting with the lowest\r\nnumber, by hitting them with the cue ball.",
+    "ids": [
+      "0183067b:72"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "的球をポケットできれば自分の番を続行、\r\nできなければ相手と交代します。",
+    "ru": "Если забьёте шар, продолжаете ход.\r\nЕсли нет, ход переходит сопернику.",
+    "en": "Your turn continues until you fail to pocket a ball.",
+    "ids": [
+      "0183067b:84"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "先に９番ボールをポケットしたほうが\r\n勝者です。",
+    "ru": "Кто первым забьёт девятку, победил.",
+    "en": "The player who sinks the 9 ball first wins the game.",
+    "ids": [
+      "0183067b:96"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "～ファウルについて～",
+    "ru": "Нарушения",
+    "en": "Fouls:",
+    "ids": [
+      "0183067b:108"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "おじさん、すごかったよ～！",
+    "ru": "Дядя Кадзу, здорово получилось!",
+    "en": "That was amazing, Uncle Kaz!",
+    "ids": [
+      "0183067c:312",
+      "01830685:248"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "おじさんすごい！\r\nプロボウラー顔負けだね！",
+    "ru": "Дядя Кадзу, ты крут! Прямо как профессионал!",
+    "en": "You're amazing, Uncle Kaz! You're like a pro bowler!",
+    "ids": [
+      "0183067c:324"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "おじさん、いろんなお願いを\r\nきいてくれてありがとう！",
+    "ru": "Дядя Кадзу, спасибо, что выполнял мои просьбы!",
+    "en": "Thanks for doing all that stuff for me, Uncle Kaz!",
+    "ids": [
+      "0183067c:468"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "これ、アサガオのみんなから\r\nおじさんに、って！\r\n私も一緒に編んだんだよ！",
+    "ru": "Это тебе подарок от всех ребят из «Вьюнка»!\r\nЯ тоже помогала вязать!",
+    "en": "So, um, me and everyone else at Morning Glory made you\r\na present to make up for it! I even knitted part of it myself!",
+    "ids": [
+      "0183067c:480"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "「<Color:8>アサガオ特製マフラー<Color:Default>」を受け取った。",
+    "ru": "Получен <Color:8>шарф «Вьюнка»<Color:Default>.",
+    "en": "You got the <Color:8>Morning Glory Scarf<Color:Default>.",
+    "ids": [
+      "0183067c:492"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "うふふっ　またやろうね！",
+    "ru": "Хи-хи! Давай ещё сыграем!",
+    "en": "Hehehe! Let's play again!",
+    "ids": [
+      "0183067c:1116"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "おじさん、惜しかったよ～！",
+    "ru": "Дядя Кадзу, чуть-чуть не хватило!",
+    "en": "That's too bad, Uncle Kaz.",
+    "ids": [
+      "0183067c:1128"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "また今度やろうね！",
+    "ru": "Сыграем ещё как-нибудь!",
+    "en": "Let's try next time!",
+    "ids": [
+      "0183067c:1152",
+      "0183067c:1164"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "うふふっ私の勝ちだね！",
+    "ru": "Хи-хи! Я выиграла!",
+    "en": "Hehehe! I win!",
+    "ids": [
+      "0183067c:1188",
+      "0183067c:1212"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "惜しい！　もうちょっとだったね……",
+    "ru": "Как обидно! Совсем немного не хватило…",
+    "en": "Oh, you were so close...",
+    "ids": [
+      "0183067c:1236"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "おじさん、ボウリングで\r\n２７０点以上取って～！",
+    "ru": "Дядя Кадзу, набери в боулинге\nне меньше 270 очков!",
+    "en": "Uncle Kaz! Get at least 270 points in bowling!",
+    "ids": [
+      "0183067c:1272"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "おじさん、カラオケ王に\r\nなってみたいな～！",
+    "ru": "Дядя Кадзу, я хочу стать королевой караоке!",
+    "en": "Uncle Kaz! I want to be a \"karaoke king\"!",
+    "ids": [
+      "0183067f:232"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "おじさん！　カラオケの達人\r\nになってみたいな～！",
+    "ru": "Дядя Кадзу, я хочу стать мастером караоке!",
+    "en": "Uncle Kaz! I want to be a \"karaoke professional\"!",
+    "ids": [
+      "0183067f:256"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "おじさん！\r\nＵＦＯキャッチャーやってよお～！",
+    "ru": "Дядя Кадзу, сыграй в автомат с игрушками!",
+    "en": "Uncle Kaz! Let's try the UFO Catcher game!",
+    "ids": [
+      "01830681:232",
+      "01830681:256"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "おじさん！\r\nシューティングゲーム\r\nやってみてほしいな……",
+    "ru": "Дядя Кадзу, сыграй в стрелялку, пожалуйста…",
+    "en": "Uncle Kaz! I want you to try the shooting game.",
+    "ids": [
+      "01830684:232",
+      "01830684:256"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "ありがとうおじさん！\r\nおじさんはＵＦＯキャッチャー名人だね！",
+    "ru": "Спасибо, дядя Кадзу!\nТы мастер по ловле игрушек!",
+    "en": "Thanks, Uncle Kaz! You're a UFO Catcher master!",
+    "ids": [
+      "01830685:260"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "う～ん、もうちょっとだったね！",
+    "ru": "Ой… Почти получилось!",
+    "en": "Aw... You were so close!",
+    "ids": [
+      "01830685:896"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "ぬいぐるみ、ほしかったな……",
+    "ru": "А я так хотела мягкую игрушку…",
+    "en": "I wanted a stuffed animal...",
+    "ids": [
+      "01830685:908"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "あ～惜しい！　もうちょっとだったね。",
+    "ru": "Ух, как близко было!",
+    "en": "Oh, that was a close one!",
+    "ids": [
+      "01830685:920"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "おじさん、「<Color:8>どでかぴよ<Color:Default>」\r\nとって～！",
+    "ru": "Дядя Кадзу, вытащи мне\n<Color:8>большого цыплёнка Пиё-тян<Color:Default>!",
+    "en": "Uncle Kaz, get me a <Color:8>Big Piyo-chan<Color:Default>!",
+    "ids": [
+      "01830685:980"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "おじさん！　「<Color:8>ちぃねこ（みけ）<Color:Default>」\r\nほしいよ～。",
+    "ru": "Дядя Кадзу, я хочу <Color:8>трёхцветного котёнка<Color:Default>!",
+    "en": "Uncle Kaz! Win me a <Color:8>Kitty Kat (Calico)<Color:Default>!",
+    "ids": [
+      "01830685:1004"
+    ]
+  }
+]

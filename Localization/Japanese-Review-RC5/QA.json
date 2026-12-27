@@ -1,0 +1,18 @@
+{
+  "source_sha256": "e3b9fc4fc93b6307c2af249fbacf31795fbb78aeb8218a2ec0e196441c77155e",
+  "target_sha256": "58b4e68347379336109198a05d4f0dd4c06a6aade7541337ae5ef21ab99737f3",
+  "checks": {
+    "exact_forward_reverse": true,
+    "exact_source": true,
+    "same_archive_extent": true,
+    "all_cue_timings_preserved": 3190,
+    "all_existing_RU_control_tokens_preserved": 3190,
+    "all_member_terminal_CRLF_preserved": 149,
+    "changed_cues": 47,
+    "unchanged_members": 132,
+    "held_rows_not_changed": 3,
+    "legacy_2x50_guard_pass": 47,
+    "max_chars": 44
+  },
+  "layout_boundary": "Prior static 2×50 subtitle guard only, pixel and actual audio/timing runtime NOT TESTED. Actual E73 baseline visual anchors observed; replacement not installed."
+}

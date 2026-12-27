@@ -1,0 +1,352 @@
+{
+  "stages": [
+    [
+      "R14",
+      "data/2d/cse_en.par",
+      "68e0c23e0a0ee2c0e4ee0a51dd74949afa67c72a74815a1b01fbacb1aabf9483"
+    ],
+    [
+      "R14",
+      "data/2d/first_load_picture_en.par",
+      "9cedeadb9de25737a361a769ea9bdf1313f1d6e84c26a613d3e5518b6f4a2023"
+    ],
+    [
+      "R14",
+      "data/2d/sprite_en.par",
+      "e3b46a5ebcb9292ddc22980c511015c050dcf61dc3f14271c94eaabb8fbcb520"
+    ],
+    [
+      "R14",
+      "data/2d/tex_common_en.par",
+      "fc05775e0d5bf66eea0405b8d84ba3b302ddfec0757752371d3f3d1f54e682fa"
+    ],
+    [
+      "R14",
+      "data/auth/subtitle.par",
+      "60425593dd65a4c4544dc073a27c9bc473db91286e01c4207404ebbe22fbadb9"
+    ],
+    [
+      "R14",
+      "data/bootpar/boot_en.par",
+      "fcae2b04f67ab5e4010cf2aded3bf2105cdd2b5294110529c6800c138e40ed1b"
+    ],
+    [
+      "R14",
+      "data/db.ogre3/en/middle_file_reactive_obj_name.bin",
+      "957bda85d1a481da699aa612ef0e39d65b5e6b775f911c97b4bc9c358774f6a7"
+    ],
+    [
+      "R14",
+      "data/db.ogre3/en/msg.bin",
+      "cb8edfc842dab42e0dcf46c9a725de6e3d5db8ef1c6fb1c1496cbcae1639f01f"
+    ],
+    [
+      "R14",
+      "data/db.ogre3/en/msg_replacer.bin",
+      "5a82e79993d1269759b99f41b6dadb8a91fc65c56edcb818cd5fb8492c4be8c8"
+    ],
+    [
+      "R14",
+      "data/fontpar/font_hd_en.par",
+      "bf852df869ac4bd466a2464a525eb635e97c71f83d4a775996c825420a33ff4e"
+    ],
+    [
+      "R14",
+      "data/pausepar/pause_en.par",
+      "9a944d71ebd264c365442e4a4d0140c12bef3b9598159e65a3250b0a4eaef170"
+    ],
+    [
+      "R14",
+      "data/scenario_en/mail.bin",
+      "b2f1e6cf94ce70e64f48efd40bd3f24494633c67ee4309219bef75e80a122476"
+    ],
+    [
+      "R14",
+      "data/wdr_par_en/common.par",
+      "ef8e17ec44218dd67bbda1d4709bd36c662dab403acac5f5600fff2c8a1d8122"
+    ],
+    [
+      "R14",
+      "data/wdr_par_en/wdr.par",
+      "21bee86d49376fe7c93255ec396212793d63c90bbd0e28ea1cb1f06183c0ea35"
+    ],
+    [
+      "R14",
+      "dinput8.dll",
+      "483459b03e0cc8f808a3696d974f07ed0dd16c8f848034f98ab05782760b6c65"
+    ],
+    [
+      "R14",
+      "YuiRuntime.ini",
+      "c5a14cfd672482e91a5027beb19f332f275939df37e22d4ee8e6e4cb562294b4"
+    ],
+    [
+      "Hostess_NewBadge_R1",
+      "data/2d/cse_en.par",
+      "532060a11eead16518086c21efb9d2321cd0842d2f3aeab75d60efbfe8a658f0"
+    ],
+    [
+      "Blog_Layout_R1",
+      "data/bootpar/boot_en.par",
+      "14e7d51c815596387030bac6c1b68022189c468e803a663d92d49dfb7132c8cb"
+    ],
+    [
+      "Idle_Names_R1",
+      "data/bootpar/boot_en.par",
+      "72fd13f99035e194a16d9d08fc8746ce7e6ed181c980402ed7470e2c946adb26"
+    ],
+    [
+      "Journal_Names_R1",
+      "data/bootpar/boot_en.par",
+      "d2e875d9c7adb81a3fa5d1f1a6e0c16ee145641f884342cd8bf231b34ec6ab14"
+    ],
+    [
+      "Calibrated_Layout_R1",
+      "data/wdr_par_en/wdr.par",
+      "4a759061e90a9e07fdc33cd2bd9c3cbbb37a711a18faeebc320132860bbfff25"
+    ],
+    [
+      "Calibrated_Layout_R2",
+      "data/wdr_par_en/wdr.par",
+      "050914b4206a3036f071180a8fec076db110aadf9bd556b5b6ff48b4655aad41"
+    ],
+    [
+      "Language_Exercise_R1",
+      "data/wdr_par_en/wdr.par",
+      "d0cdc200176b9439927d200162e5f238ca34b98278d2620f2b8611cd7895b0b7"
+    ],
+    [
+      "Percent_Dialogue_R2",
+      "data/wdr_par_en/wdr.par",
+      "26b1909c59d99101ec82417945b8d5ca909d540a67425c4c0aae973053874226"
+    ],
+    [
+      "Combined_1_10_R2",
+      "data/2d/cse_en.par",
+      "ab5f005f808a31f44f64f818d44ae803d3e0a6bdb3d82df9cfd4e3b3af57180b"
+    ],
+    [
+      "Combined_1_10_R2",
+      "data/2d/sprite_en.par",
+      "7ce5bb4b40629f463a515280d48009c5cd297c18de5ef471fd5391345988ad0f"
+    ],
+    [
+      "Combined_1_10_R2",
+      "data/bootpar/boot_en.par",
+      "b4c8d5b91d6294b116ae4aab0920f444835da747eadbd467dfda462f08c64475"
+    ],
+    [
+      "Combined_1_10_R2",
+      "data/wdr_par_en/wdr.par",
+      "b10d7ad426ddbf497472ec923f4b2f7c77c2db56b326d30b96bd590423053b80"
+    ],
+    [
+      "Combined_1_10_R2",
+      "dinput8.dll",
+      "4746f97384c324c1db850568dd3c203e727793377ff1d7d8b9dff62b4cfe13cc"
+    ],
+    [
+      "Corrections_11_R1",
+      "data/2d/cse_en.par",
+      "295dbe5bdd5b2c51420a23d1293d52077dd18a6f42eb63555635bb3326275a3f"
+    ],
+    [
+      "Corrections_11_R1",
+      "data/bootpar/boot_en.par",
+      "e754d18f0107d238e279c99c48110ca0b0b542d1421ce0ee6c208634cc31d050"
+    ],
+    [
+      "Corrections_11_R1",
+      "data/fontpar/font_hd_en.par",
+      "7597b9e3492b64cd743cb5641e5d8d6b549cafba6422724c2ee8a626162b8b3f"
+    ],
+    [
+      "Corrections_11_R1",
+      "data/pausepar/pause_en.par",
+      "717a3a7f9545405f8e69db1ed2cff9c377d521db132d95e2e379730ba1a17a46"
+    ],
+    [
+      "Corrections_11_R1",
+      "data/wdr_par_en/wdr.par",
+      "ef67fda9ba8f8baa795f03046845cd60631d2b3f371bc1418f380e1cba6605d7"
+    ],
+    [
+      "Corrections_11_R1",
+      "data/db.ogre3/en/msg_replacer.bin",
+      "1d75a2d77062dc1e80166946efd29139561dc98bfbf5d20e56e2765ea1bc9e4f"
+    ],
+    [
+      "Corrections_11_R1",
+      "data/db.ogre3/en/msg.bin",
+      "76b844c8a00786a95cf79431b08073ad0848974c39d5a3821ad38304adb13faf"
+    ],
+    [
+      "Corrections_11_R1",
+      "dinput8.dll",
+      "63cc4cffdfc71eb9f7d2e0499103a6d3be849727a98774e6ee02132f19c92fa1"
+    ],
+    [
+      "Menu_Combat_R2",
+      "data/2d/cse_en.par",
+      "4209f495252b0094b4aeab2a3b68f0d8ebaf4425df8ab6e310a08cef042359d6"
+    ],
+    [
+      "Startup_Loading_R1",
+      "data/2d/cse_en.par",
+      "db8a6707805b70933c93efcae4f4fd38f7160749a1e9aa70411c4c964f8c3e96"
+    ],
+    [
+      "Startup_Loading_R1",
+      "data/2d/first_load_picture_en.par",
+      "ec570e04ee7debfa7b45397b61d341615a516a145965bf5debb94212570d0da4"
+    ],
+    [
+      "Caption_Coliseum_R1",
+      "data/2d/cse_en.par",
+      "7cbe7d35bc223029602d752bea5ec65f7364bb699cc6ad3976cea4ebf176a8fc"
+    ],
+    [
+      "Caption_Coliseum_R1",
+      "data/pausepar/pause_en.par",
+      "c65844b3855c527c58c9f16f85a621c9ef3526e40c6d77ad22b2c7f901b2494b"
+    ],
+    [
+      "Coliseum_Layout_R2",
+      "data/2d/cse_en.par",
+      "7938896f7b7dc114cc37e1f9114f5dda0e42a9c3ebb33687a939ec44248c2589"
+    ],
+    [
+      "Installed settings reconstructed",
+      "YuiRuntime.ini",
+      "ba4dd662a60d04c553eca82cf467ea8d92e4e9d44fe41864ccb54646a00b7851"
+    ]
+  ],
+  "files": [
+    {
+      "path": "data/2d/cse_en.par",
+      "actual": "7938896f7b7dc114cc37e1f9114f5dda0e42a9c3ebb33687a939ec44248c2589",
+      "expected": "7938896f7b7dc114cc37e1f9114f5dda0e42a9c3ebb33687a939ec44248c2589",
+      "status": "PASS"
+    },
+    {
+      "path": "data/2d/first_load_picture_en.par",
+      "actual": "ec570e04ee7debfa7b45397b61d341615a516a145965bf5debb94212570d0da4",
+      "expected": "ec570e04ee7debfa7b45397b61d341615a516a145965bf5debb94212570d0da4",
+      "status": "PASS"
+    },
+    {
+      "path": "data/2d/picture_en.par",
+      "actual": null,
+      "expected": "d05e5e600a8ec489118d42ab9f85290a9fba051b8d715f123c1f07b46ae548fa",
+      "status": "MISSING_STOCK"
+    },
+    {
+      "path": "data/2d/sprite_en.par",
+      "actual": "7ce5bb4b40629f463a515280d48009c5cd297c18de5ef471fd5391345988ad0f",
+      "expected": "7ce5bb4b40629f463a515280d48009c5cd297c18de5ef471fd5391345988ad0f",
+      "status": "PASS"
+    },
+    {
+      "path": "data/2d/tex_common_en.par",
+      "actual": "fc05775e0d5bf66eea0405b8d84ba3b302ddfec0757752371d3f3d1f54e682fa",
+      "expected": "fc05775e0d5bf66eea0405b8d84ba3b302ddfec0757752371d3f3d1f54e682fa",
+      "status": "PASS"
+    },
+    {
+      "path": "data/auth/subtitle.par",
+      "actual": "60425593dd65a4c4544dc073a27c9bc473db91286e01c4207404ebbe22fbadb9",
+      "expected": "60425593dd65a4c4544dc073a27c9bc473db91286e01c4207404ebbe22fbadb9",
+      "status": "PASS"
+    },
+    {
+      "path": "data/bootpar/boot_en.par",
+      "actual": "e754d18f0107d238e279c99c48110ca0b0b542d1421ce0ee6c208634cc31d050",
+      "expected": "e754d18f0107d238e279c99c48110ca0b0b542d1421ce0ee6c208634cc31d050",
+      "status": "PASS"
+    },
+    {
+      "path": "data/db.ogre3/en/middle_file_reactive_obj_name.bin",
+      "actual": "957bda85d1a481da699aa612ef0e39d65b5e6b775f911c97b4bc9c358774f6a7",
+      "expected": "957bda85d1a481da699aa612ef0e39d65b5e6b775f911c97b4bc9c358774f6a7",
+      "status": "PASS"
+    },
+    {
+      "path": "data/db.ogre3/en/msg.bin",
+      "actual": "d9ef757e2100f9c2fca3d81bb97d39c2c952846717e1b60bd7709d66ff7c0faa",
+      "expected": "d9ef757e2100f9c2fca3d81bb97d39c2c952846717e1b60bd7709d66ff7c0faa",
+      "status": "PASS"
+    },
+    {
+      "path": "data/db.ogre3/en/msg_replacer.bin",
+      "actual": "fac11f68aad95edc0758069e8e17536bf3633079f735f24f79bf036c40366c42",
+      "expected": "fac11f68aad95edc0758069e8e17536bf3633079f735f24f79bf036c40366c42",
+      "status": "PASS"
+    },
+    {
+      "path": "data/effect.par",
+      "actual": null,
+      "expected": "31a1edbd1d5877317e4201432593d24d6b97b3fc500932c6a1567598bbdca0ea",
+      "status": "MISSING_STOCK"
+    },
+    {
+      "path": "data/fontpar/font_hd_en.par",
+      "actual": "7597b9e3492b64cd743cb5641e5d8d6b549cafba6422724c2ee8a626162b8b3f",
+      "expected": "7597b9e3492b64cd743cb5641e5d8d6b549cafba6422724c2ee8a626162b8b3f",
+      "status": "PASS"
+    },
+    {
+      "path": "data/minigame/karaoke_en.par",
+      "actual": null,
+      "expected": "d2ae90315991cd3728e9f8106e238b5f138082ead8468d49e69efaed30615a4a",
+      "status": "MISSING_STOCK"
+    },
+    {
+      "path": "data/minigame/karaoke_en_e.par",
+      "actual": null,
+      "expected": "a5af2d66db9130aa03ae6de182e85e7131ce8e06204e062687bb8a744f18b828",
+      "status": "MISSING_STOCK"
+    },
+    {
+      "path": "data/pausepar/pause_en.par",
+      "actual": "c65844b3855c527c58c9f16f85a621c9ef3526e40c6d77ad22b2c7f901b2494b",
+      "expected": "c65844b3855c527c58c9f16f85a621c9ef3526e40c6d77ad22b2c7f901b2494b",
+      "status": "PASS"
+    },
+    {
+      "path": "data/scenario_en/mail.bin",
+      "actual": "b2f1e6cf94ce70e64f48efd40bd3f24494633c67ee4309219bef75e80a122476",
+      "expected": "b2f1e6cf94ce70e64f48efd40bd3f24494633c67ee4309219bef75e80a122476",
+      "status": "PASS"
+    },
+    {
+      "path": "data/staffrollpar/staffroll_en.par",
+      "actual": null,
+      "expected": "757dd1c0347af19d79c983523ed058722fc87d78d06d71f2137e25ded941d9f6",
+      "status": "MISSING_STOCK"
+    },
+    {
+      "path": "data/wdr_par_en/common.par",
+      "actual": "ef8e17ec44218dd67bbda1d4709bd36c662dab403acac5f5600fff2c8a1d8122",
+      "expected": "ef8e17ec44218dd67bbda1d4709bd36c662dab403acac5f5600fff2c8a1d8122",
+      "status": "PASS"
+    },
+    {
+      "path": "data/wdr_par_en/wdr.par",
+      "actual": "ef67fda9ba8f8baa795f03046845cd60631d2b3f371bc1418f380e1cba6605d7",
+      "expected": "ef67fda9ba8f8baa795f03046845cd60631d2b3f371bc1418f380e1cba6605d7",
+      "status": "PASS"
+    },
+    {
+      "path": "dinput8.dll",
+      "actual": "63cc4cffdfc71eb9f7d2e0499103a6d3be849727a98774e6ee02132f19c92fa1",
+      "expected": "63cc4cffdfc71eb9f7d2e0499103a6d3be849727a98774e6ee02132f19c92fa1",
+      "status": "PASS"
+    },
+    {
+      "path": "YuiRuntime.ini",
+      "actual": "ba4dd662a60d04c553eca82cf467ea8d92e4e9d44fe41864ccb54646a00b7851",
+      "expected": "ba4dd662a60d04c553eca82cf467ea8d92e4e9d44fe41864ccb54646a00b7851",
+      "status": "PASS"
+    }
+  ]
+}

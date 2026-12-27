@@ -1,0 +1,882 @@
+[
+  {
+    "i": 0,
+    "ja": "（よし、やってみるか。）",
+    "ru": "(Что ж, попробую)",
+    "en": "Well, here goes nothing.",
+    "ids": [
+      "01ee002d:76"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "（……しかし、だいぶ飲んでクラクラする……\r\n　今ビリヤードをしたらかなりキツそうだな……）",
+    "ru": "(Перебрал… Голова кружится.\r\nТяжело сейчас будет играть в бильярд)",
+    "en": "(I feel a little dizzy from all that booze. Might be hard to play pool like this.)",
+    "ids": [
+      "01ee002d:100"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "よし、行くか。",
+    "ru": "Хорошо, поехали.",
+    "en": "All right, let's go.",
+    "ids": [
+      "01ee002d:184"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "（そう言えば……\r\n　あのテキ屋風の男から、車のカギを\r\n　取り上げたな。）",
+    "ru": "(А ведь я отобрал у того торговца\r\nключи от машины)",
+    "en": "(Now that I think about it, didn't I end up with that shady guy's keys?)",
+    "ids": [
+      "01ee0035:164"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "（この車のカギのようだな……）",
+    "ru": "(Похоже, они от этой машины)",
+    "en": "(Looks like they go with this car.)",
+    "ids": [
+      "01ee0035:176"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "（そうだな……\r\n　トランクを開けてみるか。）",
+    "ru": "(Раз уж так, загляну в багажник)",
+    "en": "(Might as well take a look in the trunk.)",
+    "ids": [
+      "01ee0035:188"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "（なんだこれは……本か？）",
+    "ru": "(Что это? Книги?)",
+    "en": "(What are these? Books?)",
+    "ids": [
+      "01ee0035:212",
+      "01ee0035:356"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "人のもの勝手に触っちゃダメだって、\r\n子供のころに教えてもらわなかったのかい？",
+    "ru": "Тебя в детстве не учили не трогать чужое?",
+    "en": "Didn't your mommy ever teach you not to take other people's toys?",
+    "ids": [
+      "01ee0035:260",
+      "01ee0035:404"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "なんだ、お前たち？",
+    "ru": "Вы ещё кто такие?",
+    "en": "Who are you supposed to be?",
+    "ids": [
+      "01ee0035:272",
+      "01ee0035:416"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "アンタか……\r\n人のカギを盗んだっていうのは……\r\nちょっと痛い目見てもらおうか!!",
+    "ru": "Так это ты украл наши ключи… Сейчас тебе\r\nпридётся несладко!",
+    "en": "So you're the guy who stole our keys... It's about time you learned what happens to thieves!",
+    "ids": [
+      "01ee0035:284",
+      "01ee0035:428"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "いや……やめておくか。",
+    "ru": "Нет. Лучше не надо.",
+    "en": "Nah. I'd better not.",
+    "ids": [
+      "01ee0035:308"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "（やはりトランクを開けてみるか。）",
+    "ru": "(Всё же загляну в багажник)",
+    "en": "(Yeah, I should take a look inside.)",
+    "ids": [
+      "01ee0035:320"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "（トランクを開けてみるか……）",
+    "ru": "(Загляну в багажник…)",
+    "en": "(Might as well take a look inside.)",
+    "ids": [
+      "01ee0035:332"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "いや……やめておくか。",
+    "ru": "Нет… Не буду открывать.",
+    "en": "No... I think you're the ones who are about to learn something.",
+    "ids": [
+      "01ee0035:452"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "トランクを開ける",
+    "ru": "Открыть багажник",
+    "en": "Open the Trunk",
+    "ids": [
+      "01ee0035:464",
+      "01ee0035:488"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "トランクを開けない",
+    "ru": "Не надо",
+    "en": "Forget It",
+    "ids": [
+      "01ee0035:476",
+      "01ee0035:500"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "（……寄り道している場合ではないな。先を急ごう。）",
+    "ru": "(Не время отвлекаться. Надо спешить)",
+    "en": "(Now's not the time for this. I need to hurry.)",
+    "ids": [
+      "01ee006b:76"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "（今はそれどころではないな……）",
+    "ru": "(Сейчас на это нет времени...)",
+    "en": "(No time for this right now...)",
+    "ids": [
+      "01ee007f:140",
+      "01ee0081:92",
+      "01ee008c:212"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "（今は赤いジャージの男を\r\n　見失わないように追いかけよう……）",
+    "ru": "(Надо идти за парнем в красном костюме.\r\nГлавное, не потерять его)",
+    "en": "(Better not. I can't afford to lose sight of the guy in the\r\nred sportswear.)",
+    "ids": [
+      "01ee007f:164"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "（今は力也をロッカーまで案内するか。）",
+    "ru": "(Сначала отведу Рикию к камерам хранения…)",
+    "en": "(Need to bring Rikiya to the coin lockers first...)",
+    "ids": [
+      "01ee007f:176"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "兄貴……　遅いッスよぉ。\r\n早く行きましょう。",
+    "ru": "Чего так долго, аники? Пошли уже.",
+    "en": "The hell took so long, Aniki? Let's get movin'.",
+    "ids": [
+      "01ee008c:248"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "お、戻ってきたか。\r\n先を急ごう。",
+    "ru": "А, вернулся. Пойдём, надо спешить.",
+    "en": "You got that out of your system? Good. Let's get back on\r\nthe case.",
+    "ids": [
+      "01ee008c:260"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "兄貴、ココ入るんっすか？",
+    "ru": "Аники, мы туда?",
+    "en": "We, uh... goin' in, Aniki?",
+    "ids": [
+      "01ee008c:296",
+      "01ee0090:408"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "（力也が一緒だが、どうする…！？）",
+    "ru": "(Рикия со мной… Как быть?!)",
+    "en": "(Shoot, I forgot Rikiya was with me! What now!?)",
+    "ids": [
+      "01ee008c:308",
+      "01ee0090:420"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "あぁ。\r\nお前もくるか？",
+    "ru": "Да. Хочешь со мной?",
+    "en": "Yeah, you wanna come?",
+    "ids": [
+      "01ee008c:320",
+      "01ee0090:432"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "いや～……　今は気分じゃないんでいいッス。\r\n俺、ここで待ってますんで。",
+    "ru": "Не, сейчас не хочется.\r\nЯ тут подожду.",
+    "en": "Nah, I'm not really in the mood. I'll be chillin' out here\r\nwhen you're done, though. Later, Aniki.",
+    "ids": [
+      "01ee008c:332",
+      "01ee0090:444"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "いや、やめておくよ。",
+    "ru": "Не, это подождёт.",
+    "en": "Nah, it can wait.",
+    "ids": [
+      "01ee008c:344"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "あれ？　行かないんッスか？",
+    "ru": "А? Передумал?",
+    "en": "Huh? Changed your mind?",
+    "ids": [
+      "01ee008c:356",
+      "01ee0090:468"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "おい、桐生、まさかこの店に入るのか？",
+    "ru": "Погоди, Кирю. Ты же не собираешься туда?",
+    "en": "Hold on, Kiryu. You're not going in there, are you?",
+    "ids": [
+      "01ee008c:368"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "（伊達さんが一緒だが、どうする…！？）",
+    "ru": "(Датэ-сан со мной… Как быть?!)",
+    "en": "(Shoot, I forgot Date-san was with me! What now!?)",
+    "ids": [
+      "01ee008c:380"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "あぁ。\r\n伊達さんも、一緒に来るか？",
+    "ru": "Да. Датэ-сан, пойдёте со мной?",
+    "en": "Of course I am. Want to join me, Date-san?",
+    "ids": [
+      "01ee008c:392"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "…いや、俺は遠慮しておくよ。\r\n気にしないで行ってきてくれ。",
+    "ru": "…Нет, я воздержусь. Не обращай на меня\r\nвнимания, иди.",
+    "en": "...Nah, I'm good. But you go ahead. Who am I to get in the\r\nway of a man and his pleasure?",
+    "ids": [
+      "01ee008c:404"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "いや、やめておく。",
+    "ru": "Нет, спасибо.",
+    "en": "No, I'm okay.",
+    "ids": [
+      "01ee008c:416",
+      "01ee0090:528",
+      "01ee0090:600"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "いいのか？\r\n行ってきていいんだぞ？",
+    "ru": "Уверен? Я не против, если зайдёшь.",
+    "en": "You sure? I'm cool with you going in.",
+    "ids": [
+      "01ee008c:428"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "入店する",
+    "ru": "Всё равно войти",
+    "en": "Go In Anyway",
+    "ids": [
+      "01ee008c:476",
+      "01ee008c:500",
+      "01ee0090:720",
+      "01ee0090:744",
+      "01ee0090:768",
+      "01ee0090:792"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "あきらめる",
+    "ru": "Отказаться",
+    "en": "Forget It",
+    "ids": [
+      "01ee008c:488",
+      "01ee008c:512",
+      "01ee0090:732",
+      "01ee0090:756",
+      "01ee0090:780",
+      "01ee0090:804"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "兄貴……　遅いッスよぉ。\r\n早く行きましょう。",
+    "ru": "Аники, ну и долго же ты!\r\nПойдём побыстрее.",
+    "en": "The heck took you so long, Aniki? Let's move.",
+    "ids": [
+      "01ee0090:336"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "叔父貴、先を急ぎましょう。",
+    "ru": "Дядюшка, поспешим.",
+    "en": "Let's get going, sir.",
+    "ids": [
+      "01ee0090:348"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "おじさん、遅いよ……\r\n早く帰ろう！",
+    "ru": "Дядя Кадзу, ты так долго...\r\nПойдём домой!",
+    "en": "What's took so long, Uncle Kaz? Let's go home!",
+    "ids": [
+      "01ee0090:360"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "おじさん、遅い！\r\n早くアサガオに戻ろう！",
+    "ru": "Дядя Кадзу, ну где ты! Скорее во «Вьюнок»!",
+    "en": "Uncle Kaz, that took forever! I wanna go home!",
+    "ids": [
+      "01ee0090:372"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "いや、やめておくよ。",
+    "ru": "Нет, спасибо.",
+    "en": "No, I'm okay.",
+    "ids": [
+      "01ee0090:456"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "あ、叔父貴、\r\nこの店に入るんッスか？",
+    "ru": "Дядюшка, вы туда?",
+    "en": "You goin' in there, sir?",
+    "ids": [
+      "01ee0090:480"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "（幹夫が一緒だが、どうする…！？）",
+    "ru": "(Микио со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Mikio was with me! What now!?)",
+    "ids": [
+      "01ee0090:492"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "あぁ。\r\nお前も、一緒に来るか？",
+    "ru": "Да.\r\nТы тоже пойдёшь?",
+    "en": "Yeah, you wanna tag along?",
+    "ids": [
+      "01ee0090:504"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "いえ、俺は遠慮しときます……",
+    "ru": "Нет, воздержусь...",
+    "en": "I appreciate the invite, sir... but I think I'm gonna pass.",
+    "ids": [
+      "01ee0090:516"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "あれ？　行かないんですか？\r\n遠慮しなくてもいいのに。",
+    "ru": "А? Не идёте? Можете не стесняться.",
+    "en": "Huh? Don't go changin' your plans on account of me, sir.",
+    "ids": [
+      "01ee0090:540"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "おじさん、このお店に入るの？",
+    "ru": "Дядя Кадзу, зайдёшь в этот магазин?",
+    "en": "Are you going in there, Uncle Kaz?",
+    "ids": [
+      "01ee0090:552"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "（綾子が一緒だが、どうする…！？）",
+    "ru": "(Аяко же со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Ayako was with me! What now!?)",
+    "ids": [
+      "01ee0090:564"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "あぁ。\r\n悪いが、ここでちょっと待っててくれ。",
+    "ru": "Да. Извини, подожди немного здесь.",
+    "en": "Yeah, sorry. Mind waiting outside for a bit?",
+    "ids": [
+      "01ee0090:576"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "うん。　分かった。\r\n早く戻ってきてね。",
+    "ru": "Угу, хорошо. Только быстрее возвращайся!",
+    "en": "...Okay, but don't take too long!",
+    "ids": [
+      "01ee0090:588"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "いいの？　私の事だったら\r\n気にしなくていいのに。",
+    "ru": "Точно? Если из-за меня, то не переживай.",
+    "en": "Are you sure? I don't mind, if that's what you're worried\r\nabout.",
+    "ids": [
+      "01ee0090:612"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "おじさん、この店に入るの？\r\n寄り道してる場合じゃないよ！",
+    "ru": "Ты туда, дядя Кадзу?\r\nСейчас нельзя отвлекаться!",
+    "en": "You're going in there, Uncle Kaz!? C'mon, we don't have\r\ntime for that kinda stuff right now!",
+    "ids": [
+      "01ee0090:624"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "（太一が一緒だが、どうする…！？）",
+    "ru": "(Тайти со мной. Как быть?!)",
+    "en": "(Shoot, I forgot Taichi was with me! What now!?)",
+    "ids": [
+      "01ee0090:636"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "ああ、太一はここで待っていてくれ。",
+    "ru": "Да, Тайти, подожди немного здесь.",
+    "en": "Sorry, Taichi. I won't be long.",
+    "ids": [
+      "01ee0090:648"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "ええー！？　ちょっとおじさん、急いでよ！\r\nアサガオが大変なんだから！！",
+    "ru": "Что-о?! Дядя Кадзу, поторопись!\r\nВо «Вьюнке» беда!",
+    "en": "Huh!? But Morning Glory's in trouble, Uncle Kaz! C'mon!",
+    "ids": [
+      "01ee0090:660"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "（今は寄り道している場合じゃないな……）",
+    "ru": "(Сейчас и правда не время отвлекаться…)",
+    "en": "(He's right. Now's not the time for this.)",
+    "ids": [
+      "01ee0090:672"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "（エレベーターだ。\r\n　どこに行くか……？）",
+    "ru": "(Лифт. Куда поехать?)",
+    "en": "(Hm, where to?)",
+    "ids": [
+      "01ee00cc:164",
+      "01ee00cd:136",
+      "01ee00ce:136",
+      "01ee00cf:136"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "（やめておくか……）",
+    "ru": "(Пока не буду...)",
+    "en": "(Maybe another time...)",
+    "ids": [
+      "01ee00cc:176"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "（道場に行くか……）",
+    "ru": "(Пойду в додзё...)",
+    "en": "(The dojo it is.)",
+    "ids": [
+      "01ee00cc:188",
+      "01ee00ce:160",
+      "01ee00cf:160"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "（カジノに行くか……）",
+    "ru": "(Пойду в казино...)",
+    "en": "(The casino it is.)",
+    "ids": [
+      "01ee00cc:212",
+      "01ee00cd:184",
+      "01ee00cf:184"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "（賭場に行くか……）",
+    "ru": "(Пойду в игорный зал...)",
+    "en": "(The gambling hall it is.)",
+    "ids": [
+      "01ee00cc:236",
+      "01ee00cd:208",
+      "01ee00ce:208"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "道場の階に行く",
+    "ru": "Додзё",
+    "en": "Dojo",
+    "ids": [
+      "01ee00cc:260",
+      "01ee00ce:244",
+      "01ee00cf:244"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "カジノの階に行く",
+    "ru": "Казино",
+    "en": "Casino",
+    "ids": [
+      "01ee00cc:272",
+      "01ee00cd:244",
+      "01ee00cf:256"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "賭場の階に行く",
+    "ru": "Игорный зал",
+    "en": "Gambling Hall",
+    "ids": [
+      "01ee00cc:284",
+      "01ee00cd:256",
+      "01ee00ce:256"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "やめる",
+    "ru": "Остаться здесь",
+    "en": "Stay Here",
+    "ids": [
+      "01ee00cc:296",
+      "01ee00cd:268",
+      "01ee00ce:268",
+      "01ee00cf:268"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "（やめておくか……）",
+    "ru": "(Пока не буду...)",
+    "en": "(Actually, maybe I'll stick around here for now.)",
+    "ids": [
+      "01ee00cd:148",
+      "01ee00ce:148",
+      "01ee00cf:148"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "（外に出るか……）",
+    "ru": "(Выйду на улицу…)",
+    "en": "(Guess it's time to leave.)",
+    "ids": [
+      "01ee00cd:160",
+      "01ee00ce:184",
+      "01ee00cf:208"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "外に出る",
+    "ru": "Выйти на улицу",
+    "en": "Street Level",
+    "ids": [
+      "01ee00cd:232",
+      "01ee00ce:232",
+      "01ee00cf:232"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "（よし、遊んでみるか……）",
+    "ru": "(Ну что, попробую...)",
+    "en": "(Okay, I think I'll give it a try.)",
+    "ids": [
+      "01ee00d2:240",
+      "01ee00d3:200",
+      "01ee00d9:532"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "（金がないな……）",
+    "ru": "(Денег не хватает...)",
+    "en": "(I don't have enough money...)",
+    "ids": [
+      "01ee00d2:264",
+      "01ee00d3:224",
+      "01ee00d8:264",
+      "01ee00d9:292",
+      "01ee00d9:400",
+      "01ee00d9:556"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "（やめておくか……）",
+    "ru": "(Может, позже...)",
+    "en": "(Maybe later...)",
+    "ids": [
+      "01ee00d2:276",
+      "01ee00d3:236",
+      "01ee00d8:276",
+      "01ee00d9:304",
+      "01ee00d9:412",
+      "01ee00d9:568"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "プレイする",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "01ee00d2:288",
+      "01ee00d3:248",
+      "01ee00d9:628"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "説明を読む",
+    "ru": "Читать инструкцию",
+    "en": "説明を読む",
+    "ids": [
+      "01ee00d2:300"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "やめる",
+    "ru": "Отказаться",
+    "en": "Never Mind",
+    "ids": [
+      "01ee00d2:312",
+      "01ee00d3:260"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "（「ＵＦＯキャッチャー」か……\r\n　景品が一つもないな。\r\n　店員に直させるか……）",
+    "ru": "(Автомат с хватайкой пуст. Попросить\r\nкого-нибудь из работников положить призы?)",
+    "en": "(This UFO catcher is completely empty. I should go ask an attendant to fill it with prizes.)",
+    "ids": [
+      "01ee00d3:116",
+      "01ee00d9:448"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "（「ＵＦＯキャッチャー」か……\r\n　３回５００円、プレイしてみるか。）",
+    "ru": "(Хватайка. Три попытки за 500 иен. Сыграть?)",
+    "en": "(I get three tries at this UFO Catcher for 500 yen.)",
+    "ids": [
+      "01ee00d3:176",
+      "01ee00d9:508"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "やめる",
+    "ru": "Не играть",
+    "en": "Don't Play",
+    "ids": [
+      "01ee00d8:312",
+      "01ee00d9:640"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "おじさん！　「<Color:8>ちぃねこ（みけ）<Color:Default>」\r\n取ってよ～！",
+    "ru": "Дядя Кадзу! Выиграй <Color:8>трёхцветного котёнка<Color:Default>!",
+    "en": "Uncle Kaz! Win me a <Color:8>Kitty Kat (Calico)<Color:Default>! They're sooo cute!",
+    "ids": [
+      "01ee00d9:220"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "（遥が　「<Color:8>ちぃねこ（みけ）<Color:Default>」を欲しがっている……\r\n　３回５００円、やってみようか……）",
+    "ru": "(Харука хочет <Color:8>трёхцветного котёнка<Color:Default>.\r\nТри попытки за 500 иен. Сыграть?)",
+    "en": "(Haruka wants a <Color:8>Kitty Kat (Calico)<Color:Default>... Three tries for 500 yen. Should I give it a go?)",
+    "ids": [
+      "01ee00d9:232"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "よし、やってみるか。",
+    "ru": "Хорошо, попробую.",
+    "en": "Sure, I'll see what I can do.",
+    "ids": [
+      "01ee00d9:256",
+      "01ee00d9:364"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "おじさん、頑張ってね！",
+    "ru": "Удачи, дядя Кадзу!",
+    "en": "Good luck, Uncle Kaz!",
+    "ids": [
+      "01ee00d9:268",
+      "01ee00d9:376"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "「<Color:8>ちぃねこ（みけ）<Color:Default>」、ほしかったな……",
+    "ru": "Эх, я хотела <Color:8>трёхцветного котёнка<Color:Default>…",
+    "en": "Aww... I really wanted that <Color:8>Kitty Kat (Calico)<Color:Default>...",
+    "ids": [
+      "01ee00d9:316"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "おじさん！　「<Color:8>どでかぴよ<Color:Default>」\r\n取ってよ～！",
+    "ru": "Дядя Кадзу! Выиграй <Color:8>большого цыплёнка Пиё<Color:Default>!",
+    "en": "Uncle Kaz! Could you win me a <Color:8>Big Piyo-chan<Color:Default>? I really want one!",
+    "ids": [
+      "01ee00d9:328"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "（遥が　「<Color:8>どでかぴよ<Color:Default>」を欲しがっている……\r\n　３回５００円、やってみようか……）",
+    "ru": "(Харука хочет <Color:8>большого цыплёнка Пиё<Color:Default>.\r\nТри попытки за 500 иен. Сыграть?)",
+    "en": "(Haruka wants a <Color:8>Big Piyo-chan<Color:Default>... Three tries for 500 yen. Should I give it a go?)",
+    "ids": [
+      "01ee00d9:340"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "「<Color:8>どでかぴよ<Color:Default>」、ほしかったな……",
+    "ru": "Эх, я хотела <Color:8>большого цыплёнка Пиё<Color:Default>...",
+    "en": "Aww... I really wanted that <Color:8>Big Piyo-chan<Color:Default>...",
+    "ids": [
+      "01ee00d9:424"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "挑戦する",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "01ee00d9:580",
+      "01ee00d9:604"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "やらない",
+    "ru": "Не сейчас",
+    "en": "Not Now",
+    "ids": [
+      "01ee00d9:592"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "やらない",
+    "ru": "Не играть",
+    "en": "Don't Play",
+    "ids": [
+      "01ee00d9:616"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "（名嘉原たちが心配だ。\r\n　今は幹夫について行こう……）",
+    "ru": "(Беспокоюсь за Накахару и остальных.\r\nПойду пока за Микио)",
+    "en": "(Nakahara's in danger. Gotta stick with Mikio for now.)",
+    "ids": [
+      "01ee00e8:132"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "（なにやら怪しげな車だが…）",
+    "ru": "(Что-то подозрительное в этой машине...)",
+    "en": "(There's something fishy about that car.)",
+    "ids": [
+      "01ee00f5:104"
+    ]
+  }
+]

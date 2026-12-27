@@ -1,0 +1,2022 @@
+[
+  {
+    "i": 0,
+    "ja": "さぁて！\r\n思いっきり、歌おっかな!!",
+    "ru": "Ну что! Спою от души!",
+    "en": "Alright! I'm gonna kill it on the mic!",
+    "ids": [
+      "0063002e:304"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "「ｓｕｍｍｅｒ　ｍｅｍｏｒｉｅｓ」！\r\nアタシの曲やな<Color:7>⑮<Color:Default>",
+    "ru": "Спою «Воспоминания о лете»! Прямо моя песня! <Color:7>⑮<Color:Default>",
+    "en": "I'll go with \"Summer Memories\"! This song is so me! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063002e:316"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "あぁ……そうだな。",
+    "ru": "Ага, давай.",
+    "en": "Have at it.",
+    "ids": [
+      "0063002e:328"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "ランキングはどうなってんの？",
+    "ru": "Как там рейтинг?",
+    "en": "How's the ranking lookin'?",
+    "ids": [
+      "0063002e:340"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "え？　もう帰んの？\r\n全然歌ってないやん……",
+    "ru": "Что, уже уходим? Совсем ведь не пели...",
+    "en": "What, done already? You could've at least sang somethin'...",
+    "ids": [
+      "0063002e:364"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "ふふふ<Color:7>⑮<Color:Default>\r\nこの歌、大好きやねんなぁ<Color:7>⑮<Color:Default>",
+    "ru": "Хе-хе! <Color:7>⑮<Color:Default> Обожаю эту песню! <Color:7>⑮<Color:Default>",
+    "en": "Hehehe! <Color:7>⑮<Color:Default> I frickin' love this song! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063002e:376"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "なぁなぁ、\r\n桐生さんも歌いません？",
+    "ru": "Слушай, Кирю-сан, а ты не споёшь?",
+    "en": "Hey, Kiryu-san, why don't you hop on the mic?",
+    "ids": [
+      "0063002e:388",
+      "0063002e:532"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "じゃあ、神室雪月花を。",
+    "ru": "Тогда «Камурочо: снег, луна, цветы».",
+    "en": "I'll sing \"Kamurocho Lullaby,\" then.",
+    "ids": [
+      "0063002e:400",
+      "0063002e:544",
+      "0063002f:400",
+      "0063002f:544",
+      "0063004a:400",
+      "0063004a:556",
+      "0063004c:400",
+      "0063004c:544",
+      "0063004d:400",
+      "0063004d:544",
+      "0063004e:400",
+      "0063004e:580",
+      "0063004f:400",
+      "0063004f:544",
+      "00630050:400",
+      "00630050:544",
+      "00630051:400",
+      "00630051:544",
+      "00630052:400",
+      "00630052:580"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "演歌でくるん？\r\n桐生さんの歌、楽しみやな！",
+    "ru": "О, энка? Интересно будет послушать, Кирю-сан!",
+    "en": "Wait, you're into enka? Oh man, this is gonna be awesome!",
+    "ids": [
+      "0063002e:412",
+      "0063002e:556"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "いや、やめておこう。",
+    "ru": "Нет, пока не буду.",
+    "en": "Nah, not right now.",
+    "ids": [
+      "0063002e:424",
+      "0063002e:568",
+      "0063002f:424",
+      "0063002f:568",
+      "0063004a:424",
+      "0063004a:580",
+      "0063004c:424",
+      "0063004c:568",
+      "0063004d:424",
+      "0063004d:568",
+      "0063004f:424",
+      "0063004f:568",
+      "00630050:424",
+      "00630050:568",
+      "00630051:424",
+      "00630051:568",
+      "00630052:604"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "そうなん……\r\n桐生さん、カラオケ苦手なん？",
+    "ru": "Ясно… Караоке не любишь, Кирю-сан?",
+    "en": "Seriously? Is karaoke not your scene or somethin'?",
+    "ids": [
+      "0063002e:436",
+      "0063002e:580"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "なんや歌いにくかったなぁ……",
+    "ru": "Что-то тяжело пелось...",
+    "en": "I dunno, I wasn't feelin' it...",
+    "ids": [
+      "0063002e:448"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "すまん……",
+    "ru": "Извини...",
+    "en": "Sorry...",
+    "ids": [
+      "0063002e:460",
+      "0063002f:460",
+      "0063004e:460"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "桐生さん、上手ですね！\r\nなんか人生感じる声やったわ～。",
+    "ru": "Кирю-сан, здорово поёшь!\r\nВ голосе прямо жизнь слышна.",
+    "en": "Wow, Kiryu-san, that was incredible! I feel like I got to see some of the real you in that performance.",
+    "ids": [
+      "0063002e:472"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "そうか……ありがとうよ。",
+    "ru": "Вот как... Спасибо.",
+    "en": "You think so? Thanks.",
+    "ids": [
+      "0063002e:484",
+      "0063004c:484",
+      "0063004c:604"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "どうしたん？\r\n歌、苦手なん？",
+    "ru": "Что такое? Петь не очень любишь?",
+    "en": "What's wrong? Not real big on singin'?",
+    "ids": [
+      "0063002e:496"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "いや……",
+    "ru": "Да нет...",
+    "en": "No, that's not it...",
+    "ids": [
+      "0063002e:508"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "めっちゃ気持ちよかった<Color:7>⑮<Color:Default>\r\nこれも桐生さんの盛り上げも超最高やったわ<Color:7>⑮<Color:Default>",
+    "ru": "Как хорошо! <Color:7>⑮<Color:Default> И песня, и твоя поддержка,\r\nКирю-сан, ⑬ всё супер! <Color:7>⑮<Color:Default>",
+    "en": "Oh yeah, I was in the zone! <Color:7>⑮<Color:Default> You really know how to get me pumped up! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063002e:520"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "なに、めっちゃ上手いや～ん<Color:7>⑮<Color:Default>\r\n桐生さんの声……\r\nずっと聴いてたい……",
+    "ru": "Как же здорово поёшь! <Color:7>⑮<Color:Default>\r\nТебя бы слушать и слушать, Кирю-сан…",
+    "en": "Kiryu-san, you owned that song! <Color:7>⑮<Color:Default> Your voice just blew me away!",
+    "ids": [
+      "0063002e:592"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "ふっ……\r\nそれほどでも。",
+    "ru": "Хех… Да что там.",
+    "en": "Heh... You think so?",
+    "ids": [
+      "0063002e:604",
+      "0063004f:604",
+      "00630051:604"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "カラオケする",
+    "ru": "Петь караоке",
+    "en": "Sing Karaoke",
+    "ids": [
+      "0063002e:616",
+      "0063002f:616",
+      "00630035:376",
+      "00630035:436",
+      "00630036:556",
+      "0063004a:628",
+      "0063004c:616",
+      "0063004d:616",
+      "0063004e:652",
+      "0063004f:616",
+      "00630050:616",
+      "00630051:616",
+      "00630052:652"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "ランキングを見る",
+    "ru": "Посмотреть рейтинг",
+    "en": "View Rankings",
+    "ids": [
+      "0063002e:628",
+      "0063002f:628",
+      "00630035:388",
+      "00630035:448",
+      "00630036:568",
+      "0063004a:640",
+      "0063004c:628",
+      "0063004d:628",
+      "0063004e:664",
+      "0063004f:628",
+      "00630050:628",
+      "00630051:628",
+      "00630052:664"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "ルールを確認する",
+    "ru": "Правила игры",
+    "en": "How to Play",
+    "ids": [
+      "0063002e:640",
+      "0063002f:640",
+      "00630035:412",
+      "00630035:460",
+      "00630036:580",
+      "0063004a:652",
+      "0063004c:640",
+      "0063004d:640",
+      "0063004e:676",
+      "0063004f:640",
+      "00630050:640",
+      "00630051:640",
+      "00630052:676"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "歌う",
+    "ru": "Петь",
+    "en": "Sing",
+    "ids": [
+      "0063002e:652",
+      "0063002e:676",
+      "0063002f:652",
+      "0063002f:676",
+      "00630036:592",
+      "00630036:616",
+      "0063004a:664",
+      "0063004a:688",
+      "0063004c:652",
+      "0063004c:676",
+      "0063004d:652",
+      "0063004d:676",
+      "0063004e:688",
+      "0063004e:712",
+      "0063004f:652",
+      "0063004f:676",
+      "00630050:652",
+      "00630050:676",
+      "00630051:652",
+      "00630051:676",
+      "00630052:688",
+      "00630052:712"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "歌わない",
+    "ru": "Не петь",
+    "en": "Don't Sing",
+    "ids": [
+      "0063002e:664",
+      "0063002e:688",
+      "0063002f:664",
+      "0063002f:688",
+      "00630036:604",
+      "00630036:628",
+      "0063004a:676",
+      "0063004a:700",
+      "0063004c:664",
+      "0063004c:688",
+      "0063004d:664",
+      "0063004d:688",
+      "0063004e:700",
+      "0063004e:724",
+      "0063004f:664",
+      "0063004f:688",
+      "00630050:664",
+      "00630050:688",
+      "00630051:664",
+      "00630051:688",
+      "00630052:700",
+      "00630052:724"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "ふふふふ……\r\n実は、歌うの好きなんですよ。",
+    "ru": "Хе-хе-хе... Вообще-то я люблю петь.",
+    "en": "Hehehe. So I don't know if I ever mentioned it, but I love to sing!",
+    "ids": [
+      "0063002f:304"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "「指の行方」……\r\nこの歌、好きなんですよ。",
+    "ru": "Спою «Куда исчезли пальцы».\nОчень люблю эту песню.",
+    "en": "I'll do \"Where Has Your Touch Gone?\" This song is just so, so good!",
+    "ids": [
+      "0063002f:316"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "そうか……楽しみだな。",
+    "ru": "Вот как... Интересно послушать.",
+    "en": "Sounds great. It's all yours.",
+    "ids": [
+      "0063002f:328"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "ランキングってどうなってるんですか？",
+    "ru": "Что там с рейтингом?",
+    "en": "How are we doing in the rankings?",
+    "ids": [
+      "0063002f:340"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "え!?　なんで帰るんですか？\r\nまだ、歌ってないのに……",
+    "ru": "Что?! Почему уходим? Ещё не спели...",
+    "en": "Huh!? Where are you going? Kiryu-san, aren't we gonna sing?",
+    "ids": [
+      "0063002f:364"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "ふふ<Color:7>⑮<Color:Default>\r\nいつもより上手に歌えた気がします。\r\n桐生さんが盛り上げてくれたおかげかも。",
+    "ru": "Хе-хе. <Color:7>⑮<Color:Default> Кажется, спела лучше обычного.\r\nНаверное, вы меня хорошо подбадривали.",
+    "en": "Hehe. <Color:7>⑮<Color:Default> Pretty sure that's the best I've ever done in, like, ever. I don't think I could have done so great without you cheering me on, though, Kiryu-san!",
+    "ids": [
+      "0063002f:376"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "あ、それじゃ\r\n桐生さんも歌いませんか<Color:7>⑮<Color:Default>",
+    "ru": "А, тогда, Кирю-сан, спойте тоже! <Color:7>⑮<Color:Default>",
+    "en": "Oh, oh! I wanna hear you sing something, Kiryu-san! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063002f:388",
+      "0063002f:532"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "演歌ですね。\r\n桐生さんの歌、楽しみです♪",
+    "ru": "Энка, да? Жду, когда вы споёте, Кирю-сан. ♪",
+    "en": "Oh, that's enka, isn't it? Kiryu-san, that's so cool! I'm looking forward to hearing you sing. ♪",
+    "ids": [
+      "0063002f:412",
+      "0063002f:556"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "え……そうなんですか？\r\n桐生さんの歌が聞けると思ったのに残念です。",
+    "ru": "Вот как? Жаль, хотелось послушать,\r\nкак вы поёте.",
+    "en": "Aww, are you sure? I was really hoping I'd get to hear you sing...",
+    "ids": [
+      "0063002f:436",
+      "0063002f:580"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "なんか歌いにくかったです……\r\nどうしてでしょうか？",
+    "ru": "Что-то было трудно петь... Почему же?",
+    "en": "Wow, I don't know what was wrong with me. I was having a super hard time singing that...",
+    "ids": [
+      "0063002f:448"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "桐生さん、お上手です<Color:7>⑮<Color:Default>\r\n思わず聞き入ってしまいましたよ。",
+    "ru": "Кирю-сан, как здорово! <Color:7>⑮<Color:Default> Я так заслушалась.",
+    "en": "Wow, Kiryu-san! <Color:7>⑮<Color:Default> I'm amazed at how good you are! I was totally into it.",
+    "ids": [
+      "0063002f:472"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "そうか……ありがとうよ。",
+    "ru": "Правда? Спасибо.",
+    "en": "Really? Thanks.",
+    "ids": [
+      "0063002f:484",
+      "0063004e:640",
+      "0063004f:484"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "えぇと……\r\n楽しかったらいいんじゃないでしょうか？",
+    "ru": "Эм… Главное, чтобы было весело, да?",
+    "en": "Umm... Well, how well you sang doesn't matter as long as you had fun! Right?",
+    "ids": [
+      "0063002f:496"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "今日はノドが……",
+    "ru": "Сегодня что-то с горлом...",
+    "en": "Sorry, my throat's just a little sore today...",
+    "ids": [
+      "0063002f:508"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "あ～、スッキリしました<Color:7>⑮<Color:Default>\r\nいつもより上手に歌えた気がします。\r\n桐生さんが盛り上げてくれたおかげかも<Color:7>⑮<Color:Default>",
+    "ru": "Ух, как полегчало! <Color:7>⑮<Color:Default> Лучше обычного спела.\r\nВидимо, это вы помогли.",
+    "en": "Wow, that was great! <Color:7>⑮<Color:Default> You really got me feeling the music. ♪",
+    "ids": [
+      "0063002f:520"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "桐生さん、とってもお上手ですね<Color:7>⑮<Color:Default>\r\nずっと聴いていたいぐらいです。",
+    "ru": "Кирю-сан, вы великолепно поёте! <Color:7>⑮<Color:Default>\r\nСлушала бы и слушала.",
+    "en": "That was fantastic, Kiryu-san! <Color:7>⑮<Color:Default> I could listen to you sing forever.",
+    "ids": [
+      "0063002f:592"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "ふっ……\r\nそれほどでも……",
+    "ru": "Хех… Да что там.",
+    "en": "Heh... You think so?",
+    "ids": [
+      "0063002f:604",
+      "0063004d:604"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "（さて……　どうするかな）",
+    "ru": "(Ну… Что делать?)",
+    "en": "(Let's see here...)",
+    "ids": [
+      "00630035:244",
+      "00630035:316"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "（曲を選ぶか……）",
+    "ru": "(Выбрать песню…)",
+    "en": "(Now what's a good song...?)",
+    "ids": [
+      "00630035:256",
+      "00630035:328"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "（ランキングを見るか……）",
+    "ru": "(Посмотрю рейтинг...)",
+    "en": "(Who's got the high score?)",
+    "ids": [
+      "00630035:268",
+      "00630035:340"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "（思い出すか……）",
+    "ru": "(Повспоминать…)",
+    "en": "(I've made some beautiful memories here...)",
+    "ids": [
+      "00630035:292"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "（帰るか……）",
+    "ru": "(Пора уходить...)",
+    "en": "(Well, guess it's time to leave.)",
+    "ids": [
+      "00630035:304",
+      "00630035:364"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "回想する",
+    "ru": "Вспомнить",
+    "en": "Reminisce",
+    "ids": [
+      "00630035:400"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "帰る",
+    "ru": "Уйти",
+    "en": "Leave",
+    "ids": [
+      "00630035:424",
+      "00630035:472"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "おじさんとカラオケなんて……\r\nすごい楽しみ！　何歌おうかな……",
+    "ru": "Караоке с дядей Кадзу! Здорово!\r\nЧто бы спеть?",
+    "en": "I'm so excited to be doing karaoke with you! Now, what song should we sing?",
+    "ids": [
+      "00630036:304"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "えへへ、この曲好きなんだ。\r\n歌詞がすごくいいんだよ～。",
+    "ru": "Хе-хе. Люблю эту песню. У неё такие\r\nклассные слова!",
+    "en": "Ooh, I like this song here. The lyrics are really great!",
+    "ids": [
+      "00630036:316"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "“きっとChange Myself”か……",
+    "ru": "«Я обязательно изменюсь», да?",
+    "en": "\"I Wanna Change Myself,\" huh?",
+    "ids": [
+      "00630036:328"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "ねぇねぇ、ランキング見てみようよぉ。",
+    "ru": "Давай посмотрим рейтинг!",
+    "en": "Ooh, let's look at the rankings!",
+    "ids": [
+      "00630036:340"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "そっか、帰るんだ…",
+    "ru": "Вот как, уходим...",
+    "en": "We're leaving already? Okay...",
+    "ids": [
+      "00630036:364"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "うまく歌えたかなぁ。",
+    "ru": "Хорошо ли я спела?",
+    "en": "I hope I did okay.",
+    "ids": [
+      "00630036:376"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "おじさんも歌ってよー！",
+    "ru": "Дядя Кадзу, ты тоже спой!",
+    "en": "C'mon, you sing, too!",
+    "ids": [
+      "00630036:388",
+      "00630036:496"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "やったー！",
+    "ru": "Ура!",
+    "en": "Hooray!",
+    "ids": [
+      "00630036:400",
+      "00630036:508"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "そっか……",
+    "ru": "А...",
+    "en": "Oh...",
+    "ids": [
+      "00630036:412",
+      "00630036:520"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "もぉー　歌いにくいよ……",
+    "ru": "Ну-у… Так неудобно петь…",
+    "en": "Hmph! You made it sooo hard to sing!",
+    "ids": [
+      "00630036:424"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "よかったよ、おじさん",
+    "ru": "Здорово вышло, дядя Кадзу!",
+    "en": "You did a good job, Uncle Kaz!",
+    "ids": [
+      "00630036:436"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "フフ…　ありがとな。",
+    "ru": "Хе-хе... Спасибо.",
+    "en": "Heh. Thanks.",
+    "ids": [
+      "00630036:448"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "お、おじさん……",
+    "ru": "Д-дядя Кадзу...",
+    "en": "Uncle Kaz... That was, um...",
+    "ids": [
+      "00630036:460"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "今日は、調子が悪いな……",
+    "ru": "Сегодня что-то не получается...",
+    "en": "Hey, I'm not usually this bad...",
+    "ids": [
+      "00630036:472"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "すごくうまく歌えたよ！",
+    "ru": "Как же здорово я спела!",
+    "en": "That was amazing!",
+    "ids": [
+      "00630036:484"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "おじさん、カッコいい！",
+    "ru": "Дядя Кадзу, ты крутой!",
+    "en": "Wow! You're really cool, Uncle Kaz!",
+    "ids": [
+      "00630036:532"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "フフ…　うまく歌えたな……",
+    "ru": "Хе-хе, неплохо спел...",
+    "en": "Heh. Not bad, huh?",
+    "ids": [
+      "00630036:544"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "カラオケかぁ。\r\nふふふ……楽しみですねぇ。",
+    "ru": "Караоке, да? Хе-хе... Будет весело.",
+    "en": "Karaoke? Hmhmhm... This should be fun.",
+    "ids": [
+      "0063004a:304"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "それじゃ、「ｓｕｍｍｅｒ　ｍｅｍｏｒｉｅｓ」\r\n歌っちゃおうかな<Color:7>⑮<Color:Default>",
+    "ru": "Тогда, пожалуй, спою «Воспоминания о лете». <Color:7>⑮<Color:Default>",
+    "en": "I think I'm gonna sing \"Summer Memories.\" <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004a:316"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "あぁ。",
+    "ru": "Хорошая идея.",
+    "en": "Sounds good.",
+    "ids": [
+      "0063004a:328"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "ランキングは……と。",
+    "ru": "Посмотрим рейтинг…",
+    "en": "Let's check our ranking...",
+    "ids": [
+      "0063004a:340"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "え!?　マジで帰るの？\r\nまだ、歌ってないのにーっ!!",
+    "ru": "А?! Серьёзно, уходим?! Мы ведь ещё не пели!",
+    "en": "Wait, we're leaving already? Seriously? We haven't even sung anything yet!",
+    "ids": [
+      "0063004a:364"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "桐生さん、盛り上げるの上手ですよね～♪\r\nすごく気持ちよく歌えました。",
+    "ru": "Ты здорово подбадриваешь, Кирю-сан. ♪\r\nКак хорошо пелось!",
+    "en": "You really know how to party, Kiryu-san. ♪ It puts me in the perfect mood to sing.",
+    "ids": [
+      "0063004a:376"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "あ、そうだ。\r\n桐生さんも歌わない？",
+    "ru": "О, точно. Кирю-сан, а ты не споёшь?",
+    "en": "Oh, hey! Why don't you sing, too?",
+    "ids": [
+      "0063004a:388",
+      "0063004a:544"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "演歌でくるの？\r\n桐生さんの歌、楽しみーっ！",
+    "ru": "Энка? Как же хочется услышать твою песню!",
+    "en": "Whoa, is that enka? I gotta hear this!",
+    "ids": [
+      "0063004a:412",
+      "0063004a:568"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "ホントに歌わないんですか？\r\nちょっと残念……",
+    "ru": "Правда не будешь петь? Жаль...",
+    "en": "Aw, really? Bummer...",
+    "ids": [
+      "0063004a:436",
+      "0063004a:592"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "歌いにくかった～。\r\nマジどうでもよくな～い。",
+    "ru": "Что-то плохо пелось… Да какая разница?",
+    "en": "Oof, that was a hard song... Well, that sucked, but it's whatever.",
+    "ids": [
+      "0063004a:448"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "すまん……",
+    "ru": "Извини.",
+    "en": "Sorry.",
+    "ids": [
+      "0063004a:460",
+      "0063004c:460",
+      "0063004d:460",
+      "00630052:460"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "桐生さん、上手♪\r\nもっと聴きたかったなぁ<Color:7>⑮<Color:Default>",
+    "ru": "Кирю-сан, здорово поёшь! ♪\r\nЕщё бы послушала! <Color:7>⑮<Color:Default>",
+    "en": "You're a great singer, Kiryu-san! ♪ Think you can give us an encore? <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004a:472"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "結構、歌いこんでますよね。\r\n桐生さんって、いつも誰とカラオケいくんですか？\r\nもしかして……一人で練習してたりして。",
+    "ru": "Ты явно много пел! С кем ходишь в караоке,\r\nКирю-сан? Или… один тренируешься?",
+    "en": "Wow, you were totally into that song. Do you go to karaoke a lot, Kiryu-san? Or, wait... do you practice on your own?",
+    "ids": [
+      "0063004a:484"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "ふっ……\r\nまさか……",
+    "ru": "Хех... Да ну что ты...",
+    "en": "Heh... Nothing to it.",
+    "ids": [
+      "0063004a:496"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "桐生さん、歌ダメなの？\r\nもぅ、どうでもよくな～い？",
+    "ru": "Петь не умеешь, Кирю-сан? Ну и ладно.",
+    "en": "Is singing not your thing, Kiryu-san? You're just like, whatever about it?",
+    "ids": [
+      "0063004a:508"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "いや、まぁ……",
+    "ru": "Да так...",
+    "en": "Well, uh...",
+    "ids": [
+      "0063004a:520",
+      "0063004e:544"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "すごい気持ちよかったぁ<Color:7>⑮<Color:Default>\r\n桐生さんって、ホントに盛り上げるの上手ですよね。",
+    "ru": "Как хорошо пелось! <Color:7>⑮<Color:Default> Ты здорово\r\nподбадриваешь, Кирю-сан!",
+    "en": "That was just amazing! <Color:7>⑮<Color:Default> You really know how to fire it up, Kiryu-san!",
+    "ids": [
+      "0063004a:532"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "桐生さん、バリウマじゃないですか<Color:7>⑮<Color:Default>\r\nずっと聴いてたいなぁ<Color:7>⑮<Color:Default>",
+    "ru": "Кирю-сан, как здорово поёшь! <Color:7>⑮<Color:Default>\r\nСлушала бы и слушала! <Color:7>⑮<Color:Default>",
+    "en": "Wow, Kiryu-san, you're fantastic! <Color:7>⑮<Color:Default> I could listen to you sing all day. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004a:604"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "ふっ……ありがとうよ。",
+    "ru": "Хех... Спасибо.",
+    "en": "Heh... Thanks.",
+    "ids": [
+      "0063004a:616",
+      "0063004d:484"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "ふふふ……\r\n一緒に楽しみましょうね。",
+    "ru": "Хе-хе-хе... Повеселимся вместе!",
+    "en": "Hehe... I'm so excited to sing with you.",
+    "ids": [
+      "0063004c:304"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "白星実結、\r\n「サタデーナイト☆ラヴァー」歌いまーす<Color:7>⑮<Color:Default>",
+    "ru": "Мию Сирабоси споёт «Субботняя ночь☆любви». <Color:7>⑮<Color:Default>",
+    "en": "I think I'll sing \"Saturday Night☆Lover.\" <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004c:316"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "あぁ。",
+    "ru": "Ага.",
+    "en": "Go for it.",
+    "ids": [
+      "0063004c:328",
+      "0063004d:328"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "ランキングはどうなってるのかな？",
+    "ru": "Интересно, что там с рейтингом?",
+    "en": "How'd we do?",
+    "ids": [
+      "0063004c:340"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "本当に帰るんですか？\r\nまだ歌ってもないのに……",
+    "ru": "Вы правда уже уходите? Ещё ведь не пели...",
+    "en": "Do you really want to leave now? We haven't even sung anything yet!",
+    "ids": [
+      "0063004c:364"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "うふふ……\r\n桐生さん、盛り上げるの結構上手なんですね。",
+    "ru": "Хе-хе... Кирю-сан, неплохо умеете подбадривать.",
+    "en": "Hehe... You certainly know how to heat things up!",
+    "ids": [
+      "0063004c:376"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "桐生さんも歌わない？",
+    "ru": "А вы не споёте, Кирю-сан?",
+    "en": "Why don't you try a song, too?",
+    "ids": [
+      "0063004c:388",
+      "0063004c:532"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "ふふふ……\r\n桐生さんの歌、楽しみ<Color:7>⑮<Color:Default>",
+    "ru": "Хе-хе… Жду, когда вы споёте, Кирю-сан. <Color:7>⑮<Color:Default>",
+    "en": "Hehe... I can't wait to hear you sing, Kiryu-san! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004c:412",
+      "0063004c:556"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "そうですかぁ……\r\n桐生さんの歌、聞きたかったなぁ……",
+    "ru": "Вот как... Хотелось услышать вашу песню...",
+    "en": "Are you sure? I was really looking forward to hearing you sing...",
+    "ids": [
+      "0063004c:436",
+      "0063004c:580"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "歌いにくかった……",
+    "ru": "Что-то трудно пелось...",
+    "en": "Wow, that was rough...",
+    "ids": [
+      "0063004c:448"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "桐生さん、上手ですね！\r\nプロみたいでしたよ。",
+    "ru": "Кирю-сан, как здорово! Прямо профессионал.",
+    "en": "Wow, Kiryu-san! You sounded just like a pro!",
+    "ids": [
+      "0063004c:472"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "ノドの調子……悪かったんですか？",
+    "ru": "С горлом что-то не так?",
+    "en": "Are you feeling all right? Does your throat hurt, maybe?",
+    "ids": [
+      "0063004c:496"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "いや……",
+    "ru": "Нет...",
+    "en": "No...",
+    "ids": [
+      "0063004c:508"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "すごく気持ちよかった<Color:7>⑮<Color:Default>\r\n桐生さん、盛り上げるの結構上手なんですね。",
+    "ru": "Как хорошо пелось! <Color:7>⑮<Color:Default> Вы здорово\r\nподбадриваете, Кирю-сан.",
+    "en": "That was awesome! <Color:7>⑮<Color:Default> You really know how to liven things up!",
+    "ids": [
+      "0063004c:520"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "桐生さんの歌……すごく素敵。\r\nずっと聴いてたいぐらい<Color:7>⑮<Color:Default>",
+    "ru": "Красиво поёте, Кирю-сан…\r\nВсё слушала бы и слушала. <Color:7>⑮<Color:Default>",
+    "en": "That song... wow. It was incredible. I could listen to you all day. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004c:592"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "ふふふ……\r\n今日は思いっきり歌いましょうね！",
+    "ru": "Хе-хе... Сегодня споём от всей души!",
+    "en": "Hehe... I'm gonna sing my heart out, Kiryu-san. Let's go!",
+    "ids": [
+      "0063004d:304"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "それでは……\r\n「Ｓｈｏｏｔｉｎｇ　Ｓｔａｒ」聞いてください。",
+    "ru": "Итак... Послушайте «Падающую звезду».",
+    "en": "I think I'll start off with \"Shooting Star.\"",
+    "ids": [
+      "0063004d:316"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "ランキングは……と。",
+    "ru": "Посмотрим рейтинг...",
+    "en": "Let's see, how's our ranking?",
+    "ids": [
+      "0063004d:340"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "えー、帰るんですか？\r\nまだ歌ってないのに……",
+    "ru": "Э-э, уходим? Мы ведь ещё не пели...",
+    "en": "Leaving so soon? We barely even got started...",
+    "ids": [
+      "0063004d:364"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "うふふ……\r\n桐生さん、盛り上げるの結構上手なんですねー。",
+    "ru": "Хе-хе… Вы здорово подбадриваете, Кирю-сан!",
+    "en": "Oooh... You sure know how to heat things up, Kiryu-san!",
+    "ids": [
+      "0063004d:376"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "ねぇねぇ、\r\n桐生さんも歌ってよ～。",
+    "ru": "Кирю-сан, спойте тоже!",
+    "en": "Come on, Kiryu-san, you should sing, too!",
+    "ids": [
+      "0063004d:388",
+      "0063004d:532"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "演歌ですか？\r\nしぶいですね！",
+    "ru": "Энка? Как стильно!",
+    "en": "Is that enka? That's so retro! I love it!",
+    "ids": [
+      "0063004d:412",
+      "0063004d:556"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "そうなんですか……\r\n桐生さんの歌、聞きたかったなぁ……",
+    "ru": "Вот как… А хотелось вас послушать…",
+    "en": "Oh, really? But I was so looking forward to hearing you sing...",
+    "ids": [
+      "0063004d:436",
+      "0063004d:580"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "なんだか、歌いにくかった……",
+    "ru": "Что-то трудно было петь...",
+    "en": "That kinda gave me a hard time...",
+    "ids": [
+      "0063004d:448"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "桐生さん、上手ですね！\r\nなんだか、聴き入っちゃいました<Color:7>⑮<Color:Default>",
+    "ru": "Кирю-сан, как здорово!\r\nПрямо заслушалась! <Color:7>⑮<Color:Default>",
+    "en": "That was impressive, Kiryu-san! I was totally spellbound! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004d:472"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "もしかして、歌……苦手なんですか？",
+    "ru": "Может быть, пение... не ваша сильная сторона?",
+    "en": "I get the impression you're not that into singing.",
+    "ids": [
+      "0063004d:496"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "いや……",
+    "ru": "Да нет…",
+    "en": "Sorry...",
+    "ids": [
+      "0063004d:508"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "すごく気持ちよかったぁ……\r\n桐生さん、合いの手をいれるのすごく上手ですね。",
+    "ru": "Как хорошо пелось… Вы здорово умеете\r\nподпевать, Кирю-сан!",
+    "en": "That was just what I needed! You're such a great partner!",
+    "ids": [
+      "0063004d:520"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "素敵な歌……\r\nずっと聴いていたいぐらい……",
+    "ru": "Прекрасная песня... Хочется слушать вечно...",
+    "en": "That was a beautiful song. I'd never get tired of hearing you sing it...",
+    "ids": [
+      "0063004d:592"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "あたし、カラオケ好きだから\r\nめっちゃ楽しみー！",
+    "ru": "Обожаю караоке! Так жду, когда начнём!",
+    "en": "I'm a huge karaoke freak. Let's get this party started already!",
+    "ids": [
+      "0063004e:304"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "「サタデーナイト☆ラヴァー」歌うから、\r\n盛り上げてよー!!",
+    "ru": "Спою «Субботняя ночь☆любви»! Подбадривай меня!",
+    "en": "I'm gonna sing \"Saturday Night☆Lover\"! Fire it up!",
+    "ids": [
+      "0063004e:316"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "あぁ、わかった。",
+    "ru": "Постараюсь.",
+    "en": "I'll do my best.",
+    "ids": [
+      "0063004e:328"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "ランキングはどうなってんの？",
+    "ru": "Как там рейтинг?",
+    "en": "How're the rankings looking?",
+    "ids": [
+      "0063004e:340"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "えー、マジで帰っちゃうの？\r\nまだ、歌ってないのに……",
+    "ru": "Э-э, серьёзно уходим? Мы ведь ещё не пели...",
+    "en": "Already? Seriously? We haven't even started singing! Geez...",
+    "ids": [
+      "0063004e:364"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "うふふ<Color:7>⑮<Color:Default>\r\n桐生さん、サンキュー♪",
+    "ru": "Хе-хе! <Color:7>⑮<Color:Default> Спасибо, Кирю-сан! ♪",
+    "en": "Hehe! <Color:7>⑮<Color:Default> Thanks, Kiryu-san! ♪",
+    "ids": [
+      "0063004e:376"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "あ、そうだ。\r\n桐生さんも歌わない？",
+    "ru": "А, точно. Кирю-сан, споёшь тоже?",
+    "en": "Oh, right. You should sing something too, yeah?",
+    "ids": [
+      "0063004e:388"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "わぁー、演歌なの？\r\n桐生さんらしくて、いいね<Color:7>⑮<Color:Default>",
+    "ru": "О, энка? Так тебе подходит, Кирю-сан! <Color:7>⑮<Color:Default>",
+    "en": "Wow, is that enka? That's so you, Kiryu-san! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004e:412",
+      "0063004e:592"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "いや、やめておこう。",
+    "ru": "Не буду.",
+    "en": "Not right now.",
+    "ids": [
+      "0063004e:424",
+      "0063004e:604"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "えー、なんで!?\r\n歌ってくれてもいいのにー。",
+    "ru": "Ну-у, почему?! Мог бы и спеть для меня!",
+    "en": "Aww, why not!? C'mon, sing for me!",
+    "ids": [
+      "0063004e:436",
+      "0063004e:616"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "歌いにくかったなぁ……",
+    "ru": "Что-то трудно пелось...",
+    "en": "That was pretty tough... I guess I wasn't feeling it.",
+    "ids": [
+      "0063004e:448"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "桐生さん、うま～い！\r\nあたし、キュンキュンしちゃった。",
+    "ru": "Кирю-сан, здорово! Аж сердце ёкнуло.",
+    "en": "You're so good at this, Kiryu-san! That totally gave me shivers.",
+    "ids": [
+      "0063004e:472"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "桐生さん、もしかして……\r\n一人でカラオケの練習してたりしてるの？",
+    "ru": "Кирю-сан, ты что, один тренируешься в караоке?",
+    "en": "Lemme guess... You've been coming here to practice by yourself, huh?",
+    "ids": [
+      "0063004e:484"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "ま、まさか……",
+    "ru": "Д-да ну...",
+    "en": "...Maybe.",
+    "ids": [
+      "0063004e:496"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "そうだよね♪\r\n一人カラオケするなんて、\r\nどれだけ友だちがいないのって感じだもんね。",
+    "ru": "Так и знала! ♪ Кто же ходит в\nкараоке один? Совсем друзей нет?",
+    "en": "I knew it! ♪ Y'know, practicing by yourself is totally proof that you have no friends.",
+    "ids": [
+      "0063004e:508"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "そ、そうだな……",
+    "ru": "Д-да, наверное...",
+    "en": "...I suppose.",
+    "ids": [
+      "0063004e:520"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "どうしたの？　声の調子が悪いの？",
+    "ru": "Что случилось? С голосом что-то?",
+    "en": "What's wrong? Cat got your tongue?",
+    "ids": [
+      "0063004e:532"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "すっごい気持ちよかったー！！\r\n桐生さんが盛り上げてくれたおかげかな<Color:7>⑮<Color:Default>",
+    "ru": "Как хорошо было! Наверное, это ты меня\r\nтак подбодрил, Кирю-сан! <Color:7>⑮<Color:Default>",
+    "en": "Wow! That was awesome! You really know how to party! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004e:556"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "ねぇねぇ、\r\n桐生さんも歌わない？",
+    "ru": "Слушай, Кирю-сан, споёшь тоже?",
+    "en": "Come on, Kiryu-san. You gotta sing. You know you want to!",
+    "ids": [
+      "0063004e:568"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "桐生さん、めっちゃ上手♪\r\nあたし、キュンキュンしちゃった<Color:7>⑮<Color:Default>",
+    "ru": "Кирю-сан, как здорово поёшь! Аж сердце\r\nёкнуло! <Color:7>⑮<Color:Default>",
+    "en": "You're really good, Kiryu-san! That totally gave me shivers. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004e:628"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "ふふふふ……\r\n実は、歌うの大好きなんですよ。",
+    "ru": "Хе-хе-хе... Вообще-то я очень люблю петь.",
+    "en": "Hehe... I love to sing. Did you know that?",
+    "ids": [
+      "0063004f:304"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "それじゃ、\r\n「サタデーナイト☆ラヴァー」歌いますね♪",
+    "ru": "Тогда спою «Субботняя ночь☆любви»!",
+    "en": "All right! I'm going to sing \"Saturday Night☆Lover.\" Here goes!",
+    "ids": [
+      "0063004f:316"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "あぁ。",
+    "ru": "Послушаем.",
+    "en": "Let's hear it.",
+    "ids": [
+      "0063004f:328"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "ランキングはどうなんでしょうね。",
+    "ru": "Что там с рейтингом?",
+    "en": "How are the rankings today?",
+    "ids": [
+      "0063004f:340"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "え……帰るんですか？\r\n歌わなくてもいいんですか？",
+    "ru": "Уходим? А петь не будете?",
+    "en": "Huh? You're leaving already? Didn't you want to sing?",
+    "ids": [
+      "0063004f:364"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "ありがとうございました！\r\n気持ちよかった<Color:7>⑮<Color:Default>",
+    "ru": "Спасибо, Кирю-сан! Как же хорошо было! <Color:7>⑮<Color:Default>",
+    "en": "Thank you, Kiryu-san! That was so much fun! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004f:376"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "桐生さんも歌いませんか？",
+    "ru": "Кирю-сан, а вы не споёте?",
+    "en": "Why don't you sing a tune or two?",
+    "ids": [
+      "0063004f:388",
+      "0063004f:532"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "演歌ですか？\r\n桐生さん、歌も上手そうですよね。",
+    "ru": "Энка? Кирю-сан, вы наверняка хорошо поёте.",
+    "en": "Is that enka? Wow. I bet you're a really good singer, Kiryu-san.",
+    "ids": [
+      "0063004f:412",
+      "0063004f:556"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "そうですか……\r\n桐生さんの歌、聞きたかったなぁ。",
+    "ru": "Вот как... Хотела услышать вашу песню...",
+    "en": "Oh... I was really looking forward to hearing you sing, though...",
+    "ids": [
+      "0063004f:436",
+      "0063004f:580"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "なんだか歌いにくかったなぁ……",
+    "ru": "Что-то трудно было петь...",
+    "en": "That was pretty tough...",
+    "ids": [
+      "0063004f:448"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "いや、すまん……",
+    "ru": "Да… Извини.",
+    "en": "Sorry about that.",
+    "ids": [
+      "0063004f:460"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "桐生さん、歌も上手なんですね。\r\n聞き入ってしまいましたよ<Color:7>⑮<Color:Default>",
+    "ru": "Кирю-сан, и петь вы умеете! Я прямо\r\nзаслушалась. <Color:7>⑮<Color:Default>",
+    "en": "You sing so well, Kiryu-san. I was totally captivated by your performance. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004f:472"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "あの……調子、悪いんですか？",
+    "ru": "Эм... Вы плохо себя чувствуете?",
+    "en": "Um... Are you feeling all right?",
+    "ids": [
+      "0063004f:496"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "いや、まぁ……",
+    "ru": "Нет, просто...",
+    "en": "No, I just...",
+    "ids": [
+      "0063004f:508"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "ふぅ……すごく気持ちよかった♪\r\nなんだかアイドルになったみたい<Color:7>⑮<Color:Default>",
+    "ru": "Уф… Как здорово! ♪ Как будто я поп-звезда! <Color:7>⑮<Color:Default>",
+    "en": "Whew! That was out of this world! ♪ I felt like I was a real pop star! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004f:520"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "桐生さん、上手ですね♪\r\n聞き入ってしまいました<Color:7>⑮<Color:Default>",
+    "ru": "Кирю-сан, как прекрасно!\n♪ Просто заслушалась! <Color:7>⑮<Color:Default>",
+    "en": "You've got talent, Kiryu-san! ♪ I could listen to to you sing for hours. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "0063004f:592"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "さぁて……\r\nあたしの歌、聞かせてあげるね。",
+    "ru": "Ну что… Сейчас услышишь, как я пою.",
+    "en": "Ohmigosh, I'm gonna sing my lungs out. What am I gonna sing first...",
+    "ids": [
+      "00630050:304"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "「Ｓｈｏｏｔｉｎｇ　Ｓｔａｒ」\r\nこの歌、大好きなんだ。",
+    "ru": "«Падающая звезда»! Обожаю эту песню.",
+    "en": "I'm gonna do... \"Shooting Star\"! I looove this song.",
+    "ids": [
+      "00630050:316"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "そうか、楽しみだな。",
+    "ru": "Вот как, интересно послушать.",
+    "en": "Sounds great.",
+    "ids": [
+      "00630050:328"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "ランキングはどうなってる？",
+    "ru": "Как там рейтинг?",
+    "en": "How're the rankings doing?",
+    "ids": [
+      "00630050:340"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "歌わないで帰るんなら……\r\n誘わなきゃいいのに。",
+    "ru": "Если уходишь, не спев, зачем звал?..",
+    "en": "Wait, you're just gonna, like, leave without singing? What was the point of taking me out, then? Geez.",
+    "ids": [
+      "00630050:364"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "ふふふ<Color:7>⑮<Color:Default>\r\nなんだかいつもより上手く歌えたみたい♪",
+    "ru": "Хе-хе! <Color:7>⑮<Color:Default> Кажется, сегодня\nспела лучше обычного! ♪",
+    "en": "Hehehe! <Color:7>⑮<Color:Default> I totally knocked that one outta the park! ♪",
+    "ids": [
+      "00630050:376"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "ねぇ……\r\n桐生さんも歌いません？",
+    "ru": "Слушай… Кирю-сан, а ты споёшь?",
+    "en": "Hey, Kiryu-san... You're gonna sing too, right?",
+    "ids": [
+      "00630050:388"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "演歌？　シブイね。\r\n桐生さんらしくていいと思うよ。",
+    "ru": "Энка? Как стильно! По-моему,\nочень тебе подходит.",
+    "en": "Enka? Whoa. You know, though, it kinda suits you.",
+    "ids": [
+      "00630050:412",
+      "00630050:556"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "えー、マジで？\r\n歌えばいいのに……",
+    "ru": "Э-э, серьёзно? Ну спой…",
+    "en": "Wait, seriously? Why come to karaoke if you're not even gonna sing?",
+    "ids": [
+      "00630050:436",
+      "00630050:580"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "なんだか、歌いにくかった……",
+    "ru": "Что-то трудно было петь…",
+    "en": "No offense, but you kinda gave me a rough time there.",
+    "ids": [
+      "00630050:448"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "すまん……",
+    "ru": "Прости…",
+    "en": "Sorry...",
+    "ids": [
+      "00630050:460"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "桐生さん、上手ですね♪\r\nもっと聞きたくなってくる。",
+    "ru": "Кирю-сан, здорово поёшь!\n♪ Хочется ещё послушать.",
+    "en": "Whoa, you're like, a seriously good singer, Kiryu-san! ♪ I could listen to you sing all day.",
+    "ids": [
+      "00630050:472"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "そうか……ありがとうよ。",
+    "ru": "Вот как… Спасибо.",
+    "en": "You think so? Thanks.",
+    "ids": [
+      "00630050:484",
+      "00630050:604",
+      "00630051:484"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "これはちょっと……\r\n桐生さん、歌苦手みたいね……",
+    "ru": "Что-то не очень… Кирю-сан,\r\nты неважно поёшь…",
+    "en": "Hey, Kiryu-san... No offense, but, like, maybe you need some more practice.",
+    "ids": [
+      "00630050:496"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "いや、まぁ……",
+    "ru": "Ну…",
+    "en": "...Okay.",
+    "ids": [
+      "00630050:508"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "すっごく気持ちよかった<Color:7>⑮<Color:Default>\r\n桐生さんって、リズム感いいよね。",
+    "ru": "Как же приятно было! <Color:7>⑮<Color:Default> У тебя хорошее чувство ритма, Кирю-сан.",
+    "en": "Ohmigosh, that was awesome! <Color:7>⑮<Color:Default> Your rhythm was perfect!",
+    "ids": [
+      "00630050:520"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "ねぇ……\r\n桐生さんも歌いません？",
+    "ru": "Слушай… А ты споёшь?",
+    "en": "Hey, Kiryu-san, aren't you gonna sing one?",
+    "ids": [
+      "00630050:532"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "桐生さんの歌って……すごくセクシー。\r\nずっと聴いてたい<Color:7>⑮<Color:Default>",
+    "ru": "Голос Кирю-сана… Такой чувственный.\r\nСлушала бы вечно.",
+    "en": "Y'know, your voice is super sexy. Kinda makes me wish these songs never ended.",
+    "ids": [
+      "00630050:592"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "ふふふ……\r\nカラオケ、大好きなんですよね～♪",
+    "ru": "Хе-хе… Обожаю караоке! ♪",
+    "en": "Hehe... I just love karaoke! ♪",
+    "ids": [
+      "00630051:304"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "あ……あたしがいれた歌だ。\r\n「Ｓｈｏｏｔｉｎｇ　Ｓｔａｒ」好きなんですよね。",
+    "ru": "А… Моя песня! Люблю «Падающую звезду».",
+    "en": "Oh! Looks like my song is up next. I'm gonna do \"Shooting Star.\" I love this song!",
+    "ids": [
+      "00630051:316"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "そうか。",
+    "ru": "Вот как.",
+    "en": "Oh yeah?",
+    "ids": [
+      "00630051:328"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "ランキングはどうなってるの？",
+    "ru": "Как там рейтинг?",
+    "en": "How are we doing, ranking-wise?",
+    "ids": [
+      "00630051:340"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "え……帰るの？\r\nまだ歌ってもないのに……",
+    "ru": "Уходим? Мы ведь ещё не спели…",
+    "en": "What? We're leaving already? But we haven't even sung anything yet!",
+    "ids": [
+      "00630051:364"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "うふふ<Color:7>⑮<Color:Default>\r\nありがとうございました。\r\n桐生さんが盛り上げてくれたからかな<Color:7>⑮<Color:Default>",
+    "ru": "Хе-хе! <Color:7>⑮<Color:Default> Спасибо, Кирю-сан!\r\nНаверное, потому что вы подбадривали. ♪",
+    "en": "Hehe! <Color:7>⑮<Color:Default> Thank you, Kiryu-san. You really got me feeling\r\nthe music. ♪",
+    "ids": [
+      "00630051:376"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "あ、そうだ。\r\n桐生さんも歌ってみませんか？",
+    "ru": "А, точно. Кирю-сан, не хотите спеть?",
+    "en": "Oh, right. Are you gonna sing, too?",
+    "ids": [
+      "00630051:388",
+      "00630051:532"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "あ、その歌好きなんですよ。\r\nふふふ……すごく楽しみ♪",
+    "ru": "О, люблю эту песню! Хе-хе... Очень интересно послушать! ♪",
+    "en": "Yeah! That's a good one. Teeheehee... I can't wait! ♪",
+    "ids": [
+      "00630051:412",
+      "00630051:556"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "そうなんですか……\r\nちょっと残念。",
+    "ru": "Вот как… Жаль.",
+    "en": "Oh, really? That's a little disappointing...",
+    "ids": [
+      "00630051:436",
+      "00630051:580"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "ごめんなさい、これ以上は……\r\n調子悪いのかな。",
+    "ru": "Простите, больше не могу…\r\nМожет, сегодня не в форме.",
+    "en": "Sorry, but I just can't go on... What's wrong with me today?",
+    "ids": [
+      "00630051:448"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "すまん……",
+    "ru": "Прости…",
+    "en": "Sorry if I pushed you...",
+    "ids": [
+      "00630051:460"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "桐生さん、歌もお上手なんですね。\r\nなんだかプロみたいでしたよ♪",
+    "ru": "Кирю-сан, вы и правда умеете петь. Прямо профессионал! ♪",
+    "en": "Who knew you sang so well, Kiryu-san? You're practically a pro! ♪",
+    "ids": [
+      "00630051:472"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "ん……どうしたんです？\r\n上手く歌えてなかったみたいですけど……",
+    "ru": "Хм… Что случилось?\r\nКажется, вышло не очень.",
+    "en": "Hmm... Is everything okay? It looked like you were having a hard time...",
+    "ids": [
+      "00630051:496"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "いや、まぁ……",
+    "ru": "Ну…",
+    "en": "Yeah, well...",
+    "ids": [
+      "00630051:508"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "ふぅ……すごく気持ちよかったぁ<Color:7>⑮<Color:Default>\r\n桐生さんが盛り上げてくれたからかな♪",
+    "ru": "Ух… Как приятно! <Color:7>⑮<Color:Default> Наверное,\r\nпотому что вы подбадривали, Кирю-сан! ♪",
+    "en": "Whew... I feel like a million yen! <Color:7>⑮<Color:Default> You really got me feeling the music. ♪",
+    "ids": [
+      "00630051:520"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "いい声～。\r\n心にしみます<Color:7>⑮<Color:Default>",
+    "ru": "Какой голос! Прямо трогает душу. <Color:7>⑮<Color:Default>",
+    "en": "What a voice! It was just so... touching. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "00630051:592"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "さーや、カラオケめっちゃ好きなんさー。\r\nなに歌おっかな♪",
+    "ru": "Сая обожает караоке! Что бы спеть?",
+    "en": "I loooove karaoke! I dunno what I'm gonna sing first...",
+    "ids": [
+      "00630052:304"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "それじゃ、さーやの好きな歌、\r\n「ｓｕｍｍｅｒ　ｍｅｍｏｒｉｅｓ」聞いてね♪",
+    "ru": "Тогда послушай мою любимую песню, «Воспоминания о лете»! Хе-хе.",
+    "en": "I'm gonna go with one of my favorite songs, \"Summer Memories\"! Hehehe.",
+    "ids": [
+      "00630052:316"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "あぁ。",
+    "ru": "Ага.",
+    "en": "Sounds good.",
+    "ids": [
+      "00630052:328"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "ランキングはどうなのかなー？",
+    "ru": "Интересно, какой рейтинг?",
+    "en": "I wonder who's got the high score!",
+    "ids": [
+      "00630052:340"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "え、帰るの？\r\nまだ、歌ってもないのに……",
+    "ru": "Уходим? Ещё не спели…",
+    "en": "Awww, you're leaving? Aren't you gonna sing?",
+    "ids": [
+      "00630052:364"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "はぁ……気持ちよかったぁ！\r\n満足♪　満足♪",
+    "ru": "Ах, как здорово! Довольна, довольна! ♪",
+    "en": "That was sooo much fun! I just love singing with you! Hehe. ♪",
+    "ids": [
+      "00630052:376"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "桐生さんも歌いなよ♪",
+    "ru": "Кирю-сан, а ты тоже спой! ♪",
+    "en": "C'mon, you've gotta sing, too! Pleeease? ♪",
+    "ids": [
+      "00630052:388",
+      "00630052:568"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "あ、その歌知ってる。\r\nさーやも、その歌、好きなんさー♪",
+    "ru": "О, знаю эту песню. Сая её тоже любит! ♪",
+    "en": "Oh, I know that one! It's one of my favorites! ♪",
+    "ids": [
+      "00630052:412",
+      "00630052:592"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "いや、やめておこう。",
+    "ru": "Не сейчас",
+    "en": "Not right now.",
+    "ids": [
+      "00630052:424"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "え……そうなんですか？\r\n桐生さんの歌、聞きたかったなぁ……",
+    "ru": "Как так? Хотела услышать, как ты поёшь…",
+    "en": "Aww, really? I was really looking forward to hearing you sing, though...",
+    "ids": [
+      "00630052:436"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "ん～　全然あってないよ……",
+    "ru": "М-м… Не в ритм…",
+    "en": "Kiryu-san... I'm starting to think you don't have a sense of rhythm.",
+    "ids": [
+      "00630052:448"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "なかなか上手いじゃん！\r\nカッコよかったさー！",
+    "ru": "А ты неплохо поёшь! Очень круто было!",
+    "en": "Wow, you're actually pretty good! You sounded so cool!",
+    "ids": [
+      "00630052:472"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "もしかして……\r\n一人でカラオケの練習してたりして？",
+    "ru": "Ты случайно не тренируешься в караоке один?",
+    "en": "Saaay... Have you been practicing by yourself?",
+    "ids": [
+      "00630052:484"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "ま、まさか……",
+    "ru": "Да ну…",
+    "en": "Of course not.",
+    "ids": [
+      "00630052:496"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "桐生さんが一人で練習してるの\r\n想像したら、笑っちゃうさー。",
+    "ru": "Как представлю, что Кирю-сан один тренируется,\r\nтак и смешно становится!",
+    "en": "Hehehe, just imagining you practicing all by yourself makes me giggle!",
+    "ids": [
+      "00630052:508"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "ハハハ……\r\nそ、そうだな……",
+    "ru": "Ха-ха-ха...\r\nД-да, наверное...",
+    "en": "Hahaha... Is that so...",
+    "ids": [
+      "00630052:520"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "えぇと……ドンマイさー。",
+    "ru": "Эм… Не переживай!",
+    "en": "Aww, don't worry about it! It's okay!",
+    "ids": [
+      "00630052:532"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "あぁ……",
+    "ru": "Ага…",
+    "en": "Thanks...",
+    "ids": [
+      "00630052:544"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "めっちゃ気持ちよかった！\r\n桐生さん、超のりやすかったよ<Color:7>⑮<Color:Default>",
+    "ru": "Как же здорово!\r\nКирю-сан, ты здорово помог! <Color:7>⑮<Color:Default>",
+    "en": "Wow! That was soooo cool! You really got into it! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "00630052:556"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "え……そうなんですか？\r\n桐生さんの歌、聞きたかったなぁ……",
+    "ru": "Как так? Хотела услышать, как ты поёшь…",
+    "en": "Aww, really? I wanted to hear you sing...",
+    "ids": [
+      "00630052:616"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "うわ！\r\n桐生さん、こんなに上手かったんだ！\r\nカッコよかったさー<Color:7>⑮<Color:Default>",
+    "ru": "Ух ты! Кирю-сан, не думала, что ты\r\nтак хорошо поёшь! И выглядел круто! <Color:7>⑮<Color:Default>",
+    "en": "Whoa! I never thought you'd be that good! You looked\r\nso cool, too! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "00630052:628"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "そうか……ありがとうよ。",
+    "ru": "Вот как… Спасибо.",
+    "en": "Oh, yeah? Thanks.",
+    "ids": [
+      "00630052:640"
+    ]
+  }
+]

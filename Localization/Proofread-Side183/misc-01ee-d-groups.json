@@ -1,0 +1,2738 @@
+[
+  {
+    "i": 0,
+    "ja": "おじさん、ノーマルコースで\r\n１５００点以上取ってよぉ！",
+    "ru": "Дядя Кадзу! Набери хотя бы 1 500 очков на обычном уровне!",
+    "en": "Uncle Kaz! Get at least 1,500 points in a Normal Game!",
+    "ids": [
+      "01ee0136:236"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "（ノーマルコースで１５００点以上か……\r\n　１回３００円のようだ。　挑戦してみようか？）",
+    "ru": "(Не меньше 1 500 очков на обычном уровне... Попытка стоит 300 иен. Попробовать?)",
+    "en": "(At least 1,500 points in a Normal Game... One play is 300 yen. Should I give it a try?)",
+    "ids": [
+      "01ee0136:248"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "（よし、やっていこう。）",
+    "ru": "(Ну что, сыграю)",
+    "en": "(Okay, I'll try it.)",
+    "ids": [
+      "01ee0136:260",
+      "01ee0136:404",
+      "01ee0137:432",
+      "01ee0138:160"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "おじさん、頑張って！",
+    "ru": "Удачи, дядя Кадзу!",
+    "en": "Good luck, Uncle Kaz!",
+    "ids": [
+      "01ee0136:272",
+      "01ee0137:300",
+      "01ee02f4:376"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "（いや、やめておこう。）",
+    "ru": "(Нет, пока не буду)",
+    "en": "(No, maybe not.)",
+    "ids": [
+      "01ee0136:296",
+      "01ee0136:428",
+      "01ee0137:324",
+      "01ee0137:456",
+      "01ee0138:184",
+      "01ee02f5:536"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "ええ～!?　やってみてよぉ～！",
+    "ru": "Ну-у?! Пожалуйста, сыграй!",
+    "en": "Aww! You should play!",
+    "ids": [
+      "01ee0136:308",
+      "01ee0136:332",
+      "01ee0137:336",
+      "01ee0137:360"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "（ノーマルコース、１回３００円のようだが\r\n　手持ちが無いな……）",
+    "ru": "(Обычный уровень, 300 иен за попытку, но денег не хватает...)",
+    "en": "(One Normal Game is 300 yen, but I don't have enough money...)",
+    "ids": [
+      "01ee0136:320",
+      "01ee0136:488"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "このコースには「ホームランマト」が\r\n３つ設置されています。\r\n\r\nそれぞれどのマトに打球を当てても得られる得点は\r\n同じですが、１度打球を当てたマトは残りのマト全てに\r\n打球を当てるまで復活しません。",
+    "ru": "На этом уровне три мишени для хоум-рана.\r\nВсе дают поровну очков. Сбитая мишень\r\nпоявится снова, когда поразите две другие.",
+    "en": "In this game, there are three home run targets. Every target awards the same amount of points. Once a target is hit, you cannot hit it again until you hit all of the remaining targets.",
+    "ids": [
+      "01ee0136:344",
+      "01ee0136:452"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "打球の打ち分けは、表示されているカーソルを\r\n打ちたいところに合わせることで行ないます。\r\nカーソルは<Action:Button_LS_Up@Battingcenter><Action:Button_LS_Down@Battingcenter><Action:Button_LS_Left@Battingcenter><Action:Button_LS_Right@Battingcenter>で動かすことができます。",
+    "ru": "Наведите курсор туда, куда хотите отбить мяч.\r\nКурсор перемещается с помощью\r\n<Action:Button_LS_Up@Battingcenter><Action:Button_LS_Down@Battingcenter><Action:Button_LS_Left@Battingcenter><Action:Button_LS_Right@Battingcenter>.",
+    "en": "Aim by moving the cursor to where you want the ball to go. Use the <Action:Button_LS_Up@Battingcenter><Action:Button_LS_Down@Battingcenter><Action:Button_LS_Left@Battingcenter><Action:Button_LS_Right@Battingcenter> to move the cursor.",
+    "ids": [
+      "01ee0136:356",
+      "01ee0136:464"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "全てのマトに打球を当てると、ボーナスとして\r\n「チャンスマト」が出現します。\r\nこのマトを狙うチャンスは１球分しかありません。\r\n打球を当てても、はずしてもバッティングマシーンが\r\n１球投げ終わると消えてしまいます。\r\n打球をうまく打ち分けて、ハイスコアを目指してください！",
+    "ru": "Поразите все мишени, и появится бонусная.\r\nНа неё даётся одна подача: попадёте или нет,\r\nмишень исчезнет. Цельтесь точнее ради рекорда!",
+    "en": "Once you hit all the targets, a bonus target will appear. However, you only get one chance to hit it. The bonus target disappears after one pitch, whether you hit it or not. Aim carefully and go for a new high score!",
+    "ids": [
+      "01ee0136:368",
+      "01ee0136:476"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "（ノーマルコース、１回３００円のようだ。\r\n　やっていくか？）",
+    "ru": "(Обычный уровень стоит 300\nиен за попытку. Сыграть?)",
+    "en": "(Hmm... The Normal Game is 300 yen. Maybe I should give it a try.)",
+    "ids": [
+      "01ee0136:392"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "やっていく",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "01ee0136:512",
+      "01ee0136:548",
+      "01ee0137:576",
+      "01ee0138:280"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "やめる",
+    "ru": "Отказаться",
+    "en": "Never Mind",
+    "ids": [
+      "01ee0136:524",
+      "01ee0136:560",
+      "01ee0137:588",
+      "01ee0138:292",
+      "01ee02f3:276"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "ルールを確認する",
+    "ru": "Прочитать правила",
+    "en": "Read the Rules",
+    "ids": [
+      "01ee0136:536",
+      "01ee0136:572",
+      "01ee0137:564",
+      "01ee0137:600",
+      "01ee0138:304"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "（他の利用者がいる。\r\n　今はここは使えないな）",
+    "ru": "(Здесь уже кто-то играет. Пока занято)",
+    "en": "(Somebody's already here. Guess I can't play right now.)",
+    "ids": [
+      "01ee0137:228",
+      "01ee0137:240"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "おじさん、ハードコースで\r\n３０００点以上取ってよぉ！",
+    "ru": "Дядя Кадзу! Набери хотя бы 3 000 очков на сложном уровне!",
+    "en": "Uncle Kaz! Get at least 3,000 points in a Hard Game!",
+    "ids": [
+      "01ee0137:264"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "（ハードコースで３０００点以上か……\r\n　１回３００円のようだ。　挑戦してみようか？）",
+    "ru": "(Не меньше 3 000 очков на сложном уровне... Попытка стоит 300 иен. Попробовать?)",
+    "en": "(At least 3,000 points in a Hard Game... One play is 300 yen. Should I give it a try?)",
+    "ids": [
+      "01ee0137:276"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "よし、やってみるか。",
+    "ru": "Хорошо, попробую.",
+    "en": "Okay, I'll give it a try.",
+    "ids": [
+      "01ee0137:288"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "（ハードコース、１回３００円のようだが\r\n　手持ちが無いな……）",
+    "ru": "(Сложный уровень стоит 300 иен за попытку, но денег не хватает...)",
+    "en": "(One Hard Game is 300 yen, but I don't have enough cash...)",
+    "ids": [
+      "01ee0137:348",
+      "01ee0137:516"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "このコースには１～９番までの番号が付けられた\r\n「ビンゴマト」が設置されています。\r\n横・縦・斜めそれぞれ一列全てのマトに打球を\r\n当てるとビンゴが成立し得点が加算されます。",
+    "ru": "Здесь девять мишеней, с номерами от 1 до 9.\r\nСбейте весь ряд по горизонтали, вертикали\r\nили диагонали, чтобы получить очки за бинго.",
+    "en": "In this game, there are bingo squares numbered 1 through 9. Hit balls to form a line of numbers down, across, or diagonally to score points.",
+    "ids": [
+      "01ee0137:372",
+      "01ee0137:480"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "また、隣り合うマトの中間に打球を当てると\r\n「２枚抜き」を行なうことが出来ます。\r\nただし、中央の５番のマトには鉄製の枠が\r\n設置されており、５番のマトを絡めた\r\n「２枚抜き」は狙うことが出来ません。",
+    "ru": "Если попасть между соседними мишенями,\r\nможно сбить обе. У мишени № 5 железная рамка,\r\nтак что её сбивают только отдельно.",
+    "en": "You can also hit two targets at once by hitting a ball between two adjacent targets. However, the center target, number 5, has a steel frame around it that prevents it from being hit at the same time as another target.",
+    "ids": [
+      "01ee0137:384",
+      "01ee0137:492"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "９枚全てのマトに打球を当てると\r\n「チャンスマト」が出現します。\r\n「ノーマルコース」と同じく、このマトを\r\n狙うチャンスは１球分しかありません。\r\nたくさんのビンゴを成立させて、\r\nハイスコアを狙いましょう！",
+    "ru": "Сбейте все девять мишеней, и появится бонусная.\r\nКак и на обычном уровне, на неё одна подача.\r\nСобирайте больше бинго, чтобы побить рекорд!",
+    "en": "Once you hit all the targets, a bonus target will appear. However, you only get one chance to hit it. The bonus target disappears after one pitch, whether you hit it or not. Go for a new high score by hitting all the numbers down, across, and diagonally!",
+    "ids": [
+      "01ee0137:396",
+      "01ee0137:504"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "（ハードコース、１回３００円のようだ。\r\n　やっていくか？）",
+    "ru": "(Сложный уровень стоит 300\nиен за попытку. Сыграть?)",
+    "en": "(Hmm... The Hard Game is 300 yen. Maybe I should give it a try.)",
+    "ids": [
+      "01ee0137:420"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "挑戦する",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "01ee0137:540",
+      "01ee02f4:676",
+      "01ee02f4:712"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "やらない",
+    "ru": "Не играть",
+    "en": "Don't Play",
+    "ids": [
+      "01ee0137:552",
+      "01ee02f4:736"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "（エクストラハードコース、１回３００円のようだ。\r\n　やっていくか？）",
+    "ru": "(Сверхсложный уровень стоит\n300 иен за попытку. Сыграть?)",
+    "en": "(Hmm... The Extra Hard Game is 300 yen. Maybe I should give it a try.)",
+    "ids": [
+      "01ee0138:148"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "このコースには「ハードコース」と同じく\r\n１～９番までの番号が付けられた\r\n「ビンゴマト」が設置されています。",
+    "ru": "На этом уровне такие же мишени для бинго с номерами от 1 до 9, как и на сложном.",
+    "en": "This game has the same bingo squares numbered 1 through 9 as the Hard Game.",
+    "ids": [
+      "01ee0138:208"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "ただし、このコースの「ビンゴマト」は\r\nマトとマトの間に空間があるため、\r\n「２枚抜き」を狙うことが出来ません。\r\n\r\nまた、「エクストラハードコース」では\r\n打球の方向を示すカーソルが表示されません。",
+    "ru": "Между мишенями есть зазоры, поэтому сбить\r\nдве одним ударом нельзя. На сверхсложном\r\nуровне курсор направления удара скрыт.",
+    "en": "However, this time there is space between the bingo targets, so you can't hit two targets at once, and the cursor that shows your batting aim will not be visible.",
+    "ids": [
+      "01ee0138:220"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "９枚全てのマトに打球を当てると\r\n「チャンスマト」が出現します。\r\n「ノーマルコース」「ハードコース」と同じく、\r\nこのマトを狙うチャンスは１球分しかありません。\r\n今までの経験を活かし、たくさんのビンゴを\r\n成立させてハイスコアを狙いましょう！",
+    "ru": "Сбейте все девять мишеней, и появится бонусная.\r\nНа всех уровнях на неё даётся одна подача.\r\nНабирайте больше бинго, чтобы побить рекорд!",
+    "en": "Once you hit all the targets, a bonus target will appear. However, you only get one chance to hit it. The bonus target disappears after one pitch, whether you hit it or not. Go for a new high score by hitting all the numbers down, across, and diagonally!",
+    "ids": [
+      "01ee0138:232"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "（エクストラハードコース、１回３００円のようだが\r\n　手持ちが無いな……）",
+    "ru": "(Сверхсложный уровень стоит 300 иен за попытку, но денег не хватает...)",
+    "en": "(Hmm... The Extra Hard Game is 300 yen, but I don't have enough money...)",
+    "ids": [
+      "01ee0138:244"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "（エクストラハードコース、１回３００円。\r\n　だが調整中の様だ。）",
+    "ru": "(Попытка 300 иен, но сверхсложный\r\nуровень пока настраивают)",
+    "en": "(Hmm... The Extra Hard Game is 300 yen, but it looks like they're working on it right now.)",
+    "ids": [
+      "01ee0138:268"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "故障していて使えない様だ。",
+    "ru": "Похоже, сломалось.",
+    "en": "Looks like it's out of order right now.",
+    "ids": [
+      "01ee0139:60",
+      "01ee013a:60"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "よし、やるか。",
+    "ru": "Хорошо, попробую.",
+    "en": "All right, let's try it.",
+    "ids": [
+      "01ee0162:76"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "（……しかし、だいぶ飲んでクラクラする……\r\n　今ダーツをしたらかなりキツそうだな……）",
+    "ru": "(Перебрал, аж голова кружится…\r\nСейчас в дартс будет тяжеловато)",
+    "en": "(I feel a little dizzy from all that booze. Might be hard to play darts like this.)",
+    "ids": [
+      "01ee0162:100"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "よし、行くか。",
+    "ru": "Хорошо, поехали.",
+    "en": "All right, let's go.",
+    "ids": [
+      "01ee0162:208"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "（今はそれどころではないな……）",
+    "ru": "(Сейчас на это нет времени...)",
+    "en": "(No time for this right now...)",
+    "ids": [
+      "01ee019a:256"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "おじさん、遅いよー。\r\n待ちくたびれちゃった。",
+    "ru": "Ну и долго же ты, дядя Кадзу!\nЯ уже ждать устала...",
+    "en": "What took you so long, Uncle Kaz? I was getting tired of waiting...",
+    "ids": [
+      "01ee019a:292"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "兄貴……　遅いッスよぉ。\r\n早く行きましょう。",
+    "ru": "Чего так долго, аники? Пошли уже.",
+    "en": "The hell took so long, Aniki? Let's get movin'.",
+    "ids": [
+      "01ee019a:304"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "お、戻ってきたか。\r\n先を急ごう。",
+    "ru": "А, вернулся. Поторопимся.",
+    "en": "You got that out of your system? Good. Let's get back on\r\nthe case.",
+    "ids": [
+      "01ee019a:316"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "おじさん、このお店に入るの？",
+    "ru": "Ты... туда пойдёшь, дядя Кадзу?",
+    "en": "Are you... going in there, Uncle Kaz?",
+    "ids": [
+      "01ee019a:352"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "（遥が一緒だが、どうする…！？）",
+    "ru": "(Я же с Харукой… Как быть?!)",
+    "en": "(Shoot, I forgot Haruka was with me! What now!?)",
+    "ids": [
+      "01ee019a:364"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "あぁ。\r\nすまないがここで待っていてくれ。",
+    "ru": "Да. Извини, подожди здесь.",
+    "en": "Yeah. Sorry, but I need you to wait out here.",
+    "ids": [
+      "01ee019a:376"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "…分かった。　私、ここで待ってるね。\r\nいってらっしゃい。",
+    "ru": "…Ладно. Я тут подожду. До встречи!",
+    "en": "...Okay. Have fun, Uncle Kaz.",
+    "ids": [
+      "01ee019a:388"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "いや、やめておくよ。",
+    "ru": "Нет, не пойду.",
+    "en": "Nah, it can wait.",
+    "ids": [
+      "01ee019a:400"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "いいの？　私の事だったら\r\n気にしないでいいよ？",
+    "ru": "А? Не думай обо мне.",
+    "en": "Really? I don't mind.",
+    "ids": [
+      "01ee019a:412"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "兄貴、ココ入るんっすか？",
+    "ru": "Мы, э-э... заходим, аники?",
+    "en": "We, uh... goin' in, Aniki?",
+    "ids": [
+      "01ee019a:424"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "（力也が一緒だが、どうする…！？）",
+    "ru": "(Я же с Рикией… Как быть?!)",
+    "en": "(Shoot, I forgot Rikiya was with me! What now!?)",
+    "ids": [
+      "01ee019a:436"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "あぁ。\r\nお前もくるか？",
+    "ru": "Да. Пойдёшь со мной?",
+    "en": "Yeah. You want to come with?",
+    "ids": [
+      "01ee019a:448"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "いや～……　今は気分じゃないんでいいッス。\r\n俺、ここで待ってますんで。",
+    "ru": "Не, сейчас настроения нет. Я здесь подожду.",
+    "en": "Nah, I'm not really in the mood. I'll be chillin' out here\r\nwhen you're done, though. Later, Aniki.",
+    "ids": [
+      "01ee019a:460"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "いや、やめておくよ。",
+    "ru": "Нет, не буду.",
+    "en": "No, I'm okay.",
+    "ids": [
+      "01ee019a:472"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "あれ？　行かないんッスか？",
+    "ru": "А? Передумал?",
+    "en": "Huh? Changed your mind?",
+    "ids": [
+      "01ee019a:484"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "おい、桐生、まさかこの店に入るのか？",
+    "ru": "Погоди, Кирю. Ты же не собираешься туда?",
+    "en": "Hold on, Kiryu. You're not going in there, are you?",
+    "ids": [
+      "01ee019a:496"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "（伊達さんが一緒だが、どうする…！？）",
+    "ru": "(Я же с Датэ-саном… Как быть?!)",
+    "en": "(Shoot, I forgot Date-san was with me! What now!?)",
+    "ids": [
+      "01ee019a:508"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "あぁ。\r\n伊達さんも、一緒に来るか？",
+    "ru": "Да. Датэ-сан, не хочешь со мной?",
+    "en": "Of course I am. Want to join me, Date-san?",
+    "ids": [
+      "01ee019a:520"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "…いや、俺は遠慮しておくよ。\r\n気にしないで行ってきてくれ。",
+    "ru": "…Нет, я воздержусь. Ты иди, обо мне не думай.",
+    "en": "...Nah, I'm good. But you go ahead. Who am I to get in the\r\nway of a man and his pleasure?",
+    "ids": [
+      "01ee019a:532"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "いや、やめておく。",
+    "ru": "Нет, не пойду.",
+    "en": "Nah, it can wait.",
+    "ids": [
+      "01ee019a:544"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "いいのか？\r\n行ってきていいんだぞ？",
+    "ru": "Уверен? Я не против, если зайдёшь.",
+    "en": "You sure? I'm cool with you going in.",
+    "ids": [
+      "01ee019a:556"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "入店する",
+    "ru": "Всё равно войти",
+    "en": "Go In Anyway",
+    "ids": [
+      "01ee019a:604",
+      "01ee019a:628",
+      "01ee019a:652"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "あきらめる",
+    "ru": "Отказаться",
+    "en": "Forget It",
+    "ids": [
+      "01ee019a:616",
+      "01ee019a:640",
+      "01ee019a:664"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "桐生さん！\r\n息子がいなくなっちゃった！",
+    "ru": "Кирю-сан! Мой сын пропал!",
+    "en": "Kiryu-san! My son's gone missing!",
+    "ids": [
+      "01ee01a8:96"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "……何？",
+    "ru": "Что?",
+    "en": "What?",
+    "ids": [
+      "01ee01a8:108"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "おじいちゃんたちと\r\nこっちに遊びに来てたんだけど……",
+    "ru": "Приехал с дедушкой и остальными…",
+    "en": "He was on the way over with his grandpa and the rest\r\nof the family...",
+    "ids": [
+      "01ee01a8:120"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "途中ではぐれちゃったみたい……",
+    "ru": "Но отстал от них…",
+    "en": "But they got separated...",
+    "ids": [
+      "01ee01a8:132"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "……",
+    "ru": "…",
+    "en": "......",
+    "ids": [
+      "01ee01a8:144"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "ママに会うために、お店へ行くって……",
+    "ru": "Говорил, что пойдёт ко мне на работу…",
+    "en": "He said he wanted to see Mommy at work...",
+    "ids": [
+      "01ee01a8:156"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "桐生さん……\r\nどうしよう……",
+    "ru": "Кирю-сан… Я не знаю, что делать…",
+    "en": "Kiryu-san... I don't know what to do...",
+    "ids": [
+      "01ee01a8:168"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "今、どこにいるんだ？",
+    "ru": "Ты где сейчас?",
+    "en": "Where are you now?",
+    "ids": [
+      "01ee01a8:180"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "コインロッカーの前にいる……\r\n桐生さん！　お願い、助けて！",
+    "ru": "Я у камер хранения…\r\nКирю-сан, прошу, помоги!",
+    "en": "In front of the coin lockers... Please, Kiryu-san!\r\nPlease help me!",
+    "ids": [
+      "01ee01a8:192"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "分かった……\r\nそこで待ってろ。",
+    "ru": "Хорошо… Жди там.",
+    "en": "Okay... Wait right there.",
+    "ids": [
+      "01ee01a8:204"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "ツナ・ファンド……？\r\nそう言えば、神室町で出資したな。",
+    "ru": "«Тунцовый фонд»?.. Я ведь вложился\r\nв него в Камурочо.",
+    "en": "The Tuna Fund? Come to think of it, I did invest in\r\nsomething by that name back in Kamurocho.",
+    "ids": [
+      "01ee01eb:88"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "（沖縄県琉球街初町北○○－△△か。\r\n　この近くだな。\r\n　あとで、見に行ってみるか）",
+    "ru": "(Окинава, центр Рюкю, север Хацумати,\r\n○○-△△… Недалеко. Потом загляну)",
+    "en": "(Hatsumachi North, Downtown Ryukyu, Okinawa...\r\nThat's not far from here at all. I'll have to head over\r\nthere later.)",
+    "ids": [
+      "01ee01eb:100"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "（ここが「ツナ・ファンド」の\r\n　沢田の事務所があるビルの様だな……）",
+    "ru": "(Похоже, в этом здании и находится\r\nофис Савады из «Тунцового фонда»…)",
+    "en": "(This should be the place. Sawada's office, the headquarters\r\nof the infamous Tuna Fund...)",
+    "ids": [
+      "01ee01ed:164",
+      "01ee01ed:212"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "（……また今度にするか。）",
+    "ru": "(Может, позже)",
+    "en": "(Maybe later.)",
+    "ids": [
+      "01ee01ed:176",
+      "01ee01ed:224",
+      "01ee01f1:176",
+      "01ee01f1:224"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "（……乗り込むか。）",
+    "ru": "(Что ж, зайду)",
+    "en": "(Here goes nothing.)",
+    "ids": [
+      "01ee01ed:188",
+      "01ee01ed:236"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "乗り込む",
+    "ru": "Войти",
+    "en": "Go Inside",
+    "ids": [
+      "01ee01ed:260",
+      "01ee01ed:284"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "また今度にする",
+    "ru": "Вернуться позже",
+    "en": "Come Back Later",
+    "ids": [
+      "01ee01ed:272",
+      "01ee01ed:296",
+      "01ee01f1:272",
+      "01ee01f1:296"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "（ツナ・ファンドか……\r\n　あの男、寿司吟にいるといいが……）",
+    "ru": "(«Тунцовый фонд», значит? Надеюсь, тот тип будет в «Суси Гин»)",
+    "en": "(The Tuna Fund, huh? I hope that guy's at Sushi Gin.)",
+    "ids": [
+      "01ee01ee:104"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "ツナ・ファンドの沢田から、これ以降連絡が来る事は\r\n無かった……",
+    "ru": "После этого Савада из «Тунцового фонда»\r\nбольше не выходил на связь…",
+    "en": "Since then, there's been no contact whatsoever from Sawada\r\nor his Tuna Fund...",
+    "ids": [
+      "01ee01ee:116"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "（「ツナ・ファンド」の事務所のある\r\n　住所はここのようだな……）",
+    "ru": "(Похоже, офис «Тунцового фонда» здесь)",
+    "en": "(This place matches the address for the Tuna Fund.)",
+    "ids": [
+      "01ee01f1:164",
+      "01ee01f1:212"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "（…………）",
+    "ru": "(…)",
+    "en": "(......)",
+    "ids": [
+      "01ee01f1:200",
+      "01ee01f1:248"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "入る",
+    "ru": "Войти",
+    "en": "Go Inside",
+    "ids": [
+      "01ee01f1:260",
+      "01ee01f1:284"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "あ……あんた、助けてくれっ！\r\nこ、殺される!!",
+    "ru": "Вы… Помогите! Меня убьют!",
+    "en": "You! You gotta help me! They're gonna murder me!",
+    "ids": [
+      "01ee020c:144"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "どうした？",
+    "ru": "Что случилось?",
+    "en": "What's wrong?",
+    "ids": [
+      "01ee020c:156"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "ア、アイツらが……",
+    "ru": "Эти парни...",
+    "en": "Those guys there...",
+    "ids": [
+      "01ee020c:168"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "あ～ぁ、ダメじゃん。\r\n無関係なヒト、巻き込んじゃったらサ。",
+    "ru": "Ну вот. Зачем ты посторонних в это втянул?",
+    "en": "Hey, c'mon now! You know we don't get outsiders involved in this!",
+    "ids": [
+      "01ee020c:228"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "ゴミはゴミ捨て場から出たらダメでしょ？\r\n俺たち、環境問題にはうるさいんだよ。\r\n分別収集ってヤツ？　ギャハハハハハハハッ!!",
+    "ru": "Мусору место на свалке! Мы за экологию.\r\nСортируем отходы, слыхал? Ха-ха-ха!",
+    "en": "Garbage belongs in the dump, doesn't it? See, we're all about the environment. You gotta sort your trash! Gwahaha!",
+    "ids": [
+      "01ee020c:240"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "お前ら、自分が何してるか分かってんだろうな。",
+    "ru": "Знаете, что творите?",
+    "en": "You wanna tell me what you're doing?",
+    "ids": [
+      "01ee020c:252"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "ゴミ掃除。\r\nまぁ……ホームレス狩りってヤツ？",
+    "ru": "Выносим мусор. Или, если красиво сказать, «охотимся на бомжей».",
+    "en": "Takin' out the trash. Or if you wanna be cute about it, \"hobo hunting.\"",
+    "ids": [
+      "01ee020c:264"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "このあたりにいるクサイ連中を、\r\n片付けてあげてるんですよ。\r\n『街の美化にご協力ください』ってヤツ？",
+    "ru": "Мы тут от местных вонючек избавляемся.\r\n«Помогите сохранить чистоту города!»\r\nСлыхал такое?",
+    "en": "We're cleanin' up the stinkin' hobos in this part of town. Like they say, everyone's gotta pitch in to keep the city clean.",
+    "ids": [
+      "01ee020c:276"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "こ、こいつら……\r\nワシらの寝床を奪っただけじゃなく、\r\nタッつぁんや、マサのことまで……",
+    "ru": "О-они отняли у нас ночлег…\r\nА теперь ещё Тацу и Маса…",
+    "en": "These punks... They didn't just go for my shelter, but they went after Tatsu... And Masa...",
+    "ids": [
+      "01ee020c:288"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "おい、オッサン……\r\nそのゴミ、渡せや。\r\n今から、ボコ殴りにすっからよ。",
+    "ru": "Эй, мужик, отдай нам этот мусор.\r\nМы его сейчас хорошенько отметелим.",
+    "en": "C'mon, pal. Just let us handle this garbage. Don't worry, we'll give it a real good beating.",
+    "ids": [
+      "01ee020c:300"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "てめぇら……",
+    "ru": "Вот же ублюдки...",
+    "en": "You bastards...",
+    "ids": [
+      "01ee020c:312"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "今から殴られるのはお前らのほうだろ？",
+    "ru": "Посмотрим, кому достанется.",
+    "en": "We'll see who gets that beating.",
+    "ids": [
+      "01ee020c:324"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "あぁ!?\r\n何ワケわかんないこと言ってんの、オッサン！\r\nオレらが誰に殴られないとイケないワケ？",
+    "ru": "Чего?! Ты что несёшь, старик?\r\nЭто кто <Italic>нам</Italic> наваляет?",
+    "en": "And what's that supposed to mean, old man? You think someone's gonna give <Italic>us</Italic> a smackdown?",
+    "ids": [
+      "01ee020c:336"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "俺に決まってんだろう。\r\nガキはガキの溜まり場に戻してやる。\r\n分別収集でな。",
+    "ru": "Я. Отправлю сопляков обратно в их логово.\r\nПо всем правилам сортировки мусора.",
+    "en": "That would be me. Dumb kids like you should stick to your tree house clubs. We've got our own trash to deal with.",
+    "ids": [
+      "01ee020c:348"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "クッ……　ハハハハハ！　だせぇ！\r\nそれってダジャレ!?　超ウケル!!",
+    "ru": "Пф... Ха-ха-ха! Да ну! Это\nшутка, что ли? Ох, уморил!",
+    "en": "Pfft... hahahahah! No way, man! Is this some kinda joke? Oh, man, you're killin' me here!",
+    "ids": [
+      "01ee020c:360"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "オッサン一人で、なにできるってんだ！\r\nおい!!　やっちまおうぜっ!!",
+    "ru": "Один-то что сделаешь, старик?\r\nПарни, наваляем ему!",
+    "en": "What can one old dude like you do, anyway? C'mon. Let's teach 'em a lesson!",
+    "ids": [
+      "01ee020c:372"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "分かった。いいだろう。\r\n俺が知ったことではないからな。",
+    "ru": "Ладно. Не моё это дело.",
+    "en": "All right. Fine. This isn't my place.",
+    "ids": [
+      "01ee020c:396"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "ひ、ひぃぃぃぃぃぃっ!!",
+    "ru": "А-а-а-а!",
+    "en": "Aaaaagh!",
+    "ids": [
+      "01ee020c:408"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "おいおい、逃げちまったじゃねぇか。\r\n追っかけるぞ!!",
+    "ru": "Эй, он сбежал! За ним!",
+    "en": "Hey, he's tryin' to get away! After him!",
+    "ids": [
+      "01ee020c:444"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "おい、オッサン……\r\n二度と、俺らに手出しすんなよ。　いいな!!",
+    "ru": "Слышь, мужик… Больше не лезь в наши дела. Ясно?",
+    "en": "Now you listen good... Don't ever mess with us again. We clear, buddy?",
+    "ids": [
+      "01ee020c:468"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "ゲホッ……ゲホッ……\r\nなんで、びびらねぇんだよ……",
+    "ru": "Кхе... Чёрт! Почему ты нас не боишься?",
+    "en": "*coughs* Argh... dammit! Why ain'tcha scared of us?",
+    "ids": [
+      "01ee020c:516"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "神室町で生きてきた時間が違う。\r\nお前らとはな。",
+    "ru": "Я в Камурочо куда дольше вашего прожил.",
+    "en": "The Kamurocho I grew up in is very, very different from yours.",
+    "ids": [
+      "01ee020c:528"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "クッ……",
+    "ru": "Уф...",
+    "en": "Urgh...",
+    "ids": [
+      "01ee020c:540"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "このホームレスはこの街の住人だ。\r\nお前らみてえな新参のゴミとは違うんだよ。\r\n二度と手、出すんじゃねえ。",
+    "ru": "Эти бездомные ⑬ жители этого города.\r\nНе то что вы, залётный мусор.\r\nБольше их не трогайте.",
+    "en": "These guys are a part of this community. You kids are just new trash on the block. So don't touch them again.",
+    "ids": [
+      "01ee020c:552"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "チッ……\r\nお、覚えてやがれ！！！",
+    "ru": "Тц… Т-ты ещё попомнишь!",
+    "en": "Nrgh... This isn't over, old man!",
+    "ids": [
+      "01ee020c:564"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "た、助かりました……\r\nありがとうございました。",
+    "ru": "Огромное спасибо!",
+    "en": "Thank you so much!",
+    "ids": [
+      "01ee020c:660"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "危なくなったら、すぐに逃げるんだ。\r\nああいう手合いは、相手にしないほうがいい。",
+    "ru": "Если пахнет бедой, сразу беги.\r\nС такими лучше не связываться.",
+    "en": "You ever get in a pinch like that, just run. You don't want to tangle with those punks.",
+    "ids": [
+      "01ee020c:672"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "…………",
+    "ru": "…",
+    "en": "......",
+    "ids": [
+      "01ee020c:684"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "この街で一緒に生きる男として、\r\nあんたに頼みたいことがある!!",
+    "ru": "Мы оба здесь живём.\r\nУ меня к тебе просьба.",
+    "en": "I have a favor to ask you⑬from one man of Kamurocho to another!",
+    "ids": [
+      "01ee020c:696"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "なんだ、急に？",
+    "ru": "Да? Что такое?",
+    "en": "Oh, yeah? What's that?",
+    "ids": [
+      "01ee020c:708"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "ワシらの仲間を助けてやってほしい!!",
+    "ru": "Помоги нашим товарищам!",
+    "en": "I need you to help our friends!",
+    "ids": [
+      "01ee020c:720"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "助ける？",
+    "ru": "Чем помочь?",
+    "en": "Help how?",
+    "ids": [
+      "01ee020c:732"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "実はさっきのガキども……\r\nワシらホームレスを襲ってるのには“理由”がある。",
+    "ru": "Те сопляки не просто так на нас нападают.\r\nУ них есть причина.",
+    "en": "As it happens, those punks have been targeting us homeless for a reason.",
+    "ids": [
+      "01ee020c:744"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "アイツら、俺たちホームレスが根城にしてた\r\nビルを襲って、自分たちのアジトにしちまったんだ!!",
+    "ru": "Они захватили здание, где мы жили,\r\nи устроили там свою базу!",
+    "en": "They stormed our main shelter, and turned it into their own hideout!",
+    "ids": [
+      "01ee020c:756"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "神室町の廃ビルか？",
+    "ru": "Какое-то заброшенное здание в Камурочо?",
+    "en": "Some abandoned building in Kamurocho, I take it?",
+    "ids": [
+      "01ee020c:768"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "そうだ。２年前、賽の河原に神室町ヒルズが\r\n建つってことで、居場所を失った俺たちが、\r\n新たに住みついた廃ビルだ。",
+    "ru": "Да. Два года назад мы лишились места\r\nв Чистилище из-за «Камурочо Хиллс».\r\nТогда и поселились в этой заброшке.",
+    "en": "Yeah. When Kamurocho Hills was slated for construction in Purgatory three years ago, we had to hole up somewhere else.",
+    "ids": [
+      "01ee020c:780"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "あのガキども、そこから俺たちを追い出し、\r\n挙句の果てには、街で俺らを見つける度に、\r\nオモチャ代わりにしてあそんでやがる！",
+    "ru": "Нас выгнали, а теперь, как увидят на улице,\r\nиздеваются над нами.",
+    "en": "But now those thugs have driven us out of our building... and whenever they see us, they beat us down!",
+    "ids": [
+      "01ee020c:792"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "最低のガキどもだな。",
+    "ru": "Хуже некуда.",
+    "en": "They're the worst of the worst.",
+    "ids": [
+      "01ee020c:804"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "もう俺たちじゃ、若いヤツらには勝てん!!\r\nだから頼む!!　俺に代わって、あんたが\r\nあのガキどもから『龍宮城』を取り戻してくれ！",
+    "ru": "Нам с этими молодыми не справиться!\r\nПрошу, отвоюй у них Дворец дракона за нас!",
+    "en": "These young thugs are too much for us! Can you step in for us, and take back the Dragon Palace once and for all?",
+    "ids": [
+      "01ee020c:816"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "『龍宮城』？",
+    "ru": "Дворец дракона?",
+    "en": "Did you say it's the \"Dragon Palace\"?",
+    "ids": [
+      "01ee020c:828"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "ああ！　俺たちホームレスの仲間内での通称だ!!\r\n『龍宮城』って呼んでいた！",
+    "ru": "Ага! Мы так и называем\nэто место. Дворец дракона!",
+    "en": "Yep! That's what we've been calling the place. The Dragon Palace!",
+    "ids": [
+      "01ee020c:840"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "（『龍宮城』か……　２年前に\r\n　そんな名前のビルの名を聞いたような気もするな）",
+    "ru": "(Дворец дракона… Кажется, я слышал\r\nоб этом здании года два назад)",
+    "en": "(The name sounds familiar... I feel like I heard about this Dragon Palace some three years back.)",
+    "ids": [
+      "01ee020c:852"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "で、どこにあるんだ、その『龍宮城」ってビルは？",
+    "ru": "Где этот Дворец дракона?",
+    "en": "Where is this Dragon Palace, anyway?",
+    "ids": [
+      "01ee020c:864"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "ＭＥＢって案内所の裏のあたりにある！\r\nどうなんだ？　あのガキどもから\r\n『龍宮城』を取り戻してくれるのか？",
+    "ru": "За справочной MEB. Ну как, отвоюешь\r\nу этих сопляков Дворец дракона?",
+    "en": "It's behind the MEB info center! So how 'bout it? Wanna take the Dragon Palace back from these punks?",
+    "ids": [
+      "01ee020c:876"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "ああ、いいだろう。\r\n神室町に、こびりついたカビは、\r\nそのまま放置するわけにはいかないからな。",
+    "ru": "Ладно, возьмусь. Нельзя же дать этой плесени\r\nукорениться в Камурочо.",
+    "en": "Sure. Kamurocho is no place for that kind of toxic mold. We can't let it go unchecked.",
+    "ids": [
+      "01ee020c:888"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "俺の思い出の場所を汚すガキは、片付けてやるぜ。",
+    "ru": "Не дам соплякам гадить там, где бывал.",
+    "en": "I'm not going to let some pack of kids ruin my town.",
+    "ids": [
+      "01ee020c:900"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "なんか、よくわかんねーけど、とにかく有難う！\r\nアンタは俺らの救いの神だ!!\r\n頼んだぜ！",
+    "ru": "Не понял, о чём ты, но спасибо!\r\nТы наш спаситель. Мы на тебя надеемся!",
+    "en": "I... I'm not sure what you're gettin' at, but thanks all the same! You're our savior! Good luck out there!",
+    "ids": [
+      "01ee020c:912"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "分かった。",
+    "ru": "Понятно.",
+    "en": "Got it.",
+    "ids": [
+      "01ee020c:924"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "（『龍宮城』は\r\n　ＭＥＢという案内所の裏にあると言っていたな。\r\n　後で行ってみよう。）",
+    "ru": "(Дворец дракона за справочной MEB.\r\nПотом загляну)",
+    "en": "(He said the Dragon Palace was behind the MEB info center. I'll have to check it out sometime.)",
+    "ids": [
+      "01ee020c:984"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "殴られるのはお前らのほうだろ",
+    "ru": "Посмотрим, кому достанется",
+    "en": "We'll see who gets that beating.",
+    "ids": [
+      "01ee020c:996"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "（ここは身を引くか……）",
+    "ru": "(Лучше не вмешиваться)",
+    "en": "(I should just butt out.)",
+    "ids": [
+      "01ee020c:1008"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "ガハッ……\r\nな、なんだよ……コイツ……",
+    "ru": "Кх… Да кто этот тип?..",
+    "en": "Guh... Who the hell are you, anyway...?",
+    "ids": [
+      "01ee0216:60"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "お、俺たち未成年だぞ……\r\n極道だかなんだか知らねぇけど俺らに手を出したら、\r\nどうなるか……わかってんの……かよ……",
+    "ru": "Мы несовершеннолетние, знаешь... Плевать, якудза ты или кто. Свяжешься с нами... знаешь, что будет?",
+    "en": "We're underage, you know... I don't care if you're a yakuza or whatever. If you screw with us... you know what'll happen?",
+    "ids": [
+      "01ee0216:72"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "知らねえな。　だが、この街の警察は、\r\nお前らの話をまともに聞くほどヤワじゃねえ。\r\n俺は昔、嫌って程それを味わってるぜ。",
+    "ru": "Не знаю. Но здешние копы на слово\r\nвам не поверят. Мне ли не знать:\nв своё время я с ними намучился.",
+    "en": "I can guess. But I know Kamurocho cops aren't dumb enough to take your word for it. Learned that myself a long time ago.",
+    "ids": [
+      "01ee0216:84"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "騒がしいんだよ、お前ら。\r\n俺のカワイイ部下に何してくれてんだ。",
+    "ru": "Что вы тут расшумелись?\r\nТы что сделал с моими ребятками?",
+    "en": "You guys gotta keep it down. Look what you've done to my poor widdle henchmen!",
+    "ids": [
+      "01ee0216:144"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "……お前が頭か。",
+    "ru": "...Значит, ты их главарь?",
+    "en": "...So you're their leader?",
+    "ids": [
+      "01ee0216:168"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "それがどうかしたか？",
+    "ru": "А если так?",
+    "en": "And what if I am?",
+    "ids": [
+      "01ee0216:180"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "今すぐ『龍宮城』から出て行け。",
+    "ru": "Убирайся из Дворца дракона. Сейчас.",
+    "en": "Get out of the Dragon Palace. Now.",
+    "ids": [
+      "01ee0216:192"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "はぁ？　りゅうぐうじょう、だぁ？？？",
+    "ru": "А? Дво-орец дракона?!",
+    "en": "Sorry? The Dragon's what?",
+    "ids": [
+      "01ee0216:204"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "お前らがアジトにしているビルだ。\r\n今すぐ出て行ってもらう。",
+    "ru": "Здание, в котором устроили логово. Сейчас же из него убирайтесь.",
+    "en": "The building you've made your hideout. You're going to get out of there, now.",
+    "ids": [
+      "01ee0216:216"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "何言ってるのアンタ？\r\n刑事さんには見えねえようだけどさ。",
+    "ru": "И кто заставит, дружок? На копа ты не похож.",
+    "en": "And who's gonna make me, buddy? You don't look like a cop to me.",
+    "ids": [
+      "01ee0216:228"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "交渉する気はねえ。これは俺の命令だ。\r\n素直に言うことを聞け。",
+    "ru": "Не настроен вести переговоры. Это приказ, советую слушаться.",
+    "en": "I'm not in the mood for negotiations. This is an order, so I suggest you listen up.",
+    "ids": [
+      "01ee0216:240"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "フフッ！！　ハハハハ！！\r\n面白いねアンタ。",
+    "ru": "Хе-хе… Ха-ха-ха! Ну ты смешной.",
+    "en": "Heheh... hahahahaha! Oh man, you're hilarious!",
+    "ids": [
+      "01ee0216:252"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "この１９年間で、\r\nこんなに面と向かって説教されたことないよ！\r\nどっかのガッコでセンセーでもやれば？",
+    "ru": "За девятнадцать лет никто не читал мне\r\nнотации прямо в лицо! Ты бы в школе преподавал!",
+    "en": "I gotta hand it to you... In all my 19 years, you're the first guy to lecture me to my face like this! You think you're my babysitter?",
+    "ids": [
+      "01ee0216:264"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "生憎、似たようなことをやってる。\r\nウチの子供たちは\r\nお前らのようなバカじゃねえけどな。",
+    "ru": "Почти угадал. Только мои дети\r\nне такие идиоты, как вы.",
+    "en": "I'm used to taking care of kids, yeah. Except mine are a lot smarter than you guys.",
+    "ids": [
+      "01ee0216:276"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "ま、別にあんなに汚いビル、\r\n出て行ってもいいっちゃいんだけど、\r\n他のアジトでも紹介してくれる？",
+    "ru": "Да не жалко мне эту помойку…\r\nТы нам другое логово подыщешь?",
+    "en": "Well, I guess I don't mind giving up a shithole like that place... long as you got a replacement in mind.",
+    "ids": [
+      "01ee0216:288"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "お前らガキが群れを作る場所は、神室町には無え。",
+    "ru": "В Камурочо нет места таким соплякам, как вы.",
+    "en": "There's no room in Kamurocho for you punks.",
+    "ids": [
+      "01ee0216:300"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "ほ、言うねぇ～。\r\nわかった。　よしじゃあゲームをしようよ。",
+    "ru": "О-о-о, громкие слова...\nЛадно. Давай сыграем в игру.",
+    "en": "Oooh, that's some pretty big talk... Okay, then. Let's play a game.",
+    "ids": [
+      "01ee0216:312"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "ゲーム？",
+    "ru": "Что за игра?",
+    "en": "What kind of game?",
+    "ids": [
+      "01ee0216:324"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "元はと言えば、俺はムシャクシャしていて\r\nホームレスを殴っていたワケ。\r\n要はさ、殴れりゃ誰でもよかったのよ。",
+    "ru": "Знаешь, сначала просто пинал бомжей, потому что настроение было плохое. Не обязательно их. Любого бы подошло.",
+    "en": "See, at first, I just kicked the hobos around cause I was in a bad mood. Didn't have to be them. Anyone would be fine.",
+    "ids": [
+      "01ee0216:336"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "んで、あのビルのホームレスを殴ってたら、\r\nいつの間にか居つくようになっちまってさ。\r\nもう正直、それにも飽きてきちゃったんだよね。",
+    "ru": "Избивал тех, кто жил в том здании, да так\r\nтам и осел. А теперь даже это надоело.",
+    "en": "But once we started smackin' around the ones in that building, we got used to it. Now even that's gotten old.",
+    "ids": [
+      "01ee0216:348"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "お前の感想はどうでもいい。\r\n早くゲームの詳細を話せ。",
+    "ru": "Плевать. Давай уже правила.",
+    "en": "Cut the monologue. I asked you a question.",
+    "ids": [
+      "01ee0216:360"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "そうだね。\r\n要は俺は誰かを殴りたいだけなの。\r\nだからアンタ、俺に殴られてくんない？",
+    "ru": "Да я просто хочу кому-нибудь врезать.\r\nМожет, позволишь тебе врезать?",
+    "en": "Right, this game... Basically, all I wanna do is hit someone. Anyone. So how about I hit you instead?",
+    "ids": [
+      "01ee0216:372"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "モチロン、アンタも殴り返してきていいからさ！",
+    "ru": "О, но ты тоже можешь ответить, конечно!",
+    "en": "Oh, but you can hit me back, of course!",
+    "ids": [
+      "01ee0216:384"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "要は、ただのケンカがしたいと。",
+    "ru": "Вот оно что. Просто ищешь драки.",
+    "en": "So that's it. You're just looking for a fight.",
+    "ids": [
+      "01ee0216:396"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "こう見えて俺もかな～り強いんだよね。\r\nもしも、もしも、アンタが勝ったら、\r\n素直にアソコから出て行ってやるよ。　どう？？",
+    "ru": "Я, между прочим, довольно сильный.\r\nЕсли каким-то чудом победишь ⑬ мы сами\r\nоттуда уйдём. Ну что?",
+    "en": "Hey, don't underestimate me. I'm stronger than I look! If you win, you get our little hangout, fair and square. Sound good?",
+    "ids": [
+      "01ee0216:408"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "いいだろう。\r\n一対一の勝負だな。",
+    "ru": "Ладно. Значит, бой один на один.",
+    "en": "Fine. So it's a one-on-one fight.",
+    "ids": [
+      "01ee0216:420"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "へへぇ～。やる気だね、オッサン？\r\nよーし行くぜ!!\r\nやりすぎて殺しちゃっても文句言わないでね！",
+    "ru": "Ого, решился, старик? Ну, погнали!\r\nЕсли ненароком убью, не жалуйся!",
+    "en": "Whoa there, old man! You're pretty into this, huh? Well, don't blame me if I accidentally kill ya!",
+    "ids": [
+      "01ee0216:432"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "（シューティングゲーム、「ボクセリオス」か……）",
+    "ru": "(«Бокселиос»... Аркадная стрелялка...)",
+    "en": "(Boxcelios... An arcade shooter...)",
+    "ids": [
+      "01ee02f3:132"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "ボクセリオスは、無敵の戦闘機を操り\r\n時間内にどれだけの敵を倒せるかを競うゲームです。\r\n\r\n<Action:Button_LS_Up@Shooting><Action:Button_LS_Down@Shooting><Action:Button_LS_Left@Shooting><Action:Button_LS_Right@Shooting>で自機を操作し、\r\n<Action:Button_Cross@Shooting>でレーザー砲を発射します。",
+    "ru": "В «Бокселиосе» вы управляете неуязвимым\r\nистребителем. Сбейте как можно больше\r\nврагов, пока не вышло время.\r\n\r\n<Action:Button_LS_Up@Shooting><Action:Button_LS_Down@Shooting><Action:Button_LS_Left@Shooting><Action:Button_LS_Right@Shooting>: управление кораблём.\r\n<Action:Button_Cross@Shooting>: выстрел из лазера.",
+    "en": "Boxcelios puts you in the seat of an invincible fighter and challenges you to destroy as many enemies as possible before time runs out. Move your ship with the <Action:Button_LS_Up@Shooting><Action:Button_LS_Down@Shooting><Action:Button_LS_Left@Shooting><Action:Button_LS_Right@Shooting>, and fire your laser cannons with <Action:Button_Cross@Shooting>.",
+    "ids": [
+      "01ee02f3:144"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "次々に飛来する敵は、コアと呼ばれる光る部分か\r\n機体の大部分を壊すことで破壊出来ます。",
+    "ru": "Разрушайте светящееся ядро или большую часть корпуса вражеского корабля, чтобы уничтожить его.",
+    "en": "Shoot and destroy either the glowing core or the majority of enemy ships to take them down.",
+    "ids": [
+      "01ee02f3:156"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "敵の出現後２秒間は時間が進みません。\r\nこの間に素早くコアを狙うのが効率的です。",
+    "ru": "Первые две секунды после появления врага\r\nтаймер стоит. Лучше сразу цельтесь в ядро.",
+    "en": "Time stands still for two seconds after an enemy appears. Use this time to aim for the enemy's core for maximum efficiency.",
+    "ids": [
+      "01ee02f3:168"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "（「ボクセリオス」か……\r\n　１回１００円、プレイしてみるか。）",
+    "ru": "(«Бокселиос»... Одна игра\nстоит 100 иен. Попробовать?)",
+    "en": "(Boxcelios... 100 yen for one game. Hmm...)",
+    "ids": [
+      "01ee02f3:180"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "（よし、遊んでみるか……）",
+    "ru": "(Ну что, попробую...)",
+    "en": "(Okay, I think I'll give it a try.)",
+    "ids": [
+      "01ee02f3:204",
+      "01ee02f4:628"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "（金がないな……）",
+    "ru": "(Денег не хватает...)",
+    "en": "(I don't have enough money...)",
+    "ids": [
+      "01ee02f3:228",
+      "01ee02f4:400",
+      "01ee02f4:508",
+      "01ee02f4:652"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "（やめておくか……）",
+    "ru": "(Может, позже...)",
+    "en": "(Maybe later...)",
+    "ids": [
+      "01ee02f3:240",
+      "01ee02f4:412",
+      "01ee02f4:520",
+      "01ee02f4:664"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "プレイする",
+    "ru": "Играть",
+    "en": "Play",
+    "ids": [
+      "01ee02f3:252",
+      "01ee02f4:748"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "説明を読む",
+    "ru": "Прочитать инструкцию",
+    "en": "Read the Instructions",
+    "ids": [
+      "01ee02f3:264",
+      "01ee02f4:688",
+      "01ee02f4:724",
+      "01ee02f4:760"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "（シューティングゲーム、「ボクセリオス」か……）",
+    "ru": "(Аркадная стрелялка «Бокселиос»…)",
+    "en": "(Boxcelios... An arcade shooter...)",
+    "ids": [
+      "01ee02f4:268",
+      "01ee02f4:556"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "ボクセリオスは、無敵の戦闘機を操り\r\n時間内にどれだけの敵を倒せるかを競うゲームです。\r\n\r\n<Action:Button_LS_Up@Shooting><Action:Button_LS_Down@Shooting><Action:Button_LS_Left@Shooting><Action:Button_LS_Right@Shooting>で自機を操作し、\r\n<Action:Button_Cross@Shooting>でレーザー砲を発射します。",
+    "ru": "В «Бокселиосе» сбивайте врагов на неуязвимом\r\nистребителе. Сбейте как можно больше за раунд.\r\nУправление: <Action:Button_LS_Up@Shooting><Action:Button_LS_Down@Shooting><Action:Button_LS_Left@Shooting><Action:Button_LS_Right@Shooting>. Лазер: <Action:Button_Cross@Shooting>.",
+    "en": "Boxcelios puts you in the seat of an invincible fighter and challenges you to destroy as many enemies as possible before time runs out. Move your ship with the <Action:Button_LS_Up@Shooting><Action:Button_LS_Down@Shooting><Action:Button_LS_Left@Shooting><Action:Button_LS_Right@Shooting>, and fire your laser cannons with <Action:Button_Cross@Shooting>.",
+    "ids": [
+      "01ee02f4:280",
+      "01ee02f4:568"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "次々に飛来する敵は、コアと呼ばれる光る部分か\r\n機体の大部分を壊すことで破壊出来ます。",
+    "ru": "Уничтожайте врагов один за другим: цельтесь\r\nв светящееся ядро или разбивайте корпус.",
+    "en": "Shoot and destroy either the glowing core or the majority of enemy ships to take them down.",
+    "ids": [
+      "01ee02f4:292",
+      "01ee02f4:580"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "敵の出現後２秒間は時間が進みません。\r\nこの間に素早くコアを狙うのが効率的です。",
+    "ru": "Первые две секунды после появления врага\r\nтаймер стоит. Цельтесь в ядро.",
+    "en": "Time stands still for two seconds after an enemy appears. Use this time to aim for the enemy's core for maximum efficiency.",
+    "ids": [
+      "01ee02f4:304",
+      "01ee02f4:592"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "おじさん！\r\n「ボクセリオス」でレベル２５以上取ってよ～！",
+    "ru": "Дядя Кадзу! Дойди до 25-го\nуровня в «Бокселиосе»!",
+    "en": "Uncle Kaz! Get to Level 25 in Boxcelios!",
+    "ids": [
+      "01ee02f4:328"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "（「ボクセリオス」でレベル２５以上達成か……\r\n　１回１００円、やってみようか……）",
+    "ru": "(Хотя бы 25-й уровень в «Бокселиосе»…\r\nПопытка ⑬ 100 иен. Сыграть?)",
+    "en": "(Level 25 in Boxcelios... One play is 100 yen. Should I try it?)",
+    "ids": [
+      "01ee02f4:340"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "よし、任せておけ。",
+    "ru": "Ладно. Положись на меня.",
+    "en": "All right. Leave it to me.",
+    "ids": [
+      "01ee02f4:364"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "やってほしかったのに……",
+    "ru": "А я так хотела, чтобы ты сыграл…",
+    "en": "Aww, I really wanted to see you play...",
+    "ids": [
+      "01ee02f4:424"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "おじさん！\r\n「ボクセリオス」でレベル５０以上取ってよ～！",
+    "ru": "Дядя Кадзу! Дойди до 50-го\nуровня в «Бокселиосе»!",
+    "en": "Uncle Kaz! Get to Level 50 in Boxcelios! I know you can do it!",
+    "ids": [
+      "01ee02f4:436"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "（「ボクセリオス」でレベル５０以上達成か……\r\n　１回１００円、やってみようか……）",
+    "ru": "(Хотя бы 50-й уровень в «Бокселиосе»…\r\nПопытка ⑬ 100 иен. Сыграть?)",
+    "en": "(Level 50 in Boxcelios... One play is 100 yen. Should I give it a try?)",
+    "ids": [
+      "01ee02f4:448"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "よし、任せておけ。",
+    "ru": "Положись на меня.",
+    "en": "Leave this to me.",
+    "ids": [
+      "01ee02f4:472"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "おじさん、頑張ってね！",
+    "ru": "Удачи, дядя Кадзу!",
+    "en": "Good luck, Uncle Kaz!",
+    "ids": [
+      "01ee02f4:484"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "そっか……\r\nやってほしかったな……",
+    "ru": "Вот как… А я хотела, чтобы ты сыграл.",
+    "en": "Aww... I really wanted to watch you do it...",
+    "ids": [
+      "01ee02f4:532"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "（「ボクセリオス」か……\r\n　１回１００円、プレイしてみるか。）",
+    "ru": "(«Бокселиос»… Попытка ⑬ 100 иен. Сыграть?)",
+    "en": "(Boxcelios... 100 yen for one game. Hmm...)",
+    "ids": [
+      "01ee02f4:604"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "やらない",
+    "ru": "Не сейчас",
+    "en": "Not Now",
+    "ids": [
+      "01ee02f4:700",
+      "01ee02f5:572",
+      "01ee02f5:596"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "やめる",
+    "ru": "Не играть",
+    "en": "Don't Play",
+    "ids": [
+      "01ee02f4:772"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "おじさん、「<Color:8>グルクン<Color:Default>」釣れないかな……？\r\n今度のおかずにしたいんだけど……",
+    "ru": "Дядя Кадзу, можешь поймать <Color:8>гурукуна<Color:Default>?\r\nХочу приготовить его на ужин!",
+    "en": "Can you catch a <Color:8>gurukun<Color:Default>, Uncle Kaz? I wanna try cooking one\r\nfor dinner!",
+    "ids": [
+      "01ee02f5:236"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "（「<Color:8>グルクン<Color:Default>」か……\r\n　挑戦してみようか……）",
+    "ru": "(<Color:8>Гурукун<Color:Default>… Удить?)",
+    "en": "(A <Color:8>gurukun<Color:Default>, huh?)",
+    "ids": [
+      "01ee02f5:248"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "よし、やってみるか。",
+    "ru": "Хорошо, попробую.",
+    "en": "All right, I'll give it a shot.",
+    "ids": [
+      "01ee02f5:272",
+      "01ee02f5:392"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "やったあ！\r\nおじさん、頑張ってね！",
+    "ru": "Ура! Удачи, дядя Кадзу!",
+    "en": "Yay! Good luck, Uncle Kaz!",
+    "ids": [
+      "01ee02f5:284",
+      "01ee02f5:404"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "（エサに出来そうなものを持ってないな……）",
+    "ru": "(Ничего подходящего для наживки нет…)",
+    "en": "(Hold on, I don't have any bait.)",
+    "ids": [
+      "01ee02f5:308"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "ええ～？　次のおかずどうしよう……？",
+    "ru": "Ну-у? Что же тогда готовить на ужин?",
+    "en": "Huh? You can't get any fish without bait! Guess I'll figure out something else for dinner, then...",
+    "ids": [
+      "01ee02f5:320",
+      "01ee02f5:440"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "（いや、やめておこう。）",
+    "ru": "(Нет, пока не буду)",
+    "en": "Not now. Sorry, Haruka.",
+    "ids": [
+      "01ee02f5:332",
+      "01ee02f5:452"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "ええ～？　次のおかずどうしよう……？",
+    "ru": "Ну-у? Что же тогда готовить на ужин?",
+    "en": "Huh? But then what are we gonna do for dinner...?",
+    "ids": [
+      "01ee02f5:344",
+      "01ee02f5:464"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "おじさん、「<Color:8>イラブチャー<Color:Default>」釣れないかな……？\r\n今度のおかずにしたいんだけど……",
+    "ru": "Дядя Кадзу, можешь поймать <Color:8>ирабутю<Color:Default>?\r\nХочу приготовить её на ужин!",
+    "en": "Can you catch an <Color:8>irabucha<Color:Default>, Uncle Kaz? I wanna try cooking one\r\nfor dinner!",
+    "ids": [
+      "01ee02f5:356"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "（「<Color:8>イラブチャー<Color:Default>」か……\r\n　挑戦してみようか……）",
+    "ru": "(<Color:8>Ирабутя<Color:Default>… Удить?)",
+    "en": "(An <Color:8>irabucha<Color:Default>, huh?)",
+    "ids": [
+      "01ee02f5:368"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "（エサに出来そうなものを持ってないな…。）",
+    "ru": "(Ничего подходящего для наживки нет…)",
+    "en": "(Hold on, I don't have any bait.)",
+    "ids": [
+      "01ee02f5:428"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "（釣り竿だ。　ちょっと釣りでもしていくか……）",
+    "ru": "(Удочка. Может, немного порыбачить?)",
+    "en": "(A fishing pole... A little fishing might be fun.)",
+    "ids": [
+      "01ee02f5:476"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "（よし、やっていこう。）",
+    "ru": "(Хорошо, попробую)",
+    "en": "(Okay, I'll give it a try.)",
+    "ids": [
+      "01ee02f5:500"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "（エサに出来そうなものを持ってないな……）",
+    "ru": "(Нет ничего для наживки...)",
+    "en": "(I don't have anything to use as bait...)",
+    "ids": [
+      "01ee02f5:524"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "挑戦する",
+    "ru": "Попытаться",
+    "en": "Catch That Gurukun!",
+    "ids": [
+      "01ee02f5:560"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "挑戦する",
+    "ru": "Попытаться",
+    "en": "Catch That Irabucha!",
+    "ids": [
+      "01ee02f5:584"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "釣りをする",
+    "ru": "Порыбачить",
+    "en": "Go Fishing",
+    "ids": [
+      "01ee02f5:608"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "やめる",
+    "ru": "Не сейчас",
+    "en": "Not Now",
+    "ids": [
+      "01ee02f5:620"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "そ、そんな……",
+    "ru": "Не может быть...",
+    "en": "No way...",
+    "ids": [
+      "01ee0418:232"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "そんなことって……",
+    "ru": "Значит...",
+    "en": "That means...",
+    "ids": [
+      "01ee0418:244"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "そう……\r\nあなたたちが……",
+    "ru": "Да... Вы ведь...",
+    "en": "Yes... You people are...",
+    "ids": [
+      "01ee0418:280"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "おまえは…、ナツメ？",
+    "ru": "Ты... Нацумэ, верно?",
+    "en": "You're... Natsume, right?",
+    "ids": [
+      "01ee0418:304",
+      "01ee0418:1972"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "そうよ、よく覚えててくれたわね。",
+    "ru": "Да. Надо же, помнишь меня.",
+    "en": "Good. You remembered me.",
+    "ids": [
+      "01ee0418:316",
+      "01ee0418:1984"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "わたしがちょっとハワイに行ってる間に\r\nまさかここまで成長するとはね。",
+    "ru": "Не думала, что ты так вырастешь в профессии,\r\nпока я была на Гавайях.",
+    "en": "I didn't expect you to mature this much during my little\r\ntropical excursion.",
+    "ids": [
+      "01ee0418:328",
+      "01ee0418:1996"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "……",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "01ee0418:340",
+      "01ee0418:388",
+      "01ee0418:412",
+      "01ee0418:736",
+      "01ee0418:2008",
+      "01ee0418:2056",
+      "01ee0418:2080"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "でも、わたしにもNo.1の意地があるわ。\r\nだから…、勝負よ！",
+    "ru": "Но я так просто первое место не отдам!\r\nТак что… вызываю вас на состязание!",
+    "en": "Still, I have my pride as top hostess to defend. Soooo...\r\nWe're gonna have a contest!",
+    "ids": [
+      "01ee0418:352",
+      "01ee0418:2020"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "勝負？\r\nどうやってだ？",
+    "ru": "Состязание? И как это будет?",
+    "en": "A contest? How's that supposed to work?",
+    "ids": [
+      "01ee0418:364",
+      "01ee0418:2032"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "簡単よ。\r\nNo.1になればいいのよ。",
+    "ru": "Всё просто: станьте первыми.",
+    "en": "It's simple. You just need to train someone to be the best\r\nthere is. I'm talking about a number one hostess here.",
+    "ids": [
+      "01ee0418:376",
+      "01ee0418:2044"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "コーディネート、トレーニング、モチベーション\r\nそしてコンディション。\r\nすべての能力が勝ってないと、私には勝てないわ。",
+    "ru": "Образ, навыки, настрой и состояние.\r\nЧтобы обойти меня, надо превзойти\r\nпо каждому из этих показателей.",
+    "en": "Fashionable from head to toe, rigorously trained, motivated\r\nout the wazoo, yet calm and composed... Those are just the\r\nminimum requirements to compete with a girl like me.",
+    "ids": [
+      "01ee0418:400",
+      "01ee0418:2068"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "じゃあ、勝負開始よ！",
+    "ru": "Ну что ж, состязание начинается!",
+    "en": "Got all that down? Then let the battle begin!",
+    "ids": [
+      "01ee0418:424",
+      "01ee0418:2092"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "目指すはNo.1！\r\n\r\nコーディネート、トレーニングを駆使して\r\n最高のキャバ嬢を育て上げて下さい。",
+    "ru": "Цель ⑬ стать хостес номер один!\r\nПодбирайте образ и тренируйте навыки,\r\nчтобы вырастить лучшую хостес.",
+    "en": "Coordinate your hostess's appearance and train her to the\r\nlimit to make her a cabaret superstar. Let nothing hold her\r\nback from being number one!",
+    "ids": [
+      "01ee0418:484"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "よし、いよいよNo.1を目指すぞ。",
+    "ru": "Ну вот, поборемся за первое место.",
+    "en": "All right, then. Let's aim for the top!",
+    "ids": [
+      "01ee0418:496"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "%sさん、って言ったかしら？\r\nあなた、やるわね。",
+    "ru": "Тебя зовут %s, да? Молодец.",
+    "en": "You said your name was %s? You're actually not half bad.",
+    "ids": [
+      "01ee0418:532"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "ありがとうございます。",
+    "ru": "Большое спасибо.",
+    "en": "Thank you very much.",
+    "ids": [
+      "01ee0418:544"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "あなたなら、きっとNo.1になれるわ。\r\n……がんばって。",
+    "ru": "Ты точно можешь стать первой. Не сдавайся.",
+    "en": "I'm sure you can become a top-ranking hostess at the rate\r\nyou're going. Good luck!",
+    "ids": [
+      "01ee0418:556"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "なかなかやるじゃない、\r\nあなたたち。",
+    "ru": "Совсем неплохо, ребята.",
+    "en": "Not bad at all, people.",
+    "ids": [
+      "01ee0418:628"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "あんたは……？",
+    "ru": "А вы...?",
+    "en": "And you are...?",
+    "ids": [
+      "01ee0418:652"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "私はアイコ。",
+    "ru": "Я Айко.",
+    "en": "I'm Aiko.",
+    "ids": [
+      "01ee0418:664"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "……よろしく。",
+    "ru": "Приятно познакомиться.",
+    "en": "Nice to meet you.",
+    "ids": [
+      "01ee0418:676"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "あなたたち、私たちの目的、わかってる？",
+    "ru": "Вы знаете нашу цель?",
+    "en": "Uh-huh. You know what our goal is, don't you?",
+    "ids": [
+      "01ee0418:688"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "目的？　お客さんを喜ばすことだろう？",
+    "ru": "Цель? Радовать гостей, так?",
+    "en": "That would be... to please the customers, right?",
+    "ids": [
+      "01ee0418:700"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "それは手段よ。",
+    "ru": "Это только средство.",
+    "en": "That's just a means to an end.",
+    "ids": [
+      "01ee0418:712"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "いい、結局キャバ嬢の価値は\r\nいくら稼ぐかに掛かってるのよ。",
+    "ru": "В конечном счёте хостес ценят за то,\r\nсколько она приносит денег.",
+    "en": "In the end, a hostess's value depends entirely on the money\r\nshe brings in. That's just the way it is.",
+    "ids": [
+      "01ee0418:724"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "あなたもキャバ嬢なら、\r\n３回の接客で１０万円稼いでみなさい。",
+    "ru": "Раз ты хостес, попробуй заработать\r\n100 000 иен за три сеанса обслуживания.",
+    "en": "If you were a club hostess, you'd need to make 100,000 yen\r\nfor every three guests you entertain. Minimum.",
+    "ids": [
+      "01ee0418:748"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "１０万か……",
+    "ru": "Сто тысяч, значит…",
+    "en": "Don't you think that's asking a bit much?",
+    "ids": [
+      "01ee0418:760"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "そのくらい稼げないと\r\nNo.1なんかにはなれないわ。",
+    "ru": "Вовсе нет. Девушка, неспособная даже на это,\r\nникогда не станет первой.",
+    "en": "Not really. A girl who can't even manage that can never hope\r\nto make it to the top.",
+    "ids": [
+      "01ee0418:772"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "…いいだろう。",
+    "ru": "Хорошо. Тогда так и сделаем.",
+    "en": "Fine. Then that's just what we'll do.",
+    "ids": [
+      "01ee0418:784"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "ふふ……\r\nいい覚悟だわ。",
+    "ru": "Хе-хе… Вот это настрой.",
+    "en": "Good. I'm glad you understand. 'Cause in this kinda\r\nbusiness... only the strong survive.",
+    "ids": [
+      "01ee0418:796"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "じゃあ、結果を楽しみにしてるわね。",
+    "ru": "С интересом жду результатов.",
+    "en": "Well then. Let's see what you got.",
+    "ids": [
+      "01ee0418:808"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "稼げ！　No.1のために！\r\n\r\nこれまでに経験したことを生かして\r\n稼げるキャバ嬢を目指しましょう。\r\nもし失敗しても、次回も挑戦できます。",
+    "ru": "Чтобы стать первой, нужно зарабатывать!\r\nПрименяйте всё, чему научились. Не получится\r\nсейчас ⑬ сможете попробовать ещё раз.",
+    "en": "Earn enough money to blow other cabaret clubs right out of\r\nthe water! Of course, your hostess is only competing against\r\nher peers right now, but she still needs to rake in the\r\nprofit. Keep trying and eventually she'll get there!",
+    "ids": [
+      "01ee0418:868"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "よし、では稼げるキャバ嬢を目指そう。",
+    "ru": "Ладно, научимся приносить клубу выручку.",
+    "en": "All right. Let's step up our game and bring in the money.",
+    "ids": [
+      "01ee0418:880"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "%sさん、すごーい！\r\nついに超接客出来たんだね！",
+    "ru": "Вот это да, %s-сан! Наконец-то суперсервис!",
+    "en": "That's amazing, %s-san! You finally got a Super Service!",
+    "ids": [
+      "01ee0418:916"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "ありがとうございます。",
+    "ru": "Спасибо большое.",
+    "en": "It's all thanks to everyone's support.",
+    "ids": [
+      "01ee0418:928"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "私も応援しちゃうね。\r\n頑張ってNo.1を目指してね！",
+    "ru": "Я тоже за тебя болею! Борись за первое место.",
+    "en": "I'm gonna keep on rooting for you, so do your best to become\r\nnumber one!",
+    "ids": [
+      "01ee0418:940"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "最近頑張ってるわね～、\r\nあなたたち！",
+    "ru": "Как вы оба взялись за дело в последнее время!",
+    "en": "Girl, you've been working it lately! Yeah, I've seen you out\r\nthere! You too, big boy.",
+    "ids": [
+      "01ee0418:1012"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "あんたは……？",
+    "ru": "А вы кто?..",
+    "en": "And you might be...?",
+    "ids": [
+      "01ee0418:1036"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "私はナナよ。\r\nよろしくね！",
+    "ru": "Я Нана. Приятно познакомиться!",
+    "en": "I'm Nana. Nice to meetcha!",
+    "ids": [
+      "01ee0418:1048"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "あ、ああ、よろしく。",
+    "ru": "А. Взаимно.",
+    "en": "Ah. Likewise.",
+    "ids": [
+      "01ee0418:1060"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "あなたたち、超接客って見たことある？",
+    "ru": "Вам доводилось видеть «Суперсервис»?",
+    "en": "So! Have you ever seen a Super Service before?",
+    "ids": [
+      "01ee0418:1072"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "超接客？",
+    "ru": "«Суперсервис»?",
+    "en": "Super Service? No, I don't believe I have.",
+    "ids": [
+      "01ee0418:1084"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "そう。\r\n会心の接客が出来たときに、何かこう\r\n世界がかわって見えるの！",
+    "ru": "Да. Когда обслужишь гостя безупречно,\r\nвсё вокруг будто меняется!",
+    "en": "Well... Hmm, how should I put it? It's like, that moment\r\nwhen your service makes such a huge impact on a customer,\r\nit's like the stars are aligned... and everything stops...",
+    "ids": [
+      "01ee0418:1096"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "コーディネートがバッチリ決まって\r\n接客術も、コンディションもハイレベルの時に\r\n現れるらしいわ。",
+    "ru": "Говорят, для этого нужен безупречный образ,\r\nотличные навыки и хорошая форма.",
+    "en": "It's the kinda thing that happens when you're in tip-top\r\nshape. I'm talking good condition, perfect coordination,\r\nsuperior service stats... Stuff that makes ya stand out.",
+    "ids": [
+      "01ee0418:1108"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "ほう……",
+    "ru": "Кажется, понимаю...",
+    "en": "I think I get the picture...",
+    "ids": [
+      "01ee0418:1120"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "超接客が見られたら、きっとあなたたちも\r\n一人前になれるわ。",
+    "ru": "Добьётесь «Суперсервиса» ⑬ значит,\r\nстали профессионалами.",
+    "en": "Seeing a Super Service happen in its natural environment\r\nis how you know your club is off the chain.",
+    "ids": [
+      "01ee0418:1132"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "なるほど。\r\nドレスアップやトレーニングがうまく決まると\r\nその超接客というのが見られるんだな。",
+    "ru": "Понятно. Удачный образ и тренировки\r\nпомогут добиться «Суперсервиса».",
+    "en": "I see. So if we train and dress our hostesses well, we'll\r\nbe able to pull off this \"Super Service\" you speak of.",
+    "ids": [
+      "01ee0418:1144"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "そうよ。\r\n応援してるから、是非見てみてね。",
+    "ru": "Именно.",
+    "en": "Exactly.",
+    "ids": [
+      "01ee0418:1156"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "逆に、すごく決まってない時にも\r\n現れちゃうらしいから、気をつけてね。",
+    "ru": "Если всё совсем плохо, тоже бывает эффект.\r\nСмотрите не перепутайте.",
+    "en": "Now, there might be times you can pull it off even if you're\r\nnot in top form, so don't get too ahead of yourself.",
+    "ids": [
+      "01ee0418:1168"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "よし、超接客を見られるように\r\n頑張ってみよう。",
+    "ru": "Ладно, попробуем добиться «Суперсервиса».",
+    "en": "All right, then we'll make sure our hospitality is good\r\nenough to perform a Super Service.",
+    "ids": [
+      "01ee0418:1228"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "やったわね！\r\nトレーニングのコツ、つかめたみたいね。",
+    "ru": "Молодцы! Освоили, как тренироваться.",
+    "en": "Well, well. Looks like you got the hang of training after\r\nall.",
+    "ids": [
+      "01ee0418:1264"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "%sさん、ウワサ通りなかなかの素質ね。\r\nそして桐生さん、あなたも教育係として\r\nいいものを持っているわ。",
+    "ru": "%s-сан, а слухи о твоих способностях верны.\r\nИ ты, Кирю-сан, умеешь учить.",
+    "en": "%s-san is shaping up to be quite the hostess.\r\nAnd Kiryu-san, you've got the makings of a great coach.\r\nGuess the rumors were true.",
+    "ids": [
+      "01ee0418:1276"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "ありがとうございます。",
+    "ru": "Спасибо.",
+    "en": "Thank you.",
+    "ids": [
+      "01ee0418:1288"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "私も応援してるからね。\r\n頑張ってね！",
+    "ru": "Я тоже за вас болею. Так держать!",
+    "en": "Sure. It's exciting to see someone rise up in our industry.\r\nJust don't fall off the boat while going full speed ahead!",
+    "ids": [
+      "01ee0418:1300"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "あら、その人がウワサの娘ね？",
+    "ru": "О, это та девушка, о которой я столько слышала?",
+    "en": "Oh, is this the girl I've heard so much about?",
+    "ids": [
+      "01ee0418:1372"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "あんたは……？",
+    "ru": "Хм? Вы кто?",
+    "en": "Hm? Who are you?",
+    "ids": [
+      "01ee0418:1396"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "私はケイコ。\r\nあなたたち、新人の割には頑張ってるそうね。\r\nNo.1を目指してるんだってね。",
+    "ru": "Я Кэйко. Говорят, вы для новичков\r\nздорово стараетесь. Метите в первые?",
+    "en": "Keiko. What more do you need to know? Anyway, I hear you're\r\naiming to take the number one spot here. That's pretty edgy\r\nfor a couple of newcomers... You must be quite talented.",
+    "ids": [
+      "01ee0418:1408"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "ああ、まあな。",
+    "ru": "Более-менее.",
+    "en": "More or less.",
+    "ids": [
+      "01ee0418:1420"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "ただ、まだまだこれからね。\r\n接客の技術が足りてないわ。",
+    "ru": "Но это только начало. Навыки обслуживания\r\nнадо ещё подтянуть.",
+    "en": "Yeah, well I can tell you're both pretty new at this. Your\r\nhospitality's... missing something.",
+    "ids": [
+      "01ee0418:1432"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "そうか……",
+    "ru": "Правда?..",
+    "en": "Really...?",
+    "ids": [
+      "01ee0418:1444"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "キャバ嬢は接客術が命よ。\r\nもっと技術を磨かないと、No.1になれないわよ。",
+    "ru": "Навыки общения с гостями для хостес ⑬ всё.\r\nНе отточите их ⑬ первых мест не видать.",
+    "en": "Mhm. A hostess's service skills are her livelihood, you see.\r\nYou'll need to work with what she's got to reach the top.",
+    "ids": [
+      "01ee0418:1456"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "時間があったら、トレーニングすること！\r\nもちろん、お客さんのタイプに合わせる事が重要よ。",
+    "ru": "Есть время ⑬ тренируйтесь! Не забывайте\r\nподстраиваться под разных гостей.",
+    "en": "That said, you should be training as much as you can during\r\nyour downtime. And match your customers' preferences.",
+    "ids": [
+      "01ee0418:1468"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "つまり、俺が店内で客層を調べて\r\n休憩時間にトレーニングするって事だな？",
+    "ru": "То есть я выясняю, кто пришёл,\r\nа на перерыве обучаю её под этих гостей?",
+    "en": "So what you're saying is, I should be inspecting the\r\ncustomers in the club, then training during break?",
+    "ids": [
+      "01ee0418:1480"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "そういうことね。\r\nじゃあ、頑張ってね～！",
+    "ru": "Вот именно. Ну, удачи!",
+    "en": "That's exactly it. Oh, but don't always train the same skill! Variety's the spice of life, after all. Now get out there and make some magic happen!",
+    "ids": [
+      "01ee0418:1492"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "目指せ接客エキスパート、トレーニング！\r\n\r\n店内を歩き回って、お客さんの好みを調査しましょう。\r\nその後、バックルームでトレーニングを行い\r\n好みの女の子に育て上げましょう。",
+    "ru": "Тренируйтесь, чтобы лучше обслуживать гостей!\r\nУзнайте в зале, что им нравится, и обучайте\r\nхостес в комнате отдыха с учётом их вкусов.",
+    "en": "Giving good customer service can be broken down into two\r\nsimple steps: First, walk around the club and observe your\r\ncustomers' preferences, then head to the break room and\r\ngive your hostess some training. That's all there is to it.",
+    "ids": [
+      "01ee0418:1552"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "よし、では早速トレーニングをしてみよう。",
+    "ru": "Хорошо. Тогда сразу приступим.",
+    "en": "All right. Let's get right to it, then.",
+    "ids": [
+      "01ee0418:1564"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "%sさん、やったわね！\r\nちゃんとお客さんの好みにあわせて\r\nコーディネート出来たようね。",
+    "ru": "Молодец, %s-сан! Ты подобрала образ,\r\nкоторый нравится гостям.",
+    "en": "Way to go, %s-san! You've really got a nice aesthetic there, and I know for a fact the customers noticed, too.",
+    "ids": [
+      "01ee0418:1600"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "あなたなら、きっとNo.1になれるわ。",
+    "ru": "Продолжай так, и скоро станешь первой!",
+    "en": "Keep up the good work, and you'll be number one in no time!",
+    "ids": [
+      "01ee0418:1612"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "ありがとうございます。",
+    "ru": "Спасибо за поддержку.",
+    "en": "Thanks for your support.",
+    "ids": [
+      "01ee0418:1624"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "私も応援してるからね。\r\n頑張ってね！",
+    "ru": "Я за тебя болею. Так держать!",
+    "en": "Of course! We hostesses gotta stick together, y'know?",
+    "ids": [
+      "01ee0418:1636"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "あら、その人が新入りの娘？",
+    "ru": "О, это новенькая?",
+    "en": "Oh, is that the new girl?",
+    "ids": [
+      "01ee0418:1708"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "あんたは……？",
+    "ru": "Да... А вы?",
+    "en": "Yeah... And you are?",
+    "ids": [
+      "01ee0418:1732"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "あなた、今度入ったっていう店員さんね？\r\nよろしく。\r\n私はアヤ。　まあ、あなたの先輩になるのかな？",
+    "ru": "Ты новый сотрудник? Привет! Я Ая.\r\nВыходит, я твоя сэмпай.",
+    "en": "I'm Aya... Ah, and you must be the new guy... I guess that\r\nmakes me your senpai!",
+    "ids": [
+      "01ee0418:1744"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "この仕事をうまくやっていくには、コツがあるの。\r\n……そうね。\r\nちょっと先輩からアドバイス！",
+    "ru": "Чтобы здесь хорошо работать, надо знать пару\r\nхитростей. Сэмпай кое-что тебе подскажет!",
+    "en": "Hmm, I suppose I should teach you the tricks of the trade\r\nto help this job go smoothly. Otherwise, I wouldn't be much\r\nof a senpai, now would I?",
+    "ids": [
+      "01ee0418:1756"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "お店では、お客さんを楽しませるのが何より大事なの。\r\nそれに応えるのが私たちの仕事よ。",
+    "ru": "Главное ⑬ чтобы гостям было весело.\r\nУстроить это ⑬ наша работа.",
+    "en": "So, when it comes to doing well as a hostess, customer\r\nsatisfaction is everything. Right?",
+    "ids": [
+      "01ee0418:1768"
+    ]
+  },
+  {
+    "i": 278,
+    "ja": "なるほど……",
+    "ru": "Верно.",
+    "en": "Right.",
+    "ids": [
+      "01ee0418:1780"
+    ]
+  },
+  {
+    "i": 279,
+    "ja": "だから、お客さんの好みを把握して\r\nそれにいかに合わせるかが大事なの！",
+    "ru": "Поэтому узнавай, что нравится гостям,\r\nи подстраивайся под их вкусы!",
+    "en": "That's why it's important to get a grasp on the customers'\r\npreferences and do your best to satisfy them.",
+    "ids": [
+      "01ee0418:1792"
+    ]
+  },
+  {
+    "i": 280,
+    "ja": "お店を歩き回れば、お客さんの好みが分かるはずよ。\r\nとにかく、自分の足で歩いて情報を得る事ね。\r\n店内を歩き回ればいいのよ。",
+    "ru": "Пройдись по залу: там сам поймёшь,\r\nчто нравится гостям. Это надо выяснять лично.",
+    "en": "You should be able to get an idea of what the guests want\r\nwhen you walk the floor. Anyway, just get out there and see\r\nwhat you can learn. Use your eyes and ears.",
+    "ids": [
+      "01ee0418:1804"
+    ]
+  },
+  {
+    "i": 281,
+    "ja": "つまり、俺が情報を仕入れて\r\n%sを客の好みにあわせられる様に\r\nコーディネートをする、という事か。",
+    "ru": "То есть я узнаю, чего хотят гости,\r\nи подбираю %s образ по их вкусу?",
+    "en": "So you're saying that I should gather information and\r\ncoordinate %s's attributes and appearance?\r\nThat way she can better satisfy the customers?",
+    "ids": [
+      "01ee0418:1816"
+    ]
+  },
+  {
+    "i": 282,
+    "ja": "まあ、そういう事ね。\r\nふふ、ちょっとお節介だったかしら？",
+    "ru": "Да. Хе-хе, может, я зря лезу с советами?",
+    "en": "Yup. Hehe, am I being a little too much?",
+    "ids": [
+      "01ee0418:1828"
+    ]
+  },
+  {
+    "i": 283,
+    "ja": "じゃあ、頑張ってね！\r\n新人さん！",
+    "ru": "Ну ладно, удачи тебе, новичок!",
+    "en": "Either way, do your best and don't get stressed! Both of\r\nyou guys!",
+    "ids": [
+      "01ee0418:1840"
+    ]
+  },
+  {
+    "i": 284,
+    "ja": "お客さんの好みを把握して、ドレスアップ！\r\n\r\n店内を歩き回って、お客さんの好みを調査しましょう。\r\nその後、バックルームに戻ってコーディネートを行います。",
+    "ru": "Пройдитесь по клубу, чтобы понять предпочтения\r\nклиентов, затем вернитесь в комнату отдыха и\r\nподберите хостес образ по их вкусу.",
+    "en": "Get a feel for your customers' preferences by walking around\r\nthe club, then return to the break room and coordinate your\r\nhostess to fit their ideal image.",
+    "ids": [
+      "01ee0418:1900"
+    ]
+  },
+  {
+    "i": 285,
+    "ja": "よし、では早速店に出よう。",
+    "ru": "Ладно, пора выходить в зал.",
+    "en": "All right, time to hit the floor.",
+    "ids": [
+      "01ee0418:1912",
+      "01ee0418:2164"
+    ]
+  },
+  {
+    "i": 286,
+    "ja": "そう……\r\nあなたたちが……",
+    "ru": "О... Вы ведь...",
+    "en": "Oh... You people are...",
+    "ids": [
+      "01ee0418:1948"
+    ]
+  },
+  {
+    "i": 287,
+    "ja": "目指すはNo.1！\r\n\r\nコーディネート、トレーニングを駆使して\r\n最高のキャバ嬢を育て上げて下さい。",
+    "ru": "Цель ⑬ стать хостес номер один!\r\nПодбирайте образ и тренируйте навыки,\r\nчтобы вырастить лучшую хостес.",
+    "en": "Aim to make your hostess number one in the nightlife game\r\nby coordinating her appearance and teaching her the ways of\r\nhospitality through training!",
+    "ids": [
+      "01ee0418:2152"
+    ]
+  },
+  {
+    "i": 288,
+    "ja": "（%s……、\r\n　疲れているのか…？）",
+    "ru": "(%s... Похоже, устала?)",
+    "en": "(%s looks a little worn out over there...)",
+    "ids": [
+      "01ee0463:152"
+    ]
+  },
+  {
+    "i": 289,
+    "ja": "（%s……、\r\n　すばらしい接客術だ。）",
+    "ru": "(%s… Отлично работаешь с гостями)",
+    "en": "(%s... your service is second to none.)",
+    "ids": [
+      "01ee0463:176"
+    ]
+  },
+  {
+    "i": 290,
+    "ja": "（どうした、%s……\r\n　ストレスがたまっているのか？）",
+    "ru": "(Что такое, %s? Накопился стресс?)",
+    "en": "(What's wrong, %s? You look pretty stressed...)",
+    "ids": [
+      "01ee0463:200"
+    ]
+  },
+  {
+    "i": 291,
+    "ja": "（やるな、%s……\r\n　すばらしい接客術だ。）",
+    "ru": "(Молодец, %s. Вот это обслуживание)",
+    "en": "(Not bad, %s... You're really turning this place around.)",
+    "ids": [
+      "01ee0463:224"
+    ]
+  },
+  {
+    "i": 292,
+    "ja": "（ひどい接客だ。\r\n　%s……、ストレスがたまっているな。）",
+    "ru": "(Плохое обслуживание.\r\n%s совсем перенервничала)",
+    "en": "(You call that service? Then again... %s must be pretty stressed out...)",
+    "ids": [
+      "01ee0463:248"
+    ]
+  },
+  {
+    "i": 293,
+    "ja": "（すばらしい接客だ。\r\n　%s……、調子がいい様だな。）",
+    "ru": "(Отличное обслуживание.\r\n%s, похоже, в форме)",
+    "en": "(That was some excellent service. %s is in proper form.)",
+    "ids": [
+      "01ee0463:272"
+    ]
+  }
+]

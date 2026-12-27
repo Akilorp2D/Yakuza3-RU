@@ -1,0 +1,1026 @@
+[
+  {
+    "i": 0,
+    "ja": "～カウントアップの遊び方～\r\n命中したナンバーを\r\n自分のスコアに加算してゆくゲームです。",
+    "ru": "Правила «Набора очков»\r\nОчки за попадания прибавляются к вашему счёту.",
+    "en": "How to Play Count-Up\r\nIn this game, the numbers you hit are added to your score.",
+    "ids": [
+      "018306db:60",
+      "018306de:60"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "規定ラウンド終了時に\r\nスコアの高い方が勝者となります。",
+    "ru": "После финального раунда победит тот,\r\nу кого больше очков.",
+    "en": "When all rounds are concluded, the player with the higher score is declared the winner.",
+    "ids": [
+      "018306db:72",
+      "018306de:72"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "なお、カウントアップでは\r\nＢＵＬＬ・ダブルＢＵＬＬともに\r\n５０点と見なします。",
+    "ru": "В «Наборе очков» обе части яблочка\r\nприносят по 50 очков.",
+    "en": "In Count-Up, both the single bull's-eye and the double bull's-eye are worth 50 points.",
+    "ids": [
+      "018306db:84"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "それではがんばってください。",
+    "ru": "Удачи!",
+    "en": "I wish you the best of luck, sir.",
+    "ids": [
+      "018306db:96",
+      "018306dc:132",
+      "018306dd:156",
+      "018306de:96",
+      "018306df:132",
+      "018306e0:156"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "～０１ゲームの遊び方～",
+    "ru": "Правила игры «01»",
+    "en": "How to Play '01 Games",
+    "ids": [
+      "018306dc:60",
+      "018306df:60"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "設定されたスコアからヒットポイントを引いてゆき\r\nちょうど０に減らすゲームです。",
+    "ru": "Очки за попадания вычитаются из стартового счёта.\r\nНужно уменьшить счёт ровно до нуля.",
+    "en": "The players attempt to reduce their score from a fixed number until they reach exactly zero.",
+    "ids": [
+      "018306dc:72",
+      "018306df:72"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "残り持ち点をオーバーしてしまうと「バスト」となり\r\nバストした時点でプレーヤーを交代します。\r\n持ち点はバストしたラウンドスタート時に戻ります。",
+    "ru": "Если уйдёте в минус, ход перейдёт к сопернику,\r\nа ваш счёт вернётся к значению на начало раунда.",
+    "en": "You bust if you go under zero, at which point your opponent gets to play. Your points will revert to what they were when the round started.",
+    "ids": [
+      "018306dc:84",
+      "018306df:84"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "規定ラウンド終了までに先に持ち点をちょうど０に\r\nした方が勝者となります。",
+    "ru": "Побеждает тот, кто первым сведёт счёт к нулю\r\nдо конца последнего раунда.",
+    "en": "The first player to reach exactly zero at the end of the assigned number of rounds wins.",
+    "ids": [
+      "018306dc:96",
+      "018306df:96"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "規定ラウンド終了時に\r\nどちらも０にできなかった場合は\r\n残り持ち点の少ない方が勝者となります。",
+    "ru": "Если никто не дошёл до нуля, побеждает тот,\r\nу кого осталось меньше очков.",
+    "en": "If neither player can reach zero during the allotted rounds, the player with fewer remaining points is declared the winner.",
+    "ids": [
+      "018306dc:108",
+      "018306df:108"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "なお、０１ゲームでは\r\nＢＵＬＬ・ダブルＢＵＬＬともに\r\n５０点と見なします。",
+    "ru": "В игре «01» обе части яблочка стоят\r\nпо 50 очков.",
+    "en": "In the '01 Game, both the bull's-eye and double bull's-eye are each worth 50 points.",
+    "ids": [
+      "018306dc:120",
+      "018306df:120"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "～クリケットゲームの遊び方～",
+    "ru": "Правила «Крикета»",
+    "en": "How to Play Cricket",
+    "ids": [
+      "018306dd:60",
+      "018306e0:60"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "クリケットは\r\n１５～２０とＢＵＬＬのみを使用します。",
+    "ru": "В «Крикете» используются только сектора с 15 по 20 и яблочко.",
+    "en": "In cricket, only the numbers 15 to 20 and the bull's-eye are used.",
+    "ids": [
+      "018306dd:72",
+      "018306e0:72"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "そして各ナンバーの\r\nシングルは１マーク、ダブルは２マーク、\r\nトリプルは３マークと換算します。",
+    "ru": "Обычное поле ⑬ одна отметка, двойное ⑬ две,\r\nтройное даёт три.",
+    "en": "Singles count as one hit, Doubles count as two hits, and Triples count as three hits.",
+    "ids": [
+      "018306dd:84",
+      "018306e0:84"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "各ナンバーに対して３マークすると\r\nそのナンバーを「クローズ」できます。",
+    "ru": "Чтобы закрыть сектор, наберите в нём три отметки.",
+    "en": "Three hits on a number closes it.",
+    "ids": [
+      "018306dd:96",
+      "018306e0:96"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "クローズしたナンバーに対して\r\n更に命中させると、その分\r\n自分のスコアに加点されます。",
+    "ru": "Дополнительные попадания в закрытый вами сектор\r\nприносят очки.",
+    "en": "The points from subsequent hits on a number you closed are added to your score.",
+    "ids": [
+      "018306dd:108",
+      "018306e0:108"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "しかし、対戦相手もそのナンバーを\r\nクローズすると、以降そのナンバーに命中させても\r\n追加得点はありません。",
+    "ru": "Если соперник тоже закрыл этот сектор,\r\nпопадания в него больше не дают очков.",
+    "en": "However, if your opponent closes that number as well, you will no longer get points when you hit it.",
+    "ids": [
+      "018306dd:120",
+      "018306e0:120"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "規定ラウンド終了時に\r\nスコアの高い方が勝者です。",
+    "ru": "После финального раунда победит тот,\r\nу кого больше очков.",
+    "en": "When all rounds are concluded, the player with the higher score is declared the winner.",
+    "ids": [
+      "018306dd:132",
+      "018306e0:132"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "ただし規定ラウンド終了前に\r\n全ナンバーをクローズして、かつ相手より\r\nスコアが高い場合はその時点で勝敗が決します。",
+    "ru": "Если закрыть все сектора и обойти соперника\r\nпо очкам, можно победить досрочно.",
+    "en": "However, the game will also end if all numbers are closed before the end of the assigned number of rounds, and the player with the higher score is declared the winner.",
+    "ids": [
+      "018306dd:144",
+      "018306e0:144"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "なお、カウントアップでは\r\nＢＵＬＬ・ダブルＢＵＬＬともに\r\n５０点と見なします。",
+    "ru": "В «Наборе очков» обе части яблочка\r\nприносят по 50 очков.",
+    "en": "In Count-Up, both the single bull and the double bull are worth 50 points.",
+    "ids": [
+      "018306de:84"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "おお、「<Color:8>イタリア製財布<Color:Default>」が\r\n当たったようですね。　おめでとうございます！",
+    "ru": "О, ваш приз ⑬ <Color:8>итальянский кошелёк<Color:Default>. Поздравляю!",
+    "en": "Ooh, looks like you won an <Color:8>Italian Wallet<Color:Default>. Congratulations!",
+    "ids": [
+      "018306e2:60",
+      "018306e6:60"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "「<Color:8>イタリア製財布<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:8>итальянский кошелёк<Color:Default>.",
+    "en": "You got an <Color:8>Italian Wallet<Color:Default>.",
+    "ids": [
+      "018306e2:72",
+      "018306e6:72"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "おお、「<Color:8>タフネスエンペラー<Color:Default>」が\r\n当たったようですね。　おめでとうございます！",
+    "ru": "О, ваш приз ⑬ <Color:8>«Таффнесс Император»<Color:Default>. Поздравляю!",
+    "en": "Ooh, looks like you won a <Color:8>Toughness Emperor<Color:Default>. Congratulations!",
+    "ids": [
+      "018306e3:60",
+      "018306e7:60"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "「<Color:8>タフネスエンペラー<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:8>«Таффнесс Император»<Color:Default>.",
+    "en": "You got a <Color:8>Toughness Emperor<Color:Default>.",
+    "ids": [
+      "018306e3:72",
+      "018306e7:72"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "おお、「<Color:8>電池<Color:Default>」が\r\n当たったようですね。　おめでとうございます！",
+    "ru": "О, ваш приз ⑬ <Color:8>батарейка<Color:Default>. Поздравляю!",
+    "en": "Ooh, looks like you won a <Color:8>Battery<Color:Default>. Congratulations!",
+    "ids": [
+      "018306e4:60",
+      "018306e8:60"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "「<Color:8>電池<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:8>батарейка<Color:Default>.",
+    "en": "You got a <Color:8>Battery<Color:Default>.",
+    "ids": [
+      "018306e4:72",
+      "018306e8:72"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "おお、「<Color:8>ほほにキッス<Color:Default>」が\r\n当たったようですね。　おめでとうございます！",
+    "ru": "О, ваш приз ⑬ <Color:8>поцелуй в щёку<Color:Default>. Поздравляю!",
+    "en": "Ooh, looks like you won a <Color:8>kiss on the cheek<Color:Default>. Congratulations!",
+    "ids": [
+      "018306e5:60",
+      "018306e9:60"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "おお、「<Color:8>スタミナンロイヤル<Color:Default>」が\r\n当たったようですね。　おめでとうございます！",
+    "ru": "О, ваш приз ⑬ <Color:8>«Стаминан Рояль»<Color:Default>. Поздравляю!",
+    "en": "Ooh, looks like you won a <Color:8>Staminan Royale<Color:Default>. Congratulations!",
+    "ids": [
+      "018306ea:60",
+      "018306eb:60"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "「<Color:8>スタミナンロイヤル<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:8>Стаминан Рояль<Color:Default>.",
+    "en": "You got a <Color:8>Staminan Royale<Color:Default>.",
+    "ids": [
+      "018306ea:72",
+      "018306eb:72"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "（今は力也をロッカーまで案内するか。）",
+    "ru": "(Пока отведу Рикию к камерам хранения…)",
+    "en": "(Need to bring Rikiya to the coin lockers first...)",
+    "ids": [
+      "018306ec:60",
+      "018306ed:60",
+      "018306ee:60",
+      "018306ef:60",
+      "018306f0:60",
+      "018306f1:60",
+      "018306f2:60",
+      "018306f3:60"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "楽しかった<Color:255,200,200,255>⑮<Color:Default>　じゃあまたね<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Мне было очень весело. <Color:255,200,200,255>⑮<Color:Default> Пока! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "I had a lot of fun. <Color:255,200,200,255>⑮<Color:Default> Bye now! <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306f4:328"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "楽しかった<Color:255,200,200,255>⑮<Color:Default>　じゃあまたね<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Здорово повеселились. <Color:255,200,200,255>⑮<Color:Default> До встречи! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "That was tons of fun. <Color:255,200,200,255>⑮<Color:Default> See you! <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306f4:340"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "楽しかった<Color:255,200,200,255>⑮<Color:Default>　じゃあまたね<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Кирю-сан, было так весело! <Color:255,200,200,255>⑮<Color:Default> До встречи! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "That was, like, so much fun, Kiryu-san. <Color:255,200,200,255>⑮<Color:Default> See you later! <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306f4:352"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "楽しかった<Color:255,200,200,255>⑮<Color:Default>　じゃあまたね<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Кирю-сан, было так весело! <Color:255,200,200,255>⑮<Color:Default> Ну, до встречи! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "That was, like, so much fun, Kiryu-san. <Color:255,200,200,255>⑮<Color:Default> See you later, okay? <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306f4:364"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "はい、華山ですけど。",
+    "ru": "Алло, Ханаяма слушает.",
+    "en": "Hello, Hanayama speaking.",
+    "ids": [
+      "018306f4:496"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "バンタムに来てるんだが、\r\nダーツでも、一緒にどうだ？",
+    "ru": "Я сейчас в «Бантаме». Не хочешь подойти и сыграть со мной в дартс?",
+    "en": "I'm over at Bantam right now. How about meeting me here for a game of darts?",
+    "ids": [
+      "018306f4:508",
+      "018306f4:688",
+      "018306f4:868",
+      "018306f4:1084"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "わかった。\r\n今から行くね。",
+    "ru": "Конечно. Через минутку буду.",
+    "en": "Sure. I'll be there in a minute.",
+    "ids": [
+      "018306f4:520"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "お待たせ～<Color:255,200,200,255>⑮<Color:Default>\r\nそれじゃ、一緒に遊ぼっか♪",
+    "ru": "Извини, что заставила ждать! <Color:255,200,200,255>⑮<Color:Default> Ну что, сыграем?",
+    "en": "Sorry to keep you waiting! <Color:255,200,200,255>⑮<Color:Default> Okay, let's get this party started!",
+    "ids": [
+      "018306f4:616"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "はい、永森ですけど。",
+    "ru": "Алло, Нагамори слушает.",
+    "en": "Hello, Nagamori here.",
+    "ids": [
+      "018306f4:676"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "ダーツですか？\r\nしょうがないですね、付き合ってあげますよ<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Дартс? Ну ладно, составлю компанию. <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "Darts? Aw, what the heck? I'll come hang out with you. <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306f4:700"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "お待たせ<Color:255,200,200,255>⑮<Color:Default>\r\nそれじゃ、さっそくはじめましょうか。",
+    "ru": "Извини за ожидание! <Color:255,200,200,255>⑮<Color:Default> Начнём?",
+    "en": "I'm finally here! <Color:255,200,200,255>⑮<Color:Default> Let's get started!",
+    "ids": [
+      "018306f4:796"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "はい、桃乃木です。",
+    "ru": "Это Кана.",
+    "en": "This is Kana.",
+    "ids": [
+      "018306f4:856"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "ダーツですか？\r\nしょうがないですね、付き合ってあげますよ<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Дартс? Ладно, сыграю с тобой. <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "Darts? Well, that does sound fun. Sure, let's go. <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306f4:880"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "お待たせ<Color:255,200,200,255>⑮<Color:Default>\r\nそれじゃ、さっそくはじめましょうか。",
+    "ru": "Извини за ожидание! <Color:255,200,200,255>⑮<Color:Default> Ну что, начнём?",
+    "en": "I'm finally here! <Color:255,200,200,255>⑮<Color:Default> Ready to throw some darts?",
+    "ids": [
+      "018306f4:976"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "はい、嵐子です。",
+    "ru": "Да, это Ранко.",
+    "en": "Heeeey, this is Ranko.",
+    "ids": [
+      "018306f4:1036"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "ああ。\r\nまだこっちにいたんだな。",
+    "ru": "А, ты ещё тут.",
+    "en": "Hey. You still here?",
+    "ids": [
+      "018306f4:1048"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "うん……\r\nまだ準備が終わってなくて……",
+    "ru": "Да… Мы ещё не собрались.",
+    "en": "Mm-hmm. We're still getting all our stuff together.",
+    "ids": [
+      "018306f4:1060"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "それで、どうしたの？",
+    "ru": "Так что случилось?",
+    "en": "So, what's up?",
+    "ids": [
+      "018306f4:1072"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "わかった、行く。\r\nそこで待ってて<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Иду. Подожди меня там! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "Sure, sounds fun! I'm on my way. <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306f4:1096"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "お待たせ<Color:255,200,200,255>⑮<Color:Default>\r\nそれじゃ、さっそくはじめようか。",
+    "ru": "Ох, извини, что так долго! <Color:255,200,200,255>⑮<Color:Default> Ну что, сыграем?",
+    "en": "Ugh, sorry that took so long! <Color:255,200,200,255>⑮<Color:Default> Let's get things started, yeah?",
+    "ids": [
+      "018306f4:1192"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "はい、２名様でのプレイですね。\r\nお２人分で４００円頂戴します。",
+    "ru": "Хорошо. За двоих 400 иен.",
+    "en": "All right, that will be 400 yen for two players.",
+    "ids": [
+      "018306f4:1240",
+      "018306fb:700"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "０１ゲームで対戦",
+    "ru": "Играть в «01»",
+    "en": "Play '01 Game",
+    "ids": [
+      "018306f4:1264",
+      "018306f4:1300",
+      "018306f4:1336",
+      "018306f4:1372"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "クリケットで対戦",
+    "ru": "Играть в «Крикет»",
+    "en": "Play Cricket",
+    "ids": [
+      "018306f4:1276",
+      "018306f4:1312",
+      "018306f4:1348",
+      "018306f4:1384"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "カウントアップで対戦",
+    "ru": "«Набор очков»",
+    "en": "Play Count-Up",
+    "ids": [
+      "018306f4:1288",
+      "018306f4:1324",
+      "018306f4:1360",
+      "018306f4:1396",
+      "018306fb:748",
+      "018306fb:784"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "いい勝負でしたね！\r\nじゃあ「ごほうびバンクショット」\r\nいってみましょうか！",
+    "ru": "Отличная партия! Хотите попробовать\r\nпризовой удар от борта?",
+    "en": "That was a fine match! Would you like to play \"Prize Bank\r\nShot\"?",
+    "ids": [
+      "018306fa:60"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "楽しかった<Color:255,200,200,255>⑮<Color:Default>　じゃあまたね<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Было очень весело. <Color:255,200,200,255>⑮<Color:Default> До встречи! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "That was lots of fun. <Color:255,200,200,255>⑮<Color:Default> See you around! <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306fb:208"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "楽しかった<Color:255,200,200,255>⑮<Color:Default>　じゃあまたね<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Было здорово! <Color:255,200,200,255>⑮<Color:Default> До встречи! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "That was great! <Color:255,200,200,255>⑮<Color:Default> See you later! <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306fb:220",
+      "018306ff:88"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "はい、土屋です。",
+    "ru": "Это Мика.",
+    "en": "Mika here.",
+    "ids": [
+      "018306fb:352",
+      "018306ff:232"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "アクアスカイに来てるんだが、\r\nダーツでも、一緒にどうだ？",
+    "ru": "Я сейчас в «Аква Скай». Может, встретимся здесь и сыграем в дартс?",
+    "en": "I'm over at Aqua Sky. How about meeting me here for a game of darts?",
+    "ids": [
+      "018306fb:364",
+      "018306fb:544"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "ダーツですか？\r\nわかりました、すぐに行きますね。",
+    "ru": "Дартс? Отлично. Сейчас буду.",
+    "en": "Darts? Sounds great. I'll be right there.",
+    "ids": [
+      "018306fb:376"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "お待たせしました<Color:255,200,200,255>⑮<Color:Default>\r\nふふふ……負けませんからね。",
+    "ru": "Извини, что заставила ждать. <Color:255,200,200,255>⑮<Color:Default> Хе-хе… Я не\r\nпроиграю!",
+    "en": "Sorry to keep you waiting. <Color:255,200,200,255>⑮<Color:Default> Hehe... You're going down!",
+    "ids": [
+      "018306fb:472",
+      "018306ff:352"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "はい、金城です。",
+    "ru": "Нао слушает.",
+    "en": "Nao speaking.",
+    "ids": [
+      "018306fb:532"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "ダーツ？\r\nすぐ行くから、ちょっと待っててくださいね。",
+    "ru": "Дартс? Хорошо, подождите. Скоро буду.",
+    "en": "Darts? Okay, sit tight. I'll be right over.",
+    "ids": [
+      "018306fb:556"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "お待たせ<Color:255,200,200,255>⑮<Color:Default>\r\nそれじゃ、一緒に楽しみましょうか。",
+    "ru": "Извини за ожидание! <Color:255,200,200,255>⑮<Color:Default> Ну, сыграем?",
+    "en": "I'm finally here! <Color:255,200,200,255>⑮<Color:Default> Let's go have some fun!",
+    "ids": [
+      "018306fb:652"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "０１ゲームで対戦",
+    "ru": "Сыграть в «01»",
+    "en": "Play '01 Game",
+    "ids": [
+      "018306fb:724",
+      "018306fb:760"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "クリケットで対戦",
+    "ru": "«Крикет»",
+    "en": "Play Cricket",
+    "ids": [
+      "018306fb:736",
+      "018306fb:772"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "楽しかった<Color:255,200,200,255>⑮<Color:Default>　じゃあまたね<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Мне было так весело! <Color:255,200,200,255>⑮<Color:Default> Пока-пока! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "I had so much fun! <Color:255,200,200,255>⑮<Color:Default> Bye bye! <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306ff:100"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "アクアスカイに来てるんだが、\r\nビリヤードでも、一緒にどうだ？",
+    "ru": "Я сейчас в «Аква Скай». Может, встретимся здесь и сыграем в бильярд?",
+    "en": "I'm over at Aqua Sky. How about meeting me here for a game of pool?",
+    "ids": [
+      "018306ff:244",
+      "018306ff:424"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "ビリヤードですか？\r\nわかりました、すぐに行きますね。",
+    "ru": "Бильярд? Конечно, сейчас подойду.",
+    "en": "Pool? Sure, I'll head over there right now.",
+    "ids": [
+      "018306ff:256"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "はい、運天です。",
+    "ru": "Да, это Сая.",
+    "en": "Heeey, this is Saya!",
+    "ids": [
+      "018306ff:412"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "ビリヤード？\r\n絶対行くから、ちょっと待っててー<Color:255,200,200,255>⑮<Color:Default>",
+    "ru": "Бильярд? Я обязательно\nприду, подожди немного! <Color:255,200,200,255>⑮<Color:Default>",
+    "en": "Pool? That sounds fun! Just sit tight, I'll be right there! <Color:255,200,200,255>⑮<Color:Default>",
+    "ids": [
+      "018306ff:436"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "お待たせ～<Color:255,200,200,255>⑮<Color:Default>\r\n桐生さんには負けないからね♪",
+    "ru": "Извини за ожидание! <Color:255,200,200,255>⑮<Color:Default> Я не проиграю, Кирю-сан!",
+    "en": "Sorry to make you wait! <Color:255,200,200,255>⑮<Color:Default> You're going down, Kiryu-san!",
+    "ids": [
+      "018306ff:532"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "はい、２名様でのプレイですね。\r\nお２人分で１６００円頂戴します。",
+    "ru": "Хорошо. За двоих 1 600 иен.",
+    "en": "All right, that will be 1,600 yen for two players.",
+    "ids": [
+      "018306ff:544"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "おじさん、ゴルフ場に行こうよ！",
+    "ru": "Дядя Кадзу, давай сходим на поле для гольфа!",
+    "en": "Can we go to the golf course, Uncle Kaz? Can we, can we?",
+    "ids": [
+      "01830737:320",
+      "0183073b:320",
+      "0183073f:320"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "おじさん！\r\nゴルフ場に行こうよ。",
+    "ru": "Дядя Кадзу, пойдём на поле для гольфа!",
+    "en": "Can we go to the golf course, Uncle Kaz? Can we, can we?",
+    "ids": [
+      "01830737:344",
+      "0183073b:344",
+      "0183073f:344"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "おじさん！\r\nゴルフ場に行きたいな。",
+    "ru": "Дядя Кадзу, я хочу на поле для гольфа.",
+    "en": "Can we go to the golf course, Uncle Kaz? Can we, can we?",
+    "ids": [
+      "01830737:368",
+      "0183073b:368",
+      "0183073f:368"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "釣れなかったんだ……\r\nう～ん、次のおかずどうしよう……？",
+    "ru": "Не поймал… Что же тогда подать к ужину?",
+    "en": "Oh, you didn't catch one. Guess I'll have to figure out\r\nsomething else for dinner...",
+    "ids": [
+      "01830743:140"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "やったあ！\r\n大物が釣れたね！",
+    "ru": "Ура! Вот это рыбина!",
+    "en": "Wow, that one's huge!",
+    "ids": [
+      "01830743:188"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "（遥は喜んでいるな……）",
+    "ru": "(Похоже, Харука довольна...)",
+    "en": "(Haruka seems happy...)",
+    "ids": [
+      "01830743:224",
+      "01830743:260",
+      "01830756:252",
+      "01830757:252"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "ありがとうおじさん！\r\nお礼に、これあげる！",
+    "ru": "Спасибо, дядя Кадзу! Вот тебе подарок!",
+    "en": "Thanks a ton, Uncle Kaz! I have a present for you!",
+    "ids": [
+      "01830743:332",
+      "01830743:440",
+      "01830743:500",
+      "01830743:560",
+      "01830743:620",
+      "01830743:680",
+      "01830743:740",
+      "01830756:300",
+      "01830756:408",
+      "01830756:468",
+      "01830756:528",
+      "01830756:588",
+      "01830756:648",
+      "01830756:708"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "「<Color:8>遥のネックレス<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>ожерелье Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Necklace<Color:Default>.",
+    "ids": [
+      "01830743:344",
+      "01830756:312"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "ありがとうおじさん！\r\n今度丁半やる時は私も連れて行ってね！",
+    "ru": "Спасибо, дядя Кадзу! В следующий раз\r\nвозьми меня с собой на чёт-нечёт!",
+    "en": "Thanks a ton, Uncle Kaz! I wanna come with you to play\r\ncho-han with you next time, okay?",
+    "ids": [
+      "01830743:392",
+      "01830756:360"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "丁半博打でまれに遥が\r\n予想をしてくれるようになりました。",
+    "ru": "Харука иногда будет предсказывать\r\nисход игры «Чёт-нечёт».",
+    "en": "Haruka will now occasionally predict the outcome of a round\r\nwhen you are playing cho-han.",
+    "ids": [
+      "01830743:404",
+      "01830756:372"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "「<Color:8>遥のお弁当<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>бэнто Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Bento<Color:Default>.",
+    "ids": [
+      "01830743:452",
+      "01830756:420"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "「<Color:8>遥の救急箱<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>аптечка Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's First-Aid Kit<Color:Default>.",
+    "ids": [
+      "01830743:512",
+      "01830756:480"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "「<Color:8>赤い宝石<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>красный самоцвет<Color:Default>.",
+    "en": "You got a <Color:8>Red Jewel<Color:Default>.",
+    "ids": [
+      "01830743:572",
+      "01830756:540"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "「<Color:8>遥の御守り<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>амулет Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Amulet<Color:Default>.",
+    "ids": [
+      "01830743:632",
+      "01830756:600"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "「<Color:8>遥のチョコレート<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>шоколад Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Chocolate<Color:Default>.",
+    "ids": [
+      "01830743:692",
+      "01830756:660"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "「<Color:8>遥の飴玉<Color:Default>」を受け取った",
+    "ru": "Получено: <Color:8>конфета Харуки<Color:Default>.",
+    "en": "You got <Color:8>Haruka's Candy<Color:Default>.",
+    "ids": [
+      "01830743:752",
+      "01830756:720"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "おじさん！　「<Color:8>イラブチャー<Color:Default>」釣れるかな……？\r\n今度のおかずにしたいんだけど……",
+    "ru": "Дядя Кадзу, поймаешь <Color:8>ирабутю<Color:Default>?\r\nХочу приготовить её на ужин.",
+    "en": "Can you catch an <Color:8>irabucha<Color:Default>, Uncle Kaz? I wanna try cooking one\r\nfor dinner!",
+    "ids": [
+      "01830743:812"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "おじさん！　「<Color:8>グルクン<Color:Default>」釣れるかな……？\r\n今度のおかずにしたいんだけど……",
+    "ru": "Дядя Кадзу, поймаешь <Color:8>гурукуна<Color:Default>?\r\nХочу приготовить его на ужин.",
+    "en": "Can you catch a <Color:8>gurukun<Color:Default>, Uncle Kaz? I wanna try cooking one\r\nfor dinner!",
+    "ids": [
+      "01830743:836"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "おじさん、かっこよかったよ～！",
+    "ru": "Дядя Кадзу, ты был такой крутой!",
+    "en": "You looked really cool, Uncle Kaz!",
+    "ids": [
+      "01830756:216",
+      "01830757:216"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "おじさんすごい！\r\n野球選手みたいだよ！",
+    "ru": "Дядя Кадзу, ты прямо как настоящий бейсболист!",
+    "en": "You're amazing, Uncle Kaz! You're like a real baseball player!",
+    "ids": [
+      "01830756:228",
+      "01830757:228"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "惜しかったね～！\r\nまたチャレンジしようね！",
+    "ru": "Чуть-чуть не хватило! Давай ещё попробуем!",
+    "en": "Oh, you were so close! Let's try again!",
+    "ids": [
+      "01830756:792",
+      "01830757:372"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "やってみて欲しかったな……",
+    "ru": "А я хотела посмотреть, как ты сыграешь…",
+    "en": "But I wanted to see you try it...",
+    "ids": [
+      "01830756:804",
+      "01830757:384"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "う～ん惜しかったね！",
+    "ru": "Эх, совсем немного не хватило!",
+    "en": "Aw... That was close!",
+    "ids": [
+      "01830756:816",
+      "01830757:396"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "おじさん！\r\nノーマルコースで１５００点以上取ってよぉ！",
+    "ru": "Дядя Кадзу, набери от 1500 очков\r\nна обычном уровне!",
+    "en": "Uncle Kaz! Get at least 1,500 points in a Normal Game!",
+    "ids": [
+      "01830756:852"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "おじさん、いろんなお願いを\r\nきいてくれてありがとう！",
+    "ru": "Дядя Кадзу, спасибо,\r\nчто исполнил мои просьбы!",
+    "en": "Thanks for doing all that stuff for me, Uncle Kaz!",
+    "ids": [
+      "01830757:288"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "これ、アサガオのみんなから\r\nおじさんに、って！\r\n私も一緒に編んだんだよ！",
+    "ru": "Это тебе от всех ребят из «Вьюнка»!\r\nЯ тоже помогала вязать!",
+    "en": "So, um, me and everyone else at Morning Glory made you\r\na present to make up for it! I even knitted part of it myself!",
+    "ids": [
+      "01830757:300"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "「<Color:8>アサガオ特製マフラー<Color:Default>」を受け取った。",
+    "ru": "Получен <Color:8>шарф «Вьюнка»<Color:Default>.",
+    "en": "You got the <Color:8>Morning Glory Scarf<Color:Default>.",
+    "ids": [
+      "01830757:312"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "おじさん！\r\nハードコースで３０００点以上取って～！",
+    "ru": "Дядя Кадзу, набери от 3000 очков\r\nна сложном уровне!",
+    "en": "Uncle Kaz! Get at least 3,000 points in a Hard Game!",
+    "ids": [
+      "01830757:432"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "おじさん、\r\nアイス食べたいよ～！",
+    "ru": "Дядя Кадзу, давай купим мороженое!",
+    "en": "Uncle Kaz, we should get some gelato!",
+    "ids": [
+      "0183075b:232"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "おじさん！\r\nアイス食べたいよ～！",
+    "ru": "Дядя Кадзу, хочу мороженое!",
+    "en": "Uncle Kaz! We should get some gelato!",
+    "ids": [
+      "0183075b:256"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "桐生、どこに行く！\r\nこっちだ、早く来い。",
+    "ru": "Кирю, ты куда?!\r\nПоторопись, нам сюда!",
+    "en": "You're breaking my balls here, Kiryu! Come on, this way.",
+    "ids": [
+      "018307c9:60",
+      "018307ca:60",
+      "018307cb:60"
+    ]
+  }
+]

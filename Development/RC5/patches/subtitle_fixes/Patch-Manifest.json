@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "asset": "data/auth/subtitle.par",
+  "source_sha256": "60425593dd65a4c4544dc073a27c9bc473db91286e01c4207404ebbe22fbadb9",
+  "target_sha256": "e3b9fc4fc93b6307c2af249fbacf31795fbb78aeb8218a2ec0e196441c77155e",
+  "source_en_sha256": "91effad57f2c6558b55b7172976d8925c77ce2ba0c0476d426eae9f185382dee",
+  "member_count": 149,
+  "unchanged_members": 146,
+  "changes": [
+    {
+      "member": "./C01_0080.csv",
+      "start_tick": "6224",
+      "end_tick": "6424",
+      "source_en": "There's a guy who's been working\\nwith the Tojo just as long as I have, yeah.",
+      "old_ru": "Да. Один человек в Тодзё\\nпримерно столько же, сколько и я.",
+      "new_ru": "Да. Один человек служит клану Тодзё\\nпримерно столько же, сколько и я.",
+      "event": 23,
+      "runtime_RU_frame": "000183",
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C03_0010.csv",
+      "start_tick": "3057",
+      "end_tick": "3256",
+      "source_en": "My resort development plan will help promote tourism\\nto the island and dramatically stimulate its economy,",
+      "old_ru": "По моему плану курорт привлечёт туристов\\nи даст мощный толчок экономике острова.",
+      "new_ru": "По моему плану курорт привлечёт туристов\\nи даст мощный толчок экономике острова,",
+      "event": 73,
+      "runtime_RU_frame": "000481",
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "3340",
+      "end_tick": "3400",
+      "source_en": "Apologies if I interrupted anything.",
+      "old_ru": "Простите, если помешал.",
+      "new_ru": "Простите, если помешала.",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    },
+    {
+      "member": "./C10_0010.csv",
+      "start_tick": "3511",
+      "end_tick": "3610",
+      "source_en": "I've booked your flight to Okinawa.",
+      "old_ru": "Я заказал вам билет на Окинаву.",
+      "new_ru": "Я заказала вам билет на Окинаву.",
+      "event": 275,
+      "runtime_RU_frame": null,
+      "runtime_candidate": "NOT TESTED"
+    }
+  ],
+  "ranges": [
+    {
+      "offset": 10148,
+      "length": 8,
+      "payload_offset": 0,
+      "before_sha256": "e3edbe9f47d49fb70889b5bb31b2524dec24b509a7a5d9d93651b105e0caf841",
+      "after_sha256": "339bcc4fbcae7f3827996d5715e4998dcd60cc688ccc61e6d836e3136e3d0bf3"
+    },
+    {
+      "offset": 10660,
+      "length": 8,
+      "payload_offset": 8,
+      "before_sha256": "1a128cabe27b1cf6ca4403bcb2f7d43afddf73f631efc510e2647c56842ac7d9",
+      "after_sha256": "1a128cabe27b1cf6ca4403bcb2f7d43afddf73f631efc510e2647c56842ac7d9"
+    },
+    {
+      "offset": 12516,
+      "length": 8,
+      "payload_offset": 16,
+      "before_sha256": "54b018736f4109b7929a655a0d4dff792beb1a147956294780b5462f1764c7d4",
+      "after_sha256": "a6fcdf7e91e363fc35ecd2c9b31a6d2307243ea9b9d85a70d0c367e59f3460f6"
+    },
+    {
+      "offset": 925696,
+      "length": 6302,
+      "payload_offset": 24,
+      "before_sha256": "611a2d3943f68a50fcf9c8cbe8b2af8d89d03c3a6909a69b309cdccbe6d7d639",
+      "after_sha256": "1264a4d7485e3d656607b0038fbfbf24ef0b5669db94d7272feefd7e4ba8a05f"
+    },
+    {
+      "offset": 962560,
+      "length": 4954,
+      "payload_offset": 6326,
+      "before_sha256": "7bc04717e0258c4ef0bb02b54cfab5765c06c8c2fcdc14ffd85cc11bd5044341",
+      "after_sha256": "01b2ab7fcaa12399b9a64de80d3deab9a4ddfde0031be8ef20a52fefa228733d"
+    },
+    {
+      "offset": 1138688,
+      "length": 2658,
+      "payload_offset": 11280,
+      "before_sha256": "1400d4106cfbd7933e2a8f91c8b265f831e9aa0419f3e065f2f26f9ca6993a78",
+      "after_sha256": "fb90afdefd97fe078f26343a94d33f8225564715917d421d1d050ad7307e590b"
+    }
+  ],
+  "payload_sha256": "a2738e85cabce9bc88b988cfaad6cf806e6e06444e69b6a00e160834bc999c31",
+  "runtime": "NOT TESTED"
+}

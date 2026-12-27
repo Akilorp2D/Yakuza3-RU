@@ -1,0 +1,3327 @@
+[
+  {
+    "i": 0,
+    "ja": "操作説明",
+    "ru": "Управление",
+    "en": "Controls",
+    "ids": [
+      "016c0037:508",
+      "016c0039:508",
+      "016c003b:508"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "<Action:Button_LS_Up@Cabaret><Action:Button_LS_Down@Cabaret><Action:Button_LS_Left@Cabaret><Action:Button_LS_Right@Cabaret>で視線をコントロールできます。",
+    "ru": "Управляйте взглядом:\r\n<Action:Button_LS_Up@Cabaret><Action:Button_LS_Down@Cabaret><Action:Button_LS_Left@Cabaret><Action:Button_LS_Right@Cabaret>.",
+    "en": "Use the <Action:Button_LS_Up@Cabaret><Action:Button_LS_Down@Cabaret><Action:Button_LS_Left@Cabaret><Action:Button_LS_Right@Cabaret> to control your gaze.",
+    "ids": [
+      "016c0037:520"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "見つめたい場所で<Action:Button_Cross@Cabaret> ボタンを押して、\r\n熱い視線を送ってください。\r\n<Action:Button_Cross@Cabaret> ボタンを押し続けると、視線が集中していきます。",
+    "ru": "Наведите взгляд и нажмите <Action:Button_Cross@Cabaret>.\r\nУдерживайте <Action:Button_Cross@Cabaret>, чтобы сосредоточиться.",
+    "en": "Press <Action:Button_Cross@Cabaret> to stare at a particular area. Hold down <Action:Button_Cross@Cabaret> to focus.",
+    "ids": [
+      "016c0037:532"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "どこを見つめるかによって、彼女の反応が変わります。",
+    "ru": "Её реакция зависит от того, куда вы смотрите.",
+    "en": "Looking at different areas will provoke different reactions.",
+    "ids": [
+      "016c0037:544",
+      "016c003b:544"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "（落ち着いた目……かな）",
+    "ru": "(Спокойный взгляд…?)",
+    "en": "(Her calming eyes...?)",
+    "ids": [
+      "016c0037:568"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "（やさしそうな口もと……かな）",
+    "ru": "(Улыбка…?)",
+    "en": "(Her sweet lips...?)",
+    "ids": [
+      "016c0037:580"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "（綺麗な手……かな）",
+    "ru": "(Красивые руки…?)",
+    "en": "(Her dainty hands...?)",
+    "ids": [
+      "016c0037:592"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "（ドレスで見えないが……脚か）",
+    "ru": "(Из-за платья не видно, но ноги…?)",
+    "en": "(I can't see them because of her dress, but her legs...?)",
+    "ids": [
+      "016c0037:604"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "（髪型……かな）",
+    "ru": "(Волосы…?)",
+    "en": "(Her hair...?)",
+    "ids": [
+      "016c0037:616"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "（胸……かな）",
+    "ru": "(Грудь…?)",
+    "en": "(Her chest...?)",
+    "ids": [
+      "016c0037:628"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "（そうだな……）",
+    "ru": "(Хм…)",
+    "en": "(Hmm...)",
+    "ids": [
+      "016c0037:640",
+      "016c003b:640"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "目……だな。",
+    "ru": "Глаза.",
+    "en": "Your eyes.",
+    "ids": [
+      "016c0037:652"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "目？",
+    "ru": "Глаза?",
+    "en": "My eyes?",
+    "ids": [
+      "016c0037:664"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "その落ち着いた感じがいい。",
+    "ru": "Мне нравится спокойный взгляд.",
+    "en": "They're so calm and relaxed.",
+    "ids": [
+      "016c0037:676"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "でも……\r\nそんなに見つめられたら、\r\n恥ずかしいですよぉ……<Color:7>⑮⑮<Color:Default>",
+    "ru": "Если так пристально смотреть,\r\nя же засмущаюсь. <Color:7>⑮<Color:Default>",
+    "en": "Hey, don't stare right into them... You're going to make me\r\nblush. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:688"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "口もと……だな。\r\nやさしそうなのがいい。",
+    "ru": "Губы. Сразу видно, что ты добрая.",
+    "en": "Your lips. They look so sweet.",
+    "ids": [
+      "016c0037:700"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "ふふふ……ありがとうございます。\r\nでも結構、毒舌なんですよ。",
+    "ru": "Хи-хи… Спасибо. Но на самом\nделе я острая на язык.",
+    "en": "Hehe... Well, thank you. But there's nothing sweet about these lips! I'm actually quite the potty mouth!",
+    "ids": [
+      "016c0037:712"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "そうなのか？",
+    "ru": "Вот как?",
+    "en": "Is that so?",
+    "ids": [
+      "016c0037:724",
+      "016c0037:916"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "ふふふふふ……たまに。\r\nでも、沖縄に来てからは、\r\nあまり言わなくなったみたい。",
+    "ru": "Хи-хи… Иногда. Но с тех пор,\r\nкак приехала на Окинаву,\r\nреже язвлю.",
+    "en": "Hehe... Yes, sometimes. I've stopped swearing so much since I moved to Okinawa, though.",
+    "ids": [
+      "016c0037:736"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "島の人たちはみんな、いい人ばかりだし、\r\nネガティブに考えるのが、\r\nバカバカしくなっちゃったのかな。",
+    "ru": "На острове все такие хорошие,\r\nчто о плохом думать расхотелось.",
+    "en": "The people of the island are so nice, I feel guilty being such a party pooper.",
+    "ids": [
+      "016c0037:748"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "確かに、そうかもしれないな。",
+    "ru": "Действительно, наверное.",
+    "en": "Makes sense to me.",
+    "ids": [
+      "016c0037:760"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "沖縄に来てよかったです。\r\n本当の自分に戻れた気がします。",
+    "ru": "Я рада, что приехала на Окинаву. Словно снова стала собой.",
+    "en": "I'm glad I moved to Okinawa. I feel like I finally got back to being my regular old self.",
+    "ids": [
+      "016c0037:772"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "手……だな。",
+    "ru": "Руки.",
+    "en": "Your hands.",
+    "ids": [
+      "016c0037:784"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "ふふふ……\r\n今日は、桜のネイルをしてみたんです。\r\nピンクがかわいくて、お気に入りなんですよ。",
+    "ru": "Хи-хи… Сегодня маникюр с сакурой.\r\nМне так нравится этот розовый,\r\nочень милый.",
+    "en": "I've got sakura on my nails today. I love them because they're just so pink and cute!",
+    "ids": [
+      "016c0037:796"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "桜だったのか。",
+    "ru": "А, это сакура?",
+    "en": "I didn't know those were cherry blossoms.",
+    "ids": [
+      "016c0037:808"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "はい。\r\n沖縄の桜は本土と違って、\r\n１月から２月に咲くんですよね。",
+    "ru": "Да. На Окинаве сакура цветёт\r\nс января по февраль,\r\nне так, как на большой земле.",
+    "en": "Yes! The sakura in Okinawa are different from those you might see on the mainland. They even bloom at a different time, from January to February. Did you know that?",
+    "ids": [
+      "016c0037:820"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "緋寒桜……ヒカンザクラって言って、\r\n本土の桜とは、種類が違うんですって。",
+    "ru": "Это <Italic>хикандзакура</Italic>. Говорят, на большой земле\r\nсакура другого вида.",
+    "en": "The full name for them is <Italic>hikanzakura</Italic>. They're also known as the bellflower cherry!",
+    "ids": [
+      "016c0037:832"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "そうだったのか。",
+    "ru": "Вот как.",
+    "en": "Really? You learn something new every day.",
+    "ids": [
+      "016c0037:844"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "でも……桜というと、\r\nやっぱり３月、４月のイメージですよね。\r\nふふふふふ……",
+    "ru": "Но когда говорят о сакуре, обычно думают о марте и апреле. Хи-хи…",
+    "en": "Most people assume that all sakura bloom in March or April, right? Not here, though, hehe.",
+    "ids": [
+      "016c0037:856"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "脚……だな。",
+    "ru": "Ноги.",
+    "en": "Your legs.",
+    "ids": [
+      "016c0037:868"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "え……!?\r\nわたしの脚、見たことないですよね。",
+    "ru": "Что?! Вы же моих ног не видели.",
+    "en": "What!? I don't think you've seen my legs, though, have you?",
+    "ids": [
+      "016c0037:880"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "ドレスの上からでも、わかるものだ。",
+    "ru": "Даже сквозь платье заметно, что красивые.",
+    "en": "Even tucked under your dress, I can tell they must be pretty.",
+    "ids": [
+      "016c0037:892"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "ふふふ……\r\n結構、筋肉質ですよ。\r\nマリンスポーツで鍛えてますから。",
+    "ru": "Хи-хи… Ноги у меня довольно сильные.\r\nЯ спортом на море занимаюсь.",
+    "en": "Aww... They're pretty beefy, though, thanks to all the bodyboarding I do.",
+    "ids": [
+      "016c0037:904"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "ふふふ……\r\n本当かどうかは、ご想像にお任せします<Color:7>⑮⑮<Color:Default>",
+    "ru": "Хи-хи… Так ли это,\r\nсами представьте. <Color:7>⑮<Color:Default>",
+    "en": "Hehe... I'll leave that up to your imagination. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:928"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "その髪型がいいな。\r\n俺の好みだ。",
+    "ru": "Причёска красивая. Как раз в моём вкусе.",
+    "en": "I like your hair. It's just the right style.",
+    "ids": [
+      "016c0037:940"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "ふふ……\r\n桐生さんって、\r\nこういう落ち着いた感じが好きなんですか？",
+    "ru": "Хи-хи… Любите сдержанный стиль,\r\nКирю-сан?",
+    "en": "Hehe... So you like girls who put their hair up, huh, Kiryu-san?",
+    "ids": [
+      "016c0037:952"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "まぁな。",
+    "ru": "Ага.",
+    "en": "Yeah.",
+    "ids": [
+      "016c0037:964"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "でも……マリンスポーツするときは、\r\n髪をおろしてるんですよ。\r\nサラッと流す感じで。",
+    "ru": "А когда занимаюсь спортом на море,\r\nраспускаю волосы, чтобы свободно спадали.",
+    "en": "But you know, I've got to take it down when I'm out in the ocean, else I'll never untangle it.",
+    "ids": [
+      "016c0037:976"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "おろした髪も、見てみたいな。",
+    "ru": "Хочется увидеть тебя и с распущенными волосами.",
+    "en": "I wouldn't mind seeing what you look like with your hair down, either.",
+    "ids": [
+      "016c0037:988"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "わたしと一緒に海に来てくれたら……\r\nお見せしますよ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Пойдёте со мной на море ⑬ покажу. <Color:7>⑮<Color:Default>",
+    "en": "Well, come out to the beach with me, and maybe you'll get a glimpse of it. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1000"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "やっぱり、胸……だな。",
+    "ru": "Грудь, пожалуй.",
+    "en": "Your breasts.",
+    "ids": [
+      "016c0037:1012"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "もぅ……\r\n桐生さんって、やらしいんだから<Color:7>⑮<Color:Default>",
+    "ru": "Ну, Кирю-сан! Какой вы неприличный. <Color:7>⑮<Color:Default>",
+    "en": "Oh, please... You're such a pervert, Kiryu-san. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1024"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "おいおい……",
+    "ru": "Ну, погоди…",
+    "en": "Hey, now...",
+    "ids": [
+      "016c0037:1036"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "でも……わたしの胸、\r\nマリンスポーツで鍛えてるから、\r\n結構硬いんですよ。",
+    "ru": "Но от занятий на море грудь\r\nу меня довольно крепкая.",
+    "en": "But you know, with all the bodyboarding I do, my chest has gotten pretty buff.",
+    "ids": [
+      "016c0037:1048"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "そうなのか？",
+    "ru": "Правда?",
+    "en": "Oh, yeah?",
+    "ids": [
+      "016c0037:1060"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "はい。\r\nでも……触らせてはあげませんからね<Color:7>⑮⑮<Color:Default>",
+    "ru": "Ага… Но потрогать не дам. <Color:7>⑮<Color:Default>",
+    "en": "Mm-hmm.... But I'm not going to let you feel that for yourself. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1072"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "桐生さん！\r\nちゃんと、わたしのこと見てください。",
+    "ru": "Кирю-сан! Смотрите на меня, прошу.",
+    "en": "Kiryu-san! Please, could you take this a little more seriously?",
+    "ids": [
+      "016c0037:1084"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "す、すまん。",
+    "ru": "П-прости.",
+    "en": "Sorry about that.",
+    "ids": [
+      "016c0037:1096"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "もぅ……\r\nなんだか自信なくしちゃう……",
+    "ru": "Ну вот… Я уже начинаю\nтерять уверенность в себе…",
+    "en": "Goodness... And here I thought I was still a looker...",
+    "ids": [
+      "016c0037:1108"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "（目……かな）",
+    "ru": "(Её глаза…?)",
+    "en": "(Her eyes...?)",
+    "ids": [
+      "016c0037:1120"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "（口……か）",
+    "ru": "(Её губы…?)",
+    "en": "(Her lips...?)",
+    "ids": [
+      "016c0037:1132"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "（ブレスレット……か）",
+    "ru": "(Браслет…?)",
+    "en": "(Her bracelet...?)",
+    "ids": [
+      "016c0037:1144"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "（脚……にあるのか）",
+    "ru": "(Может, на ногах…?)",
+    "en": "(On her legs, maybe...?)",
+    "ids": [
+      "016c0037:1156"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "（この花……かな）",
+    "ru": "(Этот цветок…?)",
+    "en": "(Is it the flower...?)",
+    "ids": [
+      "016c0037:1168"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "（このネックレス……かな）",
+    "ru": "(Ожерелье…?)",
+    "en": "(Is it the necklace...?)",
+    "ids": [
+      "016c0037:1180"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "（沖縄らしいか……）",
+    "ru": "(Что тут самое окинавское…)",
+    "en": "(What's the most Okinawan thing...)",
+    "ids": [
+      "016c0037:1192"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "目……か？",
+    "ru": "Глаза…?",
+    "en": "Is it your eyes?",
+    "ids": [
+      "016c0037:1204"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "そうですか？\r\n沖縄らしい目になってきました？",
+    "ru": "Да? У меня уже и взгляд\r\nпо-окинавски мягкий?",
+    "en": "Really? Do you think my eyes have started to look more Okinawan?",
+    "ids": [
+      "016c0037:1216"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "あぁ、そうだな。",
+    "ru": "Да, точно.",
+    "en": "Yeah, definitely.",
+    "ids": [
+      "016c0037:1228"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "そうなんですよね……\r\n東京にいた頃よりも、目がやさしくなったかも。",
+    "ru": "Наверное, и правда. В сравнении с тем временем, когда жила в Токио, взгляд стал добрее.",
+    "en": "I guess you might be right... I feel like my eyes have taken on a little bit more kinder look. At least, compared to when I lived in Tokyo.",
+    "ids": [
+      "016c0037:1240"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "東京で秘書をしていた頃は、\r\n眉間にしわとかありましたからね。\r\nキューッて。",
+    "ru": "Когда я в Токио работала секретарём,\r\nдаже морщинка меж бровей была.\r\nВсё хмурилась.",
+    "en": "When I was working as a secretary out there, I had wrinkles on my forehead, too. Really big ones.",
+    "ids": [
+      "016c0037:1252"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "そうなのか？",
+    "ru": "Правда?",
+    "en": "Really?",
+    "ids": [
+      "016c0037:1264",
+      "016c003b:928"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "ふふふ……\r\n沖縄に来て、ホントによかった<Color:7>⑮<Color:Default>",
+    "ru": "Хи-хи… Как же хорошо, что я приехала на Окинаву. <Color:7>⑮<Color:Default>",
+    "en": "I'm so glad I moved to Okinawa. It was good for me in so many ways. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1276"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "もしかして……口か？",
+    "ru": "Может… губы?",
+    "en": "Is it your lips?",
+    "ids": [
+      "016c0037:1288"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "ふふふっ!!　大当たりですっ!!\r\n今日、つけてる口紅……\r\n沖縄で作られた化粧品なんですよ<Color:7>⑮<Color:Default>",
+    "ru": "Хи-хи! Угадали! Помада,\r\nкоторой я сегодня накрасилась,\r\nсделана на Окинаве! <Color:7>⑮<Color:Default>",
+    "en": "Hehe! That's right! The lipstick I'm wearing today... was made right here in Okinawa! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1300"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "そ、そうだったのか。",
+    "ru": "Вот как?",
+    "en": "Oh, huh?",
+    "ids": [
+      "016c0037:1312"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "えぇ、めずらしかったんで、\r\n試しに買ってみたんですけど……\r\nこれがすごく良くて<Color:7>⑮⑮<Color:Default>",
+    "ru": "Да, редкая вещь. Купила на пробу, а оказалась такая хорошая! <Color:7>⑮<Color:Default>",
+    "en": "I only bought it because you never see locally-made beauty products around here, and it's actually pretty great stuff! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1324"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "全色、まとめて買っちゃいました<Color:7>⑮<Color:Default>",
+    "ru": "Взяла сразу все оттенки! <Color:7>⑮<Color:Default>",
+    "en": "So great, actually, that I bought every single color in their\r\nlineup! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1336"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "フフフ……",
+    "ru": "Хе-хе…",
+    "en": "Heh, don't go overboard.",
+    "ids": [
+      "016c0037:1348"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "その腕にはめてるブレスレットか？",
+    "ru": "Браслет на руке?",
+    "en": "Is it that bracelet?",
+    "ids": [
+      "016c0037:1360"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "ちがいますね。\r\nこれは東京で買ったものなんですぅ。",
+    "ru": "Нет. Этот я купила в Токио.",
+    "en": "That's not it, no. I bought this in Tokyo.",
+    "ids": [
+      "016c0037:1372"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "ＯＬをやってたとき、\r\n自分へのごほうびにって。",
+    "ru": "Работала в офисе и решила\r\nсебя побаловать.",
+    "en": "It was something I got to treat myself after one particularly long day of work.",
+    "ids": [
+      "016c0037:1384"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "自分へのごほうび？",
+    "ru": "Наградить себя?",
+    "en": "What was the occasion?",
+    "ids": [
+      "016c0037:1396"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "はい、がんばったごほうび<Color:7>⑮<Color:Default>\r\nはじめて任された仕事で成功したときに、\r\n思い切って買ったんです。",
+    "ru": "Да, за старания! <Color:7>⑮<Color:Default> Когда успешно\nвыполнила первое самостоятельное\nпоручение, решилась купить.",
+    "en": "The first assignment I was ever given! <Color:7>⑮<Color:Default> I did a really good job, so I decided to reward myself a little.",
+    "ids": [
+      "016c0037:1408"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "あ……自分で自分にプレゼントって、\r\nさびしい女だと思ってます？",
+    "ru": "Ой… Вы думаете, я одинокая,\r\nраз сама себе подарки покупаю?",
+    "en": "Oh... That sounds a bit sad, huh? A grown woman buying presents for herself?",
+    "ids": [
+      "016c0037:1420"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "いや、そんなことはないが……",
+    "ru": "Нет, ничего такого…",
+    "en": "There's nothing wrong with that.",
+    "ids": [
+      "016c0037:1432"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "ふふふ……\r\nちょっとしたことなんですけど、\r\nごほうびがあると、かんばれるんですよ<Color:7>⑮<Color:Default>",
+    "ru": "Хи-хи… Пусть мелочь, но когда знаешь, что тебя ждёт награда, легче стараться. <Color:7>⑮<Color:Default>",
+    "en": "Hehe... good. It's always easier to give it your all if you know there's a little reward waiting for you in the end. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1444"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "その……脚か？",
+    "ru": "На… ногах?",
+    "en": "Is it on your legs?",
+    "ids": [
+      "016c0037:1456"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "ちがいますね。\r\n今日は脚には、沖縄らしいものはつけてないんです。",
+    "ru": "Нет, на ногах сегодня\r\nничего окинавского.",
+    "en": "That's not it. I'm not wearing anything particularly Okinawan on my legs today.",
+    "ids": [
+      "016c0037:1468"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "そうか……",
+    "ru": "Понятно...",
+    "en": "I see...",
+    "ids": [
+      "016c0037:1480"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "ふふふ……残念でした。\r\nたまにサンゴのアンクレットとか\r\nつけたりしますけどね。",
+    "ru": "Не угадали.\r\nИногда ношу коралловый браслет\r\nна щиколотке.",
+    "en": "Hehe, too bad. I do wear coral anklets from time to time, though, so good guess!",
+    "ids": [
+      "016c0037:1492"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "その……花か？",
+    "ru": "Этот… цветок?",
+    "en": "Is it that flower?",
+    "ids": [
+      "016c0037:1504"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "ふふふっ!!　大当たりですっ!!\r\nハイビスカス。\r\nちょっとわかりやすかったですね<Color:7>⑮⑮<Color:Default>",
+    "ru": "Хи-хи! Угадали! Гибискус.\r\nСлишком просто, да? <Color:7>⑮<Color:Default>",
+    "en": "Yup, that's right! It's my hibiscus flower. Was that too obvious? <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1516"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "それじゃ……\r\nハイビスカスの花言葉ってわかります？",
+    "ru": "А знаете, что означает гибискус?",
+    "en": "So... Do you know what the hibiscus flower represents?",
+    "ids": [
+      "016c0037:1528"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "いや……なんだ？",
+    "ru": "Нет, а что?",
+    "en": "No, I don't.",
+    "ids": [
+      "016c0037:1540"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "『新しい恋』……です<Color:7>⑮<Color:Default>",
+    "ru": "«Новая любовь»… <Color:7>⑮<Color:Default>",
+    "en": "It represents a blossoming new romance... <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1552"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "それは……\r\n桐生さんとのこと……かも<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "Может, это про нас, Кирю-сан? <Color:7>⑮<Color:Default>",
+    "en": "Maybe... it means there's something special blossoming between you and I, Kiryu-san? <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1564"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "フッ……",
+    "ru": "Хе-хе…",
+    "en": "I hope so, heh.",
+    "ids": [
+      "016c0037:1576"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "そのネックレスか？",
+    "ru": "Это ожерелье?",
+    "en": "Is it that necklace?",
+    "ids": [
+      "016c0037:1588"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "ふふふっ!!　大当たりですっ!!\r\nよくわかりましたね。\r\nこれ、沖縄真珠のネックレスなんです。",
+    "ru": "Хи-хи! Угадали! Как поняли?\r\nЭто ожерелье из окинавского жемчуга.",
+    "en": "Yes, that's right! How did you know? The pearls on this necklace are all from Okinawa.",
+    "ids": [
+      "016c0037:1600"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "真珠というと、伊勢志摩とか有名ですけど、\r\n沖縄の真珠も有名なんですよ",
+    "ru": "Когда говорят о жемчуге, вспоминают Исэ-Симу, но окинавский жемчуг тоже знаменит.",
+    "en": "Ise-Shima might be the first place you think of when it comes to high-grade Japanese pearls, but Okinawa is pretty well-known for its pearls, too.",
+    "ids": [
+      "016c0037:1612"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "ほぅ……",
+    "ru": "Вот как?",
+    "en": "Is that so?",
+    "ids": [
+      "016c0037:1624"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "沖縄の真珠はすごく色が綺麗で……\r\nほら、これなんか淡いピンク色が綺麗でしょ？",
+    "ru": "Цвет такой красивый…\r\nСмотрите, какой нежный розовый оттенок.",
+    "en": "Okinawan pearls are such a beautiful color... See? Isn't this pink just so pretty?",
+    "ids": [
+      "016c0037:1636"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "あぁ、確かに。",
+    "ru": "Да, действительно.",
+    "en": "Definitely, yeah.",
+    "ids": [
+      "016c0037:1648"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "すごく気に入って、\r\nピアスもお揃いで買っちゃったんですよぉ<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "Он мне так понравился, что купила ещё и серьги в комплект! <Color:7>⑮<Color:Default>",
+    "en": "I like them so much, I even bought matching earrings! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0037:1660"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "016c0037:1672"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "どうしたんですか？",
+    "ru": "Что случилось?",
+    "en": "What's wrong?",
+    "ids": [
+      "016c0037:1684"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "あぁ、いや……",
+    "ru": "А, нет…",
+    "en": "Oh, no, just...",
+    "ids": [
+      "016c0037:1696"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "もぅ……\r\nわたしの話、聞いてました？",
+    "ru": "Ну же… Вы меня слушали?",
+    "en": "Honestly! Were you even listening to me?",
+    "ids": [
+      "016c0037:1708"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "す、すまん。",
+    "ru": "Извини.",
+    "en": "Sorry.",
+    "ids": [
+      "016c0037:1720"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "桐生さん、調子いいんだから……",
+    "ru": "Ну что же вы, Кирю-сан…",
+    "en": "Kiryu-san, sometimes, you let yourself get a little too distracted...",
+    "ids": [
+      "016c0037:1732"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "<Action:Button_LS_Up@Cabaret><Action:Button_LS_Down@Cabaret><Action:Button_LS_Left@Cabaret><Action:Button_LS_Right@Cabaret>で桐生の視線の方向をコントロールできます。\r\n彼女の全身を見て、視線を送ることができます。",
+    "ru": "Управляйте взглядом Кирю с помощью <Action:Button_LS_Up@Cabaret><Action:Button_LS_Down@Cabaret><Action:Button_LS_Left@Cabaret><Action:Button_LS_Right@Cabaret>.\r\nМожно осматривать разные части её тела.",
+    "en": "Use the <Action:Button_LS_Up@Cabaret><Action:Button_LS_Down@Cabaret><Action:Button_LS_Left@Cabaret><Action:Button_LS_Right@Cabaret> to control where Kiryu looks.\r\nThis is your big chance to feast your eyes on a perfect incarnation of beauty.",
+    "ids": [
+      "016c0039:520"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "見つめたい場所で<Action:Button_Cross@Cabaret>ボタンを押して、\r\n熱い視線を送ってください。\r\n<Action:Button_Cross@Cabaret>ボタンを押し続けると、視線が集中していきます。",
+    "ru": "Нажмите <Action:Button_Cross@Cabaret>, чтобы пристально взглянуть. Удерживайте <Action:Button_Cross@Cabaret>, чтобы сосредоточиться.",
+    "en": "Press <Action:Button_Cross@Cabaret> when you want to focus intently on one of her features. Holding down <Action:Button_Cross@Cabaret> allows you to focus your gaze.",
+    "ids": [
+      "016c0039:532"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "どこを見つめるかによって、彼女の反応が変わります。",
+    "ru": "Её реакция будет зависеть\nот направления взгляда.",
+    "en": "Note that her response will change depending on where you look.",
+    "ids": [
+      "016c0039:544"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "（大きな目……かな）",
+    "ru": "(Какие большие глаза…)",
+    "en": "(She's got these large, beautiful eyes...)",
+    "ids": [
+      "016c0039:568"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "（この口もと……かな）",
+    "ru": "(Какие красивые губы…)",
+    "en": "(Her lips are so full and glossy...)",
+    "ids": [
+      "016c0039:580"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "（この手……かな）",
+    "ru": "(Может, руки…)",
+    "en": "(Those delicate hands...?)",
+    "ids": [
+      "016c0039:592"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "（網タイツ……か）",
+    "ru": "(Колготки в сеточку…?)",
+    "en": "(Maybe those fishnet stockings...? They're... something.)",
+    "ids": [
+      "016c0039:604"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "（髪も……決まってるな）",
+    "ru": "(Волосы тоже хорошо уложены…)",
+    "en": "(I'm actually starting to get pretty fond of her hair...)",
+    "ids": [
+      "016c0039:616"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "（この胸……かな）",
+    "ru": "(Грудь…?)",
+    "en": "(Her chest, maybe...? Can I even say that?)",
+    "ids": [
+      "016c0039:628"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "（そうだな……）",
+    "ru": "(Хм, что же выбрать…)",
+    "en": "(Hmm... Decisions, decisions...)",
+    "ids": [
+      "016c0039:640"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "目……だな。\r\nその大きな目がいい。",
+    "ru": "Глаза… У тебя красивые большие глаза.",
+    "en": "I'm gonna go with your eyes. They're stunning.",
+    "ids": [
+      "016c0039:652"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "そうですか？\r\n自分ではちょっとキツイかなぁ……って\r\n思ってるんですけどぉ。",
+    "ru": "Правда? Я думала, взгляд\nу меня немного суровый…",
+    "en": "Really? I always thought they were overpowering...",
+    "ids": [
+      "016c0039:664"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "それがいいんだ。\r\n見つめられると、目が離せなくなる。",
+    "ru": "В том и привлекательность. Когда ты смотришь, трудно отвести взгляд.",
+    "en": "That's what I like, though. I get lost in your eyes every time you look at me.",
+    "ids": [
+      "016c0039:676"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "そ、そうですか？",
+    "ru": "П-правда?",
+    "en": "You're kidding me, right?",
+    "ids": [
+      "016c0039:688"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "あぁ……",
+    "ru": "Да.",
+    "en": "I kid you not.",
+    "ids": [
+      "016c0039:700"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "もぅ……\r\nそんなに見つめないでください……\r\n恥ずかしいじゃないですか<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "Ну… Не смотрите так, мне неловко! <Color:7>⑮⑮⑮<Color:Default>",
+    "en": "Still... You don't have to stare at me like that... It makes me all nervous! <Color:7>⑮⑮⑮<Color:Default>",
+    "ids": [
+      "016c0039:712"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "フフフ……",
+    "ru": "Хм…",
+    "en": "Heh...",
+    "ids": [
+      "016c0039:724"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "口もと……だな。",
+    "ru": "Губы…",
+    "en": "You've got some nice lips.",
+    "ids": [
+      "016c0039:736"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "その口もとのホクロが色っぽいな。",
+    "ru": "Родинка рядом с губами\nвыглядит очень привлекательно.",
+    "en": "And that mole right there is the perfect accent to that perfectly shaped mouth.",
+    "ids": [
+      "016c0039:748"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "ふふふ……\r\nそれ、よく言われます。",
+    "ru": "Хи-хи… Мне часто это говорят.",
+    "en": "Haha, so I've heard.",
+    "ids": [
+      "016c0039:760"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "口元にホクロがある人は、\r\n食べるものに困らないんですって。",
+    "ru": "Говорят, если родинка у губ,\nс едой проблем не будет.",
+    "en": "They say that people with a mole near their mouth won't any have trouble with what they eat.",
+    "ids": [
+      "016c0039:772"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "そうなのか。",
+    "ru": "Вот как.",
+    "en": "Is that right...",
+    "ids": [
+      "016c0039:784"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "それと……\r\nキスされやすいんですって<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "И… таких людей часто целуют. <Color:7>⑮⑮⑮<Color:Default>",
+    "en": "And... They get kisses pretty easily. <Color:7>⑮⑮⑮<Color:Default>",
+    "ids": [
+      "016c0039:796"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "なるほどな。",
+    "ru": "Вот как.",
+    "en": "Interesting. I'll have to keep that in mind.",
+    "ids": [
+      "016c0039:808"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "手……だな。\r\nスラリとしていて、綺麗な手だ。",
+    "ru": "Руки. Изящные, красивые руки.",
+    "en": "I'd say it's your hands. They're slender, and I bet they're soft to the touch.",
+    "ids": [
+      "016c0039:820"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "そ、そうですか？\r\n男の人から、手が好きって初めて言われたかも。",
+    "ru": "П-правда? Кажется, мужчина впервые говорит, что ему нравятся мои руки.",
+    "en": "Are they really? I think this is the first time a guy has told me they like my hands.",
+    "ids": [
+      "016c0039:832"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "そうか？",
+    "ru": "Правда?",
+    "en": "Oh yeah?",
+    "ids": [
+      "016c0039:844"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "うれしいかも<Color:7>⑮<Color:Default>\r\nちゃんとあたしのこと見てくれてるって言うか……",
+    "ru": "Мне приятно. <Color:7>⑮<Color:Default> Значит, вы и правда\r\nобращаете на меня внимание…",
+    "en": "Yeah. It's also nice to know you've been checking me out every time you stop by. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0039:856"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "まぁ……な。",
+    "ru": "Ну… да.",
+    "en": "Well... What can I say.",
+    "ids": [
+      "016c0039:868"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "網タイツか……結構、色っぽいな。",
+    "ru": "Колготки в сеточку… Выглядят\nдовольно привлекательно.",
+    "en": "Those fishnet stockings... are actually pretty sexy.",
+    "ids": [
+      "016c0039:880"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "もぅ……\r\nどこ見てるんですかぁ!!",
+    "ru": "Ну же… Куда это вы смотрите?!",
+    "en": "Whoa... Just where were those eyes going, mister!?",
+    "ids": [
+      "016c0039:892"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "あ、いや……",
+    "ru": "А, ну…",
+    "en": "Oh... Nowhere in particular.",
+    "ids": [
+      "016c0039:904"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "もぅ……\r\nすぐに変なところ見るんだから……",
+    "ru": "Вечно вы смотрите не туда…",
+    "en": "Uh-huh. You were thinking something dirty, and I know it.",
+    "ids": [
+      "016c0039:916"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "だが、いい脚をしてるからな。",
+    "ru": "Но у тебя красивые ноги.",
+    "en": "All I'm trying to say is that you have some nice legs. Nothing more, nothing less.",
+    "ids": [
+      "016c0039:928"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "もぅ……\r\nそんなこと言っても、騙されませんからね。",
+    "ru": "Нет… Меня так легко не проведёшь.",
+    "en": "Nope. Still not falling for it. You lose this round, Kiryu-san.",
+    "ids": [
+      "016c0039:940"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "髪……だな。",
+    "ru": "Пожалуй, волосы…",
+    "en": "Your hair... It's beautiful.",
+    "ids": [
+      "016c0039:952"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "ふふふ……\r\n今日は桐生さんが来てくれると思って、\r\n気合いをいれて巻いたんですよ。",
+    "ru": "Хи-хи… Думала, что сегодня вы придёте,\r\nи тщательно завила волосы.",
+    "en": "Hehe. I figured you were coming to see me, so I put even more work into it today.",
+    "ids": [
+      "016c0039:964"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "……そうか。",
+    "ru": "…Вот как.",
+    "en": "Well... It paid off.",
+    "ids": [
+      "016c0039:976"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "桐生さん、照れてます？\r\nすこし、赤くなってますよ。",
+    "ru": "Кирю-сан, смущаетесь? Немного покраснели.",
+    "en": "Are you blushing, Kiryu-san? You're turning a little red.",
+    "ids": [
+      "016c0039:988"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "そんなことないだろう。",
+    "ru": "Да нет же.",
+    "en": "There's no way. I don't blush.",
+    "ids": [
+      "016c0039:1000"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "ふふふふふ……\r\n桐生さん、かわいい<Color:7>⑮<Color:Default>",
+    "ru": "Хи-хи… Кирю-сан, какой вы милый! <Color:7>⑮<Color:Default>",
+    "en": "Hehe. You're so cute when you're pretending, Kiryu-san. <Color:7>⑮<Color:Default> You don't have to hide it from me.",
+    "ids": [
+      "016c0039:1012"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "胸……だな。",
+    "ru": "Твоя… грудь.",
+    "en": "Your... chest area. It pleases me.",
+    "ids": [
+      "016c0039:1024"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "もぅ……!!\r\n桐生さん、さっきからチラチラ見てるから、\r\n変だと思ってたけど……",
+    "ru": "Ну и ну! Вы всё поглядывали.\r\nЯ-то думала, что такое…",
+    "en": "My goodness...! I knew you were thinking something dirty, what with those odd glances you've been giving me...",
+    "ids": [
+      "016c0039:1036"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "好きなところを聞いたのはお前だろ。",
+    "ru": "Ты же сама спросила, что мне в тебе нравится.",
+    "en": "Well, you asked me what I liked about you, and I answered.",
+    "ids": [
+      "016c0039:1048"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "それはそうだけど……\r\nでも、そうストレートに言われると\r\n恥ずかしいじゃないですか。",
+    "ru": "Это-то да… Но когда так прямо говоришь, мне ведь неловко.",
+    "en": "That is true, but still... Saying it so bluntly like that... that's not what a girl wants to hear, you know.",
+    "ids": [
+      "016c0039:1060"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "だから……\r\nあんまり見ないでくださいね。",
+    "ru": "Так что… Не смотрите так пристально.",
+    "en": "Besides... If that's the only reason you're looking at me, then I'd prefer it if you stopped.",
+    "ids": [
+      "016c0039:1072"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "…………",
+    "ru": "……",
+    "en": "......",
+    "ids": [
+      "016c0039:1084"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "どうしたんですか？",
+    "ru": "Что-то не так?",
+    "en": "Is there something wrong?",
+    "ids": [
+      "016c0039:1096"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "あ、いや……",
+    "ru": "А, нет…",
+    "en": "Huh? Oh, no, nothing.",
+    "ids": [
+      "016c0039:1108"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "それで、あたしの好きなところは\r\nどこなんですか？",
+    "ru": "Так что же вам во мне нравится?",
+    "en": "So, which part of me do you like the best?",
+    "ids": [
+      "016c0039:1120"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "そ、それは……",
+    "ru": "Э-э… это…",
+    "en": "Oh, uh... Hmm.",
+    "ids": [
+      "016c0039:1132"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "ほら、あたしの話聞いてない。\r\n桐生さんのこと、\r\nいいなぁ……って思ってたのに……",
+    "ru": "Вы даже меня не слушали! А я уже думала,\r\nчто вы мне нравитесь…",
+    "en": "I knew it. You weren't listening to me at all. And here I was, thinking you weren't so bad of a guy... How shameless.",
+    "ids": [
+      "016c0039:1144"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "（目……か？）",
+    "ru": "(Может, глаза…?)",
+    "en": "(Maybe she did something to her eyes...?)",
+    "ids": [
+      "016c0039:1156"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "（口紅……か？）",
+    "ru": "(Помада…?)",
+    "en": "(Matching lipstick, maybe...?)",
+    "ids": [
+      "016c0039:1168"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "（ブレスレット……か？）",
+    "ru": "(Браслет…?)",
+    "en": "(Uh, her bracelet...?)",
+    "ids": [
+      "016c0039:1180"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "（網タイツ……か？）",
+    "ru": "(Колготки в сеточку…?)",
+    "en": "(...Her fishnet stockings? Heh.)",
+    "ids": [
+      "016c0039:1192"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "（髪……か？）",
+    "ru": "(Что-то с волосами…?)",
+    "en": "(Did she get a new hair accessory...?)",
+    "ids": [
+      "016c0039:1204"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "（このドレス……か？）",
+    "ru": "(Это платье…?)",
+    "en": "(How about this dress she's wearing...)",
+    "ids": [
+      "016c0039:1216"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "（そうだな……）",
+    "ru": "(Хм…)",
+    "en": "(Hmm... Could be almost anything.)",
+    "ids": [
+      "016c0039:1228"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "目のあたりにあるのか？",
+    "ru": "Это как-то связано с глазами?",
+    "en": "Does it have something to do with your eyes?",
+    "ids": [
+      "016c0039:1240"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "目って……\r\nまつげとか、コンタクトとか？",
+    "ru": "Глаза…? В смысле ресницы или линзы?",
+    "en": "My eyes...? You mean, like, lashes or contacts?",
+    "ids": [
+      "016c0039:1252"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "あぁ、よくわからないが……",
+    "ru": "Ну, не знаю…",
+    "en": "Yeah, sure.",
+    "ids": [
+      "016c0039:1264"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "そんなのお揃いになんかしないですよ。\r\nあたしたちが買ったのは……",
+    "ru": "Нет, такое одинаковое\nпокупать не станем. Мы купили…",
+    "en": "No, we wouldn't match those up. What we bought was...",
+    "ids": [
+      "016c0039:1276"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "このブレスレット。\r\nこれなら、いつでも身につけていられるでしょ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Вот эти браслеты. Их можно носить всегда,\r\nправда? <Color:7>⑮⑮<Color:Default>",
+    "en": "This bracelet. That way we could wear it anytime and always think of each other. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c0039:1288"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "あたしの友だち、会社で事務やってる子とか\r\n幼稚園の先生をやってたりする子がいるから、\r\nブレスレットが一番いいねって。",
+    "ru": "Мои подруги работают в офисах\nи воспитателями в детских садах.\nРешили, что браслет всем подойдёт.",
+    "en": "Moreover, the friends I have work at offices or teach preschool kids, so we figured a bracelet would be the best option for all of us.",
+    "ids": [
+      "016c0039:1300"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "そうか……",
+    "ru": "Понятно…",
+    "en": "I see... That's smart.",
+    "ids": [
+      "016c0039:1312",
+      "016c0039:1396",
+      "016c0039:1540",
+      "016c0039:1612",
+      "016c0039:1696",
+      "016c0039:1768"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "ふふふ……\r\nこのブレスレットをしてたら、がんばれる気がする<Color:7>⑮<Color:Default>",
+    "ru": "Хи-хи… Когда ношу этот браслет,\r\nкажется, что справлюсь. <Color:7>⑮<Color:Default>",
+    "en": "It's kind of like a lucky charm, in a way. Wearing it makes me feel like I can be all that I set out to be. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0039:1324",
+      "016c0039:1408",
+      "016c0039:1468",
+      "016c0039:1552",
+      "016c0039:1624",
+      "016c0039:1708",
+      "016c0039:1780"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "もしかして、口紅か？",
+    "ru": "Может, помада?",
+    "en": "Is it your lipstick?",
+    "ids": [
+      "016c0039:1336"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "ふふふ……残念でした。\r\nハズレです。",
+    "ru": "Хи-хи… Мимо.",
+    "en": "Haha, wrong! Nice guess, though.",
+    "ids": [
+      "016c0039:1348"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "じゃあ、なんなんだ？",
+    "ru": "Тогда что же?",
+    "en": "Then what is it?",
+    "ids": [
+      "016c0039:1360"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "このブレスレットです。\r\nいつでも、身につけていられるようにって<Color:7>⑮<Color:Default>",
+    "ru": "Этот браслет. Чтобы всегда можно было\r\nего носить. <Color:7>⑮<Color:Default>",
+    "en": "It's this bracelet. This way, we can wear it anytime and always think of each other. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0039:1372",
+      "016c0039:1516"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "あたしの友だち、会社で事務やってる子とか\r\n幼稚園の先生をやってたりする子がいるから、\r\nブレスレットが一番いいねって。",
+    "ru": "Мои подруги работают в офисах\nи воспитателями в детских садах.\nРешили, что браслет всем подойдёт.",
+    "en": "Besides, the friends I have work at offices or teach preschool kids, so we figured a bracelet would be the best option for all of us.",
+    "ids": [
+      "016c0039:1384",
+      "016c0039:1528",
+      "016c0039:1684"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "もしかして、そのブレスレットか？",
+    "ru": "Может, этот браслет?",
+    "en": "Is it that bracelet of yours?",
+    "ids": [
+      "016c0039:1420"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "あたり!!\r\nこのブレスレットを買ったの<Color:7>⑮<Color:Default>",
+    "ru": "Угадали! Мы купили одинаковые браслеты. <Color:7>⑮<Color:Default>",
+    "en": "Yup, you got it! We all bought these bracelets together. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c0039:1432"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "あたしの友だち、会社で事務やってる子とか\r\n幼稚園の先生をやってたりする子がいるから、\r\nブレスレットが一番いいねって<Color:7>⑮⑮<Color:Default>",
+    "ru": "Мои подруги работают в офисах\nи воспитателями в детских садах.\nРешили, что браслет всем подойдёт.",
+    "en": "The friends I have work at offices or teach preschool kids, so we figured a bracelet would be the best option for all of us.",
+    "ids": [
+      "016c0039:1444"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "そうか。",
+    "ru": "Понятно…",
+    "en": "I see... That's smart.",
+    "ids": [
+      "016c0039:1456"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "もしかして……網タイツか？",
+    "ru": "Может… колготки в сеточку?",
+    "en": "Could it be... those sexy fishnet stockings?",
+    "ids": [
+      "016c0039:1480"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "あはははははっ!!\r\nなんで、網タイツなんて揃えるんですかぁ？\r\n桐生さん、おもしろすぎ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Ха-ха-ха! Зачем нам одинаковые колготки\r\nв сеточку? Ну вы даёте, Кирю-сан! <Color:7>⑮⑮<Color:Default>",
+    "en": "Ahahahaha, that's the last thing we would match! Kiryu-san, you can be so weird sometimes. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c0039:1492"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "だったら、なにを買ったんだ？",
+    "ru": "Тогда что вы купили?",
+    "en": "Then if it's not that, then what is it?",
+    "ids": [
+      "016c0039:1504"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "もしかして……髪か？",
+    "ru": "Может, что-то для волос?",
+    "en": "Maybe you all did something... to your hair?",
+    "ids": [
+      "016c0039:1564"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "そんなのお揃いになんかしないですよ。\r\nあたしたちが買ったのは……",
+    "ru": "Нет, такое одинаковое не купим. Мы купили…",
+    "en": "No, that's not really... cool. What we decided to buy was...",
+    "ids": [
+      "016c0039:1576"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "このブレスレット。\r\nこれなら、いつでも身につけていられるでしょ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Вот этот браслет. Его можно носить всегда, правда? <Color:7>⑮⑮<Color:Default>",
+    "en": "This bracelet right here. It's something we can wear anytime. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c0039:1588"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "あたしの友だち、会社で事務やってる子とか\r\n幼稚園の先生をやってたりする子がいるから、\r\nブレスレットが一番いいねって。",
+    "ru": "Мои подруги работают в офисах\nи воспитателями в детских садах.\nРешили, что браслет всем подойдёт.",
+    "en": "Plus, the friends I have work at offices or teach preschool kids, so we figured a bracelet would be the best option for all of us.",
+    "ids": [
+      "016c0039:1600",
+      "016c0039:1756"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "もしかして……そのドレスか？",
+    "ru": "Может… это платье?",
+    "en": "Is it that dress you have on?",
+    "ids": [
+      "016c0039:1636"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "あはははははっ!!\r\nそんなのお揃いで買わないですよぉ！\r\nキャバで働いてるの、あたしだけなのに。",
+    "ru": "Ха-ха-ха! Не стали бы мы покупать одинаковые платья! Из нас только я работаю хостес.",
+    "en": "Ahahahaha, there's no way we would buy matching dresses! Besides, I'm the only one that works as a hostess...",
+    "ids": [
+      "016c0039:1648"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "じゃあ、なんなんだ？",
+    "ru": "Тогда что?",
+    "en": "Then what did you guys get?",
+    "ids": [
+      "016c0039:1660"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "このブレスレットです。\r\nいつでも、身につけていられるようにって<Color:7>⑮<Color:Default>",
+    "ru": "Этот браслет. Чтобы всегда можно было\r\nего носить. <Color:7>⑮⑮<Color:Default>",
+    "en": "This bracelet. It's something we can wear anytime and always think of each other. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c0039:1672"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "すまん、お手上げだ。",
+    "ru": "Извини, сдаюсь.",
+    "en": "Sorry, I give up.",
+    "ids": [
+      "016c0039:1720"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "しょうがないですねぇ。\r\nあたしたちが、お揃いで買ったのは……",
+    "ru": "Ну что с вами делать… Мы купили одинаковые…",
+    "en": "Aww, that's no fun... Well, I guess I could just tell you.",
+    "ids": [
+      "016c0039:1732"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "このブレスレット。\r\nこれなら、いつでも身につけていられるでしょ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Браслеты. Их можно носить всегда, правда? <Color:7>⑮⑮<Color:Default>",
+    "en": "What we bought was this bracelet. It's something we can wear anytime. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c0039:1744"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "<Action:Button_LS_Up@Cabaret><Action:Button_LS_Down@Cabaret><Action:Button_LS_Left@Cabaret><Action:Button_LS_Right@Cabaret>で視線をコントロールできます。",
+    "ru": "Управляйте взглядом с помощью <Action:Button_LS_Up@Cabaret><Action:Button_LS_Down@Cabaret><Action:Button_LS_Left@Cabaret><Action:Button_LS_Right@Cabaret>.",
+    "en": "Use the <Action:Button_LS_Up@Cabaret><Action:Button_LS_Down@Cabaret><Action:Button_LS_Left@Cabaret><Action:Button_LS_Right@Cabaret> to control your gaze.",
+    "ids": [
+      "016c003b:520"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "見つめたい場所で<Action:Button_Cross@Cabaret>ボタンを押して、\r\n熱い視線を送ってください。\r\n<Action:Button_Cross@Cabaret>ボタンを押し続けると、視線が集中していきます。",
+    "ru": "Нажмите <Action:Button_Cross@Cabaret>, чтобы пристально взглянуть. Удерживайте <Action:Button_Cross@Cabaret>, чтобы сосредоточиться.",
+    "en": "Press <Action:Button_Cross@Cabaret> to stare at a particular area. Hold down <Action:Button_Cross@Cabaret> to focus.",
+    "ids": [
+      "016c003b:532"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "（この目……かな）",
+    "ru": "(Её глаза…?)",
+    "en": "(Her eyes...?)",
+    "ids": [
+      "016c003b:568"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "（この口……かな）",
+    "ru": "(Её губы…?)",
+    "en": "(Her lips...?)",
+    "ids": [
+      "016c003b:580"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "（この手……かな）",
+    "ru": "(Её руки…?)",
+    "en": "(Her hands...?)",
+    "ids": [
+      "016c003b:592"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "（この脚……かな）",
+    "ru": "(Ноги…?)",
+    "en": "(Her legs...?)",
+    "ids": [
+      "016c003b:604"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "（この髪……かな）",
+    "ru": "(Волосы…?)",
+    "en": "(Her hair...?)",
+    "ids": [
+      "016c003b:616"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "（なかなかのものだな……）",
+    "ru": "(Впечатляет…)",
+    "en": "(That's pretty nice...)",
+    "ids": [
+      "016c003b:628"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "目だな。\r\n結構、好みのタイプだ。",
+    "ru": "Глаза. Очень в моём вкусе.",
+    "en": "Your eyes. They're just the right shape.",
+    "ids": [
+      "016c003b:652"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "ホント？\r\nえへへへへへ……",
+    "ru": "Правда? Хи-хи…",
+    "en": "You think so? Hehehe...",
+    "ids": [
+      "016c003b:664"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "さーやもね、桐生さんの目、好きだよ<Color:7>⑮<Color:Default>",
+    "ru": "Мне тоже нравятся твои глаза, Кирю-сан. <Color:7>⑮<Color:Default>",
+    "en": "Y'know, I like your eyes too, Kiryu-san. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c003b:676"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "そうか？",
+    "ru": "Да?",
+    "en": "Yeah?",
+    "ids": [
+      "016c003b:688"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "そんなに見つめられたら、\r\nさーや、照れちゃうさー<Color:7>⑮⑮<Color:Default>",
+    "ru": "Но если будешь так смотреть, я же вся засмущаюсь! <Color:7>⑮⑮<Color:Default>",
+    "en": "You should stop staring at me, though, or I might die from blushing too hard! <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c003b:700"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "口……だな。\r\nかわいいと思うぞ。",
+    "ru": "Губы. Очень милые.",
+    "en": "You're lips. They're so cute and plush.",
+    "ids": [
+      "016c003b:712"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "ジッと、口を見られるのって……\r\nなんだか照れるね<Color:7>⑮<Color:Default>",
+    "ru": "Когда ты так пристально смотришь на мои губы, мне как-то неловко… <Color:7>⑮<Color:Default>",
+    "en": "I dunno why, but I feel kinda embarrassed when you stare at my mouth like that... <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c003b:724"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "さーや、たまに沖縄の言葉でちゃうから、\r\nわけわかんなかったりしない？",
+    "ru": "Я ведь иногда говорю по-окинавски. Тебе не трудно меня понимать?",
+    "en": "Don't you have a hard time understanding me sometimes? I mean, I sprinkle in all sorts of Okinawan words whenever I'm talking.",
+    "ids": [
+      "016c003b:736"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "それがいいんだ。\r\n方言を使う女の子はかわいいぞ。",
+    "ru": "Вот это мне и нравится. Девушки с местным говором милые.",
+    "en": "But I like that about you. Your dialect makes you cuter.",
+    "ids": [
+      "016c003b:748"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "えへへへへへ……\r\nでーじ照れるさー<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "Хи-хи… Ну совсем засмущал! <Color:7>⑮⑮⑮<Color:Default>",
+    "en": "Hehehehe... Well, now I'm gonna have to do it way more! <Color:7>⑮⑮⑮<Color:Default>",
+    "ids": [
+      "016c003b:760"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "手……だな。\r\nちいさくてかわいいと思うぞ。",
+    "ru": "Руки. Маленькие и милые.",
+    "en": "I love your hands. They're so tiny and cute.",
+    "ids": [
+      "016c003b:772"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "そう？\r\n毎日、家事してるから、\r\nちょっと荒れてるかもしれないけど……",
+    "ru": "Правда? Я каждый день занимаюсь домашними делами, так что они немного огрубели…",
+    "en": "Really? I'm kinda surprised... With the amount of chores I do around the house, they've gotten all calloused and beaten up...",
+    "ids": [
+      "016c003b:784"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "ほぅ……毎日、家事をしてるのか。\r\nそうは見えないけどな。",
+    "ru": "О, каждый день? По рукам и не скажешь.",
+    "en": "Really? I never noticed.",
+    "ids": [
+      "016c003b:796"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "これでも家庭的なんですよ。\r\nお料理だって得意なんだから～<Color:7>⑮<Color:Default>",
+    "ru": "Да. Я хозяйственная, знаешь ли. И готовить умею! <Color:7>⑮<Color:Default>",
+    "en": "Yeah. I'm pretty good at housewifey stuff. I'm a good cook, too! Hehehe. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c003b:808"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "脚……だな。\r\nミニのドレスが似合ってるぞ。",
+    "ru": "Ноги. Тебе очень идёт короткое платье.",
+    "en": "Your legs. That short dress perfectly shows them off.",
+    "ids": [
+      "016c003b:820"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "うぉ!!\r\n桐生さんのエッチ！",
+    "ru": "Ой! Кирю-сан, ну ты пошляк!",
+    "en": "Wow! You're such a horndog, Kiryu-san!",
+    "ids": [
+      "016c003b:832",
+      "016c003b:976"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "おい……それはないだろ。",
+    "ru": "Ну, не преувеличивай.",
+    "en": "Hey, I'm not that bad.",
+    "ids": [
+      "016c003b:844",
+      "016c003b:988"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "だってぇ……\r\nさーや、今日はミニだから……",
+    "ru": "Ну ведь… Сегодня у меня короткое платье…",
+    "en": "C'mon, now... You just said that 'cause I'm wearing this dress today.",
+    "ids": [
+      "016c003b:856"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "スラリとした綺麗な脚だ。",
+    "ru": "У тебя стройные красивые ноги.",
+    "en": "Not at all. Your legs are slender and beautiful no matter what you wear.",
+    "ids": [
+      "016c003b:868"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "うぅぅぅぅ……\r\n恥ずかしいけど、うれしくて……\r\n変な気分さぁ<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "У-у… Так стыдно и одновременно приятно… Странное чувство! <Color:7>⑮⑮⑮<Color:Default>",
+    "en": "Mnnnnn... I mean, I'm super embarrassed about it, but also kinda happy... Geez, you're making me feel weird! <Color:7>⑮⑮⑮<Color:Default>",
+    "ids": [
+      "016c003b:880"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "髪……だな。\r\nその髪型、よく似合ってるぞ。",
+    "ru": "Волосы… Тебе идёт эта причёска.",
+    "en": "Your hair... That cut looks great on you.",
+    "ids": [
+      "016c003b:892"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "そう？\r\n桐生さん、短いの好きなんだ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Правда? Любишь короткие волосы,\r\nКирю-сан? <Color:7>⑮⑮<Color:Default>",
+    "en": "You really think so? You like a girl with hair this short,\r\nKiryu-san? <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c003b:904"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "長い髪にもあこがれるんだけど、\r\nめんどくさくなって切っちゃうんだよね。",
+    "ru": "Мне тоже нравятся длинные волосы, но ухаживать так лень, что снова их обрезаю.",
+    "en": "I mean, I like long hair, too, but it's such a pain! I always end up cutting it short again.",
+    "ids": [
+      "016c003b:916"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "えへへへ……実は。",
+    "ru": "Хи-хи… Ага.",
+    "en": "Ehehe... yeah.",
+    "ids": [
+      "016c003b:940"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "でも、ファッション雑誌のモデルの人たち、\r\nロングの人が多いからなぁ……\r\nさーやも、マネして伸ばそうかな。",
+    "ru": "Но в модных журналах у большинства моделей длинные волосы… Может, тоже отращу.",
+    "en": "All the models in the big fashion magazines have super long hair, though... I should try to grow mine out, too.",
+    "ids": [
+      "016c003b:952"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "胸……だな。",
+    "ru": "Ну… грудь.",
+    "en": "Well... your chest.",
+    "ids": [
+      "016c003b:964"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "恥ずかしいよ……\r\nさーや、自信ないし……",
+    "ru": "Мне неловко… Я не уверена в себе…",
+    "en": "Man, I'm so embarrassed... I mean, I don't think my boobs look all that nice...",
+    "ids": [
+      "016c003b:1000"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "そうなのか？",
+    "ru": "Правда?",
+    "en": "They do, though.",
+    "ids": [
+      "016c003b:1012"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "うぅぅぅぅ……\r\nしにむかつくぅ……",
+    "ru": "У-у… Бесишь…",
+    "en": "Mnnn... You're making me mad...",
+    "ids": [
+      "016c003b:1024"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "もーっ!!\r\nどこ見てんの？",
+    "ru": "Эй! Куда смотришь?",
+    "en": "Heeeey! What're you looking at, huh?",
+    "ids": [
+      "016c003b:1036"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "あ、いや……",
+    "ru": "А, нет…",
+    "en": "Um, uh...",
+    "ids": [
+      "016c003b:1048"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "桐生さん……\r\nさーやのこと、キライなの？",
+    "ru": "Кирю-сан… Я тебе не нравлюсь?",
+    "en": "Kiryu-san... Are you trying to be mean to me?",
+    "ids": [
+      "016c003b:1060"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "いや、そうじゃ……",
+    "ru": "Нет, не в этом дело…",
+    "en": "No, that's not it.",
+    "ids": [
+      "016c003b:1072"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "さーやは桐生さんのこと好きなのに……\r\nもう、いいよ……",
+    "ru": "А ты мне нравишься, Кирю-сан…\r\nНу и ладно…",
+    "en": "I really liked you, Kiryu-san... Maybe I should just give up on you, though...",
+    "ids": [
+      "016c003b:1084"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "（本当に楽しそうだな……）",
+    "ru": "(Она выглядит счастливой…)",
+    "en": "(She looks like she's having a good time...)",
+    "ids": [
+      "016c003b:1096"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "（シルバーアクセか……）",
+    "ru": "(Серебряное украшение…)",
+    "en": "(A silver accessory, huh...)",
+    "ids": [
+      "016c003b:1108",
+      "016c003b:1168"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "（指輪……か？）",
+    "ru": "(Кольцо…?)",
+    "en": "(Her ring?)",
+    "ids": [
+      "016c003b:1120"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "（脚につけているのか？）",
+    "ru": "(Что-то на ногах?)",
+    "en": "(Is it on her legs?)",
+    "ids": [
+      "016c003b:1132"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "（この髪飾りか？）",
+    "ru": "(Украшение для волос?)",
+    "en": "(Maybe it's in her hair?)",
+    "ids": [
+      "016c003b:1144"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "（ネックレス……か）",
+    "ru": "(Ожерелье…?)",
+    "en": "(Is it her necklace?)",
+    "ids": [
+      "016c003b:1156"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "本当にシルバーアクセが好きなんだな。\r\nいい目をしてるぞ。",
+    "ru": "Ты и правда любишь серебряные украшения.\r\nГлаза сияют.",
+    "en": "You sure do love silver. You've got good taste, too.",
+    "ids": [
+      "016c003b:1180"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "えへへへへ……\r\nさーや、すぐに顔に出ちゃうから<Color:7>⑮⑮<Color:Default>",
+    "ru": "Хи-хи… Всё на лице написано, да? <Color:7>⑮⑮<Color:Default>",
+    "en": "Ehehe... I bet it was obvious. It was written all over my face, wasn't it? <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c003b:1192"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "そうだな。",
+    "ru": "Ага.",
+    "en": "Yeah, it was.",
+    "ids": [
+      "016c003b:1204"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "買ったのはね……\r\nこのネックレス。\r\n一目見てコレだっ!!　ってきたんさ。",
+    "ru": "Я купила… вот это ожерелье! Как только увидела, поняла: моё!",
+    "en": "The accessory I bought was... this necklace! The second I saw it in the store, I was like, \"I've gotta buy it!\"",
+    "ids": [
+      "016c003b:1216",
+      "016c003b:1288",
+      "016c003b:1336",
+      "016c003b:1504"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "もう、さーやの宝物<Color:7>⑮<Color:Default>\r\nずっと大切にするんだー<Color:7>⑮⑮<Color:Default>",
+    "ru": "Теперь это моё сокровище. <Color:7>⑮<Color:Default>\r\nБуду беречь его. <Color:7>⑮⑮<Color:Default>",
+    "en": "It's the perfect accessory. <Color:7>⑮<Color:Default> I'm gonna hold onto it forever. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c003b:1228",
+      "016c003b:1300",
+      "016c003b:1468",
+      "016c003b:1516",
+      "016c003b:1636"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "本当にシルバーアクセが好きなんだな。\r\nお前の話を聞いていたら、こっちも楽しくなるな。",
+    "ru": "Ты и правда любишь серебряные украшения. Даже слушать тебя приятно.",
+    "en": "You sure do love silver. I'm getting excited just listening to you talk about it.",
+    "ids": [
+      "016c003b:1240"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "だって、ホントにうれしかったんだもん。\r\n一番に桐生さんに話したくて、\r\nずっとウズウズしてたんだ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Я так рада была купить его! Хотелось первым делом рассказать тебе, Кирю-сан! <Color:7>⑮⑮<Color:Default>",
+    "en": "Well, I was super happy about being able to buy it! Plus, I was sooo excited for you to be the first to hear about it! <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c003b:1252"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "うれしいことって、\r\n好きな人に話したいでしょ？",
+    "ru": "О приятном хочется рассказать человеку, который тебе нравится, правда?",
+    "en": "Besides, don't you wanna talk about the things you love with the person you're into?",
+    "ids": [
+      "016c003b:1264"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "ああ、確かにな。",
+    "ru": "Да, верно.",
+    "en": "Yeah, that's true.",
+    "ids": [
+      "016c003b:1276"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "指輪でも買ったのか？",
+    "ru": "Купила кольцо?",
+    "en": "Did you buy a ring?",
+    "ids": [
+      "016c003b:1312"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "ちゃんと見て。\r\n今日、指輪してないでしょ！\r\nもぅ……桐生さん、適当なんだから。",
+    "ru": "Смотри внимательно. Сегодня у меня нет колец! Ну, Кирю-сан, такой невнимательный.",
+    "en": "What? Look at my hands, I'm not even wearing any rings today! C'mon, Kiryu-san... I thought you cared more about me than that.",
+    "ids": [
+      "016c003b:1324"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "ネックレスか……",
+    "ru": "А, ожерелье…",
+    "en": "Oh, it was your necklace...",
+    "ids": [
+      "016c003b:1348"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "指輪は……\r\n好きな人にプレゼントしてもらうさ。",
+    "ru": "А кольцо… Хочу получить\nв подарок от любимого человека.",
+    "en": "I do like rings, though... But I'd rather get one as a present from the guy I like.",
+    "ids": [
+      "016c003b:1360"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "好きな人……か。",
+    "ru": "От любимого человека…",
+    "en": "You want a guy to give you a ring, huh?",
+    "ids": [
+      "016c003b:1372"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "桐生さんがプレゼントしてくれたら\r\nさーや、うれしいんだけどなぁ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Я бы так обрадовалась, если бы ты подарил\r\nмне кольцо, Кирю-сан… <Color:7>⑮⑮<Color:Default>",
+    "en": "Y'know, I'd be over the moon if you bought me a ring,\r\nKiryu-san... <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c003b:1384"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "脚になにかアクセサリーをつけてるのか？",
+    "ru": "Украшение где-то на ногах?",
+    "en": "Are you wearing it on your legs somewhere?",
+    "ids": [
+      "016c003b:1396"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "あー、はずれ。\r\nアンクレットとか、トゥリングとかも\r\n欲しかったんだけど……",
+    "ru": "Не угадал. Я хотела ещё браслет на щиколотку и кольца для пальцев ног, но…",
+    "en": "Nope. There are definitely some anklets and toe rings I wanna buy, though...",
+    "ids": [
+      "016c003b:1408"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "トゥリング？",
+    "ru": "Кольца для пальцев ног?",
+    "en": "Toe rings? They make those?",
+    "ids": [
+      "016c003b:1420"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "足の指につける指輪さ。\r\n知らなかった？",
+    "ru": "Ну да, надеваются на пальцы ног. Не знал?",
+    "en": "Uh, yeah? They're just like rings, but you wear them on your toes. You've really never heard of them?",
+    "ids": [
+      "016c003b:1432"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "そんなものがあるのか……",
+    "ru": "Вот такие бывают…",
+    "en": "No, never...",
+    "ids": [
+      "016c003b:1444"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "それでね、買ったのは……\r\nこのネックレス。\r\n一目見てコレだっ!!　ってきたんさ。",
+    "ru": "А купила я… это ожерелье! С первого взгляда поняла, что моё!",
+    "en": "Anyway, the accessory I bought was... this necklace! The second I saw it in the store, I was like, \"I've gotta buy it!\"",
+    "ids": [
+      "016c003b:1456"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "その髪飾りか？",
+    "ru": "Вот это украшение в волосах?",
+    "en": "Are you wearing it in your hair?",
+    "ids": [
+      "016c003b:1480"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "あー、はずれ。\r\nこれ、シルバーじゃないし。",
+    "ru": "Не угадал. Это даже не серебро.",
+    "en": "Nope, that's not it. This isn't even silver.",
+    "ids": [
+      "016c003b:1492"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "このネックレスか？",
+    "ru": "Это ожерелье?",
+    "en": "Is it your necklace?",
+    "ids": [
+      "016c003b:1528"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "そう！\r\nやっぱり桐生さん、\r\nさーやのこと、わかってるぅ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Да! Ты и правда хорошо\nменя знаешь, Кирю-сан! <Color:7>⑮⑮<Color:Default>",
+    "en": "Yup! I knew you'd get it. You know sooo much about me,\r\nafter all! <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c003b:1540"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "まぁな。",
+    "ru": "Ну да.",
+    "en": "I guess, heh.",
+    "ids": [
+      "016c003b:1552"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "どうかな？\r\nさーやに似合ってるかな？",
+    "ru": "Как думаешь? Мне идёт?",
+    "en": "Well, what do you think? Does it look good?",
+    "ids": [
+      "016c003b:1564"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "あぁ、よく似合ってるぞ。",
+    "ru": "Да. Очень идёт.",
+    "en": "Yeah. It's really pretty.",
+    "ids": [
+      "016c003b:1576"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "えへへへへへ……\r\n思い切って買ってよかったぁ<Color:7>⑮⑮<Color:Default>\r\n一生の宝物にしよっ<Color:7>⑮<Color:Default>",
+    "ru": "Хи-хи… Хорошо, что решилась купить! <Color:7>⑮⑮<Color:Default> Буду беречь всю жизнь. <Color:7>⑮<Color:Default>",
+    "en": "Ehehe... I'm so glad I was able to buy it! <Color:7>⑮⑮<Color:Default> I'm gonna treasure it forever. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c003b:1588"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "すまん。\r\nなにを買ったんだ？",
+    "ru": "Извини, что ты купила?",
+    "en": "Sorry... What did you buy?",
+    "ids": [
+      "016c003b:1600"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "しょうがないなぁ。\r\nさーやが買ったのはねぇ……",
+    "ru": "Ну что с тобой делать. Я купила…",
+    "en": "Oh, all riiiiight. I'll tell you.",
+    "ids": [
+      "016c003b:1612"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "このネックレス。\r\n一目見てコレだっ!!　ってきたんさ。",
+    "ru": "Вот это ожерелье! Как\nувидела, сразу поняла: моё!",
+    "en": "It's this necklace! The second I saw it in the store, I was like, \"I've gotta buy it!\"",
+    "ids": [
+      "016c003b:1624"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "泰平通りのジェラテリア神室、\r\nサラリーマンに人気らしいぞ。",
+    "ru": "Говорят, джелатерия «Камуро» на бульваре Тайхэй популярна среди офисных работников.",
+    "en": "Did you know Gelateria Kamuro over on Taihei Boulevard is often packed with businessmen?",
+    "ids": [
+      "016c01f5:396"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "へぇ……男の人でも、\r\nジェラートって食べるんだね。",
+    "ru": "О… Значит, мужчины тоже любят джелато.",
+    "en": "Oh. Guess there's nothing wrong with guys liking gelato.",
+    "ids": [
+      "016c01f5:408"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "俺も何回か食べたことがあるしな。",
+    "ru": "Я и сам несколько раз ел там.",
+    "en": "Even I've gone there to eat a few times.",
+    "ids": [
+      "016c01f5:420"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "桐生さんがジェラート!?\r\nマジで？",
+    "ru": "Кирю-сан ест джелато?! Правда?",
+    "en": "There's no way you eat gelato! Really!?",
+    "ids": [
+      "016c01f5:432"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "想像できない……\r\n桐生さんが女子高生にまじって、\r\nジェラート食べるなんて。",
+    "ru": "Не могу представить, как ты ешь\nджелато среди старшеклассниц.",
+    "en": "Imagine seeing you there, standing in line, surrounded by girls half your age... not to mention your height.",
+    "ids": [
+      "016c01f5:444"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "そうか？",
+    "ru": "А что такого?",
+    "en": "What's wrong with that?",
+    "ids": [
+      "016c01f5:456"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "でも、桐生さんが食べるぐらいだから、\r\n男の人も本当は食べたいんだろうなぁ……",
+    "ru": "Если даже Кирю-сан ест, наверное, и другие мужчины на самом деле хотят.",
+    "en": "Nothing, I guess. Maybe seeing you eat gelato would help other guys to loosen up and try it for themselves.",
+    "ids": [
+      "016c01f5:468"
+    ]
+  },
+  {
+    "i": 278,
+    "ja": "今度、お店の男の子つれて、\r\n行ってみようかな。",
+    "ru": "Может, в следующий раз возьму кого-нибудь из парней из клуба и схожу.",
+    "en": "I should go there with one of the guys from the club sometime.",
+    "ids": [
+      "016c01f5:480"
+    ]
+  },
+  {
+    "i": 279,
+    "ja": "昭和通りにある寿司吟に、\r\n俳優の下坂ノボルがお忍びで来てたらしいぞ。",
+    "ru": "Говорят, в «Суси Гин» на улице Сёва инкогнито приходил актёр Нобору Кударидзака.",
+    "en": "I heard there's a famous actor who goes to eat at Sushi Gin undercover. Noboru Kudarizaka, was it?",
+    "ids": [
+      "016c01f5:492"
+    ]
+  },
+  {
+    "i": 280,
+    "ja": "へぇ……そうなんだ。",
+    "ru": "А, вот как.",
+    "en": "Oh... Okay.",
+    "ids": [
+      "016c01f5:504"
+    ]
+  },
+  {
+    "i": 281,
+    "ja": "おい……それだけか？",
+    "ru": "Эй… И всё?",
+    "en": "That's all?",
+    "ids": [
+      "016c01f5:516"
+    ]
+  },
+  {
+    "i": 282,
+    "ja": "下坂ノボル、好きじゃないし、\r\nアタシ、寿司ダメだから。",
+    "ru": "Не люблю Нобору Кударидзаку, да и суши не ем.",
+    "en": "I'm honestly not a big fan of Noboru Kudarizaka, and besides, I can't eat sushi.",
+    "ids": [
+      "016c01f5:528"
+    ]
+  },
+  {
+    "i": 283,
+    "ja": "生魚がダメ。\r\n食べられない。",
+    "ru": "Сырую рыбу терпеть не могу. Не могу есть.",
+    "en": "It's the raw fish. I just can't wrap my taste buds around it.",
+    "ids": [
+      "016c01f5:540"
+    ]
+  },
+  {
+    "i": 284,
+    "ja": "そうか。",
+    "ru": "Понятно.",
+    "en": "I see.",
+    "ids": [
+      "016c01f5:552"
+    ]
+  },
+  {
+    "i": 285,
+    "ja": "せっかく教えてくれたのに、ごめんね。\r\nほかに面白い話があったら教えてね。",
+    "ru": "Извини, ты так старался рассказать. Если будет что-нибудь интересное, расскажи.",
+    "en": "Sorry. I know you were just trying to tell me something interesting. I'm all ears for something else, though.",
+    "ids": [
+      "016c01f5:564"
+    ]
+  },
+  {
+    "i": 286,
+    "ja": "七福通りの韓来って焼肉屋のキムチ、\r\n本場の韓国の唐辛子で作ってるらしいぞ。\r\nなんとかシンのおかげで、身体にいいらしいな。",
+    "ru": "Кимчи в «Канрае» на улице Ситифуку делают\r\nиз настоящего корейского перца.\r\nКакой-то там «цин» полезен для здоровья.",
+    "en": "I heard that the kimchi over at Kanrai is made with real peppers from Korea. Apparently it's really good for you, due to the... something-cin.",
+    "ids": [
+      "016c01f5:576"
+    ]
+  },
+  {
+    "i": 287,
+    "ja": "カプサイシン。\r\n唐辛子の成分でしょ？\r\nダイエットにもいいって聞いたことある。",
+    "ru": "Капсаицин. Вещество в остром перце, да? Слышала, помогает и при диете.",
+    "en": "It's capsaicin. The stuff in the peppers, right? I heard it's pretty good for dieting too.",
+    "ids": [
+      "016c01f5:588"
+    ]
+  },
+  {
+    "i": 288,
+    "ja": "あぁ、それだ。",
+    "ru": "Да, точно.",
+    "en": "Yeah, that's it.",
+    "ids": [
+      "016c01f5:600"
+    ]
+  },
+  {
+    "i": 289,
+    "ja": "身体にもいいかもしれないけど、\r\n韓来のキムチ、本当においしいんだよね。\r\nご飯がチョーすすむし。",
+    "ru": "Может, и полезно, но кимчи в «Канрай» очень вкусное. С рисом так хорошо идёт!",
+    "en": "The kimchi over at Kanrai is probably one of the few foods that tastes good and is good for you. Makes me want rice with it.",
+    "ids": [
+      "016c01f5:612"
+    ]
+  },
+  {
+    "i": 290,
+    "ja": "匂いがなければ、最高なんだけどなぁ……\r\nさすがに焼肉とキムチを食べてから、\r\nお店ってわけにいかないし<Color:7>⑮⑮<Color:Default>",
+    "ru": "Если бы не запах, вообще было бы идеально. После якинику и кимчи в клуб не пойдёшь. <Color:7>⑮<Color:Default>",
+    "en": "It'd be even better if it didn't stink up the place... That goes for both yakiniku and kimchi. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f5:624"
+    ]
+  },
+  {
+    "i": 291,
+    "ja": "ふふふ……そうだな。",
+    "ru": "Хе-хе… Это точно.",
+    "en": "Heh. You're right about that.",
+    "ids": [
+      "016c01f5:636"
+    ]
+  },
+  {
+    "i": 292,
+    "ja": "ピンク通りにある九州一番星、\r\nあそこのラーメン、コラーゲンたっぷりらしいぞ。",
+    "ru": "В рамене из «Кюсю № 1» на Пинк-стрит,\r\nговорят, полно коллагена.",
+    "en": "I heard the ramen over at Kyushu No. 1 Star has a lot of collagen.",
+    "ids": [
+      "016c01f5:648"
+    ]
+  },
+  {
+    "i": 293,
+    "ja": "九州一番星って、あのラーメン屋？",
+    "ru": "Там?",
+    "en": "Really?",
+    "ids": [
+      "016c01f5:660"
+    ]
+  },
+  {
+    "i": 294,
+    "ja": "前の大将が帰ってきて、\r\n本格的な九州豚骨ラーメンになったんだ。",
+    "ru": "Прежний хозяин вернулся. Теперь там готовят\r\nнастоящий кюсюский рамен тонкоцу.",
+    "en": "Yeah. Ever since the previous owner came back, they started making authentic tonkotsu ramen, the Kyushu way.",
+    "ids": [
+      "016c01f5:672"
+    ]
+  },
+  {
+    "i": 295,
+    "ja": "大将が言うには、骨がくずれるまで\r\n豚骨を煮込んでるから、コラーゲンがすごいらしい。",
+    "ru": "По словам хозяина, свиные кости\nварят, пока они не развалятся.\nВот и получается много коллагена.",
+    "en": "From what the owner says, they boil the pork bone in broth until it breaks down into an immense mass of collagen, which is apparently very good for you.",
+    "ids": [
+      "016c01f5:684"
+    ]
+  },
+  {
+    "i": 296,
+    "ja": "へぇ……\r\n今度、食べに行ってみようかな。",
+    "ru": "Ого… Надо сходить попробовать.",
+    "en": "Wow... Guess I'll try that out sometime.",
+    "ids": [
+      "016c01f5:696"
+    ]
+  },
+  {
+    "i": 297,
+    "ja": "吉田バッティングセンター、知ってるか？",
+    "ru": "Знаешь бейсбольный центр «Ёсида»?",
+    "en": "You know about the Yoshida Batting Center?",
+    "ids": [
+      "016c01f5:708"
+    ]
+  },
+  {
+    "i": 298,
+    "ja": "うん、知ってる。\r\nたまに打ちに行くよ。",
+    "ru": "Ага. Иногда хожу отбивать мячи.",
+    "en": "Oh, yeah. I go practice my swing there from time to time.",
+    "ids": [
+      "016c01f5:720"
+    ]
+  },
+  {
+    "i": 299,
+    "ja": "あそこ、プロ野球選手が来るらしいぞ。",
+    "ru": "Говорят, туда заходят\nпрофессиональные бейсболисты.",
+    "en": "Ever run into a professional baseball player? Because apparently they'll show up from time to time.",
+    "ids": [
+      "016c01f5:732"
+    ]
+  },
+  {
+    "i": 300,
+    "ja": "え？\r\nそうなんだ。",
+    "ru": "Правда? Вот как.",
+    "en": "Really? Here, in Kamurocho? Of all places...",
+    "ids": [
+      "016c01f5:744"
+    ]
+  },
+  {
+    "i": 301,
+    "ja": "あぁ、スゴイ得点を取ったらしい。",
+    "ru": "Да, говорят, набирают невероятные очки.",
+    "en": "Yeah. They put out some amazing scores, too.",
+    "ids": [
+      "016c01f5:756"
+    ]
+  },
+  {
+    "i": 302,
+    "ja": "へぇ、そうなんだ。\r\n会ったら、営業しとこうかな？",
+    "ru": "Ого! Если встречу, может, приглашу в клуб.",
+    "en": "Wow. Maybe I'll try to strike up a conversation with one. Networking, you know? You can never do it enough.",
+    "ids": [
+      "016c01f5:768"
+    ]
+  },
+  {
+    "i": 303,
+    "ja": "中道通りのアルプスって喫茶店で、\r\n抹茶フェアをやってるの知ってるか？",
+    "ru": "Маття в «Альпс» на Накамити. Знаешь?",
+    "en": "Have you heard about the Matcha Fair over at Café Alps?",
+    "ids": [
+      "016c01f5:780"
+    ]
+  },
+  {
+    "i": 304,
+    "ja": "え、知らない。\r\nなにそれ？",
+    "ru": "Нет, не слышала. А что такое?",
+    "en": "No, I haven't, actually. What's that all about?",
+    "ids": [
+      "016c01f5:792"
+    ]
+  },
+  {
+    "i": 305,
+    "ja": "抹茶パフェとか、抹茶スイーツってのか？\r\nやってるらしいぞ。",
+    "ru": "Там предлагают десерты с маття, вроде парфе.",
+    "en": "It's something where they feature matcha-flavored desserts, like parfaits and such.",
+    "ids": [
+      "016c01f5:804"
+    ]
+  },
+  {
+    "i": 306,
+    "ja": "へぇ……そうなんだ。\r\nあそこの喫茶店、行かないから知らなかった。",
+    "ru": "Ого… Я в ту кофейню не хожу, не знала.",
+    "en": "Wow... That sounds delicious. I never go there, so that's definitely news to me.",
+    "ids": [
+      "016c01f5:816"
+    ]
+  },
+  {
+    "i": 307,
+    "ja": "スマイルバーガーの角煮バーガー、\r\n食ったことあるか？",
+    "ru": "Пробовала бургер с тушёной\nсвининой в «Смайл Бургере»?",
+    "en": "Have you eaten the braised pork burger over at Smile Burger?",
+    "ids": [
+      "016c01f5:828"
+    ]
+  },
+  {
+    "i": 308,
+    "ja": "角煮バーガー？\r\nそれ、邪道じゃない？",
+    "ru": "Бургер с какуни? Какое-то извращение.",
+    "en": "Braised pork? And that's supposed to be a burger? Sounds weird.",
+    "ids": [
+      "016c01f5:840"
+    ]
+  },
+  {
+    "i": 309,
+    "ja": "アイドルのブログに書かれてから、\r\n大人気らしいぞ。",
+    "ru": "Говорят, стал очень популярен после записи\r\nв блоге одной певицы.",
+    "en": "Apparently it got popular because some idol blogged about it.",
+    "ids": [
+      "016c01f5:852"
+    ]
+  },
+  {
+    "i": 310,
+    "ja": "へぇ……\r\nブログから人気が出たんだ。",
+    "ru": "Ого… Так вот откуда популярность.",
+    "en": "Huh. I guess a blog would have that kind of impact, granted enough people read it.",
+    "ids": [
+      "016c01f5:864"
+    ]
+  },
+  {
+    "i": 311,
+    "ja": "実はね、アタシもブログ書いてるんだ♪",
+    "ru": "Я, кстати, тоже веду блог. ♪",
+    "en": "I have a blog of my own, so I would know. ♪",
+    "ids": [
+      "016c01f5:876"
+    ]
+  },
+  {
+    "i": 312,
+    "ja": "お前もか？",
+    "ru": "Ты тоже?",
+    "en": "You too?",
+    "ids": [
+      "016c01f5:888"
+    ]
+  },
+  {
+    "i": 313,
+    "ja": "うん<Color:7>⑮<Color:Default>\r\n今度、アタシのブログ、見に来てよ<Color:7>⑮⑮<Color:Default>",
+    "ru": "Ага. <Color:7>⑮<Color:Default> Загляни как-нибудь в мой блог. <Color:7>⑮⑮<Color:Default>",
+    "en": "Yep. <Color:7>⑮<Color:Default> You should check it out sometime. Maybe even link it your friends. <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f5:900"
+    ]
+  },
+  {
+    "i": 314,
+    "ja": "昭和通りのブランドショップのル・マルシェ、\r\nバッグとかの予約ができるらしいぞ。",
+    "ru": "В бутике «Ле Марше» на улице Сёва, говорят, можно заказать нужную сумку.",
+    "en": "If you like shopping, you should check out Le Marche. I heard you can order whatever bag you want there.",
+    "ids": [
+      "016c01f5:912"
+    ]
+  },
+  {
+    "i": 315,
+    "ja": "え!?　ホント？",
+    "ru": "Что?! Правда?",
+    "en": "What!? Really?",
+    "ids": [
+      "016c01f5:924"
+    ]
+  },
+  {
+    "i": 316,
+    "ja": "２ヶ月ごとにヨーロッパに仕入れに行くから、\r\nそのタイミングで店主に注文しておけば、\r\n買い付けてきてくれるらしいぞ。",
+    "ru": "Каждые два месяца они ездят в Европу за товаром. Если заранее заказать у хозяина, он сможет привезти.",
+    "en": "Yeah, they go over to Europe every two months to stock up on new bags. So if you make an order with the owner before then, he'll probably be able to get it for you.",
+    "ids": [
+      "016c01f5:936"
+    ]
+  },
+  {
+    "i": 317,
+    "ja": "マジで!?\r\nいいこと聞いた。\r\n欲しいバッグがあったんだ。",
+    "ru": "Серьёзно?! Вот это новость!\nЯ давно хочу одну сумку…",
+    "en": "Get out! That is way too amazing! You see, there's this bag I've been wanting for practically forever...",
+    "ids": [
+      "016c01f5:948"
+    ]
+  },
+  {
+    "i": 318,
+    "ja": "日本には入ってきてないバッグでさ……\r\n半分、あきらめてたんだけど。",
+    "ru": "Её в Японию вообще не привозят.\nЯ уже почти смирилась.",
+    "en": "It's never been brought over to Japan, either. So I kinda gave up on it.",
+    "ids": [
+      "016c01f5:960"
+    ]
+  },
+  {
+    "i": 319,
+    "ja": "今度、ル・マルシェに行ったら、\r\n店主にお願いしとこ！",
+    "ru": "В следующий раз в «Ле Марше» попрошу хозяина!",
+    "en": "But now I can ask the owner about it next time I go! Good stuff, Kiryu-san!",
+    "ids": [
+      "016c01f5:972"
+    ]
+  },
+  {
+    "i": 320,
+    "ja": "「鍛高譚」のおいしい飲み方、知ってるか？\r\n紫蘇で作った焼酎なんだが……",
+    "ru": "Знаешь, как вкуснее пить «Тантакатан»? Это сётю из периллы…",
+    "en": "Ever heard of Tantakatan? It's a shochu made of perilla... a type of herb.",
+    "ids": [
+      "016c01f5:984"
+    ]
+  },
+  {
+    "i": 321,
+    "ja": "うん、知ってる。\r\n「たんたかたん」でしょ？",
+    "ru": "Ага, знаю. «Тантакатан», да?",
+    "en": "Of course. Who doesn't know Tantakatan?",
+    "ids": [
+      "016c01f5:996"
+    ]
+  },
+  {
+    "i": 322,
+    "ja": "ジュースで割って飲むのが、\r\nうまいらしいぞ。",
+    "ru": "Говорят, вкусно разбавлять соком.",
+    "en": "...Right. Well, apparently, it goes really good with juice.",
+    "ids": [
+      "016c01f5:1008"
+    ]
+  },
+  {
+    "i": 323,
+    "ja": "クランベリージュースで割ると、\r\nカクテルっぽくておいしいよね。",
+    "ru": "Да, если добавить клюквенный сок, получается вкусный коктейль.",
+    "en": "Oh, yeah. Add a little cranberry juice, and you have yourself a cocktail.",
+    "ids": [
+      "016c01f5:1020"
+    ]
+  },
+  {
+    "i": 324,
+    "ja": "ロックで飲んでも、すっきりしてるし。\r\n飲みやすくておいしいよね。",
+    "ru": "И со льдом мягкий, очень вкусно и легко пьётся.",
+    "en": "It's actually pretty smooth on the rocks, too... Guess there's no wrong way to drink it!",
+    "ids": [
+      "016c01f5:1032"
+    ]
+  },
+  {
+    "i": 325,
+    "ja": "泰平通りのジェラテリア神室、行ってみたか？",
+    "ru": "Сходила в джелатерию\n«Камуро» на бульваре Тайхэй?",
+    "en": "Did you end up going to Gelateria Kamuro?",
+    "ids": [
+      "016c01f5:1068"
+    ]
+  },
+  {
+    "i": 326,
+    "ja": "行った、行った。\r\n仕事帰りのサラリーマンがたくさんいて\r\nびっくりしたー♪",
+    "ru": "Сходила! Столько офисных работников после работы, я удивилась! ♪",
+    "en": "Oh, yeah, and guess what! There were a ton of businessmen there who must've just gotten off work! It was intense. ♪",
+    "ids": [
+      "016c01f5:1080"
+    ]
+  },
+  {
+    "i": 327,
+    "ja": "店にあるジェラート全種類買って帰って来て、\r\nお店でジェラートパーティやったんだ。",
+    "ru": "Купила джелато всех вкусов\nи устроила в клубе вечеринку.",
+    "en": "I ended up buying one of every flavor so we could have a gelato party here.",
+    "ids": [
+      "016c01f5:1092"
+    ]
+  },
+  {
+    "i": 328,
+    "ja": "ジェラートパーティ？",
+    "ru": "Вечеринку с джелато?",
+    "en": "A gelato party?",
+    "ids": [
+      "016c01f5:1104"
+    ]
+  },
+  {
+    "i": 329,
+    "ja": "うん。　ジェラート食べ放題。\r\nカフェモカのジェラートが美味しかったかな。",
+    "ru": "Да. Джелато сколько хочешь.\r\nМне больше всего понравился кофейный мокко.",
+    "en": "Yeah. You order a bunch of gelato and eat as much as you want. I personally like the caffè mocha.",
+    "ids": [
+      "016c01f5:1116"
+    ]
+  },
+  {
+    "i": 330,
+    "ja": "それで、冷却用についてたドライアイスに水かけて、\r\nスモークにしてみたり。\r\nマジ大盛り上がり<Color:7>⑮<Color:Default>",
+    "ru": "А ещё полили водой сухой лёд из упаковок, получился туман. Все развеселились! <Color:7>⑮<Color:Default>",
+    "en": "Oh yeah, there was some dry ice that came with the packaging, so we poured water over it and made a bunch of smoke. It was off the hook... kinda like a music video! <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f5:1128"
+    ]
+  },
+  {
+    "i": 331,
+    "ja": "そいつはよかったな。",
+    "ru": "Ну и хорошо.",
+    "en": "It's nice that you can do that on the job.",
+    "ids": [
+      "016c01f5:1140"
+    ]
+  },
+  {
+    "i": 332,
+    "ja": "お客さんたちも大喜びだったしさ。\r\n男の人たちも、たまに甘いもの食べたいんだね<Color:7>⑮⑮<Color:Default>",
+    "ru": "Клиенты тоже обрадовались. Мужчинам тоже иногда хочется сладенького. <Color:7>⑮<Color:Default>",
+    "en": "Oh for sure, the customers were totally digging it. Guess even guys want something sweet every now and then. <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f5:1152"
+    ]
+  },
+  {
+    "i": 333,
+    "ja": "昭和通りにある寿司吟の話だが……",
+    "ru": "Насчёт «Суси Гин» на улице Сёва…",
+    "en": "So, there's this famous actor who goes to Sushi Gin...",
+    "ids": [
+      "016c01f5:1164"
+    ]
+  },
+  {
+    "i": 334,
+    "ja": "それ、前に聞いた。\r\n下坂ノボルに興味ないし、\r\nアタシ、寿司ダメだって言った。",
+    "ru": "Ты уже рассказывал. Нобору Кударидзака мне неинтересен, и суши я не ем.",
+    "en": "Yeah, you told me before. I'm not into Noboru Kudarizaka, and I told you, I can't eat sushi.",
+    "ids": [
+      "016c01f5:1176"
+    ]
+  },
+  {
+    "i": 335,
+    "ja": "そ、そうだったな……",
+    "ru": "Да...",
+    "en": "Right...",
+    "ids": [
+      "016c01f5:1188"
+    ]
+  },
+  {
+    "i": 336,
+    "ja": "コレだ。\r\nアタシの話、全然聞いてない。",
+    "ru": "Вот так. Ты совсем меня не слушаешь.",
+    "en": "Hmph. Guess you weren't listening to me at all.",
+    "ids": [
+      "016c01f5:1200"
+    ]
+  },
+  {
+    "i": 337,
+    "ja": "……すまん。",
+    "ru": "Прости…",
+    "en": "Sorry...",
+    "ids": [
+      "016c01f5:1212"
+    ]
+  },
+  {
+    "i": 338,
+    "ja": "韓来のキムチ、食ったか？",
+    "ru": "Пробовала кимчи из «Канрай»?",
+    "en": "Did you get to try Kanrai's kimchi?",
+    "ids": [
+      "016c01f5:1224"
+    ]
+  },
+  {
+    "i": 339,
+    "ja": "うん、桐生さんの話を聞いたら、\r\nガマンできなくなって、\r\nお店の子連れて、行っちゃった。",
+    "ru": "Ага. После твоего рассказа не удержалась, сводила девочек из клуба.",
+    "en": "Yep, and after hearing you talk about it, it piqued my curiosity, so I took some of the girls there after work.",
+    "ids": [
+      "016c01f5:1236"
+    ]
+  },
+  {
+    "i": 340,
+    "ja": "キムチ、いっぱい頼んで食べてたら、\r\nお店の人に気に入られちゃって。",
+    "ru": "Заказали много кимчи, и мы\nпонравились сотрудникам.",
+    "en": "We ended up ordering a bunch of kimchi, and even made friends with the staff.",
+    "ids": [
+      "016c01f5:1248"
+    ]
+  },
+  {
+    "i": 341,
+    "ja": "おみやげにって、\r\nキムチをいっぱいもらっちゃった<Color:7>⑮⑮<Color:Default>",
+    "ru": "Они даже дали нам много кимчи с собой! <Color:7>⑮⑮<Color:Default>",
+    "en": "So they gave us a bunch of kimchi to take home. How thoughtful, right? <Color:7>⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f5:1260"
+    ]
+  },
+  {
+    "i": 342,
+    "ja": "桐生さんのおかげで、\r\n毎日、キムチ三昧ですよ～<Color:7>⑮⑮⑮<Color:Default>",
+    "ru": "Благодаря тебе теперь каждый день объедаюсь кимчи! <Color:7>⑮⑮⑮<Color:Default>",
+    "en": "Thanks to you, I'm gonna be kimchi'd out every day now! <Color:7>⑮⑮⑮<Color:Default>",
+    "ids": [
+      "016c01f5:1272"
+    ]
+  },
+  {
+    "i": 343,
+    "ja": "九州一番星、行ったか？",
+    "ru": "Сходила в «Кюсю № 1»?",
+    "en": "Have you gone to Kyushu No. 1 Star yet?",
+    "ids": [
+      "016c01f5:1284"
+    ]
+  },
+  {
+    "i": 344,
+    "ja": "行った。\r\nでも、あの匂い……ちょっと厳しい。\r\n２日ぐらい、髪に匂いついちゃってさ。",
+    "ru": "Сходила. Но запах там… слишком сильный. Два дня волосы им пахли.",
+    "en": "Yeah, and the smell there... I dunno, but don't you think it's a little too strong?  Like, the smell got stuck in my hair for two entire days.",
+    "ids": [
+      "016c01f5:1296"
+    ]
+  },
+  {
+    "i": 345,
+    "ja": "ペットのミレーとソランが、\r\nアタシの髪の匂い嗅ぎまくっちゃって……",
+    "ru": "Мои собаки Милэ и Соран\r\nвсё нюхали мои волосы…",
+    "en": "I could hardly keep the dogs from sniffing around my head at night...",
+    "ids": [
+      "016c01f5:1308"
+    ]
+  },
+  {
+    "i": 346,
+    "ja": "確かに、豚骨の匂いはキツイからな。",
+    "ru": "Да, запах тонкоцу довольно резкий.",
+    "en": "True, the smell of their tonkotsu is pretty strong. But so is the flavor.",
+    "ids": [
+      "016c01f5:1320"
+    ]
+  },
+  {
+    "i": 347,
+    "ja": "でも、食べた次の日、お肌がプルプルしてんの。\r\nコラーゲン、すごい<Color:7>⑮<Color:Default>",
+    "ru": "Но на следующий день кожа стала такая гладкая! Коллаген творит чудеса! <Color:7>⑮<Color:Default>",
+    "en": "Well, the day after I ate it, my skin got really smooth, so I guess it wasn't all bad. Collagen's amazing, isn't it? <Color:7>⑮<Color:Default>",
+    "ids": [
+      "016c01f5:1332"
+    ]
+  },
+  {
+    "i": 348,
+    "ja": "吉田バッティングセンター、行ったか？",
+    "ru": "Сходила в бейсбольный центр «Ёсида»?",
+    "en": "Have you been to the Yoshida Batting Center?",
+    "ids": [
+      "016c01f5:1344"
+    ]
+  },
+  {
+    "i": 349,
+    "ja": "うん、行った。\r\n行ったけど……野球選手、来てなかった。",
+    "ru": "Ага. Сходила, но бейсболистов там не было.",
+    "en": "Yeah, I went, but... none of the pros showed up.",
+    "ids": [
+      "016c01f5:1356"
+    ]
+  },
+  {
+    "i": 350,
+    "ja": "会ったら、勝負を挑んでやろうと思ってたのに。\r\nマジで残念。",
+    "ru": "Я хотела вызвать одного на поединок. Так жаль.",
+    "en": "I wanted to challenge them, too... Now I'm super disappointed.",
+    "ids": [
+      "016c01f5:1368"
+    ]
+  },
+  {
+    "i": 351,
+    "ja": "ははははは……\r\nそりゃ、めったに会えないだろう。",
+    "ru": "Ха-ха-ха… Их редко встретишь.",
+    "en": "Well, I doubt you'd run into one right off the bat... Heh.",
+    "ids": [
+      "016c01f5:1380"
+    ]
+  },
+  {
+    "i": 352,
+    "ja": "アルプスの抹茶フェア、知ってるか？",
+    "ru": "Знаешь про акцию маття в кафе «Альпс»?",
+    "en": "Have I told you about the Matcha Fair over at Café Alps?",
+    "ids": [
+      "016c01f5:1392"
+    ]
+  },
+  {
+    "i": 353,
+    "ja": "聞いた、それ。\r\nでも、中道通りは行かないからなぁ……",
+    "ru": "Я слышала. Но на улицу Накамити особо не хожу…",
+    "en": "Yeah, you have. But I don't go to Nakamichi Street that much...",
+    "ids": [
+      "016c01f5:1404"
+    ]
+  },
+  {
+    "i": 354,
+    "ja": "そうか……",
+    "ru": "Понятно…",
+    "en": "I see...",
+    "ids": [
+      "016c01f5:1416"
+    ]
+  },
+  {
+    "i": 355,
+    "ja": "角煮バーガー、食ったか？",
+    "ru": "Пробовала бургер с какуни?",
+    "en": "Have you tried that pork burger yet?",
+    "ids": [
+      "016c01f5:1428"
+    ]
+  },
+  {
+    "i": 356,
+    "ja": "ううん、まだ。\r\nなんだか邪道っぽくない？",
+    "ru": "Нет. Какое-то извращение, нет?",
+    "en": "Nope, not yet. But doesn't that sound kinda wrong to you?",
+    "ids": [
+      "016c01f5:1440"
+    ]
+  },
+  {
+    "i": 357,
+    "ja": "食べず嫌いかもしれないけど……\r\nちょっと苦手かも。",
+    "ru": "Может, зря не пробую, но… думаю, это не моё.",
+    "en": "Maybe I'm just hating on it without actually trying it, but still. It's probably not my thing.",
+    "ids": [
+      "016c01f5:1452"
+    ]
+  },
+  {
+    "i": 358,
+    "ja": "ル・マルシェで予約できたのか？",
+    "ru": "Получилось заказать в «Ле Марше»?",
+    "en": "Did you get to reserve anything at Le Marche?",
+    "ids": [
+      "016c01f5:1464"
+    ]
+  },
+  {
+    "i": 359,
+    "ja": "できた。\r\n来月、買い付けに行くとき、\r\n探してきてくれるって。",
+    "ru": "Да! В следующем месяце, когда поедут за товаром, обещали поискать.",
+    "en": "I did! Next month when they go off to buy stuff, they said they're gonna look for it.",
+    "ids": [
+      "016c01f5:1476"
+    ]
+  },
+  {
+    "i": 360,
+    "ja": "マジうれしい。\r\nあのバッグ、やっと手に入るよ。",
+    "ru": "Так рада! Наконец получу ту самую сумку.",
+    "en": "Oooh, I can't wait! Now I can finally get that bag I've been agonizing over...",
+    "ids": [
+      "016c01f5:1488"
+    ]
+  },
+  {
+    "i": 361,
+    "ja": "桐生さんには感謝してる。\r\n今度、お礼するね<Color:7>⑮<Color:Default>",
+    "ru": "Очень тебе благодарна, Кирю-сан!\n<Color:7>⑮<Color:Default> Отблагодарю как-нибудь!",
+    "en": "You have no idea how much this means to me, Kiryu-san! <Color:7>⑮<Color:Default> I promise I'll find some way to repay you!",
+    "ids": [
+      "016c01f5:1500"
+    ]
+  },
+  {
+    "i": 362,
+    "ja": "「鍛高譚」飲んだか？\r\n紫蘇で作った焼酎なんだが……\r\nクランベリージュースで割るのがいいんだ。",
+    "ru": "Пробовала «Тантакатан»? Это сётю из периллы. Вкусно разбавлять клюквенным соком.",
+    "en": "Have you ever tried Tantakatan with cranberry juice? It's pretty good that way. Or you can just drink it straight.",
+    "ids": [
+      "016c01f5:1512"
+    ]
+  },
+  {
+    "i": 363,
+    "ja": "それ、アタシが言ったこと。\r\nもう忘れたの？",
+    "ru": "Это я тебе сама сказала. Уже забыл?",
+    "en": "That... is almost word for word something I already told you. Did you forget?",
+    "ids": [
+      "016c01f5:1524"
+    ]
+  },
+  {
+    "i": 364,
+    "ja": "いや……",
+    "ru": "Ну…",
+    "en": "Oh. Well...",
+    "ids": [
+      "016c01f5:1536"
+    ]
+  },
+  {
+    "i": 365,
+    "ja": "しょうがないなぁ……\r\n罰として、今日はたくさん飲んでいってね。",
+    "ru": "Что же с тобой делать… В наказание сегодня закажи много напитков.",
+    "en": "You're a mess, Kiryu-san. As punishment, you have to order a ton of drinks today.",
+    "ids": [
+      "016c01f5:1548"
+    ]
+  }
+]

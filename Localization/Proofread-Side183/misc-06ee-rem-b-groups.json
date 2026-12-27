@@ -1,0 +1,340 @@
+[
+  {
+    "i": 0,
+    "ja": "（コインロッカーの鍵の様に見えるが……\r\n　もう少し近づいてみるか……）",
+    "ru": "(Похоже на ключ от камеры хранения…\r\nПодойду поближе)",
+    "en": "(Is that a locker key? Might be worth taking a closer look.)",
+    "ids": [
+      "06ee03eb:156",
+      "06ee03ed:156",
+      "06ee03ef:156",
+      "06ee03f1:156",
+      "06ee03f2:156",
+      "06ee03f4:156",
+      "06ee03f5:156",
+      "06ee03f6:156",
+      "06ee03f9:156",
+      "06ee03fa:156",
+      "06ee03fb:156",
+      "06ee03fc:156",
+      "06ee03fd:156",
+      "06ee03fe:156"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "（何か光っているな……\r\n　近づいてみるか……）",
+    "ru": "(Там что-то блестит… Подойду поближе)",
+    "en": "(Huh, there's something shiny over there. Might be worth\r\ntaking a closer look.)",
+    "ids": [
+      "06ee03eb:180",
+      "06ee03ed:180",
+      "06ee03ef:180",
+      "06ee03f1:180",
+      "06ee03f2:180",
+      "06ee03f4:180",
+      "06ee03f5:180",
+      "06ee03f6:180",
+      "06ee03f9:180",
+      "06ee03fa:180",
+      "06ee03fb:180",
+      "06ee03fc:180",
+      "06ee03fd:180",
+      "06ee03fe:180"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "（何かあるようだ…。）",
+    "ru": "(Что это?)",
+    "en": "(What's this?)",
+    "ids": [
+      "06ee03eb:216",
+      "06ee03f2:216",
+      "06ee03f4:216",
+      "06ee03f6:216",
+      "06ee03f9:216"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【２９番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 29 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 29<Color:Default>.",
+    "ids": [
+      "06ee03eb:228",
+      "06ee03eb:264"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "（何かあるようだ……）",
+    "ru": "(Что это?)",
+    "en": "(What's this?)",
+    "ids": [
+      "06ee03eb:252",
+      "06ee03ec:116",
+      "06ee03ed:216",
+      "06ee03ef:216",
+      "06ee03f1:216",
+      "06ee03f2:252",
+      "06ee03f3:116",
+      "06ee03f4:252",
+      "06ee03f5:216",
+      "06ee03f6:252",
+      "06ee03f7:60",
+      "06ee03f8:60",
+      "06ee03f9:252",
+      "06ee03fa:216",
+      "06ee03fb:216",
+      "06ee03fc:216",
+      "06ee03fd:216",
+      "06ee03fe:216"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【３０番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 30 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 30<Color:Default>.",
+    "ids": [
+      "06ee03ec:128"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【４５番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 45 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 45<Color:Default>.",
+    "ids": [
+      "06ee03ed:228"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【３２番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 32 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 32<Color:Default>.",
+    "ids": [
+      "06ee03ef:228"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【３４番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 34 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 34<Color:Default>.",
+    "ids": [
+      "06ee03f1:228"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【３５番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 35 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 35<Color:Default>.",
+    "ids": [
+      "06ee03f2:228",
+      "06ee03f2:264"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【３６番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 36 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 36<Color:Default>.",
+    "ids": [
+      "06ee03f3:128"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【３７番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 37 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 37<Color:Default>.",
+    "ids": [
+      "06ee03f4:228",
+      "06ee03f4:264"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【３８番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 38 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 38<Color:Default>.",
+    "ids": [
+      "06ee03f5:228"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【３９番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 39 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 39<Color:Default>.",
+    "ids": [
+      "06ee03f6:228",
+      "06ee03f6:264"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【４０番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 40 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 40<Color:Default>.",
+    "ids": [
+      "06ee03f7:72",
+      "06ee03f8:72"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【４１番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 41 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 41<Color:Default>.",
+    "ids": [
+      "06ee03f9:228",
+      "06ee03f9:264"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【４６番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 46 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 46<Color:Default>.",
+    "ids": [
+      "06ee03fa:228"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【４７番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 47 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 47<Color:Default>.",
+    "ids": [
+      "06ee03fb:228"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【４８番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 48 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 48<Color:Default>.",
+    "ids": [
+      "06ee03fc:228"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【４９番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 49 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 49<Color:Default>.",
+    "ids": [
+      "06ee03fd:228"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "「<Color:255,255,200,255>琉球街コインロッカーの鍵【５０番】<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:255,255,200,255>Ключ от камеры № 50 (Рюкю)<Color:Default>.",
+    "en": "You got <Color:255,255,200,255>Ryukyu Locker Key No. 50<Color:Default>.",
+    "ids": [
+      "06ee03fe:228"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "電話では\r\n「セーブ」「アイテムボックスの使用」が\r\n可能です。",
+    "ru": "У телефона можно сохранить игру и воспользоваться ящиком для предметов.",
+    "en": "You can save the game and use the Item Box at phones.",
+    "ids": [
+      "06ee03ff:120"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "セーブする",
+    "ru": "Сохранить",
+    "en": "Save",
+    "ids": [
+      "06ee03ff:168"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "アイテムボックスを使う",
+    "ru": "Ящик для предметов",
+    "en": "Use the Item Box",
+    "ids": [
+      "06ee03ff:180"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "やめる",
+    "ru": "Отмена",
+    "en": "Cancel",
+    "ids": [
+      "06ee03ff:192"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "（何かあるようだ……）",
+    "ru": "(На земле что-то есть…)",
+    "en": "(There's something on the ground...)",
+    "ids": [
+      "06ee04f0:104",
+      "06ee04f1:104"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "「<Color:8>釣りKING<Color:Default>」を取りますか？",
+    "ru": "Взять журнал <Color:8>«Король рыбалки»<Color:Default>?",
+    "en": "Take the <Color:8>Fishing Champ Magazine<Color:Default>?",
+    "ids": [
+      "06ee04f0:116",
+      "06ee04f1:116"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "「<Color:8>釣りKING<Color:Default>」を手に入れた",
+    "ru": "Получено: <Color:8>Журнал «Король рыбалки»<Color:Default>.",
+    "en": "You got a <Color:8>Fishing Champ Magazine<Color:Default>.",
+    "ids": [
+      "06ee04f0:128",
+      "06ee04f1:128"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "（やめておこう……）",
+    "ru": "(Пока оставлю…)",
+    "en": "(I'll just leave it here for now.)",
+    "ids": [
+      "06ee04f0:152",
+      "06ee04f1:152"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "取る",
+    "ru": "Взять",
+    "en": "Take It",
+    "ids": [
+      "06ee04f0:164",
+      "06ee04f1:164"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "取らない",
+    "ru": "Не брать",
+    "en": "Don't Take It",
+    "ids": [
+      "06ee04f0:176",
+      "06ee04f1:176"
+    ]
+  }
+]

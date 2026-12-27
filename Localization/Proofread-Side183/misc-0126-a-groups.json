@@ -1,0 +1,2617 @@
+[
+  {
+    "i": 0,
+    "ja": "うわぁぁぁぁぁ……\r\nヒマすぎるぅ。\r\nなにかすることないのかよぉ。",
+    "ru": "Блин... Как же скучно. Неужели ничего весёлого не придумаем?",
+    "en": "Man... I am so bored right now. Isn't there anything fun we can do?",
+    "ids": [
+      "01260076:164"
+    ]
+  },
+  {
+    "i": 1,
+    "ja": "おもしろいテレビもやってないし……\r\nマンガも読んじゃったし……",
+    "ru": "По телевизору ничего интересного…\nА мангу я уже прочитал…",
+    "en": "Well, there's nothing on TV⑬and I checked all the channels. I must have read my manga a thousand times, too.",
+    "ids": [
+      "01260076:176"
+    ]
+  },
+  {
+    "i": 2,
+    "ja": "ねーったらぁ!!\r\nなんかして、遊ぼうよーっ!!",
+    "ru": "О, знаю! Давайте придумаем\nигру! Ну же, будет весело!",
+    "en": "Hey, I know! Let's make up a game! C'mon, it'll be fun!",
+    "ids": [
+      "01260076:188"
+    ]
+  },
+  {
+    "i": 3,
+    "ja": "お前たち、なにしてんだ。",
+    "ru": "Эй, ребята. Чем вы втроём занимаетесь?",
+    "en": "Hey, kids. What are you three up to?",
+    "ids": [
+      "01260076:200"
+    ]
+  },
+  {
+    "i": 4,
+    "ja": "あ、おじさん。\r\nもぅ、ダメだぁ……\r\nやることがなさすぎる……",
+    "ru": "О, дядя Кадзу! Ужасно скучно! Нечего делать...",
+    "en": "Nothing! That's the problem. We're practically dying of boredom, Uncle Kaz!",
+    "ids": [
+      "01260076:212"
+    ]
+  },
+  {
+    "i": 5,
+    "ja": "はぁ？",
+    "ru": "Что?",
+    "en": "Oh yeah? I can think of plenty for you to do.",
+    "ids": [
+      "01260076:224"
+    ]
+  },
+  {
+    "i": 6,
+    "ja": "なんかおもしろいことないかなぁ。\r\nやることなくて……",
+    "ru": "Ну нет ничего интересного!\nСовсем нечего делать...",
+    "en": "But you're just gonna make us do chores, Uncle Kaz! Even doing nothing is better than that.",
+    "ids": [
+      "01260076:236"
+    ]
+  },
+  {
+    "i": 7,
+    "ja": "宿題は？",
+    "ru": "А как насчёт уроков?",
+    "en": "What about your homework, then?",
+    "ids": [
+      "01260076:248"
+    ]
+  },
+  {
+    "i": 8,
+    "ja": "終わったよ!!\r\nドリル、全部やっちゃった。",
+    "ru": "Уже всё! Все задания сделали!",
+    "en": "We already finished it⑬every last page!",
+    "ids": [
+      "01260076:260"
+    ]
+  },
+  {
+    "i": 9,
+    "ja": "あ、そうだ!!\r\nかくれんぼでもしない!?\r\nおじさんがオニで。",
+    "ru": "О, придумала! Давайте в прятки?\r\nДядя Кадзу будет водить!",
+    "en": "Ooh, ooh! I got it! Why don't we go play hide-and-seek? And Uncle Kaz can be it!",
+    "ids": [
+      "01260076:272"
+    ]
+  },
+  {
+    "i": 10,
+    "ja": "かくれんぼか……\r\nそうだな……",
+    "ru": "Хм... Сто лет не играл в прятки...",
+    "en": "Hmm... Now that's something I haven't played in ages...",
+    "ids": [
+      "01260076:284"
+    ]
+  },
+  {
+    "i": 11,
+    "ja": "ああ、いいだろう。\r\n俺が相手をしてやる。",
+    "ru": "Ладно. Поиграю с вами.",
+    "en": "Sure, why not? It's good for you kids to play outside.",
+    "ids": [
+      "01260076:296"
+    ]
+  },
+  {
+    "i": 12,
+    "ja": "おっしゃっ!!\r\n相手にとって不足はねぇ！",
+    "ru": "Ура! Сильный соперник!",
+    "en": "Yesss! With Uncle Kaz hot on our trail, this'll be the best game of hide-and-seek ever!",
+    "ids": [
+      "01260076:308",
+      "01260076:692"
+    ]
+  },
+  {
+    "i": 13,
+    "ja": "エリちゃんも呼んでくる!!\r\nみんなでやろうよ！",
+    "ru": "О-о, пойду ещё Эри-тян\nпозову! Все вместе сыграем!",
+    "en": "Ooh, I'll go get Eri-chan, too! We can all play together!",
+    "ids": [
+      "01260076:320",
+      "01260076:704"
+    ]
+  },
+  {
+    "i": 14,
+    "ja": "ひさしぶりだなぁ、かくれんぼ。\r\n本気だしちゃうからね。",
+    "ru": "Давно не играли в прятки.\r\nЯ буду прятаться по-настоящему!",
+    "en": "It sure has been a while... And it might be nice to go outside, too.",
+    "ids": [
+      "01260076:332",
+      "01260076:716"
+    ]
+  },
+  {
+    "i": 15,
+    "ja": "そうだ、おじさん。\r\n泉、すぐ見つけられたら泣いちゃうから、\r\nなるべく最後に見つけてあげてね。",
+    "ru": "Дядя Кадзу, Идзуми заплачет, если быстро\r\nеё найдёшь. Найди её последней, ладно?",
+    "en": "Oh, and by the way, Uncle Kaz. Izumi'll start crying if you find her too quick, so try to save her for last, okay?",
+    "ids": [
+      "01260076:344"
+    ]
+  },
+  {
+    "i": 16,
+    "ja": "あぁ、わかった。\r\n泉はすぐには見つけないようにしよう。\r\n……太一は優しいな。",
+    "ru": "Понял. Ты молодец, что так\nо ней заботишься, Таити.",
+    "en": "Got it. It's nice of you to look out for her like that, Taichi.",
+    "ids": [
+      "01260076:356",
+      "01260076:740"
+    ]
+  },
+  {
+    "i": 17,
+    "ja": "へへへ……\r\nまぁ、俺はみんなの兄貴だからさ。",
+    "ru": "Хе-хе. Я ведь тут всем старший брат!",
+    "en": "Haha, well I'm basically the big brother around here! Gotta make sure everyone's happy.",
+    "ids": [
+      "01260076:368",
+      "01260076:752"
+    ]
+  },
+  {
+    "i": 18,
+    "ja": "エリちゃん、連れてきたよーっ!!",
+    "ru": "Привела Эри-тян!",
+    "en": "Okay, Eri-chan's here! Is anyone else coming?",
+    "ids": [
+      "01260076:380",
+      "01260076:764"
+    ]
+  },
+  {
+    "i": 19,
+    "ja": "ほかのみんなは忙しいからダメだって。",
+    "ru": "Остальные заняты, не пойдут.",
+    "en": "Nope. I couldn't find Haruka-chan, and everyone else is busy cooking or something.",
+    "ids": [
+      "01260076:404",
+      "01260076:788"
+    ]
+  },
+  {
+    "i": 20,
+    "ja": "あ、あの……泉ちゃん、\r\nいっしょにかくれようね。",
+    "ru": "Эй, Идзуми-тян? Можно мы... спрячемся вместе?",
+    "en": "Hey, Izumi-chan? Can we... hide together?",
+    "ids": [
+      "01260076:416",
+      "01260076:800"
+    ]
+  },
+  {
+    "i": 21,
+    "ja": "ダメだよ。\r\nいっしょだと、すぐに見つかっちゃうもん。",
+    "ru": "Нет, вместе нас сразу найдут!",
+    "en": "Not this time. Uncle Kaz would spot us in a millisecond!",
+    "ids": [
+      "01260076:428",
+      "01260076:812"
+    ]
+  },
+  {
+    "i": 22,
+    "ja": "隠れていいのは、アサガオの敷地内だけ。\r\nオニが１０数える間に隠れるんだぞ。\r\nよーい……スタートッ!!",
+    "ru": "Прячемся только на территории «Вьюнка».\r\nВодящий считает до десяти.\r\nНа старт... Начали!",
+    "en": "Okay everyone, you're allowed to hide inside and in the front yard! Uncle Kaz here will kindly count to ten while we all hide! Everyone got it? Then... On your marks... Get set... GO!",
+    "ids": [
+      "01260076:440",
+      "01260076:824"
+    ]
+  },
+  {
+    "i": 23,
+    "ja": "１……２……３……４……５……６……７……\r\n８……９……",
+    "ru": "Раз... два... три... четыре... пять... шесть...\r\nсемь... восемь... девять...",
+    "en": "One... two... three... four... five... six... seven...\r\neight... nine...",
+    "ids": [
+      "01260076:464",
+      "01260076:848"
+    ]
+  },
+  {
+    "i": 24,
+    "ja": "１０!!\r\nよぉし……見つけに行くか。",
+    "ru": "Десять! Ну, пойду искать.",
+    "en": "Ten! Ready or not, here I come!",
+    "ids": [
+      "01260076:488",
+      "01260076:872"
+    ]
+  },
+  {
+    "i": 25,
+    "ja": "隠れている子どもを見つけたら、\r\n<Action:Button_R3@Adventure> を押して、\r\n主観モードにして、確認してください。",
+    "ru": "Найдя одного из детей, нажмите <Action:Button_R3@Adventure>, чтобы включить вид\r\nот первого лица. Посмотрите прямо на ребёнка, чтобы\r\nпоказать, что нашли его. Не пропустите никого!",
+    "en": "Once you find one of the kids, press <Action:Button_R3@Adventure> to switch to a\r\nfirst-person perspective. Make your presence known by\r\nlooking directly at them. Leave no child left behind!",
+    "ids": [
+      "01260076:500"
+    ]
+  },
+  {
+    "i": 26,
+    "ja": "見つけるのをあきらめる場合は、\r\nアサガオの門から外に出れば、\r\nかくれんぼをやめることができます。",
+    "ru": "Если хотите закончить игру, просто выйдите\r\nчерез главные ворота «Вьюнка».",
+    "en": "But if you want to call it quits, simply walk\r\nout of Morning Glory's front gate.",
+    "ids": [
+      "01260076:512"
+    ]
+  },
+  {
+    "i": 27,
+    "ja": "すまない、また今度な。",
+    "ru": "Извините, в другой раз.",
+    "en": "Sorry, maybe next time.",
+    "ids": [
+      "01260076:524"
+    ]
+  },
+  {
+    "i": 28,
+    "ja": "えーっ!!\r\nつまんなーい！",
+    "ru": "Ой, скучно!",
+    "en": "Boo! You're no fun, Uncle Kaz!",
+    "ids": [
+      "01260076:536",
+      "01260076:920"
+    ]
+  },
+  {
+    "i": 29,
+    "ja": "うぅぅぅぅ……\r\nやることなくなったぁ……",
+    "ru": "Уф, теперь совсем нечего делать...",
+    "en": "Ugh, now we really have nothing to do...",
+    "ids": [
+      "01260076:548",
+      "01260076:932"
+    ]
+  },
+  {
+    "i": 30,
+    "ja": "おじさんの時間がある時でいいからさ。\r\n一緒にかくれんぼしよう。",
+    "ru": "Дядя Кадзу, как будет время,\r\nпоиграй с нами в прятки!",
+    "en": "Come play with us if you ever have time, Uncle Kaz! It'll be fun, promise!",
+    "ids": [
+      "01260076:560",
+      "01260076:944"
+    ]
+  },
+  {
+    "i": 31,
+    "ja": "そうだな……考えておく。",
+    "ru": "Ладно... Подумаю.",
+    "en": "All right, I'll see if I can make some time for you guys later.",
+    "ids": [
+      "01260076:572",
+      "01260076:956"
+    ]
+  },
+  {
+    "i": 32,
+    "ja": "あ、おじさん!!\r\nかくれんぼ、つきあってくれる!?",
+    "ru": "Дядя Кадзу! Поиграем в прятки?",
+    "en": "Hey, Uncle Kaz! You ready to play hide-and-seek!?",
+    "ids": [
+      "01260076:656"
+    ]
+  },
+  {
+    "i": 33,
+    "ja": "かくれんぼか……\r\nそうだな……",
+    "ru": "Дай подумать...",
+    "en": "Let me think...",
+    "ids": [
+      "01260076:668"
+    ]
+  },
+  {
+    "i": 34,
+    "ja": "ああ、いいだろう。\r\n俺が相手をしてやる。",
+    "ru": "Ладно. Поиграю с вами.",
+    "en": "Sure, why not? It's good to play outside.",
+    "ids": [
+      "01260076:680"
+    ]
+  },
+  {
+    "i": 35,
+    "ja": "そうだ、おじさん。\r\n泉、すぐ見つけられたら泣いちゃうから、\r\nなるべく最後に見つけてあげてね。",
+    "ru": "Дядя Кадзу, Идзуми заплачет, если быстро\r\nеё найдёшь. Найди её последней, ладно?",
+    "en": "Oh, and by the way, Uncle Kaz... Izumi'll start crying if you find her too quick, so try to save her for last, okay?",
+    "ids": [
+      "01260076:728"
+    ]
+  },
+  {
+    "i": 36,
+    "ja": "隠れている子どもを見つけたら、\r\n<Action:Button_R3@Adventure>を押して、\r\n主観モードにして、確認してください。",
+    "ru": "Найдя одного из детей, нажмите <Action:Button_R3@Adventure>, чтобы включить вид\r\nот первого лица. Посмотрите прямо на ребёнка, чтобы\r\nпоказать, что нашли его. Не пропустите никого!",
+    "en": "Once you find one of the kids, press <Action:Button_R3@Adventure> to switch to a\r\nfirst-person perspective. Make your presence known by\r\nlooking directly at them. Leave no child left behind!",
+    "ids": [
+      "01260076:884"
+    ]
+  },
+  {
+    "i": 37,
+    "ja": "見つけるのをあきらめる場合は、\r\nアサガオの門から外に出れば、\r\nかくれんぼをやめることができます。",
+    "ru": "Если хотите закончить игру, просто выйдите\r\nчерез главные ворота «Вьюнка».",
+    "en": "But if you want to call it quits, simply walk\r\nout Morning Glory's front gate.",
+    "ids": [
+      "01260076:896"
+    ]
+  },
+  {
+    "i": 38,
+    "ja": "すまない、また今度な。",
+    "ru": "Может, в следующий раз.",
+    "en": "Maybe next time.",
+    "ids": [
+      "01260076:908"
+    ]
+  },
+  {
+    "i": 39,
+    "ja": "ああ、いいだろう",
+    "ru": "Конечно, почему бы и нет?",
+    "en": "Sure, why not?",
+    "ids": [
+      "01260076:1040",
+      "01260076:1064"
+    ]
+  },
+  {
+    "i": 40,
+    "ja": "すまない、また今度な",
+    "ru": "Может, в следующий раз",
+    "en": "Maybe next time.",
+    "ids": [
+      "01260076:1052",
+      "01260076:1076"
+    ]
+  },
+  {
+    "i": 41,
+    "ja": "お前たち、なにしてるんだ？",
+    "ru": "Эй. Что тут происходит?",
+    "en": "Hey. What's going on in here?",
+    "ids": [
+      "01260077:76"
+    ]
+  },
+  {
+    "i": 42,
+    "ja": "ん？　ゼリー作ってるの。\r\n近所のおばさんに果物をたくさんもらったから。\r\nゼラチンを使って、簡単にできるんだよ。",
+    "ru": "О, готовим десерт! Соседка дала нам много фруктов, делаем из них вкуснятину с желатином.",
+    "en": "Oh, we're making dessert! The lady next door gave us a lot of fruit, so we're using some gelatin to make it into something tasty.",
+    "ids": [
+      "01260077:88"
+    ]
+  },
+  {
+    "i": 43,
+    "ja": "一緒にプリンも作ってるから、\r\n明日、みんなで一緒に食べようね。",
+    "ru": "И пудинг завтра!",
+    "en": "We're making pudding, too!",
+    "ids": [
+      "01260077:100"
+    ]
+  },
+  {
+    "i": 44,
+    "ja": "へぇ、それはうまそうだな。\r\nあ……そうだ。\r\n台所に誰か来なかったか？",
+    "ru": "Выглядит вкусно. Кстати, не заметили, чтобы кто-нибудь тут прятался?",
+    "en": "Looks delicious, you two. By the way, you didn't notice anyone hiding around here, did you?",
+    "ids": [
+      "01260077:112"
+    ]
+  },
+  {
+    "i": 45,
+    "ja": "うーん、来てないと思う。",
+    "ru": "Нет, вроде бы.",
+    "en": "No, I don't think so.",
+    "ids": [
+      "01260077:124"
+    ]
+  },
+  {
+    "i": 46,
+    "ja": "おじさん、かくれんぼしてるんなら、\r\n人に聞くのは反則だよ。",
+    "ru": "Погоди, вы в прятки играете? По правилам нельзя просить помощи!",
+    "en": "Wait, are you guys playing hide-and-seek? It's against the rules to ask for help!",
+    "ids": [
+      "01260077:136"
+    ]
+  },
+  {
+    "i": 47,
+    "ja": "そうか……\r\n確かにそうだな。",
+    "ru": "Точно подметила...",
+    "en": "Right... I guess even your Uncle Kaz forgets the rules sometimes.",
+    "ids": [
+      "01260077:148"
+    ]
+  },
+  {
+    "i": 48,
+    "ja": "なぁ……\r\n台所に誰か来なかったか？",
+    "ru": "Эй, вы двое не видели, чтобы\nкто-нибудь здесь спрятался?",
+    "en": "Hey, you two didn't see anyone come hide in here, did you?",
+    "ids": [
+      "01260077:160"
+    ]
+  },
+  {
+    "i": 49,
+    "ja": "うーん、来てないと思う。",
+    "ru": "Нет, вроде бы.",
+    "en": "Didn't you already ask us that?",
+    "ids": [
+      "01260077:172"
+    ]
+  },
+  {
+    "i": 50,
+    "ja": "おじさん、かくれんぼしてるんなら、\r\n人に聞くのは反則だよ。",
+    "ru": "Дядя Кадзу, в прятках нельзя просить помощи!",
+    "en": "Come on, Uncle Kaz! It's against the rules to ask for help!",
+    "ids": [
+      "01260077:184"
+    ]
+  },
+  {
+    "i": 51,
+    "ja": "そうか……\r\n確かにそうだな。",
+    "ru": "Точно подметила...",
+    "en": "Oh yeah. I guess even your Uncle Kaz forgets the rules sometimes.",
+    "ids": [
+      "01260077:196"
+    ]
+  },
+  {
+    "i": 52,
+    "ja": "かくれんぼを終了しますか？",
+    "ru": "Закончить игру в прятки?",
+    "en": "Quit playing hide-and-seek?",
+    "ids": [
+      "0126007a:104"
+    ]
+  },
+  {
+    "i": 53,
+    "ja": "（いや……\r\n　きちんと見つけてあげないとな）",
+    "ru": "(Нет... Нужно всё-таки найти всех)",
+    "en": "(I'd better make sure I find everybody, or I'll never hear the end of it.)",
+    "ids": [
+      "0126007a:116"
+    ]
+  },
+  {
+    "i": 54,
+    "ja": "（さて……アサガオに戻って、\r\n　あいつらを見つけ出すか）",
+    "ru": "(Ну что ж, пора вернуться и найти детей)",
+    "en": "(Now then, time to get back and find those kids.)",
+    "ids": [
+      "0126007a:128"
+    ]
+  },
+  {
+    "i": 55,
+    "ja": "（うん……\r\n　もうやめるか）",
+    "ru": "(На сегодня хватит)",
+    "en": "(I've had enough for now.)",
+    "ids": [
+      "0126007a:188"
+    ]
+  },
+  {
+    "i": 56,
+    "ja": "悪い!!\r\nもう降参だ。　出てきてくれ。",
+    "ru": "Ну всё, ребята, сдаюсь!\nВыходите, где бы ни были!",
+    "en": "All right, everyone, I surrender! Come out, come out, wherever you are!",
+    "ids": [
+      "0126007a:248"
+    ]
+  },
+  {
+    "i": 57,
+    "ja": "なんだよ、途中でやめるなんて、\r\nおじさんらしくないなぁ。",
+    "ru": "Дядя Кадзу, бросать игру на полпути\r\nне в твоём духе!",
+    "en": "What the heck, Uncle Kaz? You always say giving up's not your style.",
+    "ids": [
+      "0126007a:320"
+    ]
+  },
+  {
+    "i": 58,
+    "ja": "すまん、もう降参だ。",
+    "ru": "Простите, сдаюсь.",
+    "en": "Sorry, but that's all the time I have right now.",
+    "ids": [
+      "0126007a:332"
+    ]
+  },
+  {
+    "i": 59,
+    "ja": "しかたないよ。\r\n私たちとちがって、\r\nおじさんは忙しいんだもん。",
+    "ru": "Ну ладно... Дядя Кадзу в отличие от нас занят.",
+    "en": "Oh well... Guess Uncle Kaz has important adult stuff to do. We understand.",
+    "ids": [
+      "0126007a:344"
+    ]
+  },
+  {
+    "i": 60,
+    "ja": "あーぁ……\r\nつまんないのぉ……",
+    "ru": "У-у-у... Придётся снова скучать.",
+    "en": "Awwww... I guess we'll just go back to being bored.",
+    "ids": [
+      "0126007a:356"
+    ]
+  },
+  {
+    "i": 61,
+    "ja": "宿題でもしよっか。\r\n今日の晩は、見たいテレビもあるし。",
+    "ru": "Пойду делать домашку.\r\nВечером по телевизору есть что посмотреть.",
+    "en": "I could always study... Or maybe there'll be something decent on TV later.",
+    "ids": [
+      "0126007a:368"
+    ]
+  },
+  {
+    "i": 62,
+    "ja": "そうだな。\r\n宏次たちと一緒に勉強するか。",
+    "ru": "Ладно. Пойду делать домашку\nс Кодзи и остальными.",
+    "en": "Sounds about right. I'll go do homework with Koji and the gang.",
+    "ids": [
+      "0126007a:380"
+    ]
+  },
+  {
+    "i": 63,
+    "ja": "それじゃあね、おじさん。\r\nまた、遊んでね。",
+    "ru": "Пока, дядя Кадзу. Поиграй ещё с нами!",
+    "en": "See you later, Uncle Kaz. Come play with us again sometime, okay?",
+    "ids": [
+      "0126007a:392"
+    ]
+  },
+  {
+    "i": 64,
+    "ja": "経験値　１００　を手に入れた。",
+    "ru": "Получено 100 очков опыта.",
+    "en": "You got 100 EXP.",
+    "ids": [
+      "0126007a:416"
+    ]
+  },
+  {
+    "i": 65,
+    "ja": "かくれんぼを続ける",
+    "ru": "Продолжить игру",
+    "en": "Keep Playing",
+    "ids": [
+      "0126007a:476"
+    ]
+  },
+  {
+    "i": 66,
+    "ja": "かくれんぼをやめる",
+    "ru": "Закончить игру",
+    "en": "Call It Quits",
+    "ids": [
+      "0126007a:488"
+    ]
+  },
+  {
+    "i": 67,
+    "ja": "（太一がいるな……）",
+    "ru": "(Вон Таити...)",
+    "en": "(There's Taichi...)",
+    "ids": [
+      "012600e1:120"
+    ]
+  },
+  {
+    "i": 68,
+    "ja": "太一、見つけたぞ!!",
+    "ru": "Нашёл тебя, Таити!",
+    "en": "Gotcha, Taichi!",
+    "ids": [
+      "012600e1:132",
+      "012600e1:516"
+    ]
+  },
+  {
+    "i": 69,
+    "ja": "えっ!?　マジで!!\r\nウソだろぉぉぉぉぉぉぉぉ……",
+    "ru": "Ну вот! Думал, ты меня никогда не найдёшь!",
+    "en": "Aw, man! I thought you were never gonna find me!",
+    "ids": [
+      "012600e1:144",
+      "012600e1:528"
+    ]
+  },
+  {
+    "i": 70,
+    "ja": "絶対に見つからないと思ったのにぃ……\r\nさすがはおじさんだな。",
+    "ru": "Думал, меня точно не найдут...\r\nХорош ты, дядя Кадзу!",
+    "en": "Wow, you're better at this than I thought, Uncle Kaz. How'd you even find me up there?",
+    "ids": [
+      "012600e1:216",
+      "012600e1:600"
+    ]
+  },
+  {
+    "i": 71,
+    "ja": "よし、これで最後だな。\r\nそれじゃあ……外に集合だ。",
+    "ru": "Вот и последний.\r\nСобираемся во дворе.",
+    "en": "Oh, you know. I have a lot of practice from when I was a kid. Anyway, you're the last one. Let's go meet up with the others.",
+    "ids": [
+      "012600e1:228"
+    ]
+  },
+  {
+    "i": 72,
+    "ja": "どうだ。\r\n全員、見つけたぞ。",
+    "ru": "Ну, я всех нашёл. Повеселились?",
+    "en": "Well, I found everybody. Did you all enjoy yourselves?",
+    "ids": [
+      "012600e1:312",
+      "012600e2:312",
+      "012600e3:312",
+      "012600e4:312"
+    ]
+  },
+  {
+    "i": 73,
+    "ja": "なかなかやるね。\r\nもっとてこずるかと思ったのにさ。",
+    "ru": "Да! Думали, мы тебе здорово усложнили задачу, но, похоже, нет.",
+    "en": "Yeah! I thought we made it pretty tough for you, but I guess not.",
+    "ids": [
+      "012600e1:324",
+      "012600e2:324",
+      "012600e3:324",
+      "012600e4:324"
+    ]
+  },
+  {
+    "i": 74,
+    "ja": "……ちょっとつまんなかった。",
+    "ru": "Не знаю... Мне было скучновато.",
+    "en": "I dunno... I thought it was kinda boring.",
+    "ids": [
+      "012600e1:336",
+      "012600e2:336",
+      "012600e3:336"
+    ]
+  },
+  {
+    "i": 75,
+    "ja": "泉、どうした？",
+    "ru": "Хм? Что случилось, Идзуми?",
+    "en": "Hm? What's wrong, Izumi?",
+    "ids": [
+      "012600e1:348",
+      "012600e2:348",
+      "012600e3:348"
+    ]
+  },
+  {
+    "i": 76,
+    "ja": "（泉、見つかったのが最後じゃないから、\r\n　ヘソまげてんだよ。\r\n　だから、はじまる前に、お願いしたでしょ）",
+    "ru": "(Она надулась, потому что ты нашёл её не последней. Я же говорил!)",
+    "en": "(She's all bent outta shape because you didn't find her last. I told you!)",
+    "ids": [
+      "012600e1:360",
+      "012600e2:360",
+      "012600e3:360"
+    ]
+  },
+  {
+    "i": 77,
+    "ja": "（そ、そうだったか……\r\n　すまない……）",
+    "ru": "(А, точно... Извини)",
+    "en": "(Oh, yeah... Sorry about that.)",
+    "ids": [
+      "012600e1:372",
+      "012600e2:372",
+      "012600e3:372"
+    ]
+  },
+  {
+    "i": 78,
+    "ja": "でも、おじさんと遊べて、楽しかったよ。\r\nまた今度、一緒に遊んでね。",
+    "ru": "Весело было, дядя Кадзу!\r\nДавай ещё поиграем!",
+    "en": "But it was fun playing together, Uncle Kaz. Let's do this again sometime!",
+    "ids": [
+      "012600e1:384",
+      "012600e2:384",
+      "012600e3:384"
+    ]
+  },
+  {
+    "i": 79,
+    "ja": "今度は負けないからね。",
+    "ru": "Ага, а в следующий раз мы точно победим!",
+    "en": "Yeah, and next time we'll win for sure!",
+    "ids": [
+      "012600e1:396",
+      "012600e2:396",
+      "012600e3:396"
+    ]
+  },
+  {
+    "i": 80,
+    "ja": "はははは……わかった。\r\n勝負は今度におあずけだな。",
+    "ru": "Хех, буду ждать.",
+    "en": "Heh, I'm looking forward to it.",
+    "ids": [
+      "012600e1:408",
+      "012600e2:408",
+      "012600e3:408"
+    ]
+  },
+  {
+    "i": 81,
+    "ja": "それじゃ、俺たちも宿題でもすっか!!\r\nまたね、おじさん。",
+    "ru": "Пойдём делать уроки!\r\nПока, дядя Кадзу!",
+    "en": "Come on everyone, let's go study! See you later, Uncle Kaz!",
+    "ids": [
+      "012600e1:420",
+      "012600e2:420",
+      "012600e3:420",
+      "012600e4:420"
+    ]
+  },
+  {
+    "i": 82,
+    "ja": "経験値　３０００　を手に入れた。",
+    "ru": "Получено 3 000 очков опыта.",
+    "en": "You got 3,000 EXP.",
+    "ids": [
+      "012600e1:492",
+      "012600e2:492",
+      "012600e3:492",
+      "012600e4:492",
+      "012600e4:1068",
+      "0126011f:652"
+    ]
+  },
+  {
+    "i": 83,
+    "ja": "（太一がいるな……\r\n　声をかけるか？）",
+    "ru": "(Это точно Таити. Как он вообще туда забрался?)",
+    "en": "(That's definitely Taichi. How'd he even get up there?)",
+    "ids": [
+      "012600e1:504"
+    ]
+  },
+  {
+    "i": 84,
+    "ja": "残念だったな。\r\nそれじゃ、次を見つけに行くか。",
+    "ru": "Не повезло. Ну, поищу следующего.",
+    "en": "Oh, you know. I have a lot of practice from when I was a kid. But hey, you win some and you lose some. On to the next.",
+    "ids": [
+      "012600e1:612"
+    ]
+  },
+  {
+    "i": 85,
+    "ja": "（太一の居場所はわかったし……\r\n　声をかけるのは、あとにするか）",
+    "ru": "(Теперь, когда знаю, где Таити, могу вернуться за ним позже)",
+    "en": "(Now that I know where Taichi is, I can always come back to him later.)",
+    "ids": [
+      "012600e1:672"
+    ]
+  },
+  {
+    "i": 86,
+    "ja": "…………",
+    "ru": "…",
+    "en": "(He'll never find me up here!)",
+    "ids": [
+      "012600e1:684"
+    ]
+  },
+  {
+    "i": 87,
+    "ja": "声をかける",
+    "ru": "Позвать",
+    "en": "Gotcha!",
+    "ids": [
+      "012600e1:696",
+      "012600e2:696",
+      "012600e3:708",
+      "012600e4:1104"
+    ]
+  },
+  {
+    "i": 88,
+    "ja": "あとにする",
+    "ru": "Оставить на потом",
+    "en": "(On second thought...)",
+    "ids": [
+      "012600e1:708",
+      "012600e2:708",
+      "012600e3:720",
+      "012600e4:1116"
+    ]
+  },
+  {
+    "i": 89,
+    "ja": "（そこにいるのは志郎か……）",
+    "ru": "(Это там Сиро?)",
+    "en": "(Is that Shiro I see there?)",
+    "ids": [
+      "012600e2:120"
+    ]
+  },
+  {
+    "i": 90,
+    "ja": "志郎、見つけたぞ!!",
+    "ru": "Нашёл тебя, Сиро!",
+    "en": "Gotcha, Shiro!",
+    "ids": [
+      "012600e2:132",
+      "012600e2:516"
+    ]
+  },
+  {
+    "i": 91,
+    "ja": "あれ!?　本当に!!\r\nここ、かくれんぼの鉄板だったのに……",
+    "ru": "Что?! Но это место меня ни разу не подводило!",
+    "en": "What!? But this spot's never failed me before!",
+    "ids": [
+      "012600e2:144",
+      "012600e2:528"
+    ]
+  },
+  {
+    "i": 92,
+    "ja": "やっぱりおじさんはスゴイな。\r\n見つけられるとは思わなかったもん。",
+    "ru": "Дядя Кадзу, ты здорово играешь!\r\nНе думал, что меня найдут.",
+    "en": "You're great at this, Uncle Kaz. Nobody's ever seen me back there.",
+    "ids": [
+      "012600e2:216",
+      "012600e2:600"
+    ]
+  },
+  {
+    "i": 93,
+    "ja": "よし、これで最後だな。\r\nそれじゃあ……外に集合だ。",
+    "ru": "Вот и последний.\r\nСобираемся во дворе.",
+    "en": "Heh, there's a first time for everything. Anyway, you're the last one. Let's go meet up with the others.",
+    "ids": [
+      "012600e2:228"
+    ]
+  },
+  {
+    "i": 94,
+    "ja": "（そこにいるのは志郎か……\r\n　声をかけるか？）",
+    "ru": "(Это там Сиро?)",
+    "en": "(Is that Shiro I see there?)",
+    "ids": [
+      "012600e2:504"
+    ]
+  },
+  {
+    "i": 95,
+    "ja": "まぁ、そういうことだ。\r\nそれじゃ、次を見つけに行くか。",
+    "ru": "Ну вот. Поищу следующего.",
+    "en": "Heh, guess you learned something new about me today. Well, on to the next one.",
+    "ids": [
+      "012600e2:612"
+    ]
+  },
+  {
+    "i": 96,
+    "ja": "（志郎の居場所はわかったし……\r\n　声をかけるのは、あとにするか）",
+    "ru": "(Теперь, когда знаю, где Сиро, могу вернуться за ним позже)",
+    "en": "(Now that I know where Shiro is, I can always come back to him later.)",
+    "ids": [
+      "012600e2:672"
+    ]
+  },
+  {
+    "i": 97,
+    "ja": "…………",
+    "ru": "…",
+    "en": "(I'm safe back here for sure!)",
+    "ids": [
+      "012600e2:684"
+    ]
+  },
+  {
+    "i": 98,
+    "ja": "（エリだな……そこにいるのは。）",
+    "ru": "(Ага... Это должна быть Эри)",
+    "en": "(Aha... That must be Eri.)",
+    "ids": [
+      "012600e3:120"
+    ]
+  },
+  {
+    "i": 99,
+    "ja": "エリ、見つけたぞ!!",
+    "ru": "Нашёл тебя, Эри!",
+    "en": "Gotcha, Eri!",
+    "ids": [
+      "012600e3:132",
+      "012600e3:528"
+    ]
+  },
+  {
+    "i": 100,
+    "ja": "あ!?　えーっ!!\r\nそ、そんなぁ……",
+    "ru": "А? Ой, блин!",
+    "en": "Huh? Oh, rats!",
+    "ids": [
+      "012600e3:144",
+      "012600e3:540"
+    ]
+  },
+  {
+    "i": 101,
+    "ja": "あぁ……ドキドキしたぁ……\r\nもぅ！　おじさんのエッチ!!",
+    "ru": "Ах, как сердце стучит...\r\nДядя Кадзу, не подглядывай!",
+    "en": "That was way too quick, Uncle Kaz! I wish I could've stayed hidden a little longer!",
+    "ids": [
+      "012600e3:216",
+      "012600e3:612"
+    ]
+  },
+  {
+    "i": 102,
+    "ja": "よし、これで最後だな。\r\nそれじゃあ……外に集合だ。",
+    "ru": "Вот и последняя.\r\nСобираемся во дворе.",
+    "en": "Heh, then you'll just have to hide better next time. Anyway, you're the last one. Let's go meet up with the others.",
+    "ids": [
+      "012600e3:228"
+    ]
+  },
+  {
+    "i": 103,
+    "ja": "（エリだな……そこにいるのは。\r\n　声をかけるか？）",
+    "ru": "(Ага... Это должна быть Эри)",
+    "en": "(Aha... That must be Eri.)",
+    "ids": [
+      "012600e3:516"
+    ]
+  },
+  {
+    "i": 104,
+    "ja": "ハハハハ……エッチはないだろう。\r\nそれじゃ、次を見つけに行くか。",
+    "ru": "Ха-ха! Не подглядывал.\r\nИщу следующего.",
+    "en": "Sorry, Eri. That's just part of the game. Now, on to the next one.",
+    "ids": [
+      "012600e3:624"
+    ]
+  },
+  {
+    "i": 105,
+    "ja": "（エリの居場所はわかったし……\r\n　声をかけるのは、あとにするか）",
+    "ru": "(Теперь, когда знаю, где Эри, могу вернуться за ней позже)",
+    "en": "(Now that I know where Eri is, I can always come back to her later.)",
+    "ids": [
+      "012600e3:684"
+    ]
+  },
+  {
+    "i": 106,
+    "ja": "…………",
+    "ru": "…",
+    "en": "(This spot's not great... but I don't think he sees me yet!)",
+    "ids": [
+      "012600e3:696"
+    ]
+  },
+  {
+    "i": 107,
+    "ja": "（泉……こんなところで隠れてるつもりか？）",
+    "ru": "(...Похоже, я нашёл Идзуми)",
+    "en": "(...Looks like I found Izumi.)",
+    "ids": [
+      "012600e4:120"
+    ]
+  },
+  {
+    "i": 108,
+    "ja": "泉、見つけたぞ!!",
+    "ru": "Нашёл тебя, Идзуми!",
+    "en": "Gotcha, Izumi!",
+    "ids": [
+      "012600e4:132",
+      "012600e4:516"
+    ]
+  },
+  {
+    "i": 109,
+    "ja": "えーっ!!\r\n見つかったのーっ!!",
+    "ru": "Что?! Ты правда меня нашёл?",
+    "en": "What!? You actually found me?",
+    "ids": [
+      "012600e4:144",
+      "012600e4:528"
+    ]
+  },
+  {
+    "i": 110,
+    "ja": "ふぅ……\r\nジッとしてたのになぁ。",
+    "ru": "*вздох* А я ведь совсем не двигалась...",
+    "en": "*sigh* And I was keeping so still, too...",
+    "ids": [
+      "012600e4:216",
+      "012600e4:600"
+    ]
+  },
+  {
+    "i": 111,
+    "ja": "よし、泉で最後だな。\r\nそれじゃあ……外に集合だ。",
+    "ru": "Вот и последняя, Идзуми.\r\nСобираемся во дворе.",
+    "en": "You had a great hiding spot, Izumi. That's why it took me so long to find you. Anyway, let's go meet up with the others.",
+    "ids": [
+      "012600e4:228"
+    ]
+  },
+  {
+    "i": 112,
+    "ja": "私が一番最後だったんだよ。\r\nうまく隠れてたでしょ？",
+    "ru": "Я была последней! Хорошо спряталась?",
+    "en": "I was the very last one. Didn't I do a good job hiding, Uncle Kaz?",
+    "ids": [
+      "012600e4:336"
+    ]
+  },
+  {
+    "i": 113,
+    "ja": "あぁ、そうだな。\r\n泉が一番上手に隠れてたな。",
+    "ru": "Ещё как, Идзуми. Лучше всех.",
+    "en": "You sure did, Izumi. You were the best.",
+    "ids": [
+      "012600e4:348"
+    ]
+  },
+  {
+    "i": 114,
+    "ja": "（……おじさん、やるじゃん。\r\n　俺のお願い、聞いてくれたんだ）",
+    "ru": "(Дядя Кадзу, молодец! Ты меня послушал)",
+    "en": "(Good one, Uncle Kaz. Thanks for doing that for her.)",
+    "ids": [
+      "012600e4:360"
+    ]
+  },
+  {
+    "i": 115,
+    "ja": "（……まぁな）",
+    "ru": "(Не за что)",
+    "en": "(No problem.)",
+    "ids": [
+      "012600e4:372"
+    ]
+  },
+  {
+    "i": 116,
+    "ja": "私、おじさんと遊べて、楽しかった！\r\nまた今度、一緒に遊んでね。",
+    "ru": "Весело вместе играть, правда? Давайте как-нибудь ещё!",
+    "en": "Wasn't it fun playing together with everyone? Let's do this again sometime!",
+    "ids": [
+      "012600e4:384"
+    ]
+  },
+  {
+    "i": 117,
+    "ja": "今度も負けないからね。",
+    "ru": "Но обещаю, будет не проще!",
+    "en": "But I promise it won't be any easier!",
+    "ids": [
+      "012600e4:396"
+    ]
+  },
+  {
+    "i": 118,
+    "ja": "はははは……望むところだ。",
+    "ru": "Хе, надеюсь.",
+    "en": "Heh, I hope not.",
+    "ids": [
+      "012600e4:408"
+    ]
+  },
+  {
+    "i": 119,
+    "ja": "（泉……こんなところで隠れてるつもりか？\r\n　どうしよう……声をかけるか？）",
+    "ru": "(Идзуми тут… Окликнуть?)",
+    "en": "(...Looks like I found Izumi.)",
+    "ids": [
+      "012600e4:504"
+    ]
+  },
+  {
+    "i": 120,
+    "ja": "ね！　もう、みんな見つけた？\r\n私が最後？",
+    "ru": "Ты уже нашёл всех остальных? Я самая последняя?",
+    "en": "Did you find everyone else yet? Am I the very last one?",
+    "ids": [
+      "012600e4:624",
+      "012600e4:732"
+    ]
+  },
+  {
+    "i": 121,
+    "ja": "いや……\r\nまだ見つけてないのがいるなぁ。",
+    "ru": "Не совсем, нет.",
+    "en": "Not quite, no.",
+    "ids": [
+      "012600e4:636"
+    ]
+  },
+  {
+    "i": 122,
+    "ja": "そうかぁ……\r\n私、手伝ってあげようか？",
+    "ru": "Ой, ладно... Тогда помочь тебе найти остальных?",
+    "en": "Oh, okay... Can I help you find the others, then?",
+    "ids": [
+      "012600e4:648"
+    ]
+  },
+  {
+    "i": 123,
+    "ja": "ハハハハハ……\r\nそれじゃズルになるだろ。",
+    "ru": "Но ведь это будет не очень честно, да?",
+    "en": "Now that wouldn't be very fair, would it?",
+    "ids": [
+      "012600e4:660"
+    ]
+  },
+  {
+    "i": 124,
+    "ja": "そっか!!　そだね。\r\nじゃ、あっちで待ってるね。",
+    "ru": "...Наверное, ты прав.\nНу ладно! Подожду вон там.",
+    "en": "...I guess you're right. Okay then! I'll just wait over there.",
+    "ids": [
+      "012600e4:672"
+    ]
+  },
+  {
+    "i": 125,
+    "ja": "いや……\r\n泉が最初の一人だ。",
+    "ru": "Вообще-то ты первая.",
+    "en": "Actually, you're the first.",
+    "ids": [
+      "012600e4:744"
+    ]
+  },
+  {
+    "i": 126,
+    "ja": "えーっ!!\r\nそんなのやだーっ!!\r\n私が最後なのにーっ！",
+    "ru": "Нет! Я не хочу! Я должна была быть последней!",
+    "en": "What!? *sniffle* But I was trying so hard to be last!  Waaahhh!",
+    "ids": [
+      "012600e4:756"
+    ]
+  },
+  {
+    "i": 127,
+    "ja": "お……おいおい。\r\n泣かなくてもいいだろ。",
+    "ru": "Ну-ну... Разве стоит из-за этого так плакать?",
+    "en": "Hey, now... Is it really worth all those tears?",
+    "ids": [
+      "012600e4:768"
+    ]
+  },
+  {
+    "i": 128,
+    "ja": "あーあ、泉、泣かしちゃった。",
+    "ru": "Ой, вот и Идзуми убежала...",
+    "en": "Aw, there goes Izumi...",
+    "ids": [
+      "012600e4:840"
+    ]
+  },
+  {
+    "i": 129,
+    "ja": "い、いや……",
+    "ru": "Я, э-э...",
+    "en": "I didn't know that would upset her that much...",
+    "ids": [
+      "012600e4:852"
+    ]
+  },
+  {
+    "i": 130,
+    "ja": "（だから、泉は最後にみつけてくれって、\r\n　お願いしておいたのに……）",
+    "ru": "(Я же просил найти её последней!)",
+    "en": "(Didn't I tell you to find her last, Uncle Kaz? Come on!)",
+    "ids": [
+      "012600e4:864"
+    ]
+  },
+  {
+    "i": 131,
+    "ja": "（そ、そうだったか……\r\n　すまない……）",
+    "ru": "(Точно... Извини)",
+    "en": "(Right... Sorry about that.)",
+    "ids": [
+      "012600e4:876"
+    ]
+  },
+  {
+    "i": 132,
+    "ja": "ほら……泉、泣くなって。\r\nおじさんがアイス食べていいってさ。",
+    "ru": "Не плачь, Идзуми.\r\nДядя Кадзу разрешил взять мороженое!",
+    "en": "Guess what, Izumi? Uncle Kaz said if you stop crying, we can treat ourselves to some ice cream. How's that sound?",
+    "ids": [
+      "012600e4:888"
+    ]
+  },
+  {
+    "i": 133,
+    "ja": "え!?　ホント!?\r\nアイス、食べていいの!?",
+    "ru": "А?! Правда?! Можно мороженое?",
+    "en": "Ice cream!? Really!? We can...? I'll do anything for ice cream!",
+    "ids": [
+      "012600e4:900"
+    ]
+  },
+  {
+    "i": 134,
+    "ja": "あ、ああ……\r\n冷凍庫に買ってあるから、食べていいぞ。",
+    "ru": "Конечно... Оно в морозилке. Угощайтесь.",
+    "en": "Sure... It's in the freezer. Go ahead, help yourselves.",
+    "ids": [
+      "012600e4:912"
+    ]
+  },
+  {
+    "i": 135,
+    "ja": "わーい!!\r\nアイスだいすきーっ!!\r\nエリちゃん!!　一緒に食べよう！",
+    "ru": "Ура-а-а! Ура! Люблю мороженое! Пойдём, Эри!",
+    "en": "Yaaaay! Yippee! I love ice cream! C'mon, Eri-chan. Let's go!",
+    "ids": [
+      "012600e4:924"
+    ]
+  },
+  {
+    "i": 136,
+    "ja": "ま、おじさんもいい勉強になったでしょ？\r\nこれで万事オッケーだよ。",
+    "ru": "Ну, дядя Кадзу, урок усвоил? Теперь всё хорошо.",
+    "en": "Guess this taught you a good lesson, huh, Uncle Kaz? At least everything's back to normal.",
+    "ids": [
+      "012600e4:972"
+    ]
+  },
+  {
+    "i": 137,
+    "ja": "太一も、アイスを食べられるしね。",
+    "ru": "И Таити мороженое достанется.",
+    "en": "You're just happy you got ice cream out of it, Taichi.",
+    "ids": [
+      "012600e4:984"
+    ]
+  },
+  {
+    "i": 138,
+    "ja": "えへへへ……そういうこと。\r\nそれじゃ、泉が帰ってくるの待ってるか。\r\nじゃ、またね、おじさん。",
+    "ru": "Хе-хе, вот именно.\r\nПодожду, пока Идзуми вернётся.\r\nПока, дядя Кадзу!",
+    "en": "Well, yeah... that definitely helps! Anyway, I'll wait here for Izumi, so you can get back to doing whatever you need to do. Thanks for playing with us, Uncle Kaz!",
+    "ids": [
+      "012600e4:996"
+    ]
+  },
+  {
+    "i": 139,
+    "ja": "（泉の居場所はわかったし……\r\n　声をかけるのは、あとにするか）",
+    "ru": "(Теперь, когда знаю, где Идзуми, могу вернуться за ней позже...)",
+    "en": "(Now that I know where Izumi is, I can always come back to her later..)",
+    "ids": [
+      "012600e4:1080"
+    ]
+  },
+  {
+    "i": 140,
+    "ja": "…………",
+    "ru": "…",
+    "en": "(This is a great spot! I hope he finds me last!)",
+    "ids": [
+      "012600e4:1092"
+    ]
+  },
+  {
+    "i": 141,
+    "ja": "（ハァ……ハァ……ハァ……\r\n　なんだアイツ、あの図体でなんて速さだ……）",
+    "ru": "(Фух… Как он с такой комплекцией\r\nтак быстро бегает?..)",
+    "en": "Phew... hah... (How can somebody that fat be so fast...?)",
+    "ids": [
+      "01260108:196"
+    ]
+  },
+  {
+    "i": 142,
+    "ja": "（しかたない。\r\n　一度、焼肉店に戻るか……）",
+    "ru": "(Придётся вернуться в ресторан якинику...)",
+    "en": "(I guess I'll have to head back to the yakiniku place...)",
+    "ids": [
+      "01260108:208"
+    ]
+  },
+  {
+    "i": 143,
+    "ja": "……そうですか。\r\n逃げられてしまいましたか……",
+    "ru": "Сбежал?",
+    "en": "He got away?",
+    "ids": [
+      "01260108:280"
+    ]
+  },
+  {
+    "i": 144,
+    "ja": "いえ、ありがとうございました。\r\n次に来た時は、絶対に食い逃げさせませんよ!!",
+    "ru": "Ну, ничего. Спасибо, что попытались. В\r\nследующий раз заставлю его заплатить.",
+    "en": "Well, don't worry about it. Thanks for trying.\r\nNext time he comes, I'll make sure he pays.",
+    "ids": [
+      "01260108:292"
+    ]
+  },
+  {
+    "i": 145,
+    "ja": "ハァ……ハァ……ハァ……\r\nな、なんだ、アンタ……",
+    "ru": "Фух… Фух… Т-ты кто такой?..",
+    "en": "Hah... hah... urgh... How'd you catch me?",
+    "ids": [
+      "01260108:352"
+    ]
+  },
+  {
+    "i": 146,
+    "ja": "食い逃げしたのはお前だな。\r\nちょっと来い。",
+    "ru": "Ты сбежал из ресторана, не заплатив, верно? Пойдёшь со мной.",
+    "en": "You're the dine-and-dasher, right? You're coming with me.",
+    "ids": [
+      "01260108:364"
+    ]
+  },
+  {
+    "i": 147,
+    "ja": "特上カルビ１５人前!!\r\nしめて４万５００円……\r\n耳をそろえて払ってもらおうか!!",
+    "ru": "Пятнадцать порций кальби высшего сорта! С вас 40 500 иен. Платите!",
+    "en": "Fifteen plates of grade A kalbi! That'll be 40,500 yen. Now, pay up!",
+    "ids": [
+      "01260108:448"
+    ]
+  },
+  {
+    "i": 148,
+    "ja": "ちっ……しかたねぇ。\r\n……ほらよ。",
+    "ru": "Тьфу… Ладно. Вот.",
+    "en": "Man... Okay, here.",
+    "ids": [
+      "01260108:460"
+    ]
+  },
+  {
+    "i": 149,
+    "ja": "な……なんだよ!?\r\n金、持ってるんじゃないか！\r\nだったら、どうして……",
+    "ru": "Что?! Так деньги у тебя были?! Тогда... почему не заплатил?",
+    "en": "Huh? You had the cash all this time? Then... why didn't you just pay?",
+    "ids": [
+      "01260108:472"
+    ]
+  },
+  {
+    "i": 150,
+    "ja": "どうして食い逃げをしたのかってか？\r\nそうだな……",
+    "ru": "То есть почему я сбежал, не заплатив? Ну...",
+    "en": "You mean, why did I dine and dash? Well...",
+    "ids": [
+      "01260108:484"
+    ]
+  },
+  {
+    "i": 151,
+    "ja": "強いて言うならば……",
+    "ru": "Если уж начистоту…",
+    "en": "For the most part...",
+    "ids": [
+      "01260108:496"
+    ]
+  },
+  {
+    "i": 152,
+    "ja": "男のロマン……かな？",
+    "ru": "Мужская романтика, наверное…",
+    "en": "I did it for the thrill.",
+    "ids": [
+      "01260108:508"
+    ]
+  },
+  {
+    "i": 153,
+    "ja": "ふ……",
+    "ru": "Хм…",
+    "en": "What!?",
+    "ids": [
+      "01260108:520"
+    ]
+  },
+  {
+    "i": 154,
+    "ja": "ふざけんなーっ!!\r\n二度とウチに来んじゃねーぞ！",
+    "ru": "Издеваешься?! Чтоб я больше не видел тебя\r\nв своём заведении!",
+    "en": "Get the hell outta here! And I better not see you in my shop ever again!",
+    "ids": [
+      "01260108:532"
+    ]
+  },
+  {
+    "i": 155,
+    "ja": "走ったら、腹が減った。\r\n肉はたらふく食ったから……",
+    "ru": "От такой беготни я проголодался. Мяса на сегодня хватит, так что...",
+    "en": "I'm getting hungry from all this running. I've had enough meat today, so...",
+    "ids": [
+      "01260108:544"
+    ]
+  },
+  {
+    "i": 156,
+    "ja": "つぎは何を食い逃げしてやろうかな！",
+    "ru": "Где бы ещё поесть и не заплатить?",
+    "en": "Where else can I get away with this?",
+    "ids": [
+      "01260108:556"
+    ]
+  },
+  {
+    "i": 157,
+    "ja": "なんてヤツだ、まったく……",
+    "ru": "Ну и тип, поверить не могу!",
+    "en": "I can't believe this guy!",
+    "ids": [
+      "01260108:568"
+    ]
+  },
+  {
+    "i": 158,
+    "ja": "食い逃げを捕まえてくれて、ありがとうございます。\r\nつかれたでしょ、これ飲んでください。",
+    "ru": "Большое спасибо, что поймали его. Наверное, вы совсем выбились из сил. Выпейте вот это.",
+    "en": "Thank you so much for catching him. You must be exhausted. Try drinking this.",
+    "ids": [
+      "01260108:580"
+    ]
+  },
+  {
+    "i": 159,
+    "ja": "「<Color:8>スタミナンロイヤル<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>Стаминан Рояль<Color:Default>.",
+    "en": "You got a <Color:8>Staminan Royale<Color:Default>.",
+    "ids": [
+      "01260108:592"
+    ]
+  },
+  {
+    "i": 160,
+    "ja": "あの食い逃げ、最近有名になってるんですよ。\r\nほかの店も被害にあってなければいいけど……",
+    "ru": "Этот неплательщик здесь уже прославился. Надеюсь, другим заведениям не досталось.",
+    "en": "That dine-and-dasher's notorious around here. Hope he doesn't hit any other shops.",
+    "ids": [
+      "01260108:616"
+    ]
+  },
+  {
+    "i": 161,
+    "ja": "経験値　２０００　を手に入れた。",
+    "ru": "Получено 2 000 очков опыта.",
+    "en": "You got 2,000 EXP.",
+    "ids": [
+      "01260108:640"
+    ]
+  },
+  {
+    "i": 162,
+    "ja": "また逃げられたのかーっ!!\r\nく……食い逃げめっ!!",
+    "ru": "Опять он сбежал?! Ах ты, гад!",
+    "en": "Son of a bitch! That... that damn dine-and-dasher!",
+    "ids": [
+      "01260108:700"
+    ]
+  },
+  {
+    "i": 163,
+    "ja": "……どうした？",
+    "ru": "Что случилось?",
+    "en": "What happened?",
+    "ids": [
+      "01260108:712",
+      "01260108:964",
+      "0126011f:1060",
+      "01260125:1212",
+      "01260125:1404"
+    ]
+  },
+  {
+    "i": 164,
+    "ja": "また出やがったんですよ!!\r\nあの食い逃げ野郎が！",
+    "ru": "Опять объявился этот гад, что ест и сбегает!",
+    "en": "He fucking did it again! That fucking dine-and-dasher got away!",
+    "ids": [
+      "01260108:724"
+    ]
+  },
+  {
+    "i": 165,
+    "ja": "あ!!\r\nあそこに！",
+    "ru": "О! Вон он!",
+    "en": "Oh! There he is!",
+    "ids": [
+      "01260108:736"
+    ]
+  },
+  {
+    "i": 166,
+    "ja": "お願いだっ!!\r\nあの食い逃げ野郎を捕まえてください!!",
+    "ru": "Пожалуйста! Поймайте этого неплательщика!",
+    "en": "Please! Catch that dine-and-dasher!",
+    "ids": [
+      "01260108:772"
+    ]
+  },
+  {
+    "i": 167,
+    "ja": "食い逃げか……",
+    "ru": "Сбежал, не заплатив, значит?",
+    "en": "A dine-and-dasher, huh?",
+    "ids": [
+      "01260108:784"
+    ]
+  },
+  {
+    "i": 168,
+    "ja": "…………",
+    "ru": "......",
+    "en": "......",
+    "ids": [
+      "01260108:796",
+      "01260108:1048",
+      "0126011f:844",
+      "0126011f:1156",
+      "01260125:1320",
+      "01260125:1452",
+      "01260125:1548"
+    ]
+  },
+  {
+    "i": 169,
+    "ja": "アンタだっ!!\r\nそこのアンタにお願いしてるんですよ!!",
+    "ru": "Вас! Да-да, это вас я прошу!",
+    "en": "Hey, you! Yeah, you over there!\r\nI'm talking to you!",
+    "ids": [
+      "01260108:808",
+      "01260108:1060"
+    ]
+  },
+  {
+    "i": 170,
+    "ja": "あ……あぁ……\r\n行っちゃった……",
+    "ru": "Эх... Он сбежал.",
+    "en": "Aw, man... He got away.",
+    "ids": [
+      "01260108:832",
+      "01260108:1084"
+    ]
+  },
+  {
+    "i": 171,
+    "ja": "くぅぅぅぅぅぅっ!!\r\n今度来た時は、絶対に食い逃げさせねぇからな!!",
+    "ru": "Ну, в следующий раз он у меня точно\r\nне уйдёт без оплаты!",
+    "en": "Rrrrgh! If that asshole tries to dine and dash on me again, I swear...",
+    "ids": [
+      "01260108:844",
+      "01260108:1096"
+    ]
+  },
+  {
+    "i": 172,
+    "ja": "わかった。\r\nアイツを捕まえたらいいんだな。",
+    "ru": "Ладно. Просто поймать его, верно?",
+    "en": "All right. I just need to catch him, right?",
+    "ids": [
+      "01260108:904",
+      "01260108:1156"
+    ]
+  },
+  {
+    "i": 173,
+    "ja": "やってくれるのか!?\r\nありがたい!!\r\nアンタなら、やってくれると信じていた！",
+    "ru": "Вы это сделаете? Спасибо!\nЯ знал, что вы поможете!",
+    "en": "You'll do it? Thanks! I knew you'd help me!",
+    "ids": [
+      "01260108:916",
+      "01260108:1168"
+    ]
+  },
+  {
+    "i": 174,
+    "ja": "頼んだ!!\r\n首根っこ捕まえて、ここまで連れてきてくれ!!",
+    "ru": "Пожалуйста! Хватайте его за шкирку\r\nи ведите сюда!",
+    "en": "I want you to drag that criminal back here! By the neck, if you have to!",
+    "ids": [
+      "01260108:928",
+      "01260108:1180"
+    ]
+  },
+  {
+    "i": 175,
+    "ja": "ちくしょーっ!!\r\nく……食い逃げめーっ!!",
+    "ru": "Чёрт! Какой-то тип убежал, не заплатив за еду!",
+    "en": "Damn it! Some guy just ran out on his bill!",
+    "ids": [
+      "01260108:952"
+    ]
+  },
+  {
+    "i": 176,
+    "ja": "出やがったんですよ!!\r\n食い逃げ野郎が！",
+    "ru": "Объявился тут один гад. Поел и сбежал!",
+    "en": "He just fucking left! That stupid dine-and-dasher just...",
+    "ids": [
+      "01260108:976"
+    ]
+  },
+  {
+    "i": 177,
+    "ja": "あ!!\r\nあそこに！",
+    "ru": "О! Вон он!",
+    "en": "Oh! He's right there!",
+    "ids": [
+      "01260108:988"
+    ]
+  },
+  {
+    "i": 178,
+    "ja": "あの食い逃げ野郎を捕まえてください!!\r\nもう勘弁ならねぇ！\r\n特上カルビ１５人前!!　絶対に払わせてやる!!",
+    "ru": "Поймайте этого неплательщика! Заказал пятнадцать порций кальби высшего сорта, и чёрта с два я оставлю это без оплаты!",
+    "en": "Catch that dine-and-dasher! He ordered fifteen plates of grade A kalbi, and he's damn well gonna pay for it!",
+    "ids": [
+      "01260108:1024"
+    ]
+  },
+  {
+    "i": 179,
+    "ja": "食い逃げか……",
+    "ru": "Сбежал, не заплатив, значит?",
+    "en": "A dine-and-dasher, eh?",
+    "ids": [
+      "01260108:1036"
+    ]
+  },
+  {
+    "i": 180,
+    "ja": "食い逃げ犯を追いかける",
+    "ru": "Догнать неплательщика",
+    "en": "Chase the Dine-and-Dasher",
+    "ids": [
+      "01260108:1204",
+      "01260108:1228",
+      "01260125:1644",
+      "01260125:1668"
+    ]
+  },
+  {
+    "i": 181,
+    "ja": "見て見ぬフリをする",
+    "ru": "Сделать вид, что не заметил",
+    "en": "Pretend Not to Notice",
+    "ids": [
+      "01260108:1216",
+      "01260108:1240"
+    ]
+  },
+  {
+    "i": 182,
+    "ja": "（ハァ……ハァ……ハァ……\r\n　あの図体で走り回りやがって……）",
+    "ru": "(Фух… Как он с такой комплекцией\r\nтак носится?..)",
+    "en": "Phew... hah... (How can somebody that fat be so fast...?)",
+    "ids": [
+      "0126011f:196"
+    ]
+  },
+  {
+    "i": 183,
+    "ja": "（しかたない。\r\n　一度、九州一番星に戻るか……）",
+    "ru": "(Чёрт. Надо вернуться\nв «Первую звезду Кюсю»...)",
+    "en": "(Damn. I guess I should head back to Kyushu No. 1 Star...)",
+    "ids": [
+      "0126011f:208"
+    ]
+  },
+  {
+    "i": 184,
+    "ja": "……そうかい。\r\n逃げられちまったか……",
+    "ru": "Значит, сбежал...",
+    "en": "So he got away...",
+    "ids": [
+      "0126011f:268"
+    ]
+  },
+  {
+    "i": 185,
+    "ja": "仕方ねえ。大将は「気にするな」って言うけど、\r\n俺は、食い逃げはゆるせねえ！！！\r\n次こそは絶対に捕まえてやるぜ。",
+    "ru": "Чёрт. Хозяин сказал махнуть\nна него рукой, но я не могу это так\nоставить... В следующий раз поймаю!",
+    "en": "Dammit. I know the owner said to forget about him, but I can't just ignore what he did... I'll catch him next time!",
+    "ids": [
+      "0126011f:280"
+    ]
+  },
+  {
+    "i": 186,
+    "ja": "ハァ……ハァ……ハァ……\r\nまたアンタかよ……\r\nなんなんだよ、アンタ……",
+    "ru": "Ух... фух... Опять ты? Да что тебе надо?",
+    "en": "Guh... hah... You again? What's with you?",
+    "ids": [
+      "0126011f:352"
+    ]
+  },
+  {
+    "i": 187,
+    "ja": "懲りんヤツだな。\r\nいいから、ちょっと来い。",
+    "ru": "Ты так ничему и не научился,\nда? Пойдёшь со мной.",
+    "en": "I guess you never learn, huh? You're coming with me.",
+    "ids": [
+      "0126011f:364"
+    ]
+  },
+  {
+    "i": 188,
+    "ja": "テメェが食った\r\nチャーシューとんこつラーメン、９５０円！",
+    "ru": "С вас 950 иен за рамэн со свининой.",
+    "en": "That'll be 950 yen for the pork ramen you ate.",
+    "ids": [
+      "0126011f:436"
+    ]
+  },
+  {
+    "i": 189,
+    "ja": "だがこの際、金はいらねえ!!\r\n代わりにみっちり閉店まで皿洗いしてってもらうぜ！",
+    "ru": "Но деньги нам, пожалуй, не нужны. Вместо этого будешь мыть посуду до закрытия!",
+    "en": "But I don't think we need your money. Instead, you're gonna wash our dishes until closing time!",
+    "ids": [
+      "0126011f:448"
+    ]
+  },
+  {
+    "i": 190,
+    "ja": "ええ!!　閉店まで!?\r\nお詫びに１０倍の９５００円払いますから、\r\n許してもらえませんか？",
+    "ru": "Вы что, шутите?! А если я заплачу в десять раз больше? За 9 500 иен отпустите, а?",
+    "en": "You gotta be kidding! What if I pay ten times the price? You can let me go for 9,500 yen, right?",
+    "ids": [
+      "0126011f:460"
+    ]
+  },
+  {
+    "i": 191,
+    "ja": "じゅ、１０倍だぁ!?",
+    "ru": "В-в десять раз?!",
+    "en": "Wait, you've got that much!?",
+    "ids": [
+      "0126011f:472"
+    ]
+  },
+  {
+    "i": 192,
+    "ja": "お願いします!!\r\nお宅のラーメンは、凄く美味しいと思います。\r\nこれは正直な気持ちです。許してください。",
+    "ru": "Пожалуйста, простите! У вас и правда\r\nпотрясающий рамэн. Честное слово!",
+    "en": "Please! Seriously, your ramen is amazing! Would that be enough to make it up to you?",
+    "ids": [
+      "0126011f:484"
+    ]
+  },
+  {
+    "i": 193,
+    "ja": "ま、まぁ、そんだけ出すっつうなら、\r\n許してやらねぇことはねえが……",
+    "ru": "Ну, раз столько даёшь, прощу…",
+    "en": "Well, for that much cash, how can I refuse?",
+    "ids": [
+      "0126011f:496"
+    ]
+  },
+  {
+    "i": 194,
+    "ja": "だが、こんなに金があんなら、\r\nどうして食い逃げなんかするんだよ!!",
+    "ru": "Только... если у тебя столько денег, почему сразу не заплатил?",
+    "en": "Just... if you had that much money, why didn't you pay in the first place?",
+    "ids": [
+      "0126011f:508"
+    ]
+  },
+  {
+    "i": 195,
+    "ja": "どうして食い逃げをするのか……\r\nフ、……フフフ……フフフフ。",
+    "ru": "Почему я сбежал, не заплатив? Ха... Ха-ха-ха...",
+    "en": "Why did I dine and dash? Ha... hahaha...",
+    "ids": [
+      "0126011f:520"
+    ]
+  },
+  {
+    "i": 196,
+    "ja": "わかりきったことだ。\r\nそこに食いものがあるから……だろ？",
+    "ru": "Что тут непонятного? Потому что еда была…",
+    "en": "You should know by now. I did it because the food was there.",
+    "ids": [
+      "0126011f:532"
+    ]
+  },
+  {
+    "i": 197,
+    "ja": "は、はぁ!?\r\nなに山屋みてぇなこと言ってんだ!!\r\nそこに山があるから登るってのとワケが違うんだぞ！",
+    "ru": "Ты что, альпинист? «Потому что гора там»!\r\nЗдесь так не работает!",
+    "en": "What!? You're not climbing Everest, you idiot! You don't just do it \"because it's there\"!",
+    "ids": [
+      "0126011f:544"
+    ]
+  },
+  {
+    "i": 198,
+    "ja": "アンタ……\r\nいいライバルになりそうだな。\r\n今度こそ、食い逃げしてやるからなっ!!",
+    "ru": "Вот это соперник… В следующий раз\r\nя точно сбегу, не заплатив!",
+    "en": "And you... You make a good rival. I'll see you next time I go dashing!",
+    "ids": [
+      "0126011f:556"
+    ]
+  },
+  {
+    "i": 199,
+    "ja": "食い逃げ野郎を捕まえてくれて、ありがとな。\r\n疲れただろう、これお礼の代わりだ。",
+    "ru": "Спасибо, что поймали гада. Видать, устали.\r\nВот, в благодарность.",
+    "en": "Thanks for catching that dine-and-dasher. You must be tired... Here, have a drink.",
+    "ids": [
+      "0126011f:580"
+    ]
+  },
+  {
+    "i": 200,
+    "ja": "「<Color:8>スタミナンスパーク<Color:Default>」を貰った",
+    "ru": "Получено: <Color:8>Стаминан Спарк<Color:Default>.",
+    "en": "You got a <Color:8>Staminan Spark<Color:Default>.",
+    "ids": [
+      "0126011f:604",
+      "01260125:660",
+      "01260125:1056"
+    ]
+  },
+  {
+    "i": 201,
+    "ja": "アンタも大変だな。\r\n変なヤツに見込まれちまってさ。\r\nま……がんばってくれや。",
+    "ru": "Вот вам досталось… Попался чудак, теперь\r\nещё в соперники вас записал. Ну, держитесь.",
+    "en": "Sorry you got wrapped up in this. Now that loon thinks you're his rival or something. Well... good luck!",
+    "ids": [
+      "0126011f:628"
+    ]
+  },
+  {
+    "i": 202,
+    "ja": "今度こそはと信じたのに……\r\nまた食い逃げしやがって、あの野郎ーっ!!",
+    "ru": "Я поверил, что в этот раз он расплатится, а мерзавец снова сбежал, не оплатив счёт!",
+    "en": "I trusted him to pay this time, but the bastard ran out on his bill again!",
+    "ids": [
+      "0126011f:724"
+    ]
+  },
+  {
+    "i": 203,
+    "ja": "またか。",
+    "ru": "Опять?",
+    "en": "Again?",
+    "ids": [
+      "0126011f:736"
+    ]
+  },
+  {
+    "i": 204,
+    "ja": "食い逃げ犯ってわかってたんだけど、\r\nウチの大将が「お客さまを選ぶな」って言うから\r\n食べさせてやったのに!!",
+    "ru": "Я знал, что это он. Но хозяин велел всех обслуживать одинаково... И вот чем кончилось!",
+    "en": "I knew he was the dine-and-dasher, but the owner insisted we don't discriminate... and now look what happened!",
+    "ids": [
+      "0126011f:748"
+    ]
+  },
+  {
+    "i": 205,
+    "ja": "あーっ!!　あの野郎！\r\nなにこっち見てるんだよ!!",
+    "ru": "Эй, смотрите! Вон он!\nЧего уставился, мерзавец?!",
+    "en": "Hey, look over there! There he is! What the hell you looking at, bastard!?",
+    "ids": [
+      "0126011f:760"
+    ]
+  },
+  {
+    "i": 206,
+    "ja": "頼む!!　俺は足が遅いんだ！\r\n俺の足じゃ野郎に追いつけない！\r\n俺の代わりにヤツを引っ張ってきてくれ!!",
+    "ru": "Выручите! Я медленно бегаю, не догоню.\r\nПриведите его вместо меня!",
+    "en": "Please! He's too fast! I can't catch up to him. Can you chase him down?",
+    "ids": [
+      "0126011f:784"
+    ]
+  },
+  {
+    "i": 207,
+    "ja": "……代わりに俺が払うよ。",
+    "ru": "Я за него заплачу.",
+    "en": "I'll pay for him.",
+    "ids": [
+      "0126011f:796",
+      "0126011f:1108"
+    ]
+  },
+  {
+    "i": 208,
+    "ja": "金の問題じゃねーっ!!\r\nポリシーの!!　プライドの!!\r\n男の熱くたぎる魂の問題なんだよっ!!",
+    "ru": "Не в деньгах дело! Это вопрос принципа!\r\nГордости! И горячего мужского сердца!",
+    "en": "This isn't about money, it's about the rules! It's about pride! It's about the burning drive to defend our honor!",
+    "ids": [
+      "0126011f:808",
+      "0126011f:1120"
+    ]
+  },
+  {
+    "i": 209,
+    "ja": "待てやっ!!　この外道がっ!!",
+    "ru": "Стой, мерзавец!",
+    "en": "Wait, you bastard!",
+    "ids": [
+      "0126011f:832",
+      "0126011f:1144"
+    ]
+  },
+  {
+    "i": 210,
+    "ja": "クソ！　野郎、超逃げ足が速ぇ……",
+    "ru": "Чёрт, вот как быстро бегает…",
+    "en": "Dammit! That lardass is too fast!",
+    "ids": [
+      "0126011f:916",
+      "0126011f:1228"
+    ]
+  },
+  {
+    "i": 211,
+    "ja": "くぅぅぅぅぅぅっ!!\r\n大将は「相手にするな」って言うけど、\r\n俺は、食い逃げはゆるせねえ！",
+    "ru": "Р-р-р! Хозяин сказал не связываться, но я ему не спущу, что он поел и сбежал!",
+    "en": "Grrr! I don't care if the owner said to let him go⑬I can't let him get away with this!",
+    "ids": [
+      "0126011f:928",
+      "0126011f:1240"
+    ]
+  },
+  {
+    "i": 212,
+    "ja": "次は絶対に捕まえてやる！",
+    "ru": "В следующий раз я его поймаю!",
+    "en": "I'll get him next time!",
+    "ids": [
+      "0126011f:940"
+    ]
+  },
+  {
+    "i": 213,
+    "ja": "わかった。\r\nアイツを捕まえればいいんだな。",
+    "ru": "Ладно. Надо только догнать его, так?",
+    "en": "All right. I just need to catch him, right?",
+    "ids": [
+      "0126011f:1000",
+      "0126011f:1312"
+    ]
+  },
+  {
+    "i": 214,
+    "ja": "本当か!?　恩にきるぜ!!\r\n俺としちゃ、金のことなんてどうでもいい！",
+    "ru": "Правда погонитесь за ним?! Я ваш должник. Мне и правда плевать на деньги.",
+    "en": "You'll really chase him!? I owe you one. I don't really care about the money.",
+    "ids": [
+      "0126011f:1012",
+      "0126011f:1324"
+    ]
+  },
+  {
+    "i": 215,
+    "ja": "大将が作ったラーメン、\r\n食い逃げする奴が許せねえだけなんだ！\r\nとっ捕まえてつれてきてくれ!!",
+    "ru": "Как можно поесть рамэн, который приготовил\r\nхозяин, и сбежать? Поймайте гада\r\nи приведите сюда!",
+    "en": "The owner put his heart and soul into that ramen. I can't let somebody dine and dash on us. Please, catch him!",
+    "ids": [
+      "0126011f:1024",
+      "0126011f:1336"
+    ]
+  },
+  {
+    "i": 216,
+    "ja": "なめんなよっ!!\r\nラーメン食ったんなら、金払えぇぇぇぇっ！",
+    "ru": "Издеваешься?! Съел рамэн, так плати!",
+    "en": "You see what happens!? You eat the ramen, you damn well better pay for it!",
+    "ids": [
+      "0126011f:1048"
+    ]
+  },
+  {
+    "i": 217,
+    "ja": "食い逃げしやがったんですよ！\r\nあの客が!!",
+    "ru": "Тот тип поел и сбежал, не заплатив! Вон он!",
+    "en": "That guy ran out without paying for his meal! Him, over there!",
+    "ids": [
+      "0126011f:1072"
+    ]
+  },
+  {
+    "i": 218,
+    "ja": "野郎っ!!\r\nあんなところに……",
+    "ru": "Вот же мерзавец! Уже так далеко убежал?!",
+    "en": "I can't believe that bastard! Has he gotten that far already!?",
+    "ids": [
+      "0126011f:1084"
+    ]
+  },
+  {
+    "i": 219,
+    "ja": "くそぉ！\r\n大将が精魂込めて作ったラーメン！\r\n食い逃げするようなヤツぁ、許せねえ!!",
+    "ru": "Чёрт! Хозяин всю душу в рамэн вложил.\r\nНе прощу гада, который поел и сбежал!",
+    "en": "Dammit! The owner makes that ramen with pride! I can't let him disrespect us like this!",
+    "ids": [
+      "0126011f:1096"
+    ]
+  },
+  {
+    "i": 220,
+    "ja": "次は絶対に捕まえてやる！",
+    "ru": "В следующий раз я его поймаю!",
+    "en": "If he ever comes back, I'll destroy him!",
+    "ids": [
+      "0126011f:1252"
+    ]
+  },
+  {
+    "i": 221,
+    "ja": "食い逃げ犯を追いかける",
+    "ru": "Догнать беглеца",
+    "en": "Chase the Dine-and-Dasher",
+    "ids": [
+      "0126011f:1360",
+      "0126011f:1384"
+    ]
+  },
+  {
+    "i": 222,
+    "ja": "代わりに金を払う",
+    "ru": "Заплатить за его рамэн",
+    "en": "Pay For His Ramen",
+    "ids": [
+      "0126011f:1372",
+      "0126011f:1396"
+    ]
+  },
+  {
+    "i": 223,
+    "ja": "（ハァ……ハァ……ハァ……\r\n　あの図体で走り回りやがって……）",
+    "ru": "(Фух… Фух… Как он с такой комплекцией\r\nтак носится?..)",
+    "en": "Phew... hah... (How can somebody that fat be so fast...?)",
+    "ids": [
+      "01260125:240"
+    ]
+  },
+  {
+    "i": 224,
+    "ja": "（しかたない。\r\n　一度、ジェラテリア神室に戻るか……）",
+    "ru": "(Чёрт. Надо вернуться\nв кафе-мороженое «Камурочо»...)",
+    "en": "(Damn. I guess I should head back to Gelateria Kamurocho...)",
+    "ids": [
+      "01260125:252"
+    ]
+  },
+  {
+    "i": 225,
+    "ja": "あーっ!!　ムカツク!!\r\nなんなのよ、あの食い逃げ野郎は!!",
+    "ru": "Ух, как он меня бесит! Что за наглец: поел\r\nи сбежал, даже не заплатив!",
+    "en": "Urgh, he pisses me off! What kind of asshole runs out on his bill!?",
+    "ids": [
+      "01260125:312"
+    ]
+  },
+  {
+    "i": 226,
+    "ja": "次に来たら、\r\n絶対にふんづかまえて、説教くれてやるわ!!",
+    "ru": "В следующий раз поймаю его\r\nи такую лекцию прочту!",
+    "en": "Well, if he's so hungry... next time I see him, I'm gonna feed him a knuckle sandwich!",
+    "ids": [
+      "01260125:324"
+    ]
+  },
+  {
+    "i": 227,
+    "ja": "ハァ……ハァ……ハァ……\r\nダメか……",
+    "ru": "Ух... хах... Чёрт...",
+    "en": "Urgh... hah... Dammit...",
+    "ids": [
+      "01260125:384"
+    ]
+  },
+  {
+    "i": 228,
+    "ja": "どうして、ワザと俺に追いかけられるように、\r\n食い逃げするんだ？",
+    "ru": "Ты зачем нарочно убегаешь без оплаты,\r\nчтобы я за тобой гнался?",
+    "en": "This time, it was like you were trying to get me to chase you. What were you thinking?",
+    "ids": [
+      "01260125:396"
+    ]
+  },
+  {
+    "i": 229,
+    "ja": "アンタだけだよ……\r\nあそこまで本気で追いかけてきてくれたのは。",
+    "ru": "Только ты за мной всерьёз гонялся…",
+    "en": "Nobody's ever chased after me like you do.",
+    "ids": [
+      "01260125:408"
+    ]
+  },
+  {
+    "i": 230,
+    "ja": "俺みたいな食い逃げ師も、\r\nめっきり減っちまったからな……",
+    "ru": "Эк, перевелись нынче мастера поесть и сбежать…",
+    "en": "There aren't enough dine and dash pros like me left in this world...",
+    "ids": [
+      "01260125:420"
+    ]
+  },
+  {
+    "i": 231,
+    "ja": "食い逃げ師……？",
+    "ru": "Мастеров?",
+    "en": "Dine and dash pros?",
+    "ids": [
+      "01260125:432"
+    ]
+  },
+  {
+    "i": 232,
+    "ja": "まぁ、腹一杯食いすぎたら、\r\n走って逃げられなくなるし……\r\n逃げ切れたとしても、走ったために腹が減る。",
+    "ru": "На полный желудок бежать трудно. А если и убежишь, от такой беготни опять есть захочется.",
+    "en": "I mean it's hard to run on a full stomach, and even if you get away, you end up hungry again from all the exercise.",
+    "ids": [
+      "01260125:444"
+    ]
+  },
+  {
+    "i": 233,
+    "ja": "業が深いのさ。\r\n食い逃げ師って生き方は……\r\nわかるだろ？",
+    "ru": "Вот такой порок у мастеров поесть и сбежать…\r\nПонимаешь?",
+    "en": "It's hard being a dine and dash pro. You know what it's like, right?",
+    "ids": [
+      "01260125:456"
+    ]
+  },
+  {
+    "i": 234,
+    "ja": "いいから、金を払え。\r\nジェラテリア神室に行くぞ。\r\nさっさとしろ。",
+    "ru": "Ладно, плати. Идём в кафе-мороженое\r\n«Камурочо». Давай пошевеливайся.",
+    "en": "Just hurry up and pay. I'm taking you right back to Gelateria Kamurocho.",
+    "ids": [
+      "01260125:468"
+    ]
+  },
+  {
+    "i": 235,
+    "ja": "あ……はい。\r\nすんませんでした……",
+    "ru": "П... Простите.",
+    "en": "I... I'm sorry.",
+    "ids": [
+      "01260125:480",
+      "01260125:612",
+      "01260125:1008"
+    ]
+  },
+  {
+    "i": 236,
+    "ja": "アンタの食べたジェラート代……しめて７０００円。\r\nきっちり払ってもらうわよ！",
+    "ru": "За мороженое с тебя... 7 000 иен. Доставай деньги! Живо!",
+    "en": "The cost of your gelato comes to... 7,000 yen. So let's see the cash! Now!",
+    "ids": [
+      "01260125:564",
+      "01260125:960"
+    ]
+  },
+  {
+    "i": 237,
+    "ja": "はい……",
+    "ru": "Хорошо...",
+    "en": "Okay...",
+    "ids": [
+      "01260125:576",
+      "01260125:972"
+    ]
+  },
+  {
+    "i": 238,
+    "ja": "あるなら最初から払いなさいよ!!\r\nなんなの？\r\n食い逃げはロマンとか言う気!?",
+    "ru": "Деньги есть? Так плати сразу!\r\nИли думаешь, что не платить романтично?!",
+    "en": "If you've got the cash, then just pay the damn bill in the first place! What, are you just doing this for kicks?",
+    "ids": [
+      "01260125:588",
+      "01260125:984"
+    ]
+  },
+  {
+    "i": 239,
+    "ja": "え……",
+    "ru": "А...",
+    "en": "Oh...",
+    "ids": [
+      "01260125:600",
+      "01260125:996"
+    ]
+  },
+  {
+    "i": 240,
+    "ja": "二度と来んなっ!!",
+    "ru": "Чтобы я твоей рожи здесь больше не видела!",
+    "en": "Don't ever show your face here again!",
+    "ids": [
+      "01260125:624",
+      "01260125:1020"
+    ]
+  },
+  {
+    "i": 241,
+    "ja": "で、あなた！　これ、捕まえてくれたお礼ね！\r\nワタシ今、興奮しちゃってるけど、\r\nちゃんと感謝してるから!!",
+    "ru": "А это тебе за помощь!\r\nЯ зла на него, но тебе благодарна.",
+    "en": "And you! You've earned this. Seriously, I'm grateful, even if I'm still pissed off...",
+    "ids": [
+      "01260125:648",
+      "01260125:1044"
+    ]
+  },
+  {
+    "i": 242,
+    "ja": "あんたからは、逃げ切れないことがわかった。\r\nもう、食い逃げはやめる。\r\n反省した。",
+    "ru": "Всё. Больше не буду есть и убегать. Сегодня стало ясно, что от тебя я всё равно не уйду.",
+    "en": "I'm done. No more dining and dashing for me. If today proved anything, it's that I'll never escape you.",
+    "ids": [
+      "01260125:696"
+    ]
+  },
+  {
+    "i": 243,
+    "ja": "あぁ、それがいい。",
+    "ru": "Хорошо. Рад слышать.",
+    "en": "Good. Glad to hear it.",
+    "ids": [
+      "01260125:708",
+      "01260125:840"
+    ]
+  },
+  {
+    "i": 244,
+    "ja": "旅にでも出るよ……\r\nじゃあな、もう二度と会うこともないだろう。",
+    "ru": "Отправлюсь куда-нибудь в путешествие…\r\nНу, прощай. Вряд ли ещё увидимся.",
+    "en": "I think it's time I left on a journey for myself. Have a good life... I don't think we'll ever meet again.",
+    "ids": [
+      "01260125:720"
+    ]
+  },
+  {
+    "i": 245,
+    "ja": "（これで、\r\n　食い逃げもなくなるか……）",
+    "ru": "(Может, теперь никто не будет сбегать,\r\nне заплатив…)",
+    "en": "(Is this it? Is Kamurocho's era of dining and dashing finally over?)",
+    "ids": [
+      "01260125:744",
+      "01260125:1116"
+    ]
+  },
+  {
+    "i": 246,
+    "ja": "経験値　５０００　を手に入れた。",
+    "ru": "Получено 5 000 очков опыта.",
+    "en": "You got 5,000 EXP.",
+    "ids": [
+      "01260125:768",
+      "01260125:1140"
+    ]
+  },
+  {
+    "i": 247,
+    "ja": "だったら、食い逃げをやめろ。\r\n食い逃げされる店のことも考えてみろ。",
+    "ru": "Тогда просто завязывай с этим. Подумай, каково заведениям, откуда ты убегаешь.",
+    "en": "Then just quit dining and dashing. Think about how it affects the shops you raid.",
+    "ids": [
+      "01260125:816"
+    ]
+  },
+  {
+    "i": 248,
+    "ja": "……そうだな。\r\nあんたからは、逃げ切れないことがわかった。\r\nもう、食い逃げはやめる。",
+    "ru": "Ты прав. Всё, завязываю. Больше не буду есть и убегать. Да и... от тебя мне всё равно не уйти.",
+    "en": "You're right. I'm done. No more dining and dashing for me. After all... I'll never be able to escape you.",
+    "ids": [
+      "01260125:828"
+    ]
+  },
+  {
+    "i": 249,
+    "ja": "旅にでも出るよ……\r\nじゃあな、もう二度と会うこともないだろう。",
+    "ru": "Отправлюсь куда-нибудь в путешествие…\r\nНу, прощай. Вряд ли ещё увидимся.",
+    "en": "I think it's time I left on a journey for myself.\r\nHave a good life... I don't think we'll ever meet again.",
+    "ids": [
+      "01260125:852"
+    ]
+  },
+  {
+    "i": 250,
+    "ja": "旅に出るなら、\r\n払うもん払ってからにしろ。",
+    "ru": "Раз уходишь, сначала расплатись.",
+    "en": "If you're leaving, make sure you pay what you owe.",
+    "ids": [
+      "01260125:864"
+    ]
+  },
+  {
+    "i": 251,
+    "ja": "あ……\r\nやっぱり、それはそうですよね？",
+    "ru": "А… Ну да, конечно.",
+    "en": "Oh... I almost forgot.",
+    "ids": [
+      "01260125:876"
+    ]
+  },
+  {
+    "i": 252,
+    "ja": "なんだ、この胸のもやもやは？\r\n食いすぎ……いや、あの店長への恋？\r\nこれこそが、男のロマンなのかぁぁぁぁっ!?",
+    "ru": "Что со мной? Переел?..\r\nИли я влюбился в хозяйку кафе?\r\nНеужели это мужская романтика?!",
+    "en": "What's going on? Why do I feel so weird? Is it indigestion? But... I can't stop thinking about that shop manager! What is this?",
+    "ids": [
+      "01260125:1092"
+    ]
+  },
+  {
+    "i": 253,
+    "ja": "もーっ!!　また食い逃げ!?\r\nなんなのよ……アイツ。",
+    "ru": "Что?! Опять этот неплательщик?!\nДа что с ним не так?!",
+    "en": "What!? That dine-and-dasher again!? What's with that guy!?",
+    "ids": [
+      "01260125:1200"
+    ]
+  },
+  {
+    "i": 254,
+    "ja": "あ……あの時の。",
+    "ru": "О, это ты.",
+    "en": "Oh, it's you.",
+    "ids": [
+      "01260125:1224"
+    ]
+  },
+  {
+    "i": 255,
+    "ja": "ほら、あそこ見てよ。\r\n食い逃げ野郎……また来てるのよ。",
+    "ru": "Вон, посмотри. Проклятый\nнеплательщик опять объявился!",
+    "en": "Look, over there. That damn dine-and-dasher's back again!",
+    "ids": [
+      "01260125:1236"
+    ]
+  },
+  {
+    "i": 256,
+    "ja": "どうして一度食い逃げした店に、\r\nワザワザ来て同じことするのよ!!",
+    "ru": "Зачем возвращаться туда, где он уже\r\nсбежал без оплаты, и делать то же самое?!",
+    "en": "What kind of smug asshole thinks he can get away with dining and dashing from the same place twice!?",
+    "ids": [
+      "01260125:1248"
+    ]
+  },
+  {
+    "i": 257,
+    "ja": "ああー！　イライラするわ!!\r\nアイツとっ捕まえて理由を聞きたい！\r\nお願いよ、アイツ捕まえてきてくれない？",
+    "ru": "Ах, как он меня бесит! Хочу его поймать\r\nи спросить, зачем он так делает.\r\nПожалуйста, приведи его!",
+    "en": "Dammit, I'm too mad to think straight! Could you catch him for me? I just want to know why he's doing this!",
+    "ids": [
+      "01260125:1260"
+    ]
+  },
+  {
+    "i": 258,
+    "ja": "だったら……俺が店番をしよう。",
+    "ru": "Тогда я присмотрю за кафе.",
+    "en": "I can't, but I'll watch the shop for you.",
+    "ids": [
+      "01260125:1272",
+      "01260125:1488"
+    ]
+  },
+  {
+    "i": 259,
+    "ja": "ナイスジョーク。\r\n本気で言ってるなら……\r\nあたしのビンタが飛ぶわよ。",
+    "ru": "Отличная шутка. А если ты всерьёз…\r\nМогу и пощёчину дать.",
+    "en": "Uh-huh. Hilarious. I'll assume that was supposed to be a joke, and you're not looking to get slapped yourself.",
+    "ids": [
+      "01260125:1284"
+    ]
+  },
+  {
+    "i": 260,
+    "ja": "モーッ!!\r\n逃げちゃったじゃない！",
+    "ru": "Ну вот! Снова сбежал!",
+    "en": "Argh, are you kidding me!? He got away!",
+    "ids": [
+      "01260125:1308",
+      "01260125:1536"
+    ]
+  },
+  {
+    "i": 261,
+    "ja": "あの食い逃げ犯めーっ！\r\n今度みつけたら、ギッタギタにしてやるんだから!!",
+    "ru": "Ах ты, гад! Попадись мне ещё раз, размажу!",
+    "en": "Petty goddamn thief... Next time I see him, I'll cave his face in!",
+    "ids": [
+      "01260125:1332",
+      "01260125:1560"
+    ]
+  },
+  {
+    "i": 262,
+    "ja": "わかった。\r\nアイツを捕まえればいいんだな。",
+    "ru": "Ладно. Надо только поймать его?",
+    "en": "Fine. I just need to catch him, right?",
+    "ids": [
+      "01260125:1344"
+    ]
+  },
+  {
+    "i": 263,
+    "ja": "引き受けてくれるの!?\r\nキャーッ!!　あなた、いい男ね！",
+    "ru": "Сделаешь это? Отлично! Настоящий мужик!",
+    "en": "You'll do it? Great! You're a standup guy!",
+    "ids": [
+      "01260125:1356",
+      "01260125:1584"
+    ]
+  },
+  {
+    "i": 264,
+    "ja": "じゃ、お願い。\r\n捕まえてここまで連れて来て！！\r\nアタシがキツイお仕置きしてあげるわ！",
+    "ru": "Ну, как поймаешь, притащи его сюда. Он получит по заслугам!",
+    "en": "Well, then, when you catch him, haul him back here, would you? I'll give him what he deserves!",
+    "ids": [
+      "01260125:1368"
+    ]
+  },
+  {
+    "i": 265,
+    "ja": "もーっ!!\r\nいい加減にしてよね!!\r\n食い逃げなんて、バカにしてるんじゃない!?",
+    "ru": "Да сколько можно?! Он сбежал без оплаты!\r\nОн что, издевается?!",
+    "en": "You gotta be kidding me! What kind of asshole runs out on his bill? In this day and age!?",
+    "ids": [
+      "01260125:1392"
+    ]
+  },
+  {
+    "i": 266,
+    "ja": "どうしたもこうしたも……\r\n食い逃げよ、食い逃げ!!\r\nジェラート全種類食べて、逃げたのよ!!",
+    "ru": "Ух, неплательщик! Перепробовал все сорта мороженого, а потом пулей за дверь!",
+    "en": "Urgh, just another dine-and-dasher! This guy eats every flavor of gelato we have, and then he's out the door!",
+    "ids": [
+      "01260125:1416"
+    ]
+  },
+  {
+    "i": 267,
+    "ja": "あ!!　いたーっ!!",
+    "ru": "А, вон он!",
+    "en": "Oh, there he is!",
+    "ids": [
+      "01260125:1428"
+    ]
+  },
+  {
+    "i": 268,
+    "ja": "でも……どうしてあんなところに？",
+    "ru": "Но… почему он там?",
+    "en": "I wonder why he's waiting there?",
+    "ids": [
+      "01260125:1440"
+    ]
+  },
+  {
+    "i": 269,
+    "ja": "店を離れるワケにはいかないし……",
+    "ru": "А кафе прямо так и не бросишь…",
+    "en": "Wish I could leave the shop and go after him...",
+    "ids": [
+      "01260125:1464"
+    ]
+  },
+  {
+    "i": 270,
+    "ja": "そうだ!!　あなた、お願いできる？\r\nあの食い逃げ野郎にビンタをくれてやりたいのよ!!",
+    "ru": "Эй, можешь его догнать? Так и хочется влепить этому гаду!",
+    "en": "Hey, could you chase him down for me? I just want to slap that creep!",
+    "ids": [
+      "01260125:1476"
+    ]
+  },
+  {
+    "i": 271,
+    "ja": "ナイスジョーク。",
+    "ru": "Угу. Очень смешно.",
+    "en": "Uh-huh. Hilarious.",
+    "ids": [
+      "01260125:1500"
+    ]
+  },
+  {
+    "i": 272,
+    "ja": "本気で言ってるなら……\r\nあたしのビンタが飛ぶわよ。",
+    "ru": "А если ты всерьёз… Могу и пощёчину дать.",
+    "en": "I'll assume that was supposed to be a joke, and you're not looking to get slapped yourself.",
+    "ids": [
+      "01260125:1512"
+    ]
+  },
+  {
+    "i": 273,
+    "ja": "わかった。\r\nアイツを捕まえればいいんだな。",
+    "ru": "Ладно. Надо его поймать, верно?",
+    "en": "All right. I just need to catch him, right?",
+    "ids": [
+      "01260125:1572"
+    ]
+  },
+  {
+    "i": 274,
+    "ja": "じゃ、お願い。\r\n捕まえてここまで連れて来て！！\r\nアタシがキツイお仕置きしてあげるわ！",
+    "ru": "Как поймаешь, притащи его сюда.\nНакажу его, как заслужил!",
+    "en": "Well, when you catch him, bring him here. I'll give him the punishment he deserves!",
+    "ids": [
+      "01260125:1596"
+    ]
+  },
+  {
+    "i": 275,
+    "ja": "いいから、金を払え",
+    "ru": "Просто возьми и заплати",
+    "en": "Just hurry up and pay.",
+    "ids": [
+      "01260125:1620"
+    ]
+  },
+  {
+    "i": 276,
+    "ja": "だったら、食い逃げをやめろ",
+    "ru": "Завязывай с этим",
+    "en": "Then why don't you quit?",
+    "ids": [
+      "01260125:1632"
+    ]
+  },
+  {
+    "i": 277,
+    "ja": "店番を引き受ける",
+    "ru": "Присмотреть за кафе",
+    "en": "Watch the Shop For the Manager",
+    "ids": [
+      "01260125:1656",
+      "01260125:1680"
+    ]
+  }
+]
