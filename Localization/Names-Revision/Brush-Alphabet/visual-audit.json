@@ -1,0 +1,147 @@
+{
+  "glyph_count": 49,
+  "upper": 33,
+  "lower_small_caps": 33,
+  "textures": {
+    "hamasaki": {
+      "standard": {
+        "sha256": "d832d017684af8584f199ac547a53cca411036bf9b1c894d1681d4e62e206eef",
+        "size": [
+          1024,
+          256
+        ],
+        "bbox": [
+          138,
+          2,
+          885,
+          235
+        ]
+      },
+      "HD": {
+        "sha256": "164c568045ccceb48ea7a90670bd2d5ba687ce6117ec6820fb121ee96805ed3e",
+        "size": [
+          2048,
+          512
+        ],
+        "bbox": [
+          276,
+          4,
+          1771,
+          471
+        ]
+      }
+    },
+    "kanda": {
+      "standard": {
+        "sha256": "818c030534fb3cb3eea668a999cdd40dc67dfecf577e60ad99a0e263c03cf03b",
+        "size": [
+          1024,
+          256
+        ],
+        "bbox": [
+          136,
+          10,
+          888,
+          235
+        ]
+      },
+      "HD": {
+        "sha256": "45ddccd21773cdb11956b88617459bc56bba8d15ee3ea0babe2b9c98787cc764",
+        "size": [
+          2048,
+          512
+        ],
+        "bbox": [
+          272,
+          20,
+          1777,
+          471
+        ]
+      }
+    },
+    "kashiwagi": {
+      "standard": {
+        "sha256": "9fe0ea63cab6bfc947ef1b2009bc92bd444b45ecc984ca1a606636aba068d30d",
+        "size": [
+          1024,
+          256
+        ],
+        "bbox": [
+          52,
+          2,
+          972,
+          229
+        ]
+      },
+      "HD": {
+        "sha256": "fa6132cba5d4f0765ebfe9c8f9bce9a87a3851ad9981bd70b8860d71d45cc86d",
+        "size": [
+          2048,
+          512
+        ],
+        "bbox": [
+          103,
+          4,
+          1945,
+          458
+        ]
+      }
+    },
+    "majima": {
+      "standard": {
+        "sha256": "1af564619872365039cd717b6fac5014362aade51ea6d8eaab83274625cddaee",
+        "size": [
+          1024,
+          256
+        ],
+        "bbox": [
+          121,
+          2,
+          903,
+          235
+        ]
+      },
+      "HD": {
+        "sha256": "6118d1ca3866bb0daf3ea2a451c84f2e0e7e1c290006b00362a6b5a6e93087ce",
+        "size": [
+          2048,
+          512
+        ],
+        "bbox": [
+          242,
+          4,
+          1806,
+          471
+        ]
+      }
+    },
+    "mine": {
+      "standard": {
+        "sha256": "35dc2697fda8e6128da3832e0a8f9324d5c07971efc3b260897e983abb2ae182",
+        "size": [
+          1024,
+          256
+        ],
+        "bbox": [
+          119,
+          7,
+          904,
+          235
+        ]
+      },
+      "HD": {
+        "sha256": "0b6c526bf4eb3ed3cdf85d763470d186a28a659a87d8e7e5dc31f805412add3a",
+        "size": [
+          2048,
+          512
+        ],
+        "bbox": [
+          237,
+          13,
+          1809,
+          471
+        ]
+      }
+    }
+  }
+}

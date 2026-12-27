@@ -1,0 +1,494 @@
+{
+  "А": {
+    "top": 0,
+    "bottom": 300,
+    "width": 244,
+    "height": 300
+  },
+  "В": {
+    "top": 0,
+    "bottom": 300,
+    "width": 260,
+    "height": 300
+  },
+  "Е": {
+    "top": 0,
+    "bottom": 300,
+    "width": 254,
+    "height": 300
+  },
+  "К": {
+    "top": 0,
+    "bottom": 300,
+    "width": 261,
+    "height": 300
+  },
+  "М": {
+    "top": 0,
+    "bottom": 300,
+    "width": 272,
+    "height": 300
+  },
+  "Н": {
+    "top": 0,
+    "bottom": 300,
+    "width": 258,
+    "height": 300
+  },
+  "О": {
+    "top": 0,
+    "bottom": 300,
+    "width": 291,
+    "height": 300
+  },
+  "Р": {
+    "top": 0,
+    "bottom": 300,
+    "width": 219,
+    "height": 300
+  },
+  "С": {
+    "top": 0,
+    "bottom": 300,
+    "width": 248,
+    "height": 300
+  },
+  "Т": {
+    "top": 0,
+    "bottom": 300,
+    "width": 248,
+    "height": 300
+  },
+  "У": {
+    "top": 0,
+    "bottom": 300,
+    "width": 228,
+    "height": 300
+  },
+  "Х": {
+    "top": 0,
+    "bottom": 300,
+    "width": 281,
+    "height": 300
+  },
+  "З": {
+    "top": 0,
+    "bottom": 300,
+    "width": 242,
+    "height": 300
+  },
+  "Ь": {
+    "top": 6,
+    "bottom": 297,
+    "width": 217,
+    "height": 291
+  },
+  "Б": {
+    "top": -20,
+    "bottom": 297,
+    "width": 284,
+    "height": 317
+  },
+  "Ъ": {
+    "top": -16,
+    "bottom": 297,
+    "width": 234,
+    "height": 313
+  },
+  "Ы": {
+    "top": 5,
+    "bottom": 297,
+    "width": 337,
+    "height": 292
+  },
+  "Г": {
+    "top": -20,
+    "bottom": 289,
+    "width": 270,
+    "height": 309
+  },
+  "Д": {
+    "top": -20,
+    "bottom": 341,
+    "width": 343,
+    "height": 361
+  },
+  "Л": {
+    "top": -18,
+    "bottom": 297,
+    "width": 289,
+    "height": 315
+  },
+  "П": {
+    "top": -20,
+    "bottom": 289,
+    "width": 294,
+    "height": 309
+  },
+  "И": {
+    "top": -6,
+    "bottom": 304,
+    "width": 288,
+    "height": 310
+  },
+  "Ж": {
+    "top": -14,
+    "bottom": 319,
+    "width": 391,
+    "height": 333
+  },
+  "Ф": {
+    "top": -25,
+    "bottom": 328,
+    "width": 285,
+    "height": 353
+  },
+  "Ц": {
+    "top": 8,
+    "bottom": 347,
+    "width": 303,
+    "height": 339
+  },
+  "Ч": {
+    "top": 5,
+    "bottom": 289,
+    "width": 267,
+    "height": 284
+  },
+  "Ш": {
+    "top": 5,
+    "bottom": 323,
+    "width": 394,
+    "height": 318
+  },
+  "Щ": {
+    "top": 5,
+    "bottom": 347,
+    "width": 394,
+    "height": 342
+  },
+  "Э": {
+    "top": 0,
+    "bottom": 300,
+    "width": 285,
+    "height": 300
+  },
+  "Ю": {
+    "top": 0,
+    "bottom": 300,
+    "width": 362,
+    "height": 300
+  },
+  "Я": {
+    "top": 0,
+    "bottom": 300,
+    "width": 344,
+    "height": 300
+  },
+  "Ё": {
+    "top": -60,
+    "bottom": 300,
+    "width": 266,
+    "height": 360
+  },
+  "Й": {
+    "top": -75,
+    "bottom": 304,
+    "width": 288,
+    "height": 379
+  },
+  "0": {
+    "top": 0,
+    "bottom": 300,
+    "width": 245,
+    "height": 300
+  },
+  "1": {
+    "top": 0,
+    "bottom": 300,
+    "width": 122,
+    "height": 300
+  },
+  "2": {
+    "top": 0,
+    "bottom": 300,
+    "width": 240,
+    "height": 300
+  },
+  "3": {
+    "top": 0,
+    "bottom": 300,
+    "width": 242,
+    "height": 300
+  },
+  "4": {
+    "top": 0,
+    "bottom": 300,
+    "width": 264,
+    "height": 300
+  },
+  "5": {
+    "top": 0,
+    "bottom": 300,
+    "width": 238,
+    "height": 300
+  },
+  "6": {
+    "top": 0,
+    "bottom": 300,
+    "width": 244,
+    "height": 300
+  },
+  "7": {
+    "top": 0,
+    "bottom": 300,
+    "width": 209,
+    "height": 300
+  },
+  "8": {
+    "top": 0,
+    "bottom": 300,
+    "width": 237,
+    "height": 300
+  },
+  "9": {
+    "top": 0,
+    "bottom": 300,
+    "width": 225,
+    "height": 300
+  },
+  ",": {
+    "top": 258,
+    "bottom": 321,
+    "width": 50,
+    "height": 63
+  },
+  ".": {
+    "top": 237,
+    "bottom": 300,
+    "width": 81,
+    "height": 63
+  },
+  "!": {
+    "top": 0,
+    "bottom": 288,
+    "width": 156,
+    "height": 288
+  },
+  "?": {
+    "top": 0,
+    "bottom": 288,
+    "width": 279,
+    "height": 288
+  },
+  ":": {
+    "top": 75,
+    "bottom": 192,
+    "width": 80,
+    "height": 117
+  },
+  "-": {
+    "top": 93,
+    "bottom": 210,
+    "width": 299,
+    "height": 117
+  },
+  "а": {
+    "top": 0,
+    "bottom": 300,
+    "width": 244,
+    "height": 300
+  },
+  "б": {
+    "top": -20,
+    "bottom": 297,
+    "width": 284,
+    "height": 317
+  },
+  "в": {
+    "top": 0,
+    "bottom": 300,
+    "width": 260,
+    "height": 300
+  },
+  "г": {
+    "top": -20,
+    "bottom": 289,
+    "width": 270,
+    "height": 309
+  },
+  "д": {
+    "top": -20,
+    "bottom": 341,
+    "width": 343,
+    "height": 361
+  },
+  "е": {
+    "top": 0,
+    "bottom": 300,
+    "width": 254,
+    "height": 300
+  },
+  "ё": {
+    "top": -60,
+    "bottom": 300,
+    "width": 266,
+    "height": 360
+  },
+  "ж": {
+    "top": -14,
+    "bottom": 319,
+    "width": 391,
+    "height": 333
+  },
+  "з": {
+    "top": 0,
+    "bottom": 300,
+    "width": 242,
+    "height": 300
+  },
+  "и": {
+    "top": -6,
+    "bottom": 304,
+    "width": 288,
+    "height": 310
+  },
+  "й": {
+    "top": -75,
+    "bottom": 304,
+    "width": 288,
+    "height": 379
+  },
+  "к": {
+    "top": 0,
+    "bottom": 300,
+    "width": 261,
+    "height": 300
+  },
+  "л": {
+    "top": -18,
+    "bottom": 297,
+    "width": 289,
+    "height": 315
+  },
+  "м": {
+    "top": 0,
+    "bottom": 300,
+    "width": 272,
+    "height": 300
+  },
+  "н": {
+    "top": 0,
+    "bottom": 300,
+    "width": 258,
+    "height": 300
+  },
+  "о": {
+    "top": 0,
+    "bottom": 300,
+    "width": 291,
+    "height": 300
+  },
+  "п": {
+    "top": -20,
+    "bottom": 289,
+    "width": 294,
+    "height": 309
+  },
+  "р": {
+    "top": 0,
+    "bottom": 300,
+    "width": 219,
+    "height": 300
+  },
+  "с": {
+    "top": 0,
+    "bottom": 300,
+    "width": 248,
+    "height": 300
+  },
+  "т": {
+    "top": 0,
+    "bottom": 300,
+    "width": 248,
+    "height": 300
+  },
+  "у": {
+    "top": 0,
+    "bottom": 300,
+    "width": 228,
+    "height": 300
+  },
+  "ф": {
+    "top": -25,
+    "bottom": 328,
+    "width": 285,
+    "height": 353
+  },
+  "х": {
+    "top": 0,
+    "bottom": 300,
+    "width": 281,
+    "height": 300
+  },
+  "ц": {
+    "top": 8,
+    "bottom": 347,
+    "width": 303,
+    "height": 339
+  },
+  "ч": {
+    "top": 5,
+    "bottom": 289,
+    "width": 267,
+    "height": 284
+  },
+  "ш": {
+    "top": 5,
+    "bottom": 323,
+    "width": 394,
+    "height": 318
+  },
+  "щ": {
+    "top": 5,
+    "bottom": 347,
+    "width": 394,
+    "height": 342
+  },
+  "ъ": {
+    "top": -16,
+    "bottom": 297,
+    "width": 234,
+    "height": 313
+  },
+  "ы": {
+    "top": 5,
+    "bottom": 297,
+    "width": 337,
+    "height": 292
+  },
+  "ь": {
+    "top": 6,
+    "bottom": 297,
+    "width": 217,
+    "height": 291
+  },
+  "э": {
+    "top": 0,
+    "bottom": 300,
+    "width": 285,
+    "height": 300
+  },
+  "ю": {
+    "top": 0,
+    "bottom": 300,
+    "width": 362,
+    "height": 300
+  },
+  "я": {
+    "top": 0,
+    "bottom": 300,
+    "width": 344,
+    "height": 300
+  }
+}

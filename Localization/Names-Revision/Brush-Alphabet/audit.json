@@ -1,0 +1,27 @@
+{
+  "base_manifest_sha256": "433e5ad096e927aad0a4d9d4bd3bf490fe749e2bdb0fe6bd75f3e9a207cda30d",
+  "effect_before": "e3a1b91bfd34a6c0296f0f31d90dc84937237352e40dbee4379f7559f15e7dc2",
+  "effect_after": "16606528e5dd65f607cbfa9d7cf09080a7566d1459b739eded1ca90b3efd83ba",
+  "changed_members": {
+    "./introduction_en/ifc_jimaku_hamasaki.dds": "164c568045ccceb48ea7a90670bd2d5ba687ce6117ec6820fb121ee96805ed3e",
+    "./introduction_en/ifc_jimaku_kanda.dds": "45ddccd21773cdb11956b88617459bc56bba8d15ee3ea0babe2b9c98787cc764",
+    "./introduction_en/ifc_jimaku_kashiwagi.dds": "fa6132cba5d4f0765ebfe9c8f9bce9a87a3851ad9981bd70b8860d71d45cc86d",
+    "./introduction_en/ifc_jimaku_majima.dds": "6118d1ca3866bb0daf3ea2a451c84f2e0e7e1c290006b00362a6b5a6e93087ce",
+    "./introduction_en/ifc_jimaku_mine.dds": "0b6c526bf4eb3ed3cdf85d763470d186a28a659a87d8e7e5dc31f805412add3a"
+  },
+  "unchanged_members": 451,
+  "unchanged_release_resources": 20,
+  "runtime": "OPERATOR_CONFIRMED_4_OF_5_HAMASAKI_KANDA_MAJIMA_MINE; KASHIWAGI_STATIC_ONLY",
+  "glyphs": {
+    "upper": 33,
+    "lower_small_caps": 33,
+    "digits": 10,
+    "punctuation": 6
+  },
+  "font_source": {
+    "name": "Edo SZ",
+    "author": "Vic Fieger",
+    "url": "https://www.dafont.com/edo-sz.font",
+    "sha256": "bc67cf1c852c6d4ffbb7bc8fb4cd702d293ee49bda3de12c94e3635d80a4d55b"
+  }
+}
