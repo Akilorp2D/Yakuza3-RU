@@ -72,7 +72,7 @@ public static class Setup {
     const string RootUninstallerName="Uninstall-Russian.exe";
     static string BackupUninstaller(string b){return In(b,"Yakuza3_RU_Uninstall.exe");}
     static string ExistingBackupUninstaller(string b){var p=BackupUninstaller(b);return File.Exists(p)?p:In(b,"Yakuza3_Yui_Uninstall.exe");}
-    static bool MatchesBackupManifest(string p){return File.Exists(p)&&(File.ReadAllBytes(p).SequenceEqual(ManifestBytes)||Eq(Hash(p),"e9ab5162b0556bcfcd9edee9e20aace7a94576e87274922d9deaf4d1f6732cb4"));}
+    static bool MatchesBackupManifest(string p){return File.Exists(p)&&(File.ReadAllBytes(p).SequenceEqual(ManifestBytes)||Eq(Hash(p),"e9ab5162b0556bcfcd9edee9e20aace7a94576e87274922d9deaf4d1f6732cb4")||Eq(Hash(p),"c655888a1d9b7b191ba9955d257be8be7024e8eebc1533a0e1dcf9122b2b5861"));}
     static void ValidateBackup(string g,string b){
         b=Root(b);NoLinks(b);
         Require(IsBackupForGame(g,b),"Резервная папка не относится к игре.");
@@ -82,7 +82,7 @@ public static class Setup {
         foreach(var t in M.targets.Where(x=>x.stock!=null))Require(Eq(Actual(In(b,"original/"+t.path)),t.stock),"Повреждён оригинал в резерве: "+t.path);
     }
     static string ActiveBackup(string g){
-        
+
         var candidates=new List<string>();
         foreach(var root in BackupRoots(g).Where(Directory.Exists))foreach(var b in Directory.GetDirectories(root)){
             NoLinks(b);var state=In(b,"state.txt");var m=In(b,"manifest.json");
@@ -99,7 +99,7 @@ public static class Setup {
     public static string Inspect(string p,out string backup){
         VerifyManifest();var g=Game(p);backup=ActiveBackup(g);
         var actual=M.targets.Select(t=>Actual(In(g,t.path))).ToArray();
-        if(backup!=null)return M.targets.Select((t,i)=>Eq(actual[i],t.translated)).All(x=>x)?"INSTALLED":Eq(Hash(In(backup,"manifest.json")),"e9ab5162b0556bcfcd9edee9e20aace7a94576e87274922d9deaf4d1f6732cb4")?"LEGACY":"DAMAGED";
+        if(backup!=null)return M.targets.Select((t,i)=>Eq(actual[i],t.translated)).All(x=>x)?"INSTALLED":!File.ReadAllBytes(In(backup,"manifest.json")).SequenceEqual(ManifestBytes)?"LEGACY":"DAMAGED";
         Require(M.targets.Select((t,i)=>Eq(actual[i],t.stock)).All(x=>x),"Обнаружены изменённые или отсутствующие игровые файлы, но действующей резервной копии нет. Используйте деинсталлятор прежней версии или проверьте файлы игры в Steam. Ничего не изменено.");
         return "CLEAN";
     }
@@ -231,7 +231,7 @@ public static class Setup {
             banner.Controls.Add(heading,0,0); banner.Controls.Add(subhead,0,1); banner.Controls.Add(brand,1,0);banner.SetRowSpan(brand,2);frame.Controls.Add(banner,0,0);
             var content=new Panel{Dock=DockStyle.Fill,BackColor=navy,Margin=new Padding(0)};var artSide=new Panel{Dock=DockStyle.Left,Width=255,BackColor=navy,Padding=new Padding(0)};artSide.Paint+=delegate(object sender,PaintEventArgs e){PaintHero(artSide,e.Graphics);};body=new Panel{Dock=DockStyle.Fill,BackColor=System.Drawing.Color.FromArgb(37,32,36),Padding=new Padding(32,26,30,20),Margin=new Padding(0)};content.Controls.Add(body);content.Controls.Add(artSide);frame.Controls.Add(content,0,1);
             var footer=new Panel{Dock=DockStyle.Fill,BackColor=System.Drawing.Color.FromArgb(25,21,24),Padding=new Padding(24,12,20,10),Margin=new Padding(0)};
-            
+
             step=new Label{Dock=DockStyle.Fill,TextAlign=System.Drawing.ContentAlignment.MiddleLeft,ForeColor=grey,Font=new System.Drawing.Font("Segoe UI",9)};footer.Controls.Add(step);
             var actions=new FlowLayoutPanel{Dock=DockStyle.Right,Width=432,FlowDirection=FlowDirection.RightToLeft,WrapContents=false,Margin=new Padding(0),Padding=new Padding(0)};
             cancel=Nav("Отмена",false);next=Nav("Далее >",true);back=Nav("< Назад",false);actions.Controls.Add(cancel);actions.Controls.Add(next);actions.Controls.Add(back);footer.Controls.Add(actions);frame.Controls.Add(footer,0,2);
@@ -257,7 +257,7 @@ public static class Setup {
                 var reinstallChoice=new RadioButton{Text="Переустановить русификатор",ForeColor=System.Drawing.Color.White,Dock=DockStyle.Top,Height=50,Checked=true,Font=new System.Drawing.Font("Segoe UI",11)};
                 body.Controls.Add(Para("Оригинальные файлы проверены. Перед изменениями текущие файлы будут сохранены отдельно. Сохранения и EXE игры не затрагиваются.",115));
                 body.Controls.Add(removeChoice);body.Controls.Add(reinstallChoice);body.Controls.Add(Para("Выберите действие",48,true));break;
-              case 2:heading.Text="Папка игры";subhead.Text="Выберите папку, где находится Yakuza3.exe";var pathRow=new TableLayoutPanel{Dock=DockStyle.Top,Height=46,ColumnCount=2,RowCount=1};pathRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));pathRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,122));location=new TextBox{Text=gamePath,Dock=DockStyle.Fill,BackColor=System.Drawing.Color.FromArgb(48,42,46),ForeColor=System.Drawing.Color.White,BorderStyle=BorderStyle.FixedSingle,ReadOnly=uninstall&&embeddedBackup!=null,Margin=new Padding(0,6,9,0)};var browse=Nav("Обзор…",false);browse.Dock=DockStyle.Fill;browse.Margin=new Padding(0,4,0,4);browse.Enabled=!(uninstall&&embeddedBackup!=null);browse.Click+=delegate{using(var d=new FolderBrowserDialog()){d.Description="Выберите папку Yakuza 3 Remastered";if(Directory.Exists(location.Text))d.SelectedPath=location.Text;if(d.ShowDialog()==DialogResult.OK)location.Text=d.SelectedPath;}};pathRow.Controls.Add(location,0,0);pathRow.Controls.Add(browse,1,0);var hint=Para("Мастер проверит совместимость игры перед изменением файлов. Если папка не определилась автоматически, укажите её вручную.",90);body.Controls.Add(hint);body.Controls.Add(pathRow);body.Controls.Add(Para("Каталог Steam-версии",38,true));break;
+              case 2:heading.Text="Папка игры";subhead.Text="Выберите папку, где находится Yakuza3.exe";var pathRow=new TableLayoutPanel{Dock=DockStyle.Top,Height=46,ColumnCount=2,RowCount=1};pathRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));pathRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,122));location=new TextBox{Text=gamePath,Dock=DockStyle.Fill,BackColor=System.Drawing.Color.FromArgb(48,42,46),ForeColor=System.Drawing.Color.White,BorderStyle=BorderStyle.FixedSingle,ReadOnly=uninstall&&embeddedBackup!=null,Margin=new Padding(0,6,9,0)};var browse=Nav("Обзор…",false);browse.Dock=DockStyle.Fill;browse.Margin=new Padding(0,4,0,4);browse.Enabled=!(uninstall&&embeddedBackup!=null);browse.Click+=delegate{using(var d=new FolderBrowserDialog()){d.Description="Выберите папку Yakuza 3 Remastered";if(Directory.Exists(location.Text))d.SelectedPath=location.Text;if(d.ShowDialog()==DialogResult.OK)location.Text=d.SelectedPath;}};pathRow.Controls.Add(location,0,0);pathRow.Controls.Add(browse,1,0);var hint=Para("Установщик проверит совместимость игры перед изменением файлов. Если папка не определилась автоматически, укажите её вручную.",90);body.Controls.Add(hint);body.Controls.Add(pathRow);body.Controls.Add(Para("Каталог Steam-версии",38,true));break;
               case 3:heading.Text="Всё готово";subhead.Text=operation+" русского перевода";body.Controls.Add(Para("Папка игры:\r\n"+gamePath+"\r\n\r\n"+(uninstall?"Будут возвращены оригинальные ресурсы. Текущие изменённые файлы сохранятся отдельно. Сохранения и EXE игры не затрагиваются.":repair?"Все 21 ресурс будут проверены и восстановлены из установщика. Исходная резервная копия сохранится.":"Будет заменён 21 ресурс, создана резервная копия и установлен деинсталлятор. Сохранения и EXE игры не затрагиваются.")+"\r\n\r\nНажмите «"+(uninstall?"Удалить":repair?"Переустановить":"Установить")+"», чтобы начать.",250));body.Controls.Add(Para("Подтверждение",42,true));break;
               case 4:
                 heading.Text=uninstall?"Удаление русификатора":repair?"Переустановка русификатора":"Установка русификатора";subhead.Text="Проверка и обработка игровых ресурсов";

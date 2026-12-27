@@ -1,0 +1,178 @@
+{
+  "static_text_contexts": 5641,
+  "glossary_entries": 267,
+  "blocked": 0,
+  "assets": [
+    {
+      "path": "data/2d/cse_en.par",
+      "before": "798691fec18ad16724f65c8e63e8fc8cbc0fb1b9441b038b8b5cad61eabe577b",
+      "after": "798691fec18ad16724f65c8e63e8fc8cbc0fb1b9441b038b8b5cad61eabe577b",
+      "changed_members": 0,
+      "size": 478058496
+    },
+    {
+      "path": "data/2d/first_load_picture_en.par",
+      "before": "0120b188c41165009e75e27df04d9ab922f83151880d0b0f8c88bd90039da6e2",
+      "after": "0120b188c41165009e75e27df04d9ab922f83151880d0b0f8c88bd90039da6e2",
+      "changed_members": 0,
+      "size": 15480832
+    },
+    {
+      "path": "data/2d/picture_en.par",
+      "before": "d05e5e600a8ec489118d42ab9f85290a9fba051b8d715f123c1f07b46ae548fa",
+      "after": "d05e5e600a8ec489118d42ab9f85290a9fba051b8d715f123c1f07b46ae548fa",
+      "changed_members": 0,
+      "size": 130797568
+    },
+    {
+      "path": "data/2d/sprite_en.par",
+      "before": "7ce5bb4b40629f463a515280d48009c5cd297c18de5ef471fd5391345988ad0f",
+      "after": "7ce5bb4b40629f463a515280d48009c5cd297c18de5ef471fd5391345988ad0f",
+      "changed_members": 0,
+      "size": 5568512
+    },
+    {
+      "path": "data/2d/tex_common_en.par",
+      "before": "3964fb34b5ee72f409d6b48ffa91302d8b861a14f36e1d6a2dc1e3437943a82b",
+      "after": "3964fb34b5ee72f409d6b48ffa91302d8b861a14f36e1d6a2dc1e3437943a82b",
+      "changed_members": 0,
+      "size": 5629952
+    },
+    {
+      "path": "data/auth/subtitle.par",
+      "before": "092d453d38d70fd42045579a3ae3f9c76a0190c6eaddf84c7a653c0ec446b5c2",
+      "after": "b430238f22aab9e2d159e13d2f6602384b74eabd7c1b5d8ff758e5ec48260971",
+      "changed_members": 85,
+      "size": 1605632
+    },
+    {
+      "path": "data/bootpar/boot_en.par",
+      "before": "2557023b38fca74d43f4b6edd4beff1bebb80cbc47f3e8f6f35eb85ef737c4f8",
+      "after": "c989c6dcf2754553d26e11fc75634edf81087577f8fc63ec0a0026658cb0c13c",
+      "changed_members": 8,
+      "size": 4001792
+    },
+    {
+      "path": "data/db.ogre3/en/middle_file_reactive_obj_name.bin",
+      "before": "b7cf193cdd5e8badf7c51858cd4d88d2828d15428463cd9eb1774704e15927aa",
+      "after": "0dec990b471cd292f44c6f14bb9a7061c2e5a27b3df1c219c5c5ee0de92d4b5d",
+      "changed_members": 0,
+      "size": 137955
+    },
+    {
+      "path": "data/db.ogre3/en/msg.bin",
+      "before": "d5f32c7b461d5dc4efa67297978f69cf7dc7d237d79fe1102909facac2cd1539",
+      "after": "231b4bfe4656bbdc1e969bb25d615214a9dadcf86708ef29844d0094e7750f57",
+      "changed_members": 0,
+      "size": 198383
+    },
+    {
+      "path": "data/db.ogre3/en/msg_replacer.bin",
+      "before": "fac11f68aad95edc0758069e8e17536bf3633079f735f24f79bf036c40366c42",
+      "after": "0c0b58970b834b5b8fcd1efe169438303c2cac87a9e8ae14d2385c35f9a03bde",
+      "changed_members": 0,
+      "size": 889167
+    },
+    {
+      "path": "data/effect.par",
+      "before": "ea7fbb63f0763e9675ce1eca1ce602d1e0734fb70db10b094c8e99510d73648c",
+      "after": "ea7fbb63f0763e9675ce1eca1ce602d1e0734fb70db10b094c8e99510d73648c",
+      "changed_members": 0,
+      "size": 26685440
+    },
+    {
+      "path": "data/fontpar/font_hd_en.par",
+      "before": "7597b9e3492b64cd743cb5641e5d8d6b549cafba6422724c2ee8a626162b8b3f",
+      "after": "7597b9e3492b64cd743cb5641e5d8d6b549cafba6422724c2ee8a626162b8b3f",
+      "changed_members": 0,
+      "size": 8101888
+    },
+    {
+      "path": "data/minigame/karaoke_en.par",
+      "before": "d2ae90315991cd3728e9f8106e238b5f138082ead8468d49e69efaed30615a4a",
+      "after": "d2ae90315991cd3728e9f8106e238b5f138082ead8468d49e69efaed30615a4a",
+      "changed_members": 0,
+      "size": 61843456
+    },
+    {
+      "path": "data/minigame/karaoke_en_e.par",
+      "before": "a5af2d66db9130aa03ae6de182e85e7131ce8e06204e062687bb8a744f18b828",
+      "after": "a5af2d66db9130aa03ae6de182e85e7131ce8e06204e062687bb8a744f18b828",
+      "changed_members": 0,
+      "size": 64690176
+    },
+    {
+      "path": "data/pausepar/pause_en.par",
+      "before": "c65844b3855c527c58c9f16f85a621c9ef3526e40c6d77ad22b2c7f901b2494b",
+      "after": "d4f88a84686718b0262c40676cf2e601be9d92709775017d7afb9d645d57bcd6",
+      "changed_members": 12,
+      "size": 21901312
+    },
+    {
+      "path": "data/scenario_en/mail.bin",
+      "before": "b2f1e6cf94ce70e64f48efd40bd3f24494633c67ee4309219bef75e80a122476",
+      "after": "18b9997d162e309e141de6760eedcfccadf103a605f0bd7af9c54791f21c2cef",
+      "changed_members": 0,
+      "size": 113780
+    },
+    {
+      "path": "data/staffrollpar/staffroll_en.par",
+      "before": "757dd1c0347af19d79c983523ed058722fc87d78d06d71f2137e25ded941d9f6",
+      "after": "757dd1c0347af19d79c983523ed058722fc87d78d06d71f2137e25ded941d9f6",
+      "changed_members": 0,
+      "size": 21041152
+    },
+    {
+      "path": "data/wdr_par_en/common.par",
+      "before": "ef8e17ec44218dd67bbda1d4709bd36c662dab403acac5f5600fff2c8a1d8122",
+      "after": "ef8e17ec44218dd67bbda1d4709bd36c662dab403acac5f5600fff2c8a1d8122",
+      "changed_members": 0,
+      "size": 380928
+    },
+    {
+      "path": "data/wdr_par_en/wdr.par",
+      "before": "ef67fda9ba8f8baa795f03046845cd60631d2b3f371bc1418f380e1cba6605d7",
+      "after": "83a3114d21ef737e7a41492507c2bd344343cf6e8f55f9c390f6a31e282e74d0",
+      "changed_members": 872,
+      "size": 90406912
+    },
+    {
+      "path": "dinput8.dll",
+      "before": "fc6a6854eb90406ed31f232a5d96557b1c651b359514f7f95a1186f7adf0b011",
+      "after": "fc6a6854eb90406ed31f232a5d96557b1c651b359514f7f95a1186f7adf0b011",
+      "changed_members": 0,
+      "size": 146944
+    },
+    {
+      "path": "Yakuza3RU.ini",
+      "before": "06593b16567f0279a98518f255ae5468a831f0f257ea49ae5f8487663ea056fe",
+      "after": "06593b16567f0279a98518f255ae5468a831f0f257ea49ae5f8487663ea056fe",
+      "changed_members": 0,
+      "size": 63
+    }
+  ],
+  "graphics": {
+    "path": "data/effect.par",
+    "before": "ea7fbb63f0763e9675ce1eca1ce602d1e0734fb70db10b094c8e99510d73648c",
+    "after": "ff4889ec8ce553280ec09a8404802c3649046170ebe737fd4324bbc8e5573aa3",
+    "changed_members": 5,
+    "size": 28006400,
+    "members": {
+      "./introduction_en/ifc_jimaku_hamasaki.dds": "50fc3df2c0ba7faf7e2081cf61306d4f8998cfffd2b9c06ecb7483492110f815",
+      "./introduction_en/ifc_jimaku_kanda.dds": "70fdf5ca99e1b2475ff054586f127846db87f082815af5e563bb3412c477d2e6",
+      "./introduction_en/ifc_jimaku_kashiwagi.dds": "f5481047041289dd3f422a206c2b8317fb99970107940965697a5761833243c5",
+      "./introduction_en/ifc_jimaku_majima.dds": "5449ea75893d611c15b894c505efcb38fc0d7c4eddc39a37a3d9765998c4491d",
+      "./introduction_en/ifc_jimaku_mine.dds": "833272907973eeaf4f6d2eb1f48c21493ed9dd555502250b13d562166221e0a4"
+    },
+    "runtime": "NOT TESTED"
+  },
+  "timing_static": {
+    "rows": 57402,
+    "commands": 313972,
+    "before_errors": 0,
+    "after_errors": 0
+  },
+  "residual_active_rows": 0,
+  "unreferenced_obsolete_database_strings": 17,
+  "runtime": "NOT TESTED"
+}
