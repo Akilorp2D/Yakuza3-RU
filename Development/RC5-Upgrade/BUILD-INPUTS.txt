@@ -1,1 +1,0 @@
-Place this source bundle in upgrade/ under the exact full RC5 build tree (see full RC5 source archive instructions). Run python -B build_upgrade.py and python -B test_upgrade.py after full build and transaction test restored RC4 fixture. Both patch manifests and literals are in parent patches/. No stock assets embedded.

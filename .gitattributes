@@ -1,0 +1,2 @@
+# Preserve exact tested installer source and embedded manifest bytes.
+Installer/** -text

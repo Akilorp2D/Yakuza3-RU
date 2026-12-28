@@ -1,0 +1,19 @@
+# Локальные и сборочные данные
+*.exe
+*.dll
+*.zip
+*.log
+*.pdb
+*.obj
+*.o
+*.elf
+*.tmp
+__pycache__/
+Build/
+Out/
+QA/
+Recovery/
+payload.zip
+# Настройки и данные пользователя никогда не публиковать
+*.sav
+*.clr
