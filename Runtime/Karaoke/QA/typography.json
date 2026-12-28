@@ -1,0 +1,3499 @@
+{
+  "HD": {
+    "sha256": "48ff5ee24d43ab31f65edcc111c71bb6678418c831636613663be454d4a4957a",
+    "size": 81862656,
+    "font_sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+    "updated_lyric_dds": 129,
+    "unchanged_other_entries": 19,
+    "dimensions": [
+      1024,
+      128
+    ],
+    "format": "DXT5",
+    "render_report": [
+      {
+        "old_bbox": [
+          1,
+          17,
+          502,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          1004,
+          98
+        ],
+        "font_aspect_ratio": 0.9491,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu01.dds",
+        "sha256": "57f7bfe87d15522aef804176dcf1529b1f299fb696572555e374c88e65e9c047",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          1004,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          465,
+          47
+        ],
+        "new_bbox": [
+          2,
+          38,
+          930,
+          94
+        ],
+        "font_aspect_ratio": 0.9308,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu02.dds",
+        "sha256": "3e167a781d03b156561d7bd966a8259da18296658e3167cfdc489ee7d943aa28",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          930,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          391,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          782,
+          98
+        ],
+        "font_aspect_ratio": 0.9505,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu03.dds",
+        "sha256": "7991846732a6de38f3e474c367a3df2f13ae48d0690674b811a7407a00f31f2c",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          782,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          329,
+          47
+        ],
+        "new_bbox": [
+          2,
+          38,
+          658,
+          94
+        ],
+        "font_aspect_ratio": 0.9316,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu04.dds",
+        "sha256": "615ac08e6ac0d1efd6c6a1932b08914b8e7a6957d1abe186aadd9a4deee7fb5a",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          658,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          388,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          776,
+          96
+        ],
+        "font_aspect_ratio": 0.9875,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu05.dds",
+        "sha256": "09ba916cb667db0e447029d69cfcae363c1c863e3863147ee0ec4fe1b5117513",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          776,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          18,
+          467,
+          49
+        ],
+        "new_bbox": [
+          0,
+          36,
+          934,
+          98
+        ],
+        "font_aspect_ratio": 1.0083,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu06.dds",
+        "sha256": "7c4addde99aaddb449ba5b63ae6c6c761bc6e960a516588fc3dbc19a24c52717",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          36,
+          934,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          425,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          850,
+          98
+        ],
+        "font_aspect_ratio": 0.9378,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu07.dds",
+        "sha256": "f6243d21833adfa6cb6d0b38a2d411d206612364e9d9fe0bd9c8c1342fbb69c3",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          850,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          324,
+          47
+        ],
+        "new_bbox": [
+          2,
+          38,
+          648,
+          94
+        ],
+        "font_aspect_ratio": 0.8961,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu08.dds",
+        "sha256": "2f1f95167af1a527116709c22b8a4a18a4481535fe0645cc5342052d57974cbc",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          648,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          505,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          1010,
+          98
+        ],
+        "font_aspect_ratio": 0.8863,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu09.dds",
+        "sha256": "c466bc1fbaf133caeff6e5fa18dadea30020992afdd5ae0c605c49adae3521db",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          1010,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          20,
+          389,
+          48
+        ],
+        "new_bbox": [
+          2,
+          40,
+          778,
+          96
+        ],
+        "font_aspect_ratio": 0.9216,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu10.dds",
+        "sha256": "004a1511451b9aba4c1ea73db199ab880180446df0021222f9f67d8af6b28484",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          40,
+          778,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          503,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          1006,
+          96
+        ],
+        "font_aspect_ratio": 1.0185,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu11.dds",
+        "sha256": "0cf9961ad7f8e797c3fa36e6bfb78a48fcbf4a956aaf3ac39c6293fac2aca741",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          1006,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          414,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          828,
+          96
+        ],
+        "font_aspect_ratio": 1.0285,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu12.dds",
+        "sha256": "c9208e85f2490fc0f0b50040b1740cdad8239940f79b9cff5eeab53c1d7cf667",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          828,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          18,
+          505,
+          48
+        ],
+        "new_bbox": [
+          2,
+          36,
+          1010,
+          96
+        ],
+        "font_aspect_ratio": 0.9309,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu13.dds",
+        "sha256": "03425dc3a9a196b8028bd4f1993c7947850d9f1e7e3c03ce33d76c116ef68507",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          36,
+          1010,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          18,
+          298,
+          48
+        ],
+        "new_bbox": [
+          0,
+          37,
+          596,
+          95
+        ],
+        "font_aspect_ratio": 0.8474,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu14.dds",
+        "sha256": "e6b2fa5b56b32173d47cd63b09e4ed96359c10fc508e80a1412887509e1a6f08",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          37,
+          596,
+          95
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          493,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          986,
+          98
+        ],
+        "font_aspect_ratio": 0.9903,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu15.dds",
+        "sha256": "368736f144324c477d07c35cee15f60f561317150fb3db24417fa89ff082c38a",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          986,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          506,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          1012,
+          98
+        ],
+        "font_aspect_ratio": 0.9951,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu16.dds",
+        "sha256": "8cfdf61c0c55de0a6006825d696319f5993e49aa07fabe7773df57dcd84fb971",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          1012,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          348,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          696,
+          96
+        ],
+        "font_aspect_ratio": 1.0395,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu17.dds",
+        "sha256": "46dda230fe7989e1a69d8aece31e416bbdd4566fe559183495199ceca04c0db7",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          696,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          18,
+          395,
+          48
+        ],
+        "new_bbox": [
+          0,
+          37,
+          790,
+          94
+        ],
+        "font_aspect_ratio": 0.8411,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu18.dds",
+        "sha256": "ed24bebd408d4ae10d5a8275a7b081e61f24f0b915342ef520557df77827d99e",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          37,
+          790,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          222,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          444,
+          98
+        ],
+        "font_aspect_ratio": 1.0338,
+        "entry": "Karaoke_en_e/2d_yk_ok_aishu19.dds",
+        "sha256": "65ecf20d7bd3e4f20455320b31f9d1860dc8e98f2af1f10258d664c58f38dc05",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          444,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          382,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          764,
+          98
+        ],
+        "font_aspect_ratio": 0.9633,
+        "entry": "Karaoke_en_e/2d_yk_ok_kamuro01.dds",
+        "sha256": "8db50a86974ee659888f0731671ba3f67dd85e8553bcece2dfb1879536c00c7c",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          764,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          18,
+          461,
+          48
+        ],
+        "new_bbox": [
+          2,
+          36,
+          922,
+          96
+        ],
+        "font_aspect_ratio": 1.0579,
+        "entry": "Karaoke_en_e/2d_yk_ok_kamuro02.dds",
+        "sha256": "16f8b814bbef07c022f4eea7e47ba4987970890d6bdb312fa034b99bb0e7f17f",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          36,
+          922,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          338,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          676,
+          96
+        ],
+        "font_aspect_ratio": 1.0249,
+        "entry": "Karaoke_en_e/2d_yk_ok_kamuro03.dds",
+        "sha256": "31ddb0c277702358dde82ed6eb686682f8d994e12b00083c9854d962a80adfad",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          676,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          468,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          936,
+          98
+        ],
+        "font_aspect_ratio": 0.9878,
+        "entry": "Karaoke_en_e/2d_yk_ok_kamuro04.dds",
+        "sha256": "456fef5dd93741479b99056d0fdce90401f6d4762dabb415cebf0c6da8116354",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          936,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          376,
+          48
+        ],
+        "new_bbox": [
+          2,
+          38,
+          752,
+          96
+        ],
+        "font_aspect_ratio": 0.8928,
+        "entry": "Karaoke_en_e/2d_yk_ok_kamuro05.dds",
+        "sha256": "f6ba3cf37091362c1e36b163646b7c4c7b278eaeabb1f1ad2ced0e34eb99b410",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          752,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          458,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          916,
+          96
+        ],
+        "font_aspect_ratio": 1.036,
+        "entry": "Karaoke_en_e/2d_yk_ok_kamuro06.dds",
+        "sha256": "90e965ede5275aff44f234ff0cfbfac3bc3e52c8f366f9c13eaa1fc4e1d67d70",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          916,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          366,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          732,
+          98
+        ],
+        "font_aspect_ratio": 1.0071,
+        "entry": "Karaoke_en_e/2d_yk_ok_kamuro07.dds",
+        "sha256": "75e26fa1ce78bfc3e7779cfb241ab1ff43642ae1c2f515cfc8cde09a6d3e0ec9",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          732,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          19,
+          501,
+          47
+        ],
+        "new_bbox": [
+          0,
+          38,
+          1002,
+          94
+        ],
+        "font_aspect_ratio": 0.8878,
+        "entry": "Karaoke_en_e/2d_yk_ok_kamuro08.dds",
+        "sha256": "19092d74ea5b12f4165f263a8b9196d72d532ba7f3a52a9995fd09cb3a2bdcb0",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          38,
+          1002,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          504,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          1008,
+          98
+        ],
+        "font_aspect_ratio": 0.9589,
+        "entry": "Karaoke_en_e/2d_yk_ok_kamuro09.dds",
+        "sha256": "70ec598717d4ac29535d248c1f5b8166cba8d159ca0ebc131b30820eb14002f8",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          1008,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          432,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          864,
+          98
+        ],
+        "font_aspect_ratio": 1.0116,
+        "entry": "Karaoke_en_e/2d_yk_ok_kamuro10.dds",
+        "sha256": "99ca4b08b95fb91b4cbbd4786113a72794a4c33e76cc966238e40abf95d2a06f",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          864,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          332,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          664,
+          98
+        ],
+        "font_aspect_ratio": 0.96,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto01.dds",
+        "sha256": "bb9b42de027502067a3d45a2f8f7319eac399d1f4cefed44a248ca32f13f3720",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          664,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          402,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          804,
+          96
+        ],
+        "font_aspect_ratio": 1.0412,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto02.dds",
+        "sha256": "4012657e946edf8253533215da6ef09afe111a25849b0a1b59c986318a4a98f8",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          804,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          467,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          934,
+          98
+        ],
+        "font_aspect_ratio": 0.9926,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto03.dds",
+        "sha256": "49cd4afb93e221a9f19f8db9a206461e168d3f3a356368050b956f0adcfec892",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          934,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          354,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          708,
+          98
+        ],
+        "font_aspect_ratio": 1.0116,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto04.dds",
+        "sha256": "46b49491e9415bbffca971644414ea6b42b0883084a1c410e224bfd66613c5a8",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          708,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          245,
+          47
+        ],
+        "new_bbox": [
+          2,
+          38,
+          490,
+          94
+        ],
+        "font_aspect_ratio": 0.9692,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto05.dds",
+        "sha256": "b0f5573df0500b2a233b0dc691706fee8ad87cfe5857387f9b5272e965dc29b6",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          490,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          20,
+          172,
+          48
+        ],
+        "new_bbox": [
+          0,
+          40,
+          344,
+          96
+        ],
+        "font_aspect_ratio": 0.9457,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto06.dds",
+        "sha256": "905e3265f1b67331f9a57ef29cab202b8bb8cbf093b2d9739e534444fbb1dd57",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          40,
+          344,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          19,
+          287,
+          47
+        ],
+        "new_bbox": [
+          0,
+          38,
+          574,
+          94
+        ],
+        "font_aspect_ratio": 0.9604,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto07.dds",
+        "sha256": "e148981975c9f4c164ae507772afe45e404bc7ff56ab4f8e65e63c518cfb53aa",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          38,
+          574,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          319,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          638,
+          98
+        ],
+        "font_aspect_ratio": 0.9559,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto08.dds",
+        "sha256": "05a207da4f183d19245c2d6acfedab87c9f0a1685abe36637c1c9aa55c2ebdc4",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          638,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          19,
+          234,
+          47
+        ],
+        "new_bbox": [
+          0,
+          38,
+          468,
+          94
+        ],
+        "font_aspect_ratio": 0.9611,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto09.dds",
+        "sha256": "e725beb13358b5fffca974620129c360c48f92701bf790a28644f8ad6e7f4826",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          38,
+          468,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          325,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          650,
+          98
+        ],
+        "font_aspect_ratio": 0.9483,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto10.dds",
+        "sha256": "86d60e03e55fa90e17314b91772f37122cd7892b31b29bba41f6bffdaa435e64",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          650,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          18,
+          340,
+          49
+        ],
+        "new_bbox": [
+          0,
+          36,
+          680,
+          98
+        ],
+        "font_aspect_ratio": 0.9954,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto11.dds",
+        "sha256": "cc27662eb666add79ab8bb4724d216cacc59d6352b51ae8724b9eca3401ef574",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          36,
+          680,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          307,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          614,
+          98
+        ],
+        "font_aspect_ratio": 0.9782,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto12.dds",
+        "sha256": "8d47245337bf8dfbaaaa8d0c3b0039d4e58d8e2324e9deb154f5803205e1e077",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          614,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          436,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          872,
+          98
+        ],
+        "font_aspect_ratio": 0.9941,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto13.dds",
+        "sha256": "0b1479bc61700814777dafaa08b6ada997c6b1c20da8430a91229dddae940a76",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          872,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          18,
+          324,
+          49
+        ],
+        "new_bbox": [
+          0,
+          36,
+          648,
+          98
+        ],
+        "font_aspect_ratio": 1.0263,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto14.dds",
+        "sha256": "66a1b300336f0c01ca491fc5c6ca799c21c7325348b75b97049753924350b7a0",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          36,
+          648,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          19,
+          412,
+          48
+        ],
+        "new_bbox": [
+          0,
+          38,
+          824,
+          96
+        ],
+        "font_aspect_ratio": 0.8887,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto15.dds",
+        "sha256": "a18b7f8d6bbf12e29c9ec21a227201a460091637f5ab2885f93efbd342413fef",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          38,
+          824,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          280,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          560,
+          98
+        ],
+        "font_aspect_ratio": 1.0209,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto16.dds",
+        "sha256": "829e57b4efd9005814a44ae6b4a7dd4fa5aed7c761fcf4b1a05ca7457863f798",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          560,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          404,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          808,
+          98
+        ],
+        "font_aspect_ratio": 1.0096,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto17.dds",
+        "sha256": "a930342c656ca5891a44c26a544e4edee13537723ff832a3e207c2f1f061f123",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          808,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          354,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          708,
+          96
+        ],
+        "font_aspect_ratio": 1.0005,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto18.dds",
+        "sha256": "aaa8553d29b4a3aeb59e8b3a9dfef477280cb5c6077ba73746fc4817d33886dc",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          708,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          236,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          472,
+          98
+        ],
+        "font_aspect_ratio": 1.0181,
+        "entry": "Karaoke_en_e/2d_yk_ok_kitto19.dds",
+        "sha256": "400738f60eaa7719f0ab11447c7a4b5aecbe8bce0ce36376375ca866daaaba2a",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          472,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          377,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          754,
+          98
+        ],
+        "font_aspect_ratio": 1.0081,
+        "entry": "Karaoke_en_e/2d_yk_ok_party01.dds",
+        "sha256": "d6d36619c8e2f044275de5a02842fb28efb9f2c211285a37c9d9a6c94d239d69",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          754,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          501,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          1002,
+          98
+        ],
+        "font_aspect_ratio": 0.9683,
+        "entry": "Karaoke_en_e/2d_yk_ok_party02.dds",
+        "sha256": "d45dc7175c4b191c981552db1fb2c7e59d308841ab3015120cb952c1b8cf876d",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          1002,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          330,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          660,
+          96
+        ],
+        "font_aspect_ratio": 1.0218,
+        "entry": "Karaoke_en_e/2d_yk_ok_party03.dds",
+        "sha256": "b59925ce9dca4b6a1bf0416cbaad8fa7017fb13d21c7709c6756df2509fcdb7c",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          660,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          295,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          590,
+          96
+        ],
+        "font_aspect_ratio": 0.9942,
+        "entry": "Karaoke_en_e/2d_yk_ok_party04.dds",
+        "sha256": "ef8e414fc22c044d752e645205dd9f45ae963829a85439f87e6385c46577b743",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          590,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          332,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          664,
+          98
+        ],
+        "font_aspect_ratio": 0.9656,
+        "entry": "Karaoke_en_e/2d_yk_ok_party05.dds",
+        "sha256": "bfddd0fab90c0fc2655681450c5879eaec537d5c4ad81cca21ccb5d145b7da46",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          664,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          363,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          726,
+          96
+        ],
+        "font_aspect_ratio": 1.0112,
+        "entry": "Karaoke_en_e/2d_yk_ok_party06.dds",
+        "sha256": "8422ff4d660dde9254ec8df9029601c85adfd47e0262c6caf32e0b4b27b0e358",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          726,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          507,
+          48
+        ],
+        "new_bbox": [
+          0,
+          35,
+          1014,
+          95
+        ],
+        "font_aspect_ratio": 0.8568,
+        "entry": "Karaoke_en_e/2d_yk_ok_party07.dds",
+        "sha256": "fedda524d03a0c7be9eddcb70f7a409cad558ae88d4acc32fed1842e1a26b3df",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          35,
+          1014,
+          95
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          475,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          950,
+          96
+        ],
+        "font_aspect_ratio": 0.997,
+        "entry": "Karaoke_en_e/2d_yk_ok_party08.dds",
+        "sha256": "5154b86ece642234de4cec6dd13e85c19f85e2f943554e8f562e19e41682168c",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          950,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          391,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          782,
+          96
+        ],
+        "font_aspect_ratio": 1.0018,
+        "entry": "Karaoke_en_e/2d_yk_ok_party09.dds",
+        "sha256": "5f3331e8e5950c2c7c5fe0efcff1e173f20d107ee0d993e88ec60f307d71b43e",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          782,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          20,
+          331,
+          46
+        ],
+        "new_bbox": [
+          0,
+          40,
+          662,
+          92
+        ],
+        "font_aspect_ratio": 0.9002,
+        "entry": "Karaoke_en_e/2d_yk_ok_party10.dds",
+        "sha256": "84e47662effff9b6c3461b6931a888a34a3b7086b9ca810f78d3a66732b7b1bf",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          40,
+          662,
+          92
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          418,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          836,
+          96
+        ],
+        "font_aspect_ratio": 1.0254,
+        "entry": "Karaoke_en_e/2d_yk_ok_party11.dds",
+        "sha256": "da27ef5fcf4e6cd54c16883fba1174769c16899cb9a9683823b0ad633be19452",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          836,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          18,
+          503,
+          48
+        ],
+        "new_bbox": [
+          0,
+          37,
+          1006,
+          94
+        ],
+        "font_aspect_ratio": 0.8432,
+        "entry": "Karaoke_en_e/2d_yk_ok_party12.dds",
+        "sha256": "3c9a1032c1a96a71426fedc7306220cb31d307d7d657a9b6fd65ce27b1c382c9",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          37,
+          1006,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          241,
+          47
+        ],
+        "new_bbox": [
+          2,
+          38,
+          482,
+          94
+        ],
+        "font_aspect_ratio": 0.9279,
+        "entry": "Karaoke_en_e/2d_yk_ok_party13.dds",
+        "sha256": "c5dfbf6b4b82f44dba0051c76afaf96a68acc054f9a41660a2b2026b4f594c72",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          482,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          22,
+          156,
+          44
+        ],
+        "new_bbox": [
+          0,
+          44,
+          312,
+          88
+        ],
+        "font_aspect_ratio": 0.8956,
+        "entry": "Karaoke_en_e/2d_yk_ok_party14.dds",
+        "sha256": "ae2d0e65cb7446ac53e71631ee1b9923582f6029c79aa405b66164dae9a0cf5f",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          44,
+          312,
+          88
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          18,
+          347,
+          49
+        ],
+        "new_bbox": [
+          2,
+          36,
+          694,
+          98
+        ],
+        "font_aspect_ratio": 1.0483,
+        "entry": "Karaoke_en_e/2d_yk_ok_party15.dds",
+        "sha256": "53c927d580e4eb60bc63cea372ace24e29a5c320915e488e8c1cb14df98012ef",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          36,
+          694,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          424,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          848,
+          98
+        ],
+        "font_aspect_ratio": 0.9808,
+        "entry": "Karaoke_en_e/2d_yk_ok_party16.dds",
+        "sha256": "7174f15bbe385900181b2b6f23e3a454a12737d5a191a897784b060970eecd91",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          848,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          347,
+          48
+        ],
+        "new_bbox": [
+          2,
+          38,
+          694,
+          96
+        ],
+        "font_aspect_ratio": 0.9039,
+        "entry": "Karaoke_en_e/2d_yk_ok_party17.dds",
+        "sha256": "2a418f5229a03fe6baeb8bbc13bed3870fbc48c7435635c80a247e7bee73ab8e",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          694,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          281,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          562,
+          98
+        ],
+        "font_aspect_ratio": 0.9765,
+        "entry": "Karaoke_en_e/2d_yk_ok_party18.dds",
+        "sha256": "26ab7d8c4b953d09697e4a6f96197faad3d630ce62c3d1453da22d576a1d8858",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          562,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          328,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          656,
+          96
+        ],
+        "font_aspect_ratio": 1.0132,
+        "entry": "Karaoke_en_e/2d_yk_ok_party19.dds",
+        "sha256": "925b55270a9a1c4c8824d1df7aceb905456bb752ab458d6747abc18d865c6efb",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          656,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          506,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          1012,
+          96
+        ],
+        "font_aspect_ratio": 1.0153,
+        "entry": "Karaoke_en_e/2d_yk_ok_party20.dds",
+        "sha256": "a655cd8d4c4ff1813c3500c01e8b51019685b2450c1ba9fd9ba6c92732031110",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          1012,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          20,
+          503,
+          46
+        ],
+        "new_bbox": [
+          0,
+          40,
+          1006,
+          92
+        ],
+        "font_aspect_ratio": 0.8932,
+        "entry": "Karaoke_en_e/2d_yk_ok_party21.dds",
+        "sha256": "6794c1ff0db9f89ad1cc1ea0c188aab9dc82da8d6a24cbcfac143af6c8a8432e",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          40,
+          1006,
+          92
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          502,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          1004,
+          96
+        ],
+        "font_aspect_ratio": 1.0234,
+        "entry": "Karaoke_en_e/2d_yk_ok_party22.dds",
+        "sha256": "7a1acd05c320a51beb9254a8fee67d1a13612a81fe2fbd7828f4c332e6074899",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          1004,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          20,
+          502,
+          44
+        ],
+        "new_bbox": [
+          0,
+          40,
+          1004,
+          88
+        ],
+        "font_aspect_ratio": 0.937,
+        "entry": "Karaoke_en_e/2d_yk_ok_party23.dds",
+        "sha256": "23a8224b3aa690a42a665fe010c9e642336cd75b06cf6e05db3e3cf278c498c5",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          40,
+          1004,
+          88
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          344,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          688,
+          98
+        ],
+        "font_aspect_ratio": 0.9777,
+        "entry": "Karaoke_en_e/2d_yk_ok_party24.dds",
+        "sha256": "3aa94d8a0acafb8c8cc4f91cd674302cb15b8883a69de40805fcb4c3712fc544",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          688,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          242,
+          47
+        ],
+        "new_bbox": [
+          2,
+          38,
+          484,
+          94
+        ],
+        "font_aspect_ratio": 0.9195,
+        "entry": "Karaoke_en_e/2d_yk_ok_party25.dds",
+        "sha256": "968febdf2bcc1e64ea8315380a252adef7ba9263b35c13509f39c413829c6871",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          484,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          280,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          560,
+          98
+        ],
+        "font_aspect_ratio": 0.9562,
+        "entry": "Karaoke_en_e/2d_yk_ok_party26.dds",
+        "sha256": "bd664e9123d42640dfa3d353f18fdd92b1ef435c01a736e5c448d70c63588cc8",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          560,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          376,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          752,
+          96
+        ],
+        "font_aspect_ratio": 1.0227,
+        "entry": "Karaoke_en_e/2d_yk_ok_party27.dds",
+        "sha256": "1aa8c223818b8d55366d8c3a67ac7199b01f91b64f60832e286bdd1e52a0ff42",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          752,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          411,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          822,
+          96
+        ],
+        "font_aspect_ratio": 1.0457,
+        "entry": "Karaoke_en_e/2d_yk_ok_party28.dds",
+        "sha256": "18358c72eea7b304641b53b01b675b0d9198bf308501e4e30c73f71da0cbc5ae",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          822,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          272,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          544,
+          96
+        ],
+        "font_aspect_ratio": 1.0048,
+        "entry": "Karaoke_en_e/2d_yk_ok_party29.dds",
+        "sha256": "f4f976b3b19691796e5d0303b832e9809a67bd27b04448b70371df2596581a47",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          544,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          492,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          984,
+          98
+        ],
+        "font_aspect_ratio": 0.9665,
+        "entry": "Karaoke_en_e/2d_yk_ok_party30.dds",
+        "sha256": "a19c7c67c2a37175c1b7699f493badfa25823f309a01772e1ebcaf7df0ba7787",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          984,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          503,
+          47
+        ],
+        "new_bbox": [
+          2,
+          38,
+          1006,
+          94
+        ],
+        "font_aspect_ratio": 0.8838,
+        "entry": "Karaoke_en_e/2d_yk_ok_party31.dds",
+        "sha256": "57d6d97a87d2882c182aa7e5712198f3b978da179e8f638864b11929562d58a2",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          1006,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          488,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          976,
+          98
+        ],
+        "font_aspect_ratio": 0.995,
+        "entry": "Karaoke_en_e/2d_yk_ok_party32.dds",
+        "sha256": "d30323d532b768828a0d77f3f54f9c683c9173cb611f5a6dd3953d9b023d9710",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          976,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          18,
+          284,
+          48
+        ],
+        "new_bbox": [
+          2,
+          36,
+          568,
+          95
+        ],
+        "font_aspect_ratio": 0.8653,
+        "entry": "Karaoke_en_e/2d_yk_ok_party33.dds",
+        "sha256": "0a5680081be429afe7e58271928684078cd625c2062819f1f6ef0991f0b67ea0",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          36,
+          568,
+          95
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          501,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          1002,
+          96
+        ],
+        "font_aspect_ratio": 0.9918,
+        "entry": "Karaoke_en_e/2d_yk_ok_party34.dds",
+        "sha256": "5fef84c665c2b35742eff8f8842cadf6f3c4d1bd1a606f0992b444d454db1f42",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          1002,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          474,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          948,
+          98
+        ],
+        "font_aspect_ratio": 1.0086,
+        "entry": "Karaoke_en_e/2d_yk_ok_party35.dds",
+        "sha256": "a60cc55ca534858ca91c4705f0719401946e3fbea9464a861a6f1afcc354322f",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          948,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          433,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          866,
+          98
+        ],
+        "font_aspect_ratio": 0.9578,
+        "entry": "Karaoke_en_e/2d_yk_ok_party36.dds",
+        "sha256": "fb1034cff4de9f610812c183c198e53f47eb4fb76353337757cf099bb55d9cea",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          866,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          376,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          752,
+          96
+        ],
+        "font_aspect_ratio": 1.0227,
+        "entry": "Karaoke_en_e/2d_yk_ok_party37.dds",
+        "sha256": "1aa8c223818b8d55366d8c3a67ac7199b01f91b64f60832e286bdd1e52a0ff42",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          752,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          362,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          724,
+          98
+        ],
+        "font_aspect_ratio": 1.0044,
+        "entry": "Karaoke_en_e/2d_yk_ok_party38.dds",
+        "sha256": "8f64a672bf77cc52d894988ac01797e7180e997133ec55af3efb3cfddb17ff6e",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          724,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          188,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          376,
+          96
+        ],
+        "font_aspect_ratio": 1.0214,
+        "entry": "Karaoke_en_e/2d_yk_ok_party39.dds",
+        "sha256": "f86151cabf786adfea432a4f770a530da39c63e72bb6529990ef4b4808b4e3a1",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          376,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          311,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          622,
+          96
+        ],
+        "font_aspect_ratio": 1.0374,
+        "entry": "Karaoke_en_e/2d_yk_ok_party40.dds",
+        "sha256": "6e18b2f241664269a76fb4a4e1e37fc1369e203e61461faf2d0d09a04b615b41",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          622,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          174,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          348,
+          98
+        ],
+        "font_aspect_ratio": 1.0144,
+        "entry": "Karaoke_en_e/2d_yk_ok_party41.dds",
+        "sha256": "7ec85bbd64dfaeb6bdecdc10e7a366a2f99c558b787b88048cb49d2847f9e4a1",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          348,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          176,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          352,
+          98
+        ],
+        "font_aspect_ratio": 1.0072,
+        "entry": "Karaoke_en_e/2d_yk_ok_party42.dds",
+        "sha256": "689d6de8df52fe222ce1c9a203a23c45b9a6e7b9da0ade631783d2c2f077444b",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          352,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          446,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          892,
+          96
+        ],
+        "font_aspect_ratio": 1.0272,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar01.dds",
+        "sha256": "30f58b24f565f5f55bf141b34d80134e2f7d235078de8b5dc66e8c15c7222921",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          892,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          413,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          826,
+          96
+        ],
+        "font_aspect_ratio": 1.0157,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar02.dds",
+        "sha256": "29f52292c8f8e1ff821e131d6a2f2c0ec150f624e99630ea01540517d846ae68",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          826,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          314,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          628,
+          98
+        ],
+        "font_aspect_ratio": 0.9918,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar03.dds",
+        "sha256": "6d16015f48048ca0f37a941be9897b4a8cb9c5fd424308900c5e4ad0be34c44b",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          628,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          323,
+          47
+        ],
+        "new_bbox": [
+          2,
+          38,
+          646,
+          94
+        ],
+        "font_aspect_ratio": 0.9451,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar04.dds",
+        "sha256": "5065d8bef59d83c429b154b5c8a8320abda61bd63a82f059fa086c054cb3b17a",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          646,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          330,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          660,
+          98
+        ],
+        "font_aspect_ratio": 0.9989,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar05.dds",
+        "sha256": "0825610920e5f80a81ce5bfb788a2abbde79e174df40e42083ce818fe58fcd2f",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          660,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          412,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          824,
+          98
+        ],
+        "font_aspect_ratio": 0.9863,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar06.dds",
+        "sha256": "5dac0b53a58ae828abb4c233ded56caa938de8f837c5b3f56731da8ff0c3da3a",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          824,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          21,
+          270,
+          44
+        ],
+        "new_bbox": [
+          0,
+          42,
+          540,
+          88
+        ],
+        "font_aspect_ratio": 0.8918,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar07.dds",
+        "sha256": "a06866cae07f9d6dea840532c5e5f9347f11ff282c6eb5ba0b9e28043f6be558",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          42,
+          540,
+          88
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          242,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          484,
+          98
+        ],
+        "font_aspect_ratio": 0.9046,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar08.dds",
+        "sha256": "571cf952a9bfb748c22642b10fac8ca65db2e8d9801181a1bd2142623a240dde",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          484,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          460,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          920,
+          96
+        ],
+        "font_aspect_ratio": 1.0086,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar09.dds",
+        "sha256": "495929a623a3d093a9ab88f2addfc263dbf3f4453bdca6508d8279ee17b189fb",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          920,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          452,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          904,
+          98
+        ],
+        "font_aspect_ratio": 0.9641,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar10.dds",
+        "sha256": "850c718b124898fac64c4bd9a10313f348966d379e470fc0abcc2f74934d268d",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          904,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          18,
+          428,
+          48
+        ],
+        "new_bbox": [
+          0,
+          36,
+          856,
+          96
+        ],
+        "font_aspect_ratio": 1.0477,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar11.dds",
+        "sha256": "4bbffdc403e3d88fca9bf895482928f88bcad04b77d805cc6e462039a4e1ebb7",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          36,
+          856,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          454,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          908,
+          98
+        ],
+        "font_aspect_ratio": 0.9577,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar12.dds",
+        "sha256": "5233ba56fd204e56143161f2c3154db5ac987b4548d7fe6fe8d4ffadcb48d7ea",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          908,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          18,
+          195,
+          48
+        ],
+        "new_bbox": [
+          2,
+          36,
+          390,
+          96
+        ],
+        "font_aspect_ratio": 1.0382,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar13.dds",
+        "sha256": "95de1b2fc23f0734553b24dd94433d0b4825d083ed55f862429f284e592dec42",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          36,
+          390,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          505,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          1010,
+          98
+        ],
+        "font_aspect_ratio": 0.902,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar14.dds",
+        "sha256": "492a3319db9fbdb55bc7a853b8363378f88aa31d77471a91859f0291f657323d",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          1010,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          356,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          712,
+          98
+        ],
+        "font_aspect_ratio": 1.0012,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar15.dds",
+        "sha256": "9df9846175e2350d65bf647e12cb5dd61a7437ed8d556713c04cbcfd825123ec",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          712,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          156,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          312,
+          96
+        ],
+        "font_aspect_ratio": 0.9915,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar16.dds",
+        "sha256": "e37c5882bd7b0a24a3bb5e62af299e8b206d3ab029642fab644fb99b8b8133f9",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          312,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          20,
+          112,
+          46
+        ],
+        "new_bbox": [
+          2,
+          40,
+          224,
+          92
+        ],
+        "font_aspect_ratio": 0.9456,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar17.dds",
+        "sha256": "9fc95d8664babf662d9b55e0e9390cf44c65b17e3f23d373cc24f51b11983f0b",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          40,
+          224,
+          92
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          272,
+          47
+        ],
+        "new_bbox": [
+          2,
+          34,
+          544,
+          94
+        ],
+        "font_aspect_ratio": 0.9962,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar18.dds",
+        "sha256": "ca2c13b093740545aed344be52eb19a0f93b0b16f564703afaa99e55b805ccdb",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          544,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          487,
+          47
+        ],
+        "new_bbox": [
+          2,
+          38,
+          974,
+          94
+        ],
+        "font_aspect_ratio": 0.9381,
+        "entry": "Karaoke_en_e/2d_yk_ok_shootingstar19.dds",
+        "sha256": "adc3ccc952df37152df31d0fc7691e99e2ad4198fd22893f6781c623c7853e7b",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          974,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          505,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          1010,
+          98
+        ],
+        "font_aspect_ratio": 0.9216,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer01.dds",
+        "sha256": "3538cbf68ec51fad88f02992c2ea06e73b3c800cbd016f83425f88c08c30fa44",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          1010,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          506,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          1012,
+          98
+        ],
+        "font_aspect_ratio": 0.9529,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer02.dds",
+        "sha256": "673a73c340d2a2dcb82b3bcb1dc825a7d5ad292374ae4e82717a0037b2dd1595",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          1012,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          256,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          512,
+          96
+        ],
+        "font_aspect_ratio": 0.9821,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer03.dds",
+        "sha256": "f4dd8adb38d4da895b75cebecb3fbbbc813b68510d8308f61112b7448d230d4d",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          512,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          18,
+          272,
+          47
+        ],
+        "new_bbox": [
+          0,
+          36,
+          544,
+          94
+        ],
+        "font_aspect_ratio": 0.8886,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer04.dds",
+        "sha256": "97ca0379c98a6d2e62544375e08687f45c886b37003f8d04bcedd5369cce0d62",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          36,
+          544,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          252,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          504,
+          96
+        ],
+        "font_aspect_ratio": 1.0398,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer05.dds",
+        "sha256": "203d2707c3c6fc2c899ea9587150803c8e54fa2ef9c85b1aaf98d4f743ef7523",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          504,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          21,
+          308,
+          44
+        ],
+        "new_bbox": [
+          2,
+          42,
+          616,
+          88
+        ],
+        "font_aspect_ratio": 0.8763,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer06.dds",
+        "sha256": "cae16d269adef5f52c03fe26c822faa3fc57794615a97945fc0688df56378171",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          42,
+          616,
+          88
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          18,
+          502,
+          48
+        ],
+        "new_bbox": [
+          2,
+          36,
+          1004,
+          95
+        ],
+        "font_aspect_ratio": 0.8639,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer07.dds",
+        "sha256": "0464eec715ed045ca6b1f530c5b1981ca3c4ca0c41f75089d9dbeadfd4664143",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          36,
+          1004,
+          95
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          347,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          694,
+          98
+        ],
+        "font_aspect_ratio": 0.9894,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer08.dds",
+        "sha256": "439a231edc53e4483b11dc407f6fc745130325a40032a5fd15128b89ff2b0fd4",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          694,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          21,
+          328,
+          44
+        ],
+        "new_bbox": [
+          2,
+          42,
+          656,
+          88
+        ],
+        "font_aspect_ratio": 0.8709,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer09.dds",
+        "sha256": "f258eab7e483c6e36cbcda68f6c6f53656dffd29e231b41e14718c11edfe57db",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          42,
+          656,
+          88
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          19,
+          502,
+          47
+        ],
+        "new_bbox": [
+          0,
+          38,
+          1004,
+          94
+        ],
+        "font_aspect_ratio": 0.9636,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer10.dds",
+        "sha256": "eefc1ec87f971154bce8438f593f80b812b228ee26f61546702227272f579e2b",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          38,
+          1004,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          311,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          622,
+          98
+        ],
+        "font_aspect_ratio": 0.9355,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer11.dds",
+        "sha256": "ee66069dfc57b14c6e7162c6082f60838a37138e7959ed5542ef22ffb898496e",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          622,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          19,
+          399,
+          47
+        ],
+        "new_bbox": [
+          2,
+          38,
+          798,
+          94
+        ],
+        "font_aspect_ratio": 0.9161,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer12.dds",
+        "sha256": "a5fd5ababa4d04ed23d9a1ff002d25880b93d1260ec704eb8b1f2de9367e839d",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          38,
+          798,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          452,
+          48
+        ],
+        "new_bbox": [
+          0,
+          34,
+          904,
+          96
+        ],
+        "font_aspect_ratio": 1.0057,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer13.dds",
+        "sha256": "afc631b92fc3f0ab70fb3d277e192e43b8f8b70f3b623ccd630dd489f5dc290b",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          904,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          441,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          882,
+          96
+        ],
+        "font_aspect_ratio": 1.0155,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer14.dds",
+        "sha256": "dac44c805c280b81624e5b7bed6c92ff5c1eed377b96eebc0293f5d83106dccd",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          882,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          18,
+          303,
+          47
+        ],
+        "new_bbox": [
+          2,
+          36,
+          606,
+          94
+        ],
+        "font_aspect_ratio": 0.888,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer15.dds",
+        "sha256": "67f35777f7590503d43a03694e63dccfaa7ae7bacd4f2c3deaee303d94bde8fb",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          36,
+          606,
+          94
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          400,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          800,
+          96
+        ],
+        "font_aspect_ratio": 0.9827,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer16.dds",
+        "sha256": "1f3c81f6997cfb614629288c440f451c9026819bfc47a36d52de172664bb5cda",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          800,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          182,
+          49
+        ],
+        "new_bbox": [
+          2,
+          34,
+          364,
+          98
+        ],
+        "font_aspect_ratio": 1.0382,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer17.dds",
+        "sha256": "0bffc3eb5bc8c60f64c2ff097ce100c4f11d3afaf910ea07f498e5236c73349f",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          364,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          0,
+          17,
+          197,
+          49
+        ],
+        "new_bbox": [
+          0,
+          34,
+          394,
+          98
+        ],
+        "font_aspect_ratio": 0.961,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer18.dds",
+        "sha256": "a8b74c427e1cfb9397fe04bcfd2ce0281702988159c8c8eed38aaa7f98c0e43b",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          0,
+          34,
+          394,
+          98
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          202,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          404,
+          96
+        ],
+        "font_aspect_ratio": 1.0232,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer19.dds",
+        "sha256": "49ef805f9c10493641c5232abf19d0dd91df6487e1a007d237a4618a953c8a97",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          404,
+          96
+        ]
+      },
+      {
+        "old_bbox": [
+          1,
+          17,
+          275,
+          48
+        ],
+        "new_bbox": [
+          2,
+          34,
+          550,
+          96
+        ],
+        "font_aspect_ratio": 0.9916,
+        "entry": "Karaoke_en_e/2d_yk_ok_summer20.dds",
+        "sha256": "394b71c6183e65824b8cb89a1397d20ad12bd71c8a026efbe542e743f88b28da",
+        "dimensions": [
+          1024,
+          128
+        ],
+        "compressed_bbox": [
+          2,
+          34,
+          550,
+          96
+        ]
+      }
+    ]
+  }
+}

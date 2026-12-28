@@ -1,0 +1,12 @@
+{
+  "old_sha256": "83a3114d21ef737e7a41492507c2bd344343cf6e8f55f9c390f6a31e282e74d0",
+  "new_sha256": "eecf40a3a744a877587116c079c98a9ceeabac0ddb9028a9ffb717f3e9657f2a",
+  "old": "<Color:14>В настройках можно переключаться между английским\r\nи японским текстом песен.<Color:Default>",
+  "new": "<Color:14>Язык текста песен можно менять в настройках.<Color:Default>",
+  "old_length": 166,
+  "new_length": 106,
+  "old_cap": 75,
+  "new_cap": 44,
+  "archive_member": "wdr_en/msg/uid01630085.msg",
+  "other_entries_unchanged": 3249
+}

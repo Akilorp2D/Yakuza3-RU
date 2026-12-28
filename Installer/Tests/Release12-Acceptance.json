@@ -1,0 +1,45 @@
+{
+  "candidate": "1.2 local / not published",
+  "installer_engine": "exact source code matches final R9C; manifest and payload differ from R9C",
+  "payload": "22/22 reconstructed compact + manual exact SHA and size, 19/19 stock verified, CRC both ZIPs PASS",
+  "final_installer_QA": {
+    "exit_code": 0,
+    "pass_count": 21,
+    "scope": "full native .NET engine test with exact EXE loaded by reflection, register=false; no GUI/game execution or registry mutation",
+    "cases": [
+      "manifest 22 targets, 19 replaced, 3 added",
+      "exact published 1.1 fixture installed at 97 chars",
+      "new target name collision blocks update",
+      "all target bytes and transaction count unchanged during collision refusal",
+      "1.1 -> 1.2 repair installs all 22 exact target hashes",
+      "foreign file saved separately remains intact",
+      "unknown mail resource blocks repair",
+      "unknown mail resource blocks uninstall",
+      "repair and uninstall refusal leave all target bytes, backup count and uninstaller unchanged",
+      "new registration display version 1.2 model (no registry mutations)",
+      "1.1 -> 1.2 -> remove cleanup no warning",
+      "1.1 -> 1.2 -> remove exact stock and three absent files",
+      "1.1 -> 1.2 -> remove backup/uninstaller absent",
+      "1.1 -> 1.2 -> remove EXE and unrelated file preserved",
+      "1.2 fresh 120-char path accepts preflight and installs 22 targets",
+      "1.2 fresh repair keeps all 22 hashes",
+      "1.2 120 cleanup no warning",
+      "1.2 120 exact stock and three absent files",
+      "1.2 120 backup/uninstaller absent",
+      "1.2 120 EXE and unrelated file preserved",
+      "installer metadata 1.2.0.0"
+    ]
+  },
+  "earlier_R9C_exact_old_payload_QA": "9/9 PASS including 172-char prospective explicit rejection and 120-char clean install/remove. Not the 1.2 EXE.",
+  "earlier_R9_old_payload_QA": "29/29 PASS including historical foreign snapshot retention after old repair. Not the final 1.2 EXE.",
+  "karaoke_qa": {
+    "resources": "5/5 byte-exact reproduced from clean source",
+    "native_fixture": "3 guard +12 mode/caller tests",
+    "operator": "three language modes confirmed initial implementation; final corrected HD variant accepted. Complete all-song playback and settings persistence not independently verified."
+  },
+  "not_tested": [
+    "actual Windows uninstall registration changes, GUI click-through of final installer, detached standalone uninstaller UI, new antivirus scan/independent security audit, full game playback all songs/settings"
+  ],
+  "actual_game_and_saves": "not changed during release-package build/installer QA",
+  "github": "not changed"
+}

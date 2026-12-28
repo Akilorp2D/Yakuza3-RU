@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.2",
   "gameExeSha": "8d0ff71602c497dbb07b007c136a2c3ac69e34d3f4bb6e9dbffd451e146bc00b",
   "targets": [
     {
@@ -53,7 +53,7 @@
     {
       "path": "data/db.ogre3/en/msg.bin",
       "stock": "0396d14daa1b1c6b839ec27eb3ce9d274b2f59c3c186a369e5d435be7eb83ba0",
-      "translated": "231b4bfe4656bbdc1e969bb25d615214a9dadcf86708ef29844d0094e7750f57",
+      "translated": "131438d1f08bc3a91f37a98d3a97e88cc8a695c5c3793edfadebb4b62f41f313",
       "size": 198383
     },
     {
@@ -83,8 +83,8 @@
     {
       "path": "data/minigame/karaoke_en_e.par",
       "stock": "a5c40735aaf7d8d13c62aac23d4f990f58a97e3ad1c5a49a939a24a49235210f",
-      "translated": "a5af2d66db9130aa03ae6de182e85e7131ce8e06204e062687bb8a744f18b828",
-      "size": 64690176
+      "translated": "48ff5ee24d43ab31f65edcc111c71bb6678418c831636613663be454d4a4957a",
+      "size": 81862656
     },
     {
       "path": "data/pausepar/pause_en.par",
@@ -113,20 +113,26 @@
     {
       "path": "data/wdr_par_en/wdr.par",
       "stock": "2f423fb18e4d43acd6f66f7099fa58c81b592fab857c8dbb47931a37bcdaac1e",
-      "translated": "83a3114d21ef737e7a41492507c2bd344343cf6e8f55f9c390f6a31e282e74d0",
+      "translated": "eecf40a3a744a877587116c079c98a9ceeabac0ddb9028a9ffb717f3e9657f2a",
       "size": 90406912
     },
     {
       "path": "dinput8.dll",
       "stock": null,
-      "translated": "fc6a6854eb90406ed31f232a5d96557b1c651b359514f7f95a1186f7adf0b011",
-      "size": 146944
+      "translated": "61fc6a493e974f7b019afe89fddf63839502c93a4a7bf515506fb5f501b256d4",
+      "size": 151040
     },
     {
       "path": "Yakuza3RU.ini",
       "stock": null,
       "translated": "06593b16567f0279a98518f255ae5468a831f0f257ea49ae5f8487663ea056fe",
       "size": 63
+    },
+    {
+      "path": "data/minigame/karaoke_en_o.par",
+      "stock": null,
+      "translated": "39dd5e8f20531266375180340559747ac4c244aaa436518ce430ffe31c099b49",
+      "size": 64690176
     }
   ]
 }

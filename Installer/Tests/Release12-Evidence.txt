@@ -1,0 +1,25 @@
+EXACT 1.2 setup_sha256=c6b774749ecc037fb4600fb9e9c4d1af6e419d172cf11f998a0c0d32fd58e6ed test_sha256=704d7e16bd0eb89ab162076a7c23d81e1d7adc1b2ae98d1b7bf8398b73dd2bcb
+PASS: manifest 22 targets, 19 replaced, 3 added
+PASS: exact published 1.1 fixture installed at 97 chars
+PASS: new target name collision blocks update
+PASS: all target bytes and transaction count unchanged during collision refusal
+PASS: 1.1 -> 1.2 repair installs all 22 exact target hashes
+PASS: foreign file saved separately remains intact
+PASS: unknown mail resource blocks repair
+PASS: unknown mail resource blocks uninstall
+PASS: repair and uninstall refusal leave all target bytes, backup count and uninstaller unchanged
+PASS: new registration display version 1.2 model (no registry mutations)
+PASS: 1.1 -> 1.2 -> remove cleanup no warning
+PASS: 1.1 -> 1.2 -> remove exact stock and three absent files
+PASS: 1.1 -> 1.2 -> remove backup/uninstaller absent
+PASS: 1.1 -> 1.2 -> remove EXE and unrelated file preserved
+PASS: 1.2 fresh 120-char path accepts preflight and installs 22 targets
+PASS: 1.2 fresh repair keeps all 22 hashes
+PASS: 1.2 120 cleanup no warning
+PASS: 1.2 120 exact stock and three absent files
+PASS: 1.2 120 backup/uninstaller absent
+PASS: 1.2 120 EXE and unrelated file preserved
+PASS: installer metadata 1.2.0.0
+PASS TOTAL: 21
+Exit code: 0
+Scope: isolated file copies, register=false, native transaction engine through reflection.

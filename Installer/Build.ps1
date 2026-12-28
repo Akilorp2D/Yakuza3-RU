@@ -30,9 +30,9 @@ try {
 }finally{$z.Dispose()}
 New-Item -ItemType Directory -Path $dest|Out-Null
 $csc=Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
-$common=@('/nologo','/target:winexe','/platform:anycpu','/optimize+','/codepage:65001','/r:System.dll','/r:System.Core.dll','/r:System.Windows.Forms.dll','/r:System.Drawing.dll','/r:System.IO.Compression.dll','/r:System.IO.Compression.FileSystem.dll','/r:System.Web.Extensions.dll',('/resource:'+(Join-Path $src 'manifest.json')+',manifest.json'),('/resource:'+(Join-Path $src 'Theme-Art\kiryu.jpg')+',kiryu.jpg'),('/resource:'+(Join-Path $src 'Theme-Art\kamurocho.jpg')+',kamurocho.jpg'),('/resource:'+(Join-Path $src 'Theme-Art\GameRU.ico')+',GameRU.ico'),('/win32icon:'+(Join-Path $src 'Theme-Art\GameRU.ico')))
+$common=@('/nologo','/target:winexe','/platform:anycpu','/optimize+','/codepage:65001','/r:System.dll','/r:System.Core.dll','/r:System.Windows.Forms.dll','/r:System.Drawing.dll','/r:System.IO.Compression.dll','/r:System.IO.Compression.FileSystem.dll','/r:System.Web.Extensions.dll',('/resource:'+(Join-Path $src 'manifest.json')+',manifest.json'),('/resource:'+(Join-Path $src 'manifest-1.1.json')+',manifest-1.1.json'),('/resource:'+(Join-Path $src 'Theme-Art\kiryu.jpg')+',kiryu.jpg'),('/resource:'+(Join-Path $src 'Theme-Art\kamurocho.jpg')+',kamurocho.jpg'),('/resource:'+(Join-Path $src 'Theme-Art\GameRU.ico')+',GameRU.ico'),('/win32icon:'+(Join-Path $src 'Theme-Art\GameRU.ico')))
 $un=Join-Path $dest 'Yakuza3_RU_Uninstall.exe'
-$setup=Join-Path $dest 'Yakuza3_RU_Setup_1.0_Local.exe'
+$setup=Join-Path $dest 'Yakuza3_RU_Setup_1.2_Local.exe'
 & $csc @common '/define:UNINSTALLER' ('/out:'+$un) (Join-Path $src 'Installer.cs') (Join-Path $src 'Transactions.cs')
 if($LASTEXITCODE -ne 0){throw 'Uninstaller compile failed'}
 & $csc @common ('/resource:'+$un+',uninstaller.exe') ('/resource:'+$payload+',payload.zip') ('/out:'+$setup) (Join-Path $src 'Installer.cs') (Join-Path $src 'Transactions.cs')

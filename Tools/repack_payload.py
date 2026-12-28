@@ -7,5 +7,5 @@ with zipfile.ZipFile(trial) as zr,zipfile.ZipFile(out,'x',zipfile.ZIP_DEFLATED,c
         name=t['path']+('.delta' if t['stock'] else '')
         with zr.open(f'{i:02d}.bin') as a,z.open(name,'w') as b:shutil.copyfileobj(a,b)
 with zipfile.ZipFile(out) as z:
-    assert len(z.infolist())==21 and z.testzip() is None
+    assert len(z.infolist())==len(m["targets"]) and z.testzip() is None
 print(out.stat().st_size)

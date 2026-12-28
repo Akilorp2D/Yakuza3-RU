@@ -1,0 +1,221 @@
+{
+  "data/db.ogre3/en/msg.bin": {
+    "before": "231b4bfe4656bbdc1e969bb25d615214a9dadcf86708ef29844d0094e7750f57",
+    "after": "131438d1f08bc3a91f37a98d3a97e88cc8a695c5c3793edfadebb4b62f41f313",
+    "size": 198383,
+    "ranges": [
+      {
+        "offset": 134002,
+        "old": "c2a7",
+        "new": "c39f"
+      },
+      {
+        "offset": 134005,
+        "old": "b12e3a20c3aec385c395c3b1",
+        "new": "bbc38dc2a2c386c392c38d20"
+      },
+      {
+        "offset": 134018,
+        "old": "86",
+        "new": "81"
+      },
+      {
+        "offset": 134020,
+        "old": "94",
+        "new": "80"
+      },
+      {
+        "offset": 134022,
+        "old": "bd",
+        "new": "9f"
+      },
+      {
+        "offset": 134025,
+        "old": "c386c39420",
+        "new": "20c393c38d"
+      },
+      {
+        "offset": 134031,
+        "old": "93",
+        "new": "bd"
+      },
+      {
+        "offset": 134034,
+        "old": "c2a2c38dc3adc3be",
+        "new": "c38520c3ad20c2a7"
+      },
+      {
+        "offset": 134043,
+        "old": "a920c393c38dc3bdc38dc3852e0ac38ec39fc2a7c3b12e3a20",
+        "new": "aec2a2c3aec3bec2a7c38d2e0ac38fc393c3bec385c3bdc2a7"
+      },
+      {
+        "offset": 134069,
+        "old": "81",
+        "new": "86"
+      },
+      {
+        "offset": 134071,
+        "old": "93c3be",
+        "new": "943a20"
+      },
+      {
+        "offset": 134075,
+        "old": "85",
+        "new": "92"
+      },
+      {
+        "offset": 134077,
+        "old": "bd",
+        "new": "8d"
+      },
+      {
+        "offset": 134081,
+        "old": "86",
+        "new": "bd"
+      },
+      {
+        "offset": 134083,
+        "old": "94",
+        "new": "92"
+      },
+      {
+        "offset": 134086,
+        "old": "92c38dc2a7c3bdc39220",
+        "new": "bd20c393c2a2c3bec386"
+      },
+      {
+        "offset": 134097,
+        "old": "bd20c393c2a2c3bec386c380c385c3bec3b3c38dc385c386c38dc3b92e",
+        "new": "80c385c3bec3b3c38dc385c386c38dc3b92e0000000000000000000000"
+      },
+      {
+        "offset": 134129,
+        "old": "8b",
+        "new": "8f"
+      },
+      {
+        "offset": 134131,
+        "old": "8dc2a7c3bdc39220c2a7c3aec2a2",
+        "new": "80c39fc2a720c392c38dc2a7c3bd"
+      },
+      {
+        "offset": 134146,
+        "old": "ae",
+        "new": "92"
+      },
+      {
+        "offset": 134148,
+        "old": "bec2a7c38d20c385",
+        "new": "ae20c2a7c3aec2a2"
+      },
+      {
+        "offset": 134158,
+        "old": "20c3aec385c395c3b12e",
+        "new": "c3bec2a7c38d00000000"
+      }
+    ]
+  },
+  "data/wdr_par_en/wdr.par": {
+    "before": "83a3114d21ef737e7a41492507c2bd344343cf6e8f55f9c390f6a31e282e74d0",
+    "after": "eecf40a3a744a877587116c079c98a9ceeabac0ddb9028a9ffb717f3e9657f2a",
+    "size": 90406912,
+    "ranges": [
+      {
+        "offset": 69716153,
+        "old": "a6",
+        "new": "6a"
+      },
+      {
+        "offset": 69716711,
+        "old": "4b",
+        "new": "2c"
+      },
+      {
+        "offset": 69716727,
+        "old": "4b",
+        "new": "2c"
+      },
+      {
+        "offset": 69718390,
+        "old": "8e20c385c3aec3bd",
+        "new": "8fc380c39fc2a720"
+      },
+      {
+        "offset": 69718400,
+        "old": "c2a2c3be",
+        "new": "c38dc2a7"
+      },
+      {
+        "offset": 69718405,
+        "old": "94c2a7",
+        "new": "bdc392"
+      },
+      {
+        "offset": 69718410,
+        "old": "c2a120",
+        "new": "20c393"
+      },
+      {
+        "offset": 69718414,
+        "old": "b9",
+        "new": "8d"
+      },
+      {
+        "offset": 69718416,
+        "old": "be",
+        "new": "bd"
+      },
+      {
+        "offset": 69718418,
+        "old": "b0",
+        "new": "8d"
+      },
+      {
+        "offset": 69718421,
+        "old": "c3be20",
+        "new": "20c3b9"
+      },
+      {
+        "offset": 69718425,
+        "old": "93",
+        "new": "be"
+      },
+      {
+        "offset": 69718427,
+        "old": "8dc2a2",
+        "new": "b0c385"
+      },
+      {
+        "offset": 69718431,
+        "old": "8dc2a7c3b1c2a6c384c3aec392c383",
+        "new": "be20c3b9c38dc385c381c392c38320"
+      },
+      {
+        "offset": 69718447,
+        "old": "bdc38120",
+        "new": "ad20c385"
+      },
+      {
+        "offset": 69718452,
+        "old": "b9",
+        "new": "ae"
+      },
+      {
+        "offset": 69718454,
+        "old": "8d",
+        "new": "bd"
+      },
+      {
+        "offset": 69718456,
+        "old": "b0c3a9",
+        "new": "92c2a2"
+      },
+      {
+        "offset": 69718460,
+        "old": "ac20c3aec385c395c3b1c386c394c3bdc2a7c386c3b90d0ac38620c381c393c3bec385c3bdc2a7c386c3b920c392c38dc2a7c3bdc392c3bec3b920c393c38dc3bdc38dc3852e3c436f6c6f723a44656661756c743e",
+        "new": "bec394c2a7c3aec2a12e3c436f6c6f723a44656661756c743e000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ]
+  }
+}

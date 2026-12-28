@@ -20,8 +20,8 @@ using Microsoft.Win32;
 #endif
 [assembly: AssemblyProduct("Yakuza 3 Remastered — русский перевод")]
 [assembly: AssemblyDescription("Русификатор для Steam-версии Yakuza 3 Remastered")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.2.0.0")]
+[assembly: AssemblyFileVersion("1.2.0.0")]
 
 
 // Release installer. Only the exact translation targets in manifest.json are changed.
@@ -46,6 +46,12 @@ public static partial class Setup {
     static readonly byte[] ManifestBytes=Resource("manifest.json");
     static readonly Manifest M=new JavaScriptSerializer().Deserialize<Manifest>(Encoding.UTF8.GetString(ManifestBytes));
     static Action<string> log=delegate{};
+    static Setup(){
+        // Enable the supported .NET Framework 4.6.2+ long-path behavior without changing machine settings.
+        var appContext=Type.GetType("System.AppContext");
+        var set=appContext==null?null:appContext.GetMethod("SetSwitch",new[]{typeof(string),typeof(bool)});
+        if(set!=null){set.Invoke(null,new object[]{"Switch.System.IO.UseLegacyPathHandling",false});set.Invoke(null,new object[]{"Switch.System.IO.BlockLongPaths",false});}
+    }
     static string VisibleText(string s){return (s??"").Replace("YuiRuntime.ini","прежний файл настроек").Replace("YuiRuntime.log","прежний журнал").Replace("Yui-Russian-Backup","резервный каталог прежней версии").Replace("Yakuza3_Yui_Uninstall.exe","прежний деинсталлятор");} static void Say(string s){log(VisibleText(s));}
     static byte[] Resource(string n){using(var s=Assembly.GetExecutingAssembly().GetManifestResourceStream(n)){if(s==null)throw new IOException("Resource missing: "+n);using(var b=new MemoryStream()){s.CopyTo(b);return b.ToArray();}}}
     static string Hash(string p){using(var s=File.OpenRead(p))using(var h=SHA256.Create()){return BitConverter.ToString(h.ComputeHash(s)).Replace("-","").ToLowerInvariant();}}
@@ -62,7 +68,7 @@ public static partial class Setup {
     public static void Check(string p){using(AcquireOperation())CheckLocked(p);}
     static void CheckLocked(string p){VerifyManifest();var g=Game(p);var bad=new List<string>();foreach(var t in M.targets){var f=In(g,t.path);if(!Compatible(t,Actual(f)))bad.Add(t.path);else Say("Совместим: "+t.path);}Require(bad.Count==0,"Нужна чистая английская версия игры. Изменённые или отсутствующие файлы:\r\n"+String.Join("\r\n",bad));Say("Проверка совместимости пройдена. Ничего не изменено.");}
     static void Copy(string from,string to){Directory.CreateDirectory(Path.GetDirectoryName(to));File.Copy(from,to,false);}
-    static void ReplaceVerified(string from,string to,string expected){Require(Eq(Hash(from),expected),"Повреждён исходный файл: "+from);Directory.CreateDirectory(Path.GetDirectoryName(to));var tmp=to+".ru-"+Guid.NewGuid().ToString("N")+".tmp";try{Copy(from,tmp);Require(Eq(Hash(tmp),expected),"Ошибка копирования: "+to);Closed();if(File.Exists(to))File.Replace(tmp,to,null);else File.Move(tmp,to);Require(Eq(Hash(to),expected),"Ошибка проверки после записи: "+to);}finally{if(File.Exists(tmp))File.Delete(tmp);}}
+    static void ReplaceVerified(string from,string to,string expected){Require(Eq(Hash(from),expected),"Повреждён исходный файл: "+from);Directory.CreateDirectory(Path.GetDirectoryName(to));var tmp=Path.Combine(Path.GetDirectoryName(to),".ru-"+Guid.NewGuid().ToString("N")+".tmp");try{Copy(from,tmp);Require(Eq(Hash(tmp),expected),"Ошибка копирования: "+to);Closed();if(File.Exists(to))File.Replace(tmp,to,null);else File.Move(tmp,to);Require(Eq(Hash(to),expected),"Ошибка проверки после записи: "+to);}finally{if(File.Exists(tmp))File.Delete(tmp);}}
     static ZipArchive OpenPayload(){
         var stream=Assembly.GetExecutingAssembly().GetManifestResourceStream("payload.zip");
         Require(stream!=null,"Архив перевода отсутствует в установщике.");
@@ -76,7 +82,7 @@ public static partial class Setup {
     const string RootUninstallerName="Uninstall-Russian.exe";
     static string BackupUninstaller(string b){return In(b,"Yakuza3_RU_Uninstall.exe");}
     static string ExistingBackupUninstaller(string b){var p=BackupUninstaller(b);return File.Exists(p)?p:In(b,"Yakuza3_Yui_Uninstall.exe");}
-    static bool MatchesBackupManifest(string p){return File.Exists(p)&&(File.ReadAllBytes(p).SequenceEqual(ManifestBytes)||Eq(Hash(p),"e9ab5162b0556bcfcd9edee9e20aace7a94576e87274922d9deaf4d1f6732cb4")||Eq(Hash(p),"c655888a1d9b7b191ba9955d257be8be7024e8eebc1533a0e1dcf9122b2b5861")||Eq(Hash(p),"30af34869135c060446024c96fef4d1dc772e57cc11257ef89870c818482e817")||Eq(Hash(p),"3e561c806ecf7d8467ee853ebc8a28f2e962a35b3f6185fcf5cfd92c436dbcf7")||Eq(Hash(p),"433e5ad096e927aad0a4d9d4bd3bf490fe749e2bdb0fe6bd75f3e9a207cda30d"));}
+    static bool MatchesBackupManifest(string p){return File.Exists(p)&&(File.ReadAllBytes(p).SequenceEqual(ManifestBytes)||Eq(Hash(p),"5e7e2fac9e436eaa47bf7bd85352dacc9f199f5cce4922cd61b46b00d9c49bb8")||Eq(Hash(p),"e9ab5162b0556bcfcd9edee9e20aace7a94576e87274922d9deaf4d1f6732cb4")||Eq(Hash(p),"c655888a1d9b7b191ba9955d257be8be7024e8eebc1533a0e1dcf9122b2b5861")||Eq(Hash(p),"30af34869135c060446024c96fef4d1dc772e57cc11257ef89870c818482e817")||Eq(Hash(p),"3e561c806ecf7d8467ee853ebc8a28f2e962a35b3f6185fcf5cfd92c436dbcf7")||Eq(Hash(p),"433e5ad096e927aad0a4d9d4bd3bf490fe749e2bdb0fe6bd75f3e9a207cda30d"));}
     static void ValidateBackup(string g,string b){
         b=Root(b);NoLinks(b);
         Require(IsBackupForGame(g,b),"Резервная папка не относится к игре.");
@@ -142,7 +148,7 @@ public static partial class Setup {
                 string entry=t.stock==null?t.path:t.path+".delta";
                 var es=z.Entries.Where(x=>x.FullName==entry).ToArray();
                 Require(es.Length==1,"Не найден файл патча: "+t.path);
-                var stage=In(dir,"stage/"+t.path);Directory.CreateDirectory(Path.GetDirectoryName(stage));
+                var stage=StagePath(dir,t.path);Directory.CreateDirectory(Path.GetDirectoryName(stage));
                 using(var from=es[0].Open()){
                     if(t.stock!=null)ApplyDelta(from,In(backup,"original/"+t.path),stage,t);
                     else {Require(es[0].Length==t.size,"Неверный размер файла: "+t.path);using(var to=new FileStream(stage,FileMode.CreateNew,FileAccess.Write,FileShare.None))from.CopyTo(to);}
@@ -350,7 +356,7 @@ public static partial class Setup {
             if(page==2){gamePath=location.Text;Busy(true);try{var g=gamePath;var pending=await Task.Run(()=>PendingForUi(g));if(pending.Count>0){if(MessageBox.Show("Обнаружена прерванная операция. Восстановить предыдущее состояние из резервной копии?","Восстановление",MessageBoxButtons.YesNo,MessageBoxIcon.Warning)!=DialogResult.Yes){Busy(false);return;}await Task.Run(()=>{log=delegate{};RecoverPending(g,true);});MessageBox.Show("Предыдущее состояние восстановлено. Проверьте выбранное действие.","Восстановление",MessageBoxButtons.OK,MessageBoxIcon.Information);}await Task.Run(()=>{log=delegate{};Setup.Closed();maintenanceStatus=Inspect(g,out backupPath);if(uninstallOnly){Require(backupPath!=null,"Русификатор не установлен.");if(embeddedBackup!=null)Require(Eq(embeddedBackup,backupPath),"Выбрана другая резервная копия.");}else if(maintenanceStatus=="CLEAN")Check(g);});gamePath=Root(gamePath);maintenance=backupPath!=null;initialMaintenance=false;uninstall=uninstallOnly;repair=false;Busy(false);ShowPage(maintenance&&!uninstallOnly?1:3);}catch(Exception e){Busy(false);MessageBox.Show(VisibleText(e.Message),"Проверка папки игры",MessageBoxButtons.OK,MessageBoxIcon.Warning);}return;}
             if(page==1){uninstall=removeChoice.Checked;repair=!uninstall;ShowPage(3);return;}
             if(page==3){await RunOperation();return;}ShowPage(2);}
-        async Task RunOperation(){count=0;succeeded=false;failure="";cleanupWarning="";ShowPage(4);Busy(true);var g=gamePath;var b=backupPath;log=delegate(string s){if(!IsDisposed)BeginInvoke((Action)(()=>{if(page!=4||progress==null||details==null||progressText==null)return;details.AppendText(VisibleText(s)+Environment.NewLine);if(s.StartsWith("Резервная копия:"))progressText.Text="Создание резервной копии…";else if(s.StartsWith("Подготовлен:"))progressText.Text="Проверка файлов перевода…";else if(s.StartsWith("Установлен:"))progressText.Text="Установка русификатора…";else if(s.StartsWith("Восстановлен:"))progressText.Text="Восстановление оригиналов…";if(s.StartsWith("Резервная копия:")||s.StartsWith("Подготовлен:")||s.StartsWith("Установлен:")||s.StartsWith("Восстановлен:"))progress.Value=Math.Min(progress.Maximum-1,++count);}));};try{await Task.Run(()=>{if(maintenance&&uninstall)cleanupWarning=RemoveAndCleanup(g,b,true);else if(maintenance)Maintain(g,b,false,true);else Install(g,true);});succeeded=true;}catch(Exception e){failure=VisibleText(e.Message)+"\r\n\r\nЕсли операция была прервана после подготовки, резервная копия находится в папке Yakuza3-RU-Backup.";}finally{Busy(false);ShowPage(5);}}
+        async Task RunOperation(){count=0;succeeded=false;failure="";cleanupWarning="";ShowPage(4);Busy(true);var g=gamePath;var b=backupPath;log=delegate(string s){if(!IsDisposed)BeginInvoke((Action)(()=>{if(page!=4||progress==null||details==null||progressText==null)return;details.AppendText(VisibleText(s)+Environment.NewLine);if(s.StartsWith("Резервная копия:"))progressText.Text="Создание резервной копии…";else if(s.StartsWith("Подготовлен:"))progressText.Text="Проверка файлов перевода…";else if(s.StartsWith("Установлен:"))progressText.Text="Установка русификатора…";else if(s.StartsWith("Восстановлен:"))progressText.Text="Восстановление оригиналов…";if(s.StartsWith("Резервная копия:")||s.StartsWith("Подготовлен:")||s.StartsWith("Установлен:")||s.StartsWith("Восстановлен:"))progress.Value=Math.Min(progress.Maximum-1,++count);}));};try{await Task.Run(()=>{if(maintenance&&uninstall)cleanupWarning=RemoveAndCleanup(g,b,true);else if(maintenance)Maintain(g,b,false,true);else Install(g,true);});succeeded=true;if(!uninstall){var retained=PreservedSupplemental(g);if(retained!=null)MessageBox.Show(VisibleText(retained),"Сохранены дополнительные файлы",MessageBoxButtons.OK,MessageBoxIcon.Information);}}catch(Exception e){failure=VisibleText(e.Message)+"\r\n\r\nЕсли операция была прервана после подготовки, резервная копия находится в папке Yakuza3-RU-Backup.";}finally{Busy(false);ShowPage(5);}}
     }
     sealed class ProgressStrip:Control{
         int max=65,val;public int Maximum{get{return max;}set{max=Math.Max(1,value);Invalidate();}}public int Value{get{return val;}set{val=Math.Max(0,Math.Min(max,value));Invalidate();}}

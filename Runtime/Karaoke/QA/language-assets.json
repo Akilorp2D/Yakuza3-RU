@@ -1,0 +1,30 @@
+{
+  "status": "STATIC PASS",
+  "english": {
+    "path": "data/minigame/karaoke_en_o.par",
+    "size": 64690176,
+    "sha256": "39dd5e8f20531266375180340559747ac4c244aaa436518ce430ffe31c099b49",
+    "origin": "129 exact stock English lyric DDS; 7 Russian UI DDS + 12 native charts preserved"
+  },
+  "russian": {
+    "path": "data/minigame/karaoke_en_e.par",
+    "sha256": "48ff5ee24d43ab31f65edcc111c71bb6678418c831636613663be454d4a4957a",
+    "lyric_dds": 129,
+    "baseline_sha256": "a5af2d66db9130aa03ae6de182e85e7131ce8e06204e062687bb8a744f18b828",
+    "dimensions": "1024x128",
+    "chart_bins_unchanged": 12
+  },
+  "japanese": {
+    "path": "data/minigame/karaoke_en.par",
+    "sha256": "d2ae90315991cd3728e9f8106e238b5f138082ead8468d49e69efaed30615a4a"
+  },
+  "settings": {
+    "path": "data/db.ogre3/en/msg.bin",
+    "before": "231b4bfe4656bbdc1e969bb25d615214a9dadcf86708ef29844d0094e7750f57",
+    "after": "131438d1f08bc3a91f37a98d3a97e88cc8a695c5c3793edfadebb4b62f41f313",
+    "updated_rows": [
+      62,
+      63
+    ]
+  }
+}

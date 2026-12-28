@@ -36,7 +36,8 @@ public sealed class OperationJournal {
     public string gamePath {get;set;}
     public string backupName {get;set;}
     public string transactionName {get;set;}
-    public string manifestHash {get;set;}
+    public string manifestHash {get;set;} // original backup manifest identity
+    public string executorManifestHash {get;set;} // immutable operation schema in format 4
     public bool register {get;set;}
     public bool fresh {get;set;}
     public bool remove {get;set;}
@@ -62,7 +63,7 @@ public static partial class Setup {
     static IDisposable AcquireOperation(){return new OperationLock();}
     static List<string> PendingForUi(string p){using(AcquireOperation())return PendingTransactions(Game(p));}
     static void AtomicText(string path,string value) {
-        var temp=path+".writing-"+Guid.NewGuid().ToString("N");
+        var temp=Path.Combine(Path.GetDirectoryName(path),".w-"+Guid.NewGuid().ToString("N"));
         try {
             using(var f=new FileStream(temp,FileMode.CreateNew,FileAccess.Write,FileShare.None))
             using(var w=new StreamWriter(f,new UTF8Encoding(false))) {w.Write(value);w.Flush();f.Flush(true);}
@@ -119,11 +120,11 @@ public static partial class Setup {
     static bool OwnReg(string role,string b) {
         using(var k=Registry.CurrentUser.OpenSubKey(RegPath(role)))return OwnRegistration(k,b);
     }
-    static RegState ExpectedRegistration(string g,string b,RegState before){
+    static RegState ExpectedRegistration(string g,string b,RegState before,string release=null){
             var values=before.values.ToDictionary(v=>v.name,StringComparer.OrdinalIgnoreCase);
             foreach(var v in new[]{
                 EncodeValue("DisplayName",RegistryValueKind.String,"Yakuza 3 Remastered — русификатор"),
-                EncodeValue("DisplayVersion",RegistryValueKind.String,M.version),
+                EncodeValue("DisplayVersion",RegistryValueKind.String,release??M.version),
                 EncodeValue("InstallLocation",RegistryValueKind.String,g),
                 EncodeValue("UninstallString",RegistryValueKind.String,"\""+BackupUninstaller(b)+"\""),
                 EncodeValue("NoModify",RegistryValueKind.DWord,1),EncodeValue("NoRepair",RegistryValueKind.DWord,1)
@@ -156,9 +157,9 @@ public static partial class Setup {
         }
         Require(RegEquals(CaptureReg(role),state),"Не удалось проверить запись реестра.");
     }
-    static void CheckMaintenanceDll(string g,string actual){
+    static void CheckMaintenanceDll(string g,string actual,string b=null){
         var dll=M.targets.Single(t=>Eq(t.path,"dinput8.dll"));
-        Require(actual==null||Eq(actual,dll.translated)||Eq(actual,"b84f806711ca5d89e8717894f70d9d98d83c2541a0908f52a3aadc550baf16fe"),
+        Require(actual==null||Eq(actual,dll.translated)||(b!=null&&MatchesBackupManifest(In(b,"manifest.json"))&&KnownResource(b,dll,actual))||Eq(actual,"b84f806711ca5d89e8717894f70d9d98d83c2541a0908f52a3aadc550baf16fe"),
             "Обнаружена неизвестная dinput8.dll. Возможно, она принадлежит другому моду. Автоматическое изменение отменено: "+In(g,dll.path));
     }
     static string Destination(string g,string b,FileChange c) {
@@ -168,13 +169,19 @@ public static partial class Setup {
         Require(allowed,"Неизвестный файл транзакции: "+c.path);
         return In(c.location=="game"?g:b,c.path);
     }
+    // New transactions use short, deterministic leaves; old journals still resolve their original layout.
+    static bool CompactTransaction(string tx){return Path.GetFileName(tx).StartsWith("m-",StringComparison.Ordinal);}
+    static string Leaf(string role,string relative){return role+"-"+Digest(Encoding.UTF8.GetBytes(relative.ToLowerInvariant())).Substring(0,20);}
+    static string StagePath(string tx,string relative){return In(tx,CompactTransaction(tx)?Leaf("p",relative):"stage/"+relative);}
+    static IEnumerable<string> TransactionsOf(string b){return Directory.GetDirectories(b,"maintenance-*").Concat(Directory.GetDirectories(b,"m-*"));}
+    static bool ValidTransactionName(string tx){var name=Path.GetFileName(tx);return GuidSuffix(name,"maintenance-")||(name.Length==18&&name.StartsWith("m-",StringComparison.Ordinal)&&name.Substring(2).All(ch=>"0123456789abcdef".Contains(ch)));}
     static string Snapshot(string b,string tx,FileChange c) {
         if(c.stockSnapshot){
             var t=M.targets.SingleOrDefault(x=>Eq(x.path,c.path));
             Require(c.location=="game"&&t!=null&&t.stock!=null&&Eq(c.before,t.stock),"Неверный оригинал транзакции.");
             return In(b,"original/"+c.path);
         }
-        return In(tx,"before/"+c.location+"/"+c.path);
+        return In(tx,CompactTransaction(tx)?Leaf("s",c.location+"/"+c.path):"before/"+c.location+"/"+c.path);
     }
     static string Digest(byte[] bytes) {
         using(var h=System.Security.Cryptography.SHA256.Create())return BitConverter.ToString(h.ComputeHash(bytes)).Replace("-","").ToLowerInvariant();
@@ -194,26 +201,63 @@ public static partial class Setup {
     }
     static OperationJournal Plan(string g,string b,bool fresh,bool remove,bool register,byte[] uninstaller) {
         var list=new List<FileChange>();
+        var conflicts=new List<string>();
         foreach(var t in M.targets){
             var c=Entry(g,b,"game",t.path,remove?t.stock:t.translated,fresh&&t.stock!=null);
             if(fresh)Require(Compatible(t,c.before),"Исходный файл изменился: "+t.path);
-            if(Eq(t.path,"dinput8.dll"))CheckMaintenanceDll(g,c.before);
+            // The exact observed hash recorded in the plan is the one being authorized.
+            // A second independent precheck would leave a race between check and capture.
+            if(!fresh&&!(Eq(t.path,"Yakuza3RU.ini")&&!remove)&&!KnownResource(b,t,c.before))conflicts.Add(t.path);
+            if(Eq(t.path,"dinput8.dll"))CheckMaintenanceDll(g,c.before,fresh?null:b);
             // Existing settings are user-editable. Never replace them on repair.
             if(!fresh&&!remove&&Eq(t.path,"Yakuza3RU.ini")&&c.before!=null)c.after=c.before;
             c.afterLength=c.after==null?0:Eq(c.before,c.after)?c.beforeLength:remove?Size(In(b,"original/"+t.path)):t.size;
             list.Add(c);
         }
-        foreach(var name in new[]{"YuiRuntime.ini","YuiRuntime.log","Yakuza3RU.log"}){
-            if(name=="Yakuza3RU.log"&&!remove)continue;
-            var c=Entry(g,b,"game",name,null);
-            if(c.before!=null)list.Add(c);
-        }
+        Require(conflicts.Count==0,"Обнаружены изменённые сторонним модом файлы или пользовательские настройки. Ничего не изменено. Сохраните эти файлы отдельно и верните известные версии перед повтором:\r\n"+String.Join("\r\n",conflicts));
+        // No ownership proof exists for extra legacy settings/logs. Leave all in place.
+        // Old sealed journals may contain them; rollback can restore those exact snapshots.
         CheckRootUninstaller(g,fresh?null:b);
         var root=Entry(g,b,"game",RootUninstallerName,remove?null:Digest(uninstaller));
         root.afterLength=remove?0:uninstaller.Length;
         if(root.before!=null||root.after!=null)list.Add(root);
         if(!remove){var u=Entry(g,b,"backup","Yakuza3_RU_Uninstall.exe",Digest(uninstaller));u.afterLength=uninstaller.Length;list.Add(u);}
-        return new OperationJournal{format=3,fresh=fresh,remove=remove,register=register,previousState=fresh?"PREPARING":ReadState(b),finalState=remove?"RESTORED":"INSTALLED",files=list.ToArray(),registry=PlanRegistry(g,b,remove,register)};
+        return new OperationJournal{format=4,executorManifestHash=Digest(ManifestBytes),fresh=fresh,remove=remove,register=register,previousState=fresh?"PREPARING":ReadState(b),finalState=remove?"RESTORED":"INSTALLED",files=list.ToArray(),registry=PlanRegistry(g,b,remove,register)};
+    }
+    static Manifest InstalledManifest(string b){return new JavaScriptSerializer().Deserialize<Manifest>(File.ReadAllText(In(b,"manifest.json")));}
+    static bool KnownResource(string b,Target t,string hash){
+        if(hash==null||Eq(hash,t.stock)||Eq(hash,t.translated))return true;
+        var old=InstalledManifest(b).targets.SingleOrDefault(x=>Eq(x.path,t.path));
+        return old!=null&&(Eq(hash,old.stock)||Eq(hash,old.translated));
+    }
+    static readonly string[] SupplementalNames=new[]{"YuiRuntime.ini","YuiRuntime.log","Yakuza3RU.log"};
+    static bool Supplemental(string path){return SupplementalNames.Any(x=>Eq(x,path));}
+    static string PreservedSupplemental(string g){
+        var kept=SupplementalNames.Where(x=>File.Exists(Path.Combine(g,x))||Directory.Exists(Path.Combine(g,x))).ToArray();
+        return kept.Length==0?null:"Дополнительные файлы оставлены без изменений, поскольку их принадлежность не подтверждена: "+String.Join(", ",kept)+". При необходимости сохраните или удалите их самостоятельно.";
+    }
+    const string Manifest11Hash="5e7e2fac9e436eaa47bf7bd85352dacc9f199f5cce4922cd61b46b00d9c49bb8";
+    static Manifest Manifest11(){
+        var bytes=Resource("manifest-1.1.json");
+        Require(Eq(Digest(bytes),Manifest11Hash),"Встроенный манифест 1.1 повреждён.");
+        return new JavaScriptSerializer().Deserialize<Manifest>(new UTF8Encoding(false,true).GetString(bytes));
+    }
+    // The seal detects accidental corruption, not a coordinated rewrite of journal+seal.
+    // Infer only an exact, uniquely complete target set from a sealed historical v3.
+    static Manifest ExecutorManifest(OperationJournal j){
+        Require(j!=null&&(j.format==3||j.format==4)&&j.files!=null&&j.registry!=null,"Неподдерживаемый или неполный журнал. Используйте тот же установщик, которым начата операция; резерв сохранён.");
+        Require(j.files.All(c=>c!=null&&c.location!=null&&c.path!=null)&&j.files.Select(c=>c.location+"/"+c.path).Distinct(StringComparer.OrdinalIgnoreCase).Count()==j.files.Length,"Неполная или повторная запись журнала.");
+        var actual=j.files.Where(c=>c.location=="game"&&M.targets.Any(t=>Eq(t.path,c.path))).Select(c=>c.path).ToArray();
+        Func<Manifest,bool> same=m=>actual.Length==m.targets.Length&&m.targets.All(t=>actual.Count(x=>Eq(x,t.path))==1);
+        if(j.format==4){
+            Require(Eq(j.executorManifestHash,Digest(ManifestBytes))&&same(M),"Неподдерживаемый или неполный план версии 1.2. Используйте тот же установщик, которым начата операция; резерв сохранён.");
+            return M;
+        }
+        Require(j.executorManifestHash==null,"Неизвестный идентификатор старого журнала. Резерв сохранён.");
+        var old=Manifest11();
+        var matches=new[]{old,M}.Where(same).ToArray();
+        Require(matches.Length==1,"Неподдерживаемый или неполный старый план. Для операции 1.1 используйте исходный установщик 1.1, для операции 1.2 — исходный экземпляр 1.2. Ничего не изменено; резерв сохранён.");
+        return matches[0];
     }
     static bool Changed(FileChange c){return !Eq(c.before,c.after);}
     static bool ResourceStageNeeded(OperationJournal j){return !j.remove&&j.files.Any(c=>c.location=="game"&&Changed(c)&&M.targets.Any(t=>Eq(t.path,c.path))&&c.after!=null);}
@@ -237,13 +281,35 @@ public static partial class Setup {
         var changed=j.files.Where(Changed).ToArray();
         return RequiredSpace(backups,stage,PeakTransient(changed.Select(x=>x.beforeLength).ToArray(),changed.Select(x=>x.afterLength).ToArray()));
     }
+    static void PreflightNewInstallPaths(string g,string b,OperationJournal j){
+        // The backup layout must also be writable for foreseeable removal/repair even on
+        // Framework/Windows configurations without native long-path support.
+        var tx=Path.Combine(b,"m-0000000000000000");
+        var paths=new List<string>();
+        // Compute lengths without consulting the filesystem or normalizing hypothetical
+        // overlong leaves: legacy Path.GetFullPath would throw before the explicit refusal.
+        Func<string,string,string> candidate=(root,rel)=>root+Path.DirectorySeparatorChar+rel.Replace('/',Path.DirectorySeparatorChar);
+        foreach(var c in j.files){
+            var dest=candidate(c.location=="game"?g:b,c.path);
+            paths.Add(dest);paths.Add(dest.Substring(0,dest.LastIndexOf(Path.DirectorySeparatorChar)+1)+".ru-"+new string('0',32)+".tmp");
+            paths.Add(c.stockSnapshot?candidate(b,"original/"+c.path):candidate(tx,Leaf("s",c.location+"/"+c.path)));
+            if(c.location=="game"&&M.targets.Any(t=>Eq(t.path,c.path)))paths.Add(candidate(tx,Leaf("p",c.path)));
+        }
+        foreach(var t in M.targets.Where(x=>x.stock!=null))paths.Add(candidate(b,"original/"+t.path));
+        foreach(var dir in new[]{b,tx}){
+            paths.Add(candidate(dir,"state.txt"));paths.Add(candidate(dir,".w-"+new string('0',32)));
+        }
+        paths.Add(candidate(tx,"journal.json"));paths.Add(candidate(tx,"journal.sha256"));paths.Add(candidate(tx,"uninstaller-stage.exe"));paths.Add(candidate(b,"manifest.json"));
+        Require(paths.All(x=>x.Length<=259&&x.LastIndexOf(Path.DirectorySeparatorChar)<=247),"Слишком длинная папка игры для безопасного восстановления и удаления. Выберите более короткий путь. Ничего не изменено.");
+    }
     static void PreflightSpace(string g,string b,OperationJournal j,byte[] uninstaller) {
+        if(j.fresh)PreflightNewInstallPaths(g,b,j);
         foreach(var c in j.files)Require(Size(Destination(g,b,c))==c.beforeLength,"Размер файла изменился: "+c.path);
         NeedSpace(g,PlanSpace(j,uninstaller.LongLength));
     }
     static string SourceFor(string b,string tx,OperationJournal j,FileChange c) {
         if(c.location=="backup"||Eq(c.path,RootUninstallerName))return In(tx,"uninstaller-stage.exe");
-        return In(j.remove?b:tx,(j.remove?"original/":"stage/")+c.path);
+        return j.remove?In(b,"original/"+c.path):StagePath(tx,c.path);
     }
     static void SaveSnapshots(string g,string b,string tx,OperationJournal j) {
         foreach(var c in j.files) {
@@ -266,9 +332,10 @@ public static partial class Setup {
         Require(Eq(Actual(dst),c.after),"Ошибка проверки: "+c.path);
         Say((j.remove?"Восстановлен: ":"Установлен: ")+c.path);
     }
-    static void CleanStages(string tx) {
+    static void CleanStages(string tx){CleanStagesFor(tx,M);}
+    static void CleanStagesFor(string tx,Manifest executor) {
         // Only known stage files, never backups/snapshots or unrelated files.
-        foreach(var t in M.targets)try{var p=In(tx,"stage/"+t.path);if(File.Exists(p))File.Delete(p);}catch(Exception e){SafeSay("Временный файл сохранён: "+e.Message);}
+        foreach(var t in executor.targets)try{var p=StagePath(tx,t.path);if(File.Exists(p))File.Delete(p);}catch(Exception e){SafeSay("Временный файл сохранён: "+e.Message);}
         try{var p=In(tx,"uninstaller-stage.exe");if(File.Exists(p))File.Delete(p);}catch(Exception e){SafeSay("Временный файл сохранён: "+e.Message);}
     }
     static bool ValidDigest(string h){return h==null||(h.Length==64&&h.All(c=>(c>='0'&&c<='9')||(c>='a'&&c<='f')||(c>='A'&&c<='F')));}
@@ -288,7 +355,7 @@ public static partial class Setup {
         }
     }
     static void ValidateJournal(string g,string b,string tx,OperationJournal j) {
-        Require(j!=null&&j.format==3&&j.files!=null&&j.registry!=null,"Неподдерживаемый или неполный журнал транзакции.");
+        Require(j!=null&&(j.format==3||j.format==4)&&j.files!=null&&j.registry!=null,"Неподдерживаемый или неполный журнал транзакции.");
         Require(IsBackupForGame(g,b)&&Eq(Path.GetDirectoryName(tx),b)&&Eq(j.gamePath,Root(g))&&Eq(j.backupName,Path.GetFileName(b))&&Eq(j.transactionName,Path.GetFileName(tx))&&MatchesBackupManifest(In(b,"manifest.json"))&&Eq(j.manifestHash,Hash(In(b,"manifest.json"))),"Журнал не относится к выбранной установке.");
         Require(j.previousState=="PREPARING"||j.previousState=="READY"||j.previousState=="INSTALLED","Некорректное предыдущее состояние.");
         Require(j.finalState=="RESTORED"||j.finalState=="INSTALLED","Некорректное конечное состояние.");
@@ -297,7 +364,8 @@ public static partial class Setup {
         Require(state==j.previousState||state==j.finalState||(j.fresh&&state=="ABORTED"),"Состояние резервной копии не совпадает с журналом.");
         Require(j.files.All(c=>c!=null&&c.location!=null&&c.path!=null),"Неполная запись файла.");
         Require(j.files.Select(c=>c.location+"/"+c.path).Distinct(StringComparer.OrdinalIgnoreCase).Count()==j.files.Length,"Повтор файла транзакции.");
-        foreach(var t in M.targets)Require(j.files.Count(c=>c.location=="game"&&Eq(c.path,t.path))==1,"Неполный журнал ресурсов.");
+        var executor=ExecutorManifest(j);
+        foreach(var t in executor.targets)Require(j.files.Count(c=>c.location=="game"&&Eq(c.path,t.path))==1,"Неполный журнал ресурсов.");
         var root=j.files.SingleOrDefault(c=>c.location=="game"&&Eq(c.path,RootUninstallerName));
         var backupUn=j.files.SingleOrDefault(c=>c.location=="backup");
         Require(j.remove?backupUn==null:root!=null&&backupUn!=null,"Неполный журнал деинсталлятора.");
@@ -315,12 +383,13 @@ public static partial class Setup {
         foreach(var c in j.files){
             Destination(g,b,c);var snap=Snapshot(b,tx,c);
             Require(ValidDigest(c.before)&&ValidDigest(c.after)&&c.beforeLength>=0&&c.afterLength>=0&&(c.before!=null||c.beforeLength==0)&&(c.after!=null||c.afterLength==0),"Некорректный хеш или размер файла: "+c.path);
-            var t=c.location=="game"?M.targets.SingleOrDefault(x=>Eq(x.path,c.path)):null;
+            var t=c.location=="game"?executor.targets.SingleOrDefault(x=>Eq(x.path,c.path)):null;
             if(t!=null){
                 Require(c.stockSnapshot==(j.fresh&&t.stock!=null),"Некорректный источник снимка: "+c.path);
                 if(j.fresh)Require(Compatible(t,c.before),"Исходный ресурс не совпадает: "+c.path);
-                if(Eq(t.path,"dinput8.dll"))CheckMaintenanceDll(g,c.before);
+                if(Eq(t.path,"dinput8.dll"))CheckMaintenanceDll(g,c.before,j.fresh?null:b);
                 bool keepIni=!j.remove&&!j.fresh&&Eq(t.path,"Yakuza3RU.ini")&&c.before!=null;
+                if(j.format==4&&!j.fresh&&!keepIni)Require(KnownResource(b,t,c.before),"Неизвестный исходный ресурс в журнале: "+c.path);
                 var expected=j.remove?t.stock:keepIni?c.before:t.translated;
                 long length=expected==null?0:keepIni?c.beforeLength:j.remove?Size(In(b,"original/"+t.path)):t.size;
                 Require(Eq(c.after,expected)&&c.afterLength==length,"Неверный результат ресурса в журнале: "+c.path);
@@ -329,7 +398,7 @@ public static partial class Setup {
                 Require(!c.stockSnapshot,"Некорректный источник служебного снимка.");
                 if(c.location=="backup")Require(!j.remove&&Eq(c.path,"Yakuza3_RU_Uninstall.exe"),"Неожиданный служебный файл.");
                 else if(Eq(c.path,RootUninstallerName))Require(j.remove?c.before!=null&&c.after==null:!j.fresh||c.before==null,"Неверный корневой деинсталлятор.");
-                else Require(c.before!=null&&c.after==null&&(j.remove||!Eq(c.path,"Yakuza3RU.log")),"Неверный дополнительный файл.");
+                else Require(j.format==3&&Supplemental(c.path)&&c.before!=null&&c.after==null&&(j.remove||!Eq(c.path,"Yakuza3RU.log")),"Неверный дополнительный файл.");
             }
             if(c.before!=null&&(Changed(c)||c.stockSnapshot))Require(Eq(Actual(snap),c.before)&&Size(snap)==c.beforeLength,"Повреждён снимок: "+c.path);
             if(!Changed(c))Require(c.beforeLength==c.afterLength,"Неверный размер неизменённого файла.");
@@ -340,7 +409,11 @@ public static partial class Setup {
         foreach(var x in j.registry){
             RegPath(x.role);ValidateRegState(x.before,b);ValidateRegState(x.after,b);
             if(j.remove||x.role=="legacy")Require(x.before.exists&&!x.after.exists,"Неверный план удаления регистрации.");
-            else Require(RegEquals(x.after,ExpectedRegistration(g,b,x.before)),"Неверный план регистрации.");
+            else {
+                var version=x.after.values.SingleOrDefault(v=>Eq(v.name,"DisplayVersion"));
+                Require(version!=null&&version.kind=="String"&&version.data.Length==1&&Eq(version.data[0],executor.version),"Неверная версия в журнале.");
+                Require(RegEquals(x.after,ExpectedRegistration(g,b,x.before,version.data[0])),"Неверный план регистрации.");
+            }
         }
     }
     // The seal binds the exact persisted plan, including optional file and registry
@@ -362,11 +435,15 @@ public static partial class Setup {
         Require(expected!=null&&ValidDigest(expected)&&Eq(Digest(bytes),expected)&&(expectedDigest==null||Eq(expectedDigest,expected)),
             "Невозможно подтвердить полный план операции: контрольная сумма журнала не совпадает. Снимки сохранены: "+tx);
         var j=new JavaScriptSerializer().Deserialize<OperationJournal>(new UTF8Encoding(false,true).GetString(bytes));
-        Require(j!=null&&j.format==3&&j.files!=null&&j.registry!=null,"Неподдерживаемый или неполный журнал транзакции. Снимки сохранены: "+tx);
+        Require(j!=null&&(j.format==3||j.format==4)&&j.files!=null&&j.registry!=null,"Неподдерживаемый или неполный журнал транзакции. Снимки сохранены: "+tx);
         return j;
     }
     static void Rollback(string g,string b,string tx,OperationJournal j) {
-        Closed();ValidateJournal(g,b,tx,j);
+        Closed();
+        try{ValidateJournal(g,b,tx,j);}catch(Exception e){
+            if(j!=null&&j.format==3)throw new InvalidOperationException(e.Message+"; восстановление не начато. Для старого плана используйте исходный установщик, которым начата операция: опубликованную 1.1 или исходную сборку 1.2. Снимки сохранены: "+tx,e);
+            throw;
+        }
         // All preconditions before the first rollback write.
         var undo=new List<FileChange>();
         foreach(var c in j.files){
@@ -388,10 +465,12 @@ public static partial class Setup {
             if(!RegEquals(now,x.before))WriteReg(x.role,x.before);
         }
         Marker(b,j.fresh?"ABORTED":j.previousState);Marker(tx,"ROLLED_BACK");
-        CleanStages(tx);SafeSay("Предыдущее состояние восстановлено: "+tx);
+        CleanStagesFor(tx,ExecutorManifest(j));SafeSay("Предыдущее состояние восстановлено: "+tx);
     }
     static string Execute(string g,string b,OperationJournal j,byte[] uninstaller) {
-        var tx=In(b,"maintenance-"+Guid.NewGuid().ToString("N"));
+        var tx=In(b,"m-"+Guid.NewGuid().ToString("N").Substring(0,16));
+        Require(!Directory.Exists(tx)&&!File.Exists(tx),"Конфликт каталога операции.");
+        Require(j.files.Where(c=>!c.stockSnapshot).Select(c=>Snapshot(b,tx,c)).Distinct(StringComparer.OrdinalIgnoreCase).Count()==j.files.Count(c=>!c.stockSnapshot),"Конфликт имён снимков.");
         j.gamePath=Root(g);j.backupName=Path.GetFileName(b);j.transactionName=Path.GetFileName(tx);j.manifestHash=Hash(In(b,"manifest.json"));
         Directory.CreateDirectory(tx);
         Marker(tx,"PREPARING");
@@ -431,14 +510,14 @@ public static partial class Setup {
             throw new InvalidOperationException(e.Message+"; снимки: "+tx,e);
         }
         CleanStages(tx);
-        SafeSay("Готово. Предыдущие файлы, включая настройки, сохранены: "+tx);return tx;
+        SafeSay("Готово. Предыдущие файлы, включая настройки, сохранены: "+tx);var retained=PreservedSupplemental(g);if(retained!=null)SafeSay(retained);return tx;
     }
     static List<string> PendingTransactions(string g) {
         var list=new List<string>();
         foreach(var root in BackupRoots(g).Where(Directory.Exists))
         foreach(var b in Directory.GetDirectories(root)){
             NoLinks(b);
-            foreach(var tx in Directory.GetDirectories(b,"maintenance-*")){
+            foreach(var tx in TransactionsOf(b)){
                 NoLinks(tx);
                 string state=ReadState(tx);
                 if(state=="APPLYING"||state=="ROLLBACK_BLOCKED")list.Add(tx);
@@ -484,7 +563,7 @@ public static partial class Setup {
     static string MaintainLocked(string p,string backup,bool remove,bool register){
         VerifyManifest();Closed();var g=Game(p);var b=Root(backup);
         Require(Eq(ActiveBackup(g),b),"Состояние резервной копии изменилось.");ValidateBackup(g,b);
-        CheckMaintenanceDll(g,Actual(In(g,"dinput8.dll")));
+        CheckMaintenanceDll(g,Actual(In(g,"dinput8.dll")),b);
         var uninstaller=remove?new byte[0]:Resource("uninstaller.exe");
         var j=Plan(g,b,false,remove,register,uninstaller);PreflightSpace(g,b,j,uninstaller);
         return Execute(g,b,j,uninstaller);
@@ -531,24 +610,29 @@ public static partial class Setup {
         Require(File.Exists(backupUn)&&rootBefore!=null&&Eq(Hash(backupUn),rootBefore.before),"Не удалось подтвердить принадлежность резервного деинсталлятора.");
         add(backupUn);
         foreach(var t in M.targets.Where(x=>x.stock!=null))add(In(b,"original/"+t.path));
-        foreach(var tx in Directory.GetDirectories(b,"maintenance-*")){
-            NoLinks(tx);Require(GuidSuffix(Path.GetFileName(tx),"maintenance-"),"Неизвестный каталог операции.");
+        foreach(var tx in TransactionsOf(b)){
+            NoLinks(tx);Require(ValidTransactionName(tx),"Неизвестный каталог операции.");
             string state=ReadState(tx);
             Require(state=="COMMITTED"||state=="ROLLED_BACK","Сохранена незавершённая или неполная операция: "+tx);
             var j=ReadSealedJournal(tx);
             Require(Eq(j.gamePath,g)&&Eq(j.backupName,Path.GetFileName(b))&&Eq(j.transactionName,Path.GetFileName(tx))&&Eq(j.manifestHash,Hash(In(b,"manifest.json"))),"Чужой журнал в резервной папке.");
+            var executor=ExecutorManifest(j);
             foreach(var x in new[]{"journal.json","journal.sha256","state.txt"})add(In(tx,x));
             foreach(var c in j.files){
                 Require(c!=null&&ValidDigest(c.before)&&ValidDigest(c.after),"Повреждённая запись журнала.");
                 Destination(g,b,c);
                 if(c.before!=null&&(Changed(c)||c.stockSnapshot)){
-                    var snap=Snapshot(b,tx,c);Require(Eq(Actual(snap),c.before)&&Size(snap)==c.beforeLength,"Снимок изменён: "+c.path);add(snap);
+                    var snap=Snapshot(b,tx,c);Require(Eq(Actual(snap),c.before)&&Size(snap)==c.beforeLength,"Снимок изменён: "+c.path);
+                    var t=c.location=="game"?M.targets.SingleOrDefault(x=>Eq(x.path,c.path)):null;
+                    Require(c.location!="game"||!Supplemental(c.path),"Сохранён снимок дополнительного файла с неподтверждённым происхождением: "+c.path+" ("+tx+")");
+                    Require(t==null||KnownResource(b,t,c.before),"Сохранён снимок сторонней версии: "+c.path+" ("+tx+")");
+                    add(snap);
                 }
             }
             // Stage files must already have been deleted. Allow only empty
             // directories created for the known staging paths.
-            foreach(var t in M.targets){
-                var stage=In(tx,"stage/"+t.path);
+            foreach(var t in executor.targets){
+                var stage=StagePath(tx,t.path);
                 Require(!File.Exists(stage),"Временный файл ещё существует: "+stage);
                 for(var d=Path.GetDirectoryName(stage);!Eq(d,tx);d=Path.GetDirectoryName(d))allowedDirs.Add(d);
             }
@@ -570,8 +654,9 @@ public static partial class Setup {
     static string RemoveAndCleanup(string p,string backup,bool register){
         using(AcquireOperation()){
             var committed=MaintainLocked(p,backup,true,register);
-            try{CleanupRestored(p,backup,committed);return null;}
-            catch(Exception e){return "Оригинальные файлы восстановлены, но резервная папка не удалена полностью: "+VisibleText(e.Message);}
+            string retained=PreservedSupplemental(p);
+            try{CleanupRestored(p,backup,committed);return retained==null?null:"Резервная копия этой установки удалена. "+retained;}
+            catch(Exception e){return "Оригинальные файлы восстановлены, но резервная папка не удалена полностью: "+VisibleText(e.Message)+(retained==null?"":"\r\n"+retained);}
         }
     }
 

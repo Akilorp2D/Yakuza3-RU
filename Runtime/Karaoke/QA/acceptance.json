@@ -1,0 +1,7 @@
+{
+  "selected_candidate": "R4-HD",
+  "reproduction": {"status": "PASS", "verified_resources": 5, "manifest": "final-resource-sha256.json"},
+  "operator_runtime": {"status": "OPERATOR_CONFIRMED", "scope": "Three language modes confirmed by operator in initial implementation; final corrected HD variant accepted by operator in game. Not every song or frame was independently inspected."},
+  "native_fixture": {"status": "PASS", "guard_corruption_cases": 3, "language_caller_cases": 12},
+  "not_tested": ["Complete playback of all songs in all three modes", "All settings persistence and reset combinations on final candidate"]
+}

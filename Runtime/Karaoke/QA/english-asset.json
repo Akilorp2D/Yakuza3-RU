@@ -1,0 +1,11 @@
+{
+  "status": "STATIC PASS",
+  "english_lyric_count": 129,
+  "native_english_lyrics_exact_decoded": true,
+  "russian_ui_textures_unchanged": 7,
+  "chart_bins_unchanged": 12,
+  "size": 64690176,
+  "sha256": "39dd5e8f20531266375180340559747ac4c244aaa436518ce430ffe31c099b49",
+  "source_native": "a5c40735aaf7d8d13c62aac23d4f990f58a97e3ad1c5a49a939a24a49235210f",
+  "source_ru": "a5af2d66db9130aa03ae6de182e85e7131ce8e06204e062687bb8a744f18b828"
+}
