@@ -228,7 +228,7 @@ public static partial class Setup {
     static bool KnownResource(string b,Target t,string hash){
         if(hash==null||Eq(hash,t.stock)||Eq(hash,t.translated))return true;
         var old=InstalledManifest(b).targets.SingleOrDefault(x=>Eq(x.path,t.path));
-        return old!=null&&(Eq(hash,old.stock)||Eq(hash,old.translated));
+        if(old!=null&&(Eq(hash,old.stock)||Eq(hash,old.translated)))return true; var previous=Manifest12Original().targets.SingleOrDefault(x=>Eq(x.path,t.path)); return previous!=null&&(Eq(hash,previous.stock)||Eq(hash,previous.translated));
     }
     static readonly string[] SupplementalNames=new[]{"YuiRuntime.ini","YuiRuntime.log","Yakuza3RU.log"};
     static bool Supplemental(string path){return SupplementalNames.Any(x=>Eq(x,path));}
@@ -236,6 +236,8 @@ public static partial class Setup {
         var kept=SupplementalNames.Where(x=>File.Exists(Path.Combine(g,x))||Directory.Exists(Path.Combine(g,x))).ToArray();
         return kept.Length==0?null:"Дополнительные файлы оставлены без изменений, поскольку их принадлежность не подтверждена: "+String.Join(", ",kept)+". При необходимости сохраните или удалите их самостоятельно.";
     }
+    const string Manifest12OriginalHash="22ee7d6aa34fb934f25496c0a95a15caf60b18d61dfd384461ec042e65e76e9f";
+    static Manifest Manifest12Original(){var bytes=Resource("manifest-1.2-original.json");Require(Eq(Digest(bytes),Manifest12OriginalHash),"Встроенный исходный манифест 1.2 повреждён.");return new JavaScriptSerializer().Deserialize<Manifest>(new UTF8Encoding(false,true).GetString(bytes));}
     const string Manifest11Hash="5e7e2fac9e436eaa47bf7bd85352dacc9f199f5cce4922cd61b46b00d9c49bb8";
     static Manifest Manifest11(){
         var bytes=Resource("manifest-1.1.json");
@@ -250,12 +252,13 @@ public static partial class Setup {
         var actual=j.files.Where(c=>c.location=="game"&&M.targets.Any(t=>Eq(t.path,c.path))).Select(c=>c.path).ToArray();
         Func<Manifest,bool> same=m=>actual.Length==m.targets.Length&&m.targets.All(t=>actual.Count(x=>Eq(x,t.path))==1);
         if(j.format==4){
-            Require(Eq(j.executorManifestHash,Digest(ManifestBytes))&&same(M),"Неподдерживаемый или неполный план версии 1.2. Используйте тот же установщик, которым начата операция; резерв сохранён.");
-            return M;
+            var executor=Eq(j.executorManifestHash,Digest(ManifestBytes))?M:Eq(j.executorManifestHash,Manifest12OriginalHash)?Manifest12Original():null;
+            Require(executor!=null&&same(executor),"Неподдерживаемый или неполный план версии 1.2. Используйте тот же установщик, которым начата операция; резерв сохранён.");
+            return executor;
         }
         Require(j.executorManifestHash==null,"Неизвестный идентификатор старого журнала. Резерв сохранён.");
         var old=Manifest11();
-        var matches=new[]{old,M}.Where(same).ToArray();
+        var matches=new[]{old,Manifest12Original()}.Where(same).ToArray();
         Require(matches.Length==1,"Неподдерживаемый или неполный старый план. Для операции 1.1 используйте исходный установщик 1.1, для операции 1.2 — исходный экземпляр 1.2. Ничего не изменено; резерв сохранён.");
         return matches[0];
     }

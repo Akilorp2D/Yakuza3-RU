@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "baseline_positive_control": "both entry paths append",
+  "candidate": "both entry paths no creation or append; preexisting test file unchanged",
+  "exact_code_delta": "logger first byte only",
+  "cases": [
+    {
+      "variant": "baseline",
+      "entry_rva": "0x1750",
+      "new_file": true,
+      "existing_preserved": false
+    },
+    {
+      "variant": "baseline",
+      "entry_rva": "0x1800",
+      "new_file": true,
+      "existing_preserved": false
+    },
+    {
+      "variant": "candidate",
+      "entry_rva": "0x1750",
+      "new_file": false,
+      "existing_preserved": true
+    },
+    {
+      "variant": "candidate",
+      "entry_rva": "0x1800",
+      "new_file": false,
+      "existing_preserved": true
+    }
+  ],
+  "candidate_sha256": "044565d915427655455a1d910131e960d284207d5e09777b9e85a4e1d12a7950"
+}

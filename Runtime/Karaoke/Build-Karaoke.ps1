@@ -23,6 +23,10 @@ Invoke-Checked (Join-Path $Llvm 'ld.lld.exe') @('-T',(Join-Path $rt 'link.ld'),'
 Invoke-Checked (Join-Path $Llvm 'llvm-objcopy.exe') @('-O','binary','--only-section=.rx',(Join-Path $rt 'karaoke.elf'),(Join-Path $rt 'karaoke.bin'))
 Invoke-Checked $py @((Join-Path $rt 'build_dll.py'),'--baseline-dll',(Join-Path $Baseline 'dinput8.dll'),'--out',$Output,'--llvm',$Llvm)
 Invoke-Checked $py @((Join-Path $rt 'qa_native.py'),'--payload',$Output)
+$preLog=Join-Path $Output 'dinput8-before-no-log.dll'
+Move-Item -LiteralPath (Join-Path $Output 'dinput8.dll') -Destination $preLog
+Invoke-Checked $py @((Join-Path $rt 'disable_logging.py'),'--input',$preLog,'--output',(Join-Path $Output 'dinput8.dll'))
+Remove-Item -LiteralPath $preLog
 $manifest=Get-Content -LiteralPath (Join-Path $Root 'QA\final-resource-sha256.json') -Raw | ConvertFrom-Json -AsHashtable
 foreach($rel in $manifest.Keys){if((Get-FileHash -LiteralPath (Join-Path $Output $rel) -Algorithm SHA256).Hash.ToLowerInvariant() -ne $manifest[$rel]){throw "Hash mismatch $rel"}}
 Write-Host 'PASS: all five exact release resources reproduced.' -ForegroundColor Green

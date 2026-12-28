@@ -1,0 +1,15 @@
+{
+  "baseline": "61fc6a493e974f7b019afe89fddf63839502c93a4a7bf515506fb5f501b256d4",
+  "candidate": "044565d915427655455a1d910131e960d284207d5e09777b9e85a4e1d12a7950",
+  "logger_rva": "0x1750",
+  "logger_raw_offset": 3408,
+  "changed_offsets": [
+    216,
+    3408
+  ],
+  "old_entry_byte": "57",
+  "new_entry_byte": "c3",
+  "checksum_offset": 216,
+  "size": 151040,
+  "scope": "file logging only; existing logs not touched"
+}
