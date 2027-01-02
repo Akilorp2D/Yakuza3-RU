@@ -1,0 +1,117 @@
+{
+  "default": {
+    "substitutions": 453,
+    "unique_contexts": 448,
+    "changed_assets": [
+      {
+        "path": "data/auth/subtitle.par",
+        "before": "c7d6135fa426aa5c3a8cc0c993ee2496cef8f2d3930897c2de59187ba9ff22df",
+        "after": "dc081916063e533d356d75bf7d043d649cd04ac00670efd74899d41ff7b247aa",
+        "bytes": 1624064,
+        "members": 1
+      },
+      {
+        "path": "data/bootpar/boot_en.par",
+        "before": "c989c6dcf2754553d26e11fc75634edf81087577f8fc63ec0a0026658cb0c13c",
+        "after": "bb6cb2267e91e30ba119cd73f63bf185d8ec813f35f0a7f515284110510d13e0",
+        "bytes": 4116480,
+        "members": 3
+      },
+      {
+        "path": "data/db.ogre3/en/middle_file_reactive_obj_name.bin",
+        "before": "0dec990b471cd292f44c6f14bb9a7061c2e5a27b3df1c219c5c5ee0de92d4b5d",
+        "after": "91783439d753e95a984685422a40955ef03c1e51f58f00aea5900da7f2b83c87",
+        "bytes": 137955,
+        "members": 0
+      },
+      {
+        "path": "data/db.ogre3/en/msg.bin",
+        "before": "131438d1f08bc3a91f37a98d3a97e88cc8a695c5c3793edfadebb4b62f41f313",
+        "after": "a1a38e7b24e62412788f77ea96d257af68b53ba66e9718df00aa32fb11864080",
+        "bytes": 198485,
+        "members": 0
+      },
+      {
+        "path": "data/db.ogre3/en/msg_replacer.bin",
+        "before": "0c0b58970b834b5b8fcd1efe169438303c2cac87a9e8ae14d2385c35f9a03bde",
+        "after": "0263863fecd73810906215e8f3437d538e1bc03368ca05d20c9482fda78a49ca",
+        "bytes": 889515,
+        "members": 0
+      },
+      {
+        "path": "data/pausepar/pause_en.par",
+        "before": "d4f88a84686718b0262c40676cf2e601be9d92709775017d7afb9d645d57bcd6",
+        "after": "8cffa8b5ca6eb9d2647a56a28be79c5f52aaaeca987c9c2fe2dfeca8d0ad6a9c",
+        "bytes": 22388736,
+        "members": 3
+      },
+      {
+        "path": "data/scenario_en/mail.bin",
+        "before": "18b9997d162e309e141de6760eedcfccadf103a605f0bd7af9c54791f21c2cef",
+        "after": "964c22e2ab30deb4eb038c8e607b278029166df98cb0522e2138a03b857b843a",
+        "bytes": 113780,
+        "members": 0
+      },
+      {
+        "path": "data/wdr_par_en/wdr.par",
+        "before": "eecf40a3a744a877587116c079c98a9ceeabac0ddb9028a9ffb717f3e9657f2a",
+        "after": "a8014847dfa65be0e7e99f3dc0e81d62f045a54dcfe46743dba28b830588269b",
+        "bytes": 90511360,
+        "members": 111
+      }
+    ],
+    "blocked": 0,
+    "relative_command_parity": {
+      "rows": 79732,
+      "commands": 397489,
+      "status": "PASS"
+    }
+  },
+  "polivanov": {
+    "substitutions": 51,
+    "unique_contexts": 50,
+    "changed_assets": [
+      {
+        "path": "data/bootpar/boot_en.par",
+        "before": "99b39b705f6b1f595a28125a61eb42593b8cea6ad377c4d198812c3864218c96",
+        "after": "3a162168cd53c180c178dd50595f4e44551f8426b356db91619e6760dbee212f",
+        "bytes": 3489792,
+        "members": 1
+      },
+      {
+        "path": "data/db.ogre3/en/msg.bin",
+        "before": "3228534f61cfb776942f7a7bd9a5b2c206308dbdace871699648a57093123cc7",
+        "after": "36f7f9cebd1480b166bfe3afc80f3a48e7f8b3954baae6b28d5d27ea67419e5b",
+        "bytes": 198210,
+        "members": 0
+      },
+      {
+        "path": "data/db.ogre3/en/msg_replacer.bin",
+        "before": "d779832cd6e07ec164937621b5f81ae7ba7cf99d75aee65ce95a8804b74c1261",
+        "after": "7dc998efb48719483fc64df676ab06a3d79dd5af83a5aaa1f08804fb72468470",
+        "bytes": 888673,
+        "members": 0
+      },
+      {
+        "path": "data/pausepar/pause_en.par",
+        "before": "57187eade7eb95e3281c7ce973bf0cc24e698c97e03380eab8f613f8d341f89d",
+        "after": "c67c463017a55c1ec927efcd83eac178d1c5eb5e67e4d3e1feeb9f90770e1bc1",
+        "bytes": 21350400,
+        "members": 1
+      },
+      {
+        "path": "data/wdr_par_en/wdr.par",
+        "before": "4543694beec48b68ab26c3262a81ca9969753fb7bfe7c6a07c1aabbeff546371",
+        "after": "c8ff7b5f3e997215cc8602ad4f5a7291b08ad3fb8e7d76b17938f9783f954e9c",
+        "bytes": 77502464,
+        "members": 25
+      }
+    ],
+    "blocked": 0,
+    "relative_command_parity": {
+      "rows": 79732,
+      "commands": 397489,
+      "status": "PASS"
+    }
+  }
+}

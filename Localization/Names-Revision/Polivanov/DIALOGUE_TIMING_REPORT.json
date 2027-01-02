@@ -1,0 +1,38 @@
+{
+  "default": {
+    "status": "PASS",
+    "counts": {
+      "text_rows": 57402,
+      "encounter_rows": 1082,
+      "commands": 313972,
+      "neutralized_waits": 19975,
+      "active_waits": 94217,
+      "phrase_boundary_waits": 94217,
+      "mandatory_commands": 137054,
+      "scenario_rows": 54111,
+      "pac_rows": 2053,
+      "common_rows": 156
+    },
+    "problems": {},
+    "examples": {},
+    "runtime": "NOT TESTED"
+  },
+  "polivanov": {
+    "status": "PASS",
+    "counts": {
+      "text_rows": 57402,
+      "encounter_rows": 1082,
+      "commands": 313972,
+      "neutralized_waits": 19975,
+      "active_waits": 94217,
+      "phrase_boundary_waits": 94217,
+      "mandatory_commands": 137054,
+      "scenario_rows": 54111,
+      "pac_rows": 2053,
+      "common_rows": 156
+    },
+    "problems": {},
+    "examples": {},
+    "runtime": "NOT TESTED"
+  }
+}

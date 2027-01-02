@@ -1,5 +1,7 @@
 {
-  "size": 234894757,
-  "sha256": "c2c6d3ca302a5d64d21cc4d5741614fb3c2aef2022604d03a516fc18e25c2543",
-  "entries": 22
+  "size": 245929038,
+  "sha256": "3d545ed2d420f4e1509a8b1a0af4f5d4115faf60f2d974c453cb19e551da4554",
+  "entries": 22,
+  "manifest_sha256": "06b8b4e9beae0c68099a598d538a54d2f01483e16d3dc7adaf0b24706e863711",
+  "manifest_bytes": 5567
 }

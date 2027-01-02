@@ -1,0 +1,173 @@
+[
+  {
+    "name": "2d_cf_dlc_map_kamuro",
+    "sha_before": "e2c3c475a6377206899eefcb3a37d9cdde707b03e88fb2e6ac8398042a91c501",
+    "sha_after": "1b2e87f7388c5a9ea65baeb56f990b79ca193edcbac24bb3a2ae5c7466c30a7b",
+    "size": 262272,
+    "changed_roi": [
+      148,
+      76,
+      176,
+      96
+    ],
+    "allowed_roi": [
+      148,
+      76,
+      176,
+      96
+    ],
+    "pixel_outside_roi_exact": true
+  },
+  {
+    "name": "pj3_pause_zentaimap",
+    "sha_before": "eb74dc3af73e99bf0d9d50ff64bd1c0d5708f603d40bdcc516743934cee097cd",
+    "sha_after": "8c8ec51489a4a616603ab13aea4df36248ea72b3438413ab9f366ae3ce6e6961",
+    "size": 1048704,
+    "changed_roi": [
+      1952,
+      38,
+      2032,
+      84
+    ],
+    "allowed_roi": [
+      1952,
+      28,
+      2036,
+      88
+    ],
+    "pixel_outside_roi_exact": true
+  },
+  {
+    "name": "pj3_pause_zentaimap_hires",
+    "sha_before": "807105b4803f38203fba710aaed6884e114db74afd0bb9128080d3893f59ad84",
+    "sha_after": "7acb3f6af6bb81c0c3c79c58e6e93fc5c1682938ffb06ce563df1a5f8dfbef21",
+    "size": 4194432,
+    "changed_roi": [
+      3912,
+      75,
+      4064,
+      163
+    ],
+    "allowed_roi": [
+      3908,
+      60,
+      4072,
+      176
+    ],
+    "pixel_outside_roi_exact": true
+  },
+  {
+    "name": "rule_tougi_tagmatch0",
+    "sha_before": "41b52b3b5549c4f45828adcb8acc7ad6b4e6acc3d1ca0b3a2626b5223429aec1",
+    "sha_after": "50311f52808a36875828aa37d6d91099dc1fe79498f0eed31e5a306ae32f4c7c",
+    "size": 2097280,
+    "changed_roi": [
+      656,
+      262,
+      689,
+      285
+    ],
+    "allowed_roi": [
+      656,
+      258,
+      689,
+      286
+    ],
+    "pixel_outside_roi_exact": true
+  },
+  {
+    "name": "2d_yk_kara_kamuro",
+    "sha_before": "d2779c01ac908b9ebdadc18a642589045a159baf8dfddda1463e3885bee386f3",
+    "sha_after": "b1c7e43687065a7ac9874ef96d922b4548521c53b50e46076f720c6610b07fda",
+    "size": 8294528,
+    "changed_roi": [
+      1576,
+      181,
+      1727,
+      312
+    ],
+    "allowed_roi": [
+      1576,
+      180,
+      1728,
+      314
+    ],
+    "pixel_outside_roi_exact": true
+  },
+  {
+    "name": "2d_mn_bc_han_kam_chinpira",
+    "sha_before": "545777f24a7c77c37cf997cd55a41f548b17cd9520f1305e056d7389cc705080",
+    "sha_after": "dabeca24858b09766b3a28b1dc12715c9984309d40762acd3630c3207120b62e",
+    "size": 524416,
+    "changed_roi": [
+      788,
+      40,
+      942,
+      122
+    ],
+    "allowed_roi": [
+      788,
+      40,
+      944,
+      124
+    ],
+    "pixel_outside_roi_exact": true
+  },
+  {
+    "name": "2d_mn_bc_han_kam_man",
+    "sha_before": "995e28fcf931f53cdf869787c7fbca94cf83950b21001a04754578ef1f1e58b0",
+    "sha_after": "043d8aa0043b8c9ca06710f1907f014a5e69abcf65d4b5b4d89953d6b5eb2b9d",
+    "size": 524416,
+    "changed_roi": [
+      768,
+      40,
+      898,
+      122
+    ],
+    "allowed_roi": [
+      768,
+      40,
+      900,
+      124
+    ],
+    "pixel_outside_roi_exact": true
+  },
+  {
+    "name": "2d_mn_bc_han_kam_yakuza",
+    "sha_before": "b76c84138ebc6a501d28c91b647ea8bfcf895ec502b23f23fbf1a935b8e1e55a",
+    "sha_after": "159e4603a139986e30facad1149765512372a09f22d6cea7f8e02a9d44a21cf2",
+    "size": 524416,
+    "changed_roi": [
+      832,
+      40,
+      967,
+      122
+    ],
+    "allowed_roi": [
+      832,
+      40,
+      968,
+      124
+    ],
+    "pixel_outside_roi_exact": true
+  },
+  {
+    "name": "2d_mn_ac_go_tokyo_z",
+    "sha_before": "0d62605f4bb6ff8c5640c82041752400be4ced60cd5a897bb402972e74a8b227",
+    "sha_after": "b8943f5fcd2ec34e59e1e763fc0d5945c3deab4092dc92e02d48d649f69c1d1d",
+    "size": 262272,
+    "changed_roi": [
+      848,
+      84,
+      950,
+      170
+    ],
+    "allowed_roi": [
+      848,
+      84,
+      952,
+      172
+    ],
+    "pixel_outside_roi_exact": true
+  }
+]

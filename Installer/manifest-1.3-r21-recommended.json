@@ -1,0 +1,138 @@
+{
+  "version": "1.3",
+  "gameExeSha": "8d0ff71602c497dbb07b007c136a2c3ac69e34d3f4bb6e9dbffd451e146bc00b",
+  "targets": [
+    {
+      "path": "data/2d/cse_en.par",
+      "stock": "9b0ddbeae6e73b458f72e900a911607092e530a6069683336d14ced45b81380e",
+      "translated": "65e4c3149db552452ad5663d9dc807941f58b7bd2fc6bb568049db7267261b94",
+      "size": 492935168
+    },
+    {
+      "path": "data/2d/first_load_picture_en.par",
+      "stock": "8a73be9ad4caa2a46147e5f345987354acdc1e6132eee78bcbc1989646ecdd0e",
+      "translated": "0120b188c41165009e75e27df04d9ab922f83151880d0b0f8c88bd90039da6e2",
+      "size": 15480832
+    },
+    {
+      "path": "data/2d/picture_en.par",
+      "stock": "e302820c278137185c50c973d4aa51f186dbbcd8bc1176ccba4fe4db8c5a8f08",
+      "translated": "46efddaff1fa513a8fc020aee99494c96e879a55faac8854d7c5cfaa5158d269",
+      "size": 184035328
+    },
+    {
+      "path": "data/2d/sprite_en.par",
+      "stock": "9172b076343a3b5e0638b99d8fe98ac393dea5da66fb8e92c0655e65c4942d5d",
+      "translated": "7ce5bb4b40629f463a515280d48009c5cd297c18de5ef471fd5391345988ad0f",
+      "size": 5568512
+    },
+    {
+      "path": "data/2d/tex_common_en.par",
+      "stock": "d0a819acc2cb1abd2bb3f6739c484d639b6059fc50f05db52b319ba80aeed304",
+      "translated": "3964fb34b5ee72f409d6b48ffa91302d8b861a14f36e1d6a2dc1e3437943a82b",
+      "size": 5629952
+    },
+    {
+      "path": "data/auth/subtitle.par",
+      "stock": "91effad57f2c6558b55b7172976d8925c77ce2ba0c0476d426eae9f185382dee",
+      "translated": "59f0ca3ba8f3ba506f6349cc657d791f846e5dc24b6bf4909d560a42de5249b8",
+      "size": 2052096
+    },
+    {
+      "path": "data/bootpar/boot_en.par",
+      "stock": "598564f40f27c20aafaa062766004fe9cbb477c72c912e90863ec6d06cb20d69",
+      "translated": "6fcbbdb7a10686b110fc0306bcbaa85890f732256801fad0fa17df7178369bee",
+      "size": 4278272
+    },
+    {
+      "path": "data/db.ogre3/en/middle_file_reactive_obj_name.bin",
+      "stock": "79b3d8a5ed90c7ec60aba27b1e919bbff2f7b748d681b15740cf9567a5b4a5ac",
+      "translated": "91783439d753e95a984685422a40955ef03c1e51f58f00aea5900da7f2b83c87",
+      "size": 137955
+    },
+    {
+      "path": "data/db.ogre3/en/msg.bin",
+      "stock": "0396d14daa1b1c6b839ec27eb3ce9d274b2f59c3c186a369e5d435be7eb83ba0",
+      "translated": "22c9b9ed56484fce436d74aab308dac150f25908a2a8eb07f3148c233cd5a1a6",
+      "size": 198742
+    },
+    {
+      "path": "data/db.ogre3/en/msg_replacer.bin",
+      "stock": "6cb15c84cf9c5236b43ea1f3ccfd95e6b752ebaa98e92578486e4aba0c919a46",
+      "translated": "339ab91e9fd6fc9b25111df2dffe49bc9bf3d927a0be866e83871378e218d66d",
+      "size": 966989
+    },
+    {
+      "path": "data/effect.par",
+      "stock": "1b3fa120034f731962769632609cbb8a86b962a0be003afc0599902212f7a764",
+      "translated": "16606528e5dd65f607cbfa9d7cf09080a7566d1459b739eded1ca90b3efd83ba",
+      "size": 34580480
+    },
+    {
+      "path": "data/fontpar/font_hd_en.par",
+      "stock": "7144386aa9e2dc8f8de079aa112e5b5ce26414fcac94b908c7f85c2e1688dc02",
+      "translated": "7597b9e3492b64cd743cb5641e5d8d6b549cafba6422724c2ee8a626162b8b3f",
+      "size": 8101888
+    },
+    {
+      "path": "data/minigame/karaoke_en.par",
+      "stock": "e8ba549d0ef25e84b6092837af4282bdf32337eb6df14d4269701760201c982b",
+      "translated": "00c9cb1aa4cbf215bb56ee72300f5d8418e9b3d7c2c64f54aed2f34d46430224",
+      "size": 61843456
+    },
+    {
+      "path": "data/minigame/karaoke_en_e.par",
+      "stock": "a5c40735aaf7d8d13c62aac23d4f990f58a97e3ad1c5a49a939a24a49235210f",
+      "translated": "e97c9189e280ccd575b3ede74648e64a5206f68ccf21daae2b5a015fb8ff8aac",
+      "size": 81862656
+    },
+    {
+      "path": "data/pausepar/pause_en.par",
+      "stock": "410751121f1580e6d7cc3c3b357a8dc4c4b009badc95c6113461fc1afc9b830b",
+      "translated": "219c029c754017f9b9988f788cc66683654f3a44dee8eaf5062f8f1e6d6e3c79",
+      "size": 22880256
+    },
+    {
+      "path": "data/scenario_en/mail.bin",
+      "stock": "3e48a4bb4701e82ce028ca824864d01c6fde04d5feff339cd029436f53aef8bb",
+      "translated": "c7026ee73f4de78a2fb637d06dd53dfbf735a9090750be1055fa52eb0d18a2b5",
+      "size": 113780
+    },
+    {
+      "path": "data/staffrollpar/staffroll_en.par",
+      "stock": "2025be2e8d8e0db78b3f10bd05ee8e5d6abd21a1f1b1c6225cfe4a3e5fe07f08",
+      "translated": "d56889e79048868bddbf75cfa70bce995052869364deeda0fdc6a93f07410833",
+      "size": 24725504
+    },
+    {
+      "path": "data/wdr_par_en/common.par",
+      "stock": "bac089d3d341b784c79f1972ee0199d4267d7e6ad9cd296bdce1561620cce692",
+      "translated": "9852403c700bf05df671ef5518f83aa8e06a61d2cbbf4a37c2b48c9ce28a67e5",
+      "size": 473088
+    },
+    {
+      "path": "data/wdr_par_en/wdr.par",
+      "stock": "2f423fb18e4d43acd6f66f7099fa58c81b592fab857c8dbb47931a37bcdaac1e",
+      "translated": "92a9c70dd1c0add581da89a8053ad070ea3d6912418f6136f8ef18b6663d1e5c",
+      "size": 98504704
+    },
+    {
+      "path": "dinput8.dll",
+      "stock": null,
+      "translated": "27c2aefe01b274620099def50206f85233ae375af88d343de656b6eb50f7aef7",
+      "size": 153600
+    },
+    {
+      "path": "Yakuza3RU.ini",
+      "stock": null,
+      "translated": "06593b16567f0279a98518f255ae5468a831f0f257ea49ae5f8487663ea056fe",
+      "size": 63
+    },
+    {
+      "path": "data/minigame/karaoke_en_o.par",
+      "stock": null,
+      "translated": "8d66923579154b2cadb934329a8534f7c10d9c16bd1becf551c21bd7c3952e8a",
+      "size": 64690176
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+[
+  "data/auth/subtitle.par",
+  "data/bootpar/boot_en.par",
+  "data/db.ogre3/en/middle_file_reactive_obj_name.bin",
+  "data/db.ogre3/en/msg.bin",
+  "data/db.ogre3/en/msg_replacer.bin",
+  "data/pausepar/pause_en.par",
+  "data/scenario_en/mail.bin",
+  "data/wdr_par_en/wdr.par",
+  "data/effect.par",
+  "data/2d/picture_en.par",
+  "data/2d/cse_en.par"
+]

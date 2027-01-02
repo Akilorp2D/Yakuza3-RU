@@ -1,0 +1,1414 @@
+{
+  "count": 66,
+  "per_edition": {
+    "default": 49,
+    "polivanov": 17
+  },
+  "members": [
+    {
+      "id": 4,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./pj3_btlcaption.par::use_tex/2d_mn_bc_ni_hasebe_bc.dds",
+      "sha_before": "36d45602919fb7c5e8cdc6298f97c435da9c4e5ae3df58640eac476343d7ca22",
+      "sha_after": "25f5ed1345dd205b46087f959b46bc3ec6577a1556a0b8477d79b3bcf8d81d34",
+      "size": 524416,
+      "regions": [
+        [
+          104,
+          380,
+          912,
+          432
+        ],
+        [
+          200,
+          440,
+          824,
+          492
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 12,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./pj3_btlcaption_hires.par::./2d_mn_bc_ni_hasebe_bc.dds",
+      "sha_before": "9133dd061cf0f73d39dc0e71830b873df94fb303d2a0394e62947deb129b140b",
+      "sha_after": "813beaf932597502263f1a197e41768015a33eda622965ee3224a33b73891b6b",
+      "size": 2097280,
+      "regions": [
+        [
+          176,
+          756,
+          1856,
+          864
+        ],
+        [
+          388,
+          876,
+          1660,
+          984
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 32,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./pj3_enzai_setsumei.par::use_tex/2d_cf_enzai.dds",
+      "sha_before": "1cc2536271a9e93c0b2354e4c6042edcc259521da52a5220b102d21b8e153a45",
+      "sha_after": "cd5e4e2a38a8ebdc7da135344ef5a3dcf1b690772e7edf15944868c705fca00b",
+      "size": 65664,
+      "regions": [
+        [
+          188,
+          4,
+          236,
+          20
+        ],
+        [
+          176,
+          52,
+          248,
+          68
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 33,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./pj3_enzai_setsumei_hires.par::./2d_cf_enzai.dds",
+      "sha_before": "28288d80a7f3ad0d84ffc5978d71e34f419a86b1c8ea15dfbb17e77d9bc63f05",
+      "sha_after": "67048237b5b08b5be77ab531e56b7c72fdc9a6173d8c0796a269549394329966",
+      "size": 262272,
+      "regions": [
+        [
+          376,
+          12,
+          472,
+          40
+        ],
+        [
+          356,
+          108,
+          492,
+          132
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 152,
+      "edition": "polivanov",
+      "path": "data/2d/cse_en.par::./pj3_mg_karaoke_window.par::use_tex/2d_yk_karaoke_window.dds",
+      "sha_before": "2fb50f394afa68ae27d7f80b7506cad68dc9476a2fc24cceb833d228138b6483",
+      "sha_after": "8d3b35c3b8469582619f024f93cd284b1cb1478071ecd1d64f2aef63ca7ed4c2",
+      "size": 524416,
+      "regions": [
+        [
+          20,
+          36,
+          292,
+          60
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 153,
+      "edition": "polivanov",
+      "path": "data/2d/cse_en.par::./pj3_mg_karaoke_window_hires.par::./2d_yk_karaoke_window.dds",
+      "sha_before": "9d8522acb071a92450337b1c1c8d33745ce7535e758a34e0c36e654e139ca07a",
+      "sha_after": "90f49a990ed6de01f1064a95cdcfb612fba6e6fa91ade7fb939b01d4f86c0d18",
+      "size": 2097280,
+      "regions": [
+        [
+          40,
+          72,
+          580,
+          124
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 191,
+      "edition": "polivanov",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou.par::use_tex/2d_yk_tougi_text.dds",
+      "sha_before": "681a5bd46adf694878dc0ad95effe9872fe5beb9e45060247ee28d0ad802fa29",
+      "sha_after": "ca4e191bab8ee6ac95e03677c6783549d584da3f86f6080fbdc02a521b935baa",
+      "size": 524416,
+      "regions": [
+        [
+          8,
+          320,
+          308,
+          352
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 192,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou.par::use_tex/2d_yk_tougi_text_dlc.dds",
+      "sha_before": "befa16b15037732e4df4fd6c694faa390e8b122db05994ef276b76c3665f5dd1",
+      "sha_after": "ea8c313943ebf731f901cace083996260eabcd2510ba9813a8f0c5f2dd3a79fd",
+      "size": 131200,
+      "regions": [
+        [
+          0,
+          100,
+          236,
+          128
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 194,
+      "edition": "polivanov",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou_hires.par::./2d_yk_tougi_text.dds",
+      "sha_before": "000b2d6d3b28ad96808604b3df5efc184953695789792d59fc59c5279349b8f4",
+      "sha_after": "927aee321ed3ea45fed7e985b1154fbcb115541c5b831c8cecaed20688bca970",
+      "size": 2097280,
+      "regions": [
+        [
+          12,
+          644,
+          620,
+          700
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 195,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou_hires.par::./2d_yk_tougi_text_dlc.dds",
+      "sha_before": "81c8ca5a954b13928b4d48b489bebae06ff5bfb0de37ea80eafc6f915c7b8769",
+      "sha_after": "0ec9a16d000fe54249d2597e4a6360611cdd0eaf8d090183ec6cc2b97ccfc85c",
+      "size": 524416,
+      "regions": [
+        [
+          4,
+          200,
+          472,
+          256
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 197,
+      "edition": "polivanov",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou_s.par::use_tex/2d_yk_tougi_text.dds",
+      "sha_before": "681a5bd46adf694878dc0ad95effe9872fe5beb9e45060247ee28d0ad802fa29",
+      "sha_after": "ca4e191bab8ee6ac95e03677c6783549d584da3f86f6080fbdc02a521b935baa",
+      "size": 524416,
+      "regions": [
+        [
+          8,
+          320,
+          308,
+          352
+        ]
+      ],
+      "duplicate_of_same_bytes": true
+    },
+    {
+      "id": 198,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou_s.par::use_tex/2d_yk_tougi_text_dlc.dds",
+      "sha_before": "befa16b15037732e4df4fd6c694faa390e8b122db05994ef276b76c3665f5dd1",
+      "sha_after": "ea8c313943ebf731f901cace083996260eabcd2510ba9813a8f0c5f2dd3a79fd",
+      "size": 131200,
+      "regions": [
+        [
+          0,
+          100,
+          236,
+          128
+        ]
+      ],
+      "duplicate_of_same_bytes": true
+    },
+    {
+      "id": 200,
+      "edition": "polivanov",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou_s_hires.par::./2d_yk_tougi_text.dds",
+      "sha_before": "000b2d6d3b28ad96808604b3df5efc184953695789792d59fc59c5279349b8f4",
+      "sha_after": "927aee321ed3ea45fed7e985b1154fbcb115541c5b831c8cecaed20688bca970",
+      "size": 2097280,
+      "regions": [
+        [
+          12,
+          644,
+          620,
+          700
+        ]
+      ],
+      "duplicate_of_same_bytes": true
+    },
+    {
+      "id": 201,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou_s_hires.par::./2d_yk_tougi_text_dlc.dds",
+      "sha_before": "81c8ca5a954b13928b4d48b489bebae06ff5bfb0de37ea80eafc6f915c7b8769",
+      "sha_after": "0ec9a16d000fe54249d2597e4a6360611cdd0eaf8d090183ec6cc2b97ccfc85c",
+      "size": 524416,
+      "regions": [
+        [
+          4,
+          200,
+          472,
+          256
+        ]
+      ],
+      "duplicate_of_same_bytes": true
+    },
+    {
+      "id": 203,
+      "edition": "polivanov",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou_t.par::use_tex/2d_yk_tougi_text.dds",
+      "sha_before": "681a5bd46adf694878dc0ad95effe9872fe5beb9e45060247ee28d0ad802fa29",
+      "sha_after": "ca4e191bab8ee6ac95e03677c6783549d584da3f86f6080fbdc02a521b935baa",
+      "size": 524416,
+      "regions": [
+        [
+          8,
+          320,
+          308,
+          352
+        ]
+      ],
+      "duplicate_of_same_bytes": true
+    },
+    {
+      "id": 204,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou_t.par::use_tex/2d_yk_tougi_text_dlc.dds",
+      "sha_before": "befa16b15037732e4df4fd6c694faa390e8b122db05994ef276b76c3665f5dd1",
+      "sha_after": "ea8c313943ebf731f901cace083996260eabcd2510ba9813a8f0c5f2dd3a79fd",
+      "size": 131200,
+      "regions": [
+        [
+          0,
+          100,
+          236,
+          128
+        ]
+      ],
+      "duplicate_of_same_bytes": true
+    },
+    {
+      "id": 206,
+      "edition": "polivanov",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou_t_hires.par::./2d_yk_tougi_text.dds",
+      "sha_before": "000b2d6d3b28ad96808604b3df5efc184953695789792d59fc59c5279349b8f4",
+      "sha_after": "927aee321ed3ea45fed7e985b1154fbcb115541c5b831c8cecaed20688bca970",
+      "size": 2097280,
+      "regions": [
+        [
+          12,
+          644,
+          620,
+          700
+        ]
+      ],
+      "duplicate_of_same_bytes": true
+    },
+    {
+      "id": 207,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./pj3_mg_tougijyou_t_hires.par::./2d_yk_tougi_text_dlc.dds",
+      "sha_before": "81c8ca5a954b13928b4d48b489bebae06ff5bfb0de37ea80eafc6f915c7b8769",
+      "sha_after": "0ec9a16d000fe54249d2597e4a6360611cdd0eaf8d090183ec6cc2b97ccfc85c",
+      "size": 524416,
+      "regions": [
+        [
+          4,
+          200,
+          472,
+          256
+        ]
+      ],
+      "duplicate_of_same_bytes": true
+    },
+    {
+      "id": 244,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_ac_find_izumi_z.dds",
+      "sha_before": "9fdb8d50fae7605d3f01e30a4efb821d32c0689404f5463dcd1c9a4ff1f3d5ab",
+      "sha_after": "15ceabec976c81f275e2ee4c8ca2f982f56035a4f67b5b61adc09013cb3efcce",
+      "size": 262272,
+      "regions": [
+        [
+          296,
+          88,
+          764,
+          176
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 256,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_ac_meet_majima_z.dds",
+      "sha_before": "00e9ec9b65d912bc0357b78670b6af8b147f30f82962e459173a545d47d86a45",
+      "sha_after": "d74ce95752f46003aff9689e4929fdcbcde4213374e2b3125baabc7c1431d1e5",
+      "size": 262272,
+      "regions": [
+        [
+          52,
+          84,
+          1004,
+          180
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 262,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_dlc_hamasaki_bl.dds",
+      "sha_before": "7c58c90e785b8364806d8cf38324605186f5d466fbca1562057812f074f31e66",
+      "sha_after": "627662fd571bb7f703554bbb08f2b13ccebf475eeff2633b2e79ece1103234d5",
+      "size": 524416,
+      "regions": [
+        [
+          180,
+          40,
+          848,
+          132
+        ],
+        [
+          144,
+          376,
+          868,
+          432
+        ],
+        [
+          196,
+          436,
+          832,
+          492
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 265,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_hak_mine.dds",
+      "sha_before": "7d68712f5036941c30fea83bffbb27b5efeae80aedb0d55d706eba259c4f8d9b",
+      "sha_after": "606aa917586946bc840f3342462f996e5d9b77332291ec9a5cca1c1ac93389d9",
+      "size": 524416,
+      "regions": [
+        [
+          156,
+          40,
+          872,
+          132
+        ],
+        [
+          196,
+          436,
+          832,
+          492
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 280,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_kazama.dds",
+      "sha_before": "2c2580b6763b9d1b0ccb585772fe263fe7df3886ab631fcc602122d92fd870f6",
+      "sha_after": "9410745e8aab69795db890684967147c01bd141a9ec4d15c95750e6268920962",
+      "size": 524416,
+      "regions": [
+        [
+          224,
+          40,
+          808,
+          132
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 282,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_ma_1_majima.dds",
+      "sha_before": "b3f4a12f59b26e8c16a1735975ece0fbf165f8776bc980e5b6ea35ba8538f7db",
+      "sha_after": "6a7a3f292667a3ccca0d0c9f245fc296902164793bf9e073040e368e576dff85",
+      "size": 524416,
+      "regions": [
+        [
+          212,
+          40,
+          816,
+          132
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 283,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_ma_majima.dds",
+      "sha_before": "b6b64f3adc18266ca16df7a006d289adf299a3731fc7488453cf1cb2bcaafb17",
+      "sha_after": "103f96a37904a7100fb8af9708020158a8126c7cda6a55ac872921fb885009c6",
+      "size": 524416,
+      "regions": [
+        [
+          212,
+          40,
+          816,
+          132
+        ],
+        [
+          168,
+          376,
+          848,
+          432
+        ],
+        [
+          196,
+          436,
+          832,
+          492
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 284,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_min_amon.dds",
+      "sha_before": "1b5d48307b7fd72b47488cc2f3515a6e4c2fba27ca1995d85a1b784f9ccf278c",
+      "sha_after": "6abd1ef51eac28c44d92c40ba09eb82b62a05ed399d8807ce585bb8496290abc",
+      "size": 524416,
+      "regions": [
+        [
+          308,
+          40,
+          720,
+          132
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 285,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_min_asimotoreform.dds",
+      "sha_before": "2218062a97622068bfba5129cd52d3bd1339febf23f2f2278cd237eb6adae287",
+      "sha_after": "ae5eb0df550d46094c47e0748dcd44f285529d42c91c11b335b45ebb1c2e3129",
+      "size": 524416,
+      "regions": [
+        [
+          104,
+          40,
+          924,
+          132
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 294,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_ni_hasebe_bc.dds",
+      "sha_before": "b8721ae91e0fbbba436c1a98d49e5e28787cc508684adda92695f456b7eb5616",
+      "sha_after": "23aa119d0583babad2ce0916b1ab2ddd87458e937d828e91db8859b82c6fd906",
+      "size": 524416,
+      "regions": [
+        [
+          96,
+          376,
+          920,
+          432
+        ],
+        [
+          196,
+          436,
+          832,
+          492
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 295,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_ni_kanda_bl.dds",
+      "sha_before": "4019ce769b26f07ae97ebf1cd8b0d86d17d18c35c1acb33e2e749ab164462b9a",
+      "sha_after": "d9b37ad459d95ab4b41cf8e13c30a1dc621def20cb0165776b583efaeddbaf1d",
+      "size": 524416,
+      "regions": [
+        [
+          200,
+          40,
+          828,
+          132
+        ],
+        [
+          128,
+          376,
+          884,
+          432
+        ],
+        [
+          196,
+          436,
+          832,
+          492
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 296,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_ni_koseiin.dds",
+      "sha_before": "40e8457d463295b326f7df27ebb01fe5076ae53d9aee1ff99dcf642d30010d5a",
+      "sha_after": "0de737e702a71366ceacc96cb9b1ebaea0006fcc3f97696649cbe86a23d1039e",
+      "size": 524416,
+      "regions": [
+        [
+          228,
+          80,
+          796,
+          164
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 297,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_ota_araki.dds",
+      "sha_before": "4bb5efc18c33492d1a721cf62bd7adb0d54a4a501878d0df3dd23449576b4e73",
+      "sha_after": "430859bfbd29f864b62b41f8b9e8dd2a1558a0ae66dbdf6be574231b352feda1",
+      "size": 524416,
+      "regions": [
+        [
+          184,
+          40,
+          844,
+          132
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 298,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_ota_arasaki.dds",
+      "sha_before": "0d130df3a4d338db508dd6417bac23182ac62452b37758a7fa1ab837629827a5",
+      "sha_after": "5b2eacb81f52a6ec34fbb9ffb616773422f22e631a5583b73316e291171110b9",
+      "size": 524416,
+      "regions": [
+        [
+          156,
+          40,
+          876,
+          132
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 303,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_rikiya.dds",
+      "sha_before": "4d31debb28f194b6851085bfb96c2dbe87e97fcabfae4383cd424b9e28f0020b",
+      "sha_after": "14f810fe5c7a3da05e78b970c320fbe91749604023d888b74fdcefdad6330ea0",
+      "size": 524416,
+      "regions": [
+        [
+          56,
+          40,
+          972,
+          132
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 304,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_ta_kouseiin.dds",
+      "sha_before": "bab7be588c0cfbacfecd196e0f767d901198538dc896138cad47c2cd4111142c",
+      "sha_after": "d9be81c63e2277ba2dda78d73ef69c9c8816335ac7f14648cff292d14369c452",
+      "size": 524416,
+      "regions": [
+        [
+          292,
+          80,
+          740,
+          164
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 305,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_ta_tamashiro.dds",
+      "sha_before": "186f071c9d63375aebdc3d0f8ebaa9dac1fb042737de599b6ff39861d68a1d8d",
+      "sha_after": "366e66c3e965754d781a240d3c058b7986daaf5389e4838c32614db8d9b8cbf6",
+      "size": 524416,
+      "regions": [
+        [
+          96,
+          40,
+          936,
+          132
+        ],
+        [
+          164,
+          376,
+          864,
+          432
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 306,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_ta_tamashiro_bc.dds",
+      "sha_before": "75097a2aa12e2c3bdb2f987ef7d275ddd1dd6949c88e0c3600cf0daeb2035fc5",
+      "sha_after": "314dcd6b272cd150048cd97caf55ae1c1c74601fcb317e6460139b1cb3b47426",
+      "size": 262272,
+      "regions": [
+        [
+          308,
+          24,
+          492,
+          148
+        ],
+        [
+          352,
+          392,
+          500,
+          420
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 312,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_bc_yonashiro_syugyo.dds",
+      "sha_before": "7eed1c015cbc68ac721fe4a13440e3b7e89cc6e1f618856be0ca599a7830f092",
+      "sha_after": "b44e3850ff0adee6e43378e2c7699781f233d0be72febdbcb7a7a927011f4f7c",
+      "size": 524416,
+      "regions": [
+        [
+          284,
+          80,
+          664,
+          168
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 318,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./caption/2d_mn_ch_321_shinzaki_ch.dds",
+      "sha_before": "8d3362dbc7a69611242879224fad279e7b60c37b279d78b0e4bba31f139109e6",
+      "sha_after": "94ffa61ef75f17addadcf21646c9922b0276938a766c853c610cb9ba597336db",
+      "size": 524416,
+      "regions": [
+        [
+          316,
+          384,
+          712,
+          464
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 353,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./chapter/2d_mn_syotitle_07.dds",
+      "sha_before": "166eadadd08fafe8c9a57e2828b86906d53e93d497653520bd2eae7102d4cab2",
+      "sha_after": "73cecbb63aaceb907c8a3bc9ddecd0d2746e062ebdcf1a915e3823ebc3ab171b",
+      "size": 524416,
+      "regions": [
+        [
+          604,
+          396,
+          668,
+          464
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 369,
+      "edition": "default",
+      "path": "data/2d/cse_en.par::./movie/t07.dds",
+      "sha_before": "b3951b14a03b2b1251faa5505e5a272177e8c3eb79357fa6206fcd701fdb2bd4",
+      "sha_after": "66ad9cdc57952c8ca51ce0dbf3dfef3c1b5d8562d2baed3d5c905894b845d918",
+      "size": 16512,
+      "regions": [
+        [
+          20,
+          64,
+          108,
+          76
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 651,
+      "edition": "polivanov",
+      "path": "data/effect.par::./2d_en/2d03.dds",
+      "sha_before": "2326b2b552e0a482e5e8b3b38228e45c9d9f6bc15197fc20c0c4c4d42f619f2f",
+      "sha_after": "4ef4cbed54b7dde4ff0fb69340c3fa0449bc2afc7a28ccdcc6abc6baf024e99d",
+      "size": 131200,
+      "regions": [
+        [
+          500,
+          64,
+          936,
+          120
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 658,
+      "edition": "polivanov",
+      "path": "data/effect.par::./2d_en/2d10.dds",
+      "sha_before": "10b116549037722a6d5de371291b18945521c2922c0924cb3d1335b917910f39",
+      "sha_after": "510d995c852942d2289d5dd4d25a70cc96ca964d012b981c7bfeada3c59a1f77",
+      "size": 131200,
+      "regions": [
+        [
+          428,
+          64,
+          936,
+          120
+        ]
+      ],
+      "outside_roi_exact": true
+    },
+    {
+      "id": 397,
+      "path": "data/2d/picture_en.par::./2d_cf_kyaba_meishi_kaneshiro00.dds",
+      "edition": "default",
+      "sha_before": "077ee435169506325cb4487fed05b98f97a9a4cc18e7f1cdce713da71867cb01",
+      "sha_after": "76b0c8e711b294dbd03b1ea8561bb87c2295b1e612a0e9428d168300dd11730c",
+      "size": 262272,
+      "allowed_roi": [
+        348,
+        320,
+        504,
+        352
+      ],
+      "diff": [
+        348,
+        320,
+        504,
+        352
+      ],
+      "method": "Latin-name region replaced with glossary name, existing stock backing locally recovered; matching serif italic face",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 398,
+      "path": "data/2d/picture_en.par::./2d_cf_kyaba_meishi_kaneshiro01.dds",
+      "edition": "default",
+      "sha_before": "14c828fe5cdf152cf628248c4389c1963974d5365e8cb1b03beeb442b84885da",
+      "sha_after": "f117f320123dd026cd80fa7bcf4dcb226adbb790c693d26293f0a3bc23e38631",
+      "size": 262272,
+      "allowed_roi": [
+        348,
+        320,
+        504,
+        356
+      ],
+      "diff": [
+        348,
+        320,
+        504,
+        356
+      ],
+      "method": "Latin-name region replaced with glossary name, existing stock backing locally recovered; matching serif italic face",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 399,
+      "path": "data/2d/picture_en.par::./2d_cf_kyaba_meishi_momoka00.dds",
+      "edition": "default",
+      "sha_before": "90c1a614d77d399aa430b3571db1115916410764c6180167b63416a5303e9aef",
+      "sha_after": "a3bd92a9c24f29b46f879d6ef3fbacd4b7655163e8e187fed32ffb59daf16731",
+      "size": 262272,
+      "allowed_roi": [
+        360,
+        320,
+        504,
+        356
+      ],
+      "diff": [
+        360,
+        320,
+        504,
+        356
+      ],
+      "method": "Latin-name region replaced with glossary name, existing stock backing locally recovered; matching serif italic face",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 400,
+      "path": "data/2d/picture_en.par::./2d_cf_kyaba_meishi_momoka01.dds",
+      "edition": "default",
+      "sha_before": "c489ff1943e3aaeb62eb13a5399c3f383b8e1ec582bbba9f8fbd8bdd4a6dd61e",
+      "sha_after": "d906eb592744f9c2fcf9c45fe249916fa08026924b92ae1e113d37632e0c3b7e",
+      "size": 262272,
+      "allowed_roi": [
+        360,
+        320,
+        504,
+        356
+      ],
+      "diff": [
+        360,
+        320,
+        504,
+        356
+      ],
+      "method": "Latin-name region replaced with glossary name, existing stock backing locally recovered; matching serif italic face",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 401,
+      "path": "data/2d/picture_en.par::./2d_cf_kyaba_meishi_muto00.dds",
+      "edition": "default",
+      "sha_before": "9261083d31881f38c90db0b6ad4c1cd22c639c38246774f76787a207c672a75a",
+      "sha_after": "78985b4c2c98aa5321a39d6f815e7092d5fe70972527df4758352fb21dcbae7c",
+      "size": 262272,
+      "allowed_roi": [
+        280,
+        324,
+        368,
+        352
+      ],
+      "diff": [
+        280,
+        324,
+        368,
+        352
+      ],
+      "method": "Latin-name region replaced with glossary name, existing stock backing locally recovered; matching serif italic face",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 402,
+      "path": "data/2d/picture_en.par::./2d_cf_kyaba_meishi_muto01.dds",
+      "edition": "default",
+      "sha_before": "2c5c2f74628a190442b944e4531d61249d3d37d4a85804cc7d84a5afb3df3f7c",
+      "sha_after": "59ecf32cabbea26c55010fb7517ed9f544ca06570630012c19e9d3b28646ae4d",
+      "size": 262272,
+      "allowed_roi": [
+        280,
+        324,
+        368,
+        352
+      ],
+      "diff": [
+        280,
+        324,
+        368,
+        352
+      ],
+      "method": "Latin-name region replaced with glossary name, existing stock backing locally recovered; matching serif italic face",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 403,
+      "path": "data/2d/picture_en.par::./2d_cf_kyaba_meishi_nemu00.dds",
+      "edition": "default",
+      "sha_before": "239a4e8d59b632a6df1cc33e5b2b9a3c3512a3b9ec98d6cd639f7b9ee8d768f2",
+      "sha_after": "37145d03fbc34af72cebcc301678d5f86a08bb787665fd11e554a95056122bf5",
+      "size": 262272,
+      "allowed_roi": [
+        400,
+        320,
+        504,
+        352
+      ],
+      "diff": [
+        400,
+        320,
+        504,
+        352
+      ],
+      "method": "Latin-name region replaced with glossary name, existing stock backing locally recovered; matching serif italic face",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 404,
+      "path": "data/2d/picture_en.par::./2d_cf_kyaba_meishi_nemu01.dds",
+      "edition": "default",
+      "sha_before": "b0315bbb24415c1d02698e12d74c14f3b41c00233b4e00de45316ea93df903c3",
+      "sha_after": "09b0856512b2e84a8aea6cb968497b8fc7bd99e4c4ae3ea5bc3c86b01f4a0861",
+      "size": 262272,
+      "allowed_roi": [
+        400,
+        320,
+        504,
+        352
+      ],
+      "diff": [
+        400,
+        320,
+        504,
+        352
+      ],
+      "method": "Latin-name region replaced with glossary name, existing stock backing locally recovered; matching serif italic face",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 409,
+      "path": "data/2d/picture_en.par::./2d_cf_kyaba_meishi_tsuchiya00.dds",
+      "edition": "default",
+      "sha_before": "af43d304c03c25719bcd226b6f578feedee7db35c5421fbdbb58ff67e7926797",
+      "sha_after": "d6b0e4706c8481c053bbd7da047e8063235b78e1fed49e3f52919518f9088dd7",
+      "size": 262272,
+      "allowed_roi": [
+        384,
+        320,
+        504,
+        356
+      ],
+      "diff": [
+        384,
+        320,
+        504,
+        356
+      ],
+      "method": "Latin-name region replaced with glossary name, existing stock backing locally recovered; matching serif italic face",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 410,
+      "path": "data/2d/picture_en.par::./2d_cf_kyaba_meishi_tsuchiya01.dds",
+      "edition": "default",
+      "sha_before": "5c27d228639e1b061f34c42e764c34f4253087f53a1ac343e6600fb36a5bca77",
+      "sha_after": "7fc68849a6280cfa0ef35418f6285525fab5bae887699594e07bc701328aed93",
+      "size": 262272,
+      "allowed_roi": [
+        384,
+        320,
+        504,
+        352
+      ],
+      "diff": [
+        384,
+        320,
+        504,
+        352
+      ],
+      "method": "Latin-name region replaced with glossary name, existing stock backing locally recovered; matching serif italic face",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 426,
+      "path": "data/2d/picture_en.par::./2d_yk_kara_kamuro.dds",
+      "edition": "default",
+      "sha_before": "d2779c01ac908b9ebdadc18a642589045a159baf8dfddda1463e3885bee386f3",
+      "sha_after": "b67f49f3332361e38c3ce6950b37b16098bec213b6ec4e6724d6626800adfcae",
+      "size": 8294528,
+      "allowed_roi": [
+        1481,
+        703,
+        1704,
+        880
+      ],
+      "diff": [
+        1481,
+        703,
+        1704,
+        880
+      ],
+      "method": "Two credit surnames only, localized old glyph masks inpainted from neighboring native pixels, matching slanted Arial Bold (upright Cyrillic letterforms)",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 670,
+      "path": "data/minigame/karaoke_en.par::Karaoke_en/2d_yk_kara_kamuro.dds",
+      "edition": "default",
+      "sha_before": "d2779c01ac908b9ebdadc18a642589045a159baf8dfddda1463e3885bee386f3",
+      "sha_after": "b67f49f3332361e38c3ce6950b37b16098bec213b6ec4e6724d6626800adfcae",
+      "size": 8294528,
+      "allowed_roi": [
+        1481,
+        703,
+        1704,
+        880
+      ],
+      "diff": [
+        1481,
+        703,
+        1704,
+        880
+      ],
+      "method": "Two credit surnames only, localized old glyph masks inpainted from neighboring native pixels, matching slanted Arial Bold (upright Cyrillic letterforms)",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 670,
+      "path": "data/minigame/karaoke_en.par::Karaoke_en/2d_yk_kara_kamuro.dds",
+      "edition": "polivanov",
+      "sha_before": "d2779c01ac908b9ebdadc18a642589045a159baf8dfddda1463e3885bee386f3",
+      "sha_after": "b1c7e43687065a7ac9874ef96d922b4548521c53b50e46076f720c6610b07fda",
+      "size": 8294528,
+      "allowed_roi": [
+        1576,
+        181,
+        1727,
+        312
+      ],
+      "diff": [
+        1576,
+        181,
+        1727,
+        312
+      ],
+      "method": "copy identical exact verified alternative cover from staged picture archive",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 678,
+      "path": "data/minigame/karaoke_en_e.par::Karaoke_en_e/2d_yk_kara_kamuro.dds",
+      "edition": "default",
+      "sha_before": "d2779c01ac908b9ebdadc18a642589045a159baf8dfddda1463e3885bee386f3",
+      "sha_after": "b67f49f3332361e38c3ce6950b37b16098bec213b6ec4e6724d6626800adfcae",
+      "size": 8294528,
+      "allowed_roi": [
+        1481,
+        703,
+        1704,
+        880
+      ],
+      "diff": [
+        1481,
+        703,
+        1704,
+        880
+      ],
+      "method": "Two credit surnames only, localized old glyph masks inpainted from neighboring native pixels, matching slanted Arial Bold (upright Cyrillic letterforms)",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 678,
+      "path": "data/minigame/karaoke_en_e.par::Karaoke_en_e/2d_yk_kara_kamuro.dds",
+      "edition": "polivanov",
+      "sha_before": "d2779c01ac908b9ebdadc18a642589045a159baf8dfddda1463e3885bee386f3",
+      "sha_after": "b1c7e43687065a7ac9874ef96d922b4548521c53b50e46076f720c6610b07fda",
+      "size": 8294528,
+      "allowed_roi": [
+        1576,
+        181,
+        1727,
+        312
+      ],
+      "diff": [
+        1576,
+        181,
+        1727,
+        312
+      ],
+      "method": "copy identical exact verified alternative cover from staged picture archive",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 846,
+      "path": "data/minigame/karaoke_en_o.par::Karaoke_en_e/2d_yk_kara_kamuro.dds",
+      "edition": "default",
+      "sha_before": "d2779c01ac908b9ebdadc18a642589045a159baf8dfddda1463e3885bee386f3",
+      "sha_after": "b67f49f3332361e38c3ce6950b37b16098bec213b6ec4e6724d6626800adfcae",
+      "size": 8294528,
+      "allowed_roi": [
+        1481,
+        703,
+        1704,
+        880
+      ],
+      "diff": [
+        1481,
+        703,
+        1704,
+        880
+      ],
+      "method": "Two credit surnames only, localized old glyph masks inpainted from neighboring native pixels, matching slanted Arial Bold (upright Cyrillic letterforms)",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 846,
+      "path": "data/minigame/karaoke_en_o.par::Karaoke_en_e/2d_yk_kara_kamuro.dds",
+      "edition": "polivanov",
+      "sha_before": "d2779c01ac908b9ebdadc18a642589045a159baf8dfddda1463e3885bee386f3",
+      "sha_after": "b1c7e43687065a7ac9874ef96d922b4548521c53b50e46076f720c6610b07fda",
+      "size": 8294528,
+      "allowed_roi": [
+        1576,
+        181,
+        1727,
+        312
+      ],
+      "diff": [
+        1576,
+        181,
+        1727,
+        312
+      ],
+      "method": "copy identical exact verified alternative cover from staged picture archive",
+      "outside_roi_equal": true
+    },
+    {
+      "id": 422,
+      "edition": "default",
+      "sha_before": "35e1e78d7965cfa88ffe9d4e311c9473ba779fcc1521b919a6cce3cc4e5e9dad",
+      "sha_after": "2a1d6764682373b2f4a34762cf1145ba034696974a3a0546abbfc6acf4327deb",
+      "size": 1048704,
+      "dds_format": "DXT5",
+      "source_rois": [
+        [
+          494,
+          735,
+          562,
+          750
+        ],
+        [
+          449,
+          749,
+          497,
+          766
+        ],
+        [
+          400,
+          767,
+          447,
+          781
+        ],
+        [
+          37,
+          392,
+          54,
+          436
+        ]
+      ],
+      "changed_block_count": 268,
+      "bytes_outside_allowed_blocks_exact": true,
+      "path": "data/2d/picture_en.par::./2d_mn_mm59_friday01.dds"
+    },
+    {
+      "id": 423,
+      "edition": "default",
+      "sha_before": "36048475e168517712ed97cc799c2bc044a2b69d371e3a086db97adcb4db1412",
+      "sha_after": "c846bc50e1d094385ed97ec1ef0f4ab736de955b1675b679dbac90cf83985f86",
+      "size": 131200,
+      "dds_format": "DXT1",
+      "source_rois": [
+        [
+          40,
+          45,
+          72,
+          90
+        ]
+      ],
+      "changed_block_count": 96,
+      "bytes_outside_allowed_blocks_exact": true,
+      "path": "data/2d/picture_en.par::./2d_mn_mm59_friday01_2.dds"
+    },
+    {
+      "id": 422,
+      "edition": "polivanov",
+      "sha_before": "35e1e78d7965cfa88ffe9d4e311c9473ba779fcc1521b919a6cce3cc4e5e9dad",
+      "sha_after": "2dda0d7e5759de9b7ea0b8bd49b7bbc454a8191d688f1afd66745db8937ff6b4",
+      "size": 1048704,
+      "dds_format": "DXT5",
+      "source_rois": [
+        [
+          738,
+          642,
+          756,
+          659
+        ],
+        [
+          848,
+          780,
+          866,
+          799
+        ],
+        [
+          960,
+          791,
+          1005,
+          833
+        ]
+      ],
+      "changed_block_count": 194,
+      "bytes_outside_allowed_blocks_exact": true,
+      "path": "data/2d/picture_en.par::./2d_mn_mm59_friday01.dds"
+    },
+    {
+      "id": 424,
+      "edition": "polivanov",
+      "sha_before": "fb23850b03d808e4471c4fa5f8b1937fee2c47d92a4c7eb2bbac7324b6c9e268",
+      "sha_after": "702f1208cd814ef82674146ee50ce7a73cf9916f0c5d08474e96ed7dda031de9",
+      "size": 1048704,
+      "dds_format": "DXT5",
+      "source_rois": [
+        [
+          823,
+          615,
+          836,
+          631
+        ],
+        [
+          451,
+          639,
+          467,
+          654
+        ],
+        [
+          684,
+          778,
+          701,
+          790
+        ],
+        [
+          286,
+          743,
+          294,
+          751
+        ],
+        [
+          329,
+          796,
+          337,
+          804
+        ],
+        [
+          375,
+          799,
+          389,
+          818
+        ]
+      ],
+      "changed_block_count": 110,
+      "bytes_outside_allowed_blocks_exact": true,
+      "path": "data/2d/picture_en.par::./2d_mn_mm59_friday02.dds"
+    },
+    {
+      "id": 425,
+      "edition": "polivanov",
+      "sha_before": "bc9fdaf6e551286fe99e03cc81e64abe30d35468399168219170224baad2b163",
+      "sha_after": "a7d4b630cf090da36b2b6cc0ae5c4488dc56b3323b62c55fd54040d56659d99e",
+      "size": 262272,
+      "dds_format": "DXT5",
+      "source_rois": [
+        [
+          446,
+          455,
+          462,
+          473
+        ]
+      ],
+      "changed_block_count": 30,
+      "bytes_outside_allowed_blocks_exact": true,
+      "path": "data/2d/picture_en.par::./2d_mn_mm59_friday02_2.dds"
+    },
+    {
+      "id": 424,
+      "edition": "default",
+      "sha_before": "fb23850b03d808e4471c4fa5f8b1937fee2c47d92a4c7eb2bbac7324b6c9e268",
+      "sha_after": "c5d0fe9e004013efd6eb89a92ece3140be20531b772520e8b028cb74f8cab049",
+      "size": 1048704,
+      "dds_format": "DXT5",
+      "source_rois": [
+        [
+          192,
+          779,
+          219,
+          785
+        ],
+        [
+          174,
+          784,
+          194,
+          791
+        ],
+        [
+          155,
+          791,
+          174,
+          797
+        ],
+        [
+          15,
+          649,
+          21,
+          668
+        ]
+      ],
+      "changed_block_count": 64,
+      "bytes_outside_allowed_blocks_exact": true,
+      "path": "data/2d/picture_en.par::./2d_mn_mm59_friday02.dds"
+    },
+    {
+      "id": 707,
+      "edition": "polivanov",
+      "path": "data/minigame/karaoke_en_e.par::Karaoke_en_e/2d_yk_ok_kamuro04.dds",
+      "sha_before": "456fef5dd93741479b99056d0fdce90401f6d4762dabb415cebf0c6da8116354",
+      "sha_after": "2756e4a97938bb78da72771bb263abd8e456bbdd6aa7ea5a888328b651444910",
+      "size": 131200,
+      "lyric": true
+    }
+  ],
+  "lyric_validation": {
+    "path": "data/minigame/karaoke_en_e.par",
+    "entry": "Karaoke_en_e/2d_yk_ok_kamuro04.dds",
+    "before_sha256": "48ff5ee24d43ab31f65edcc111c71bb6678418c831636613663be454d4a4957a",
+    "after_sha256": "84a9952020d646ef2d86d0d74a712dc400a9c82b318f3af6acea728e56bc0376",
+    "texture_before": "456fef5dd93741479b99056d0fdce90401f6d4762dabb415cebf0c6da8116354",
+    "texture_after": "2756e4a97938bb78da72771bb263abd8e456bbdd6aa7ea5a888328b651444910",
+    "size": 81862656,
+    "source_patch": {
+      "song": "kamuro",
+      "row": 4,
+      "before": "Камурочо",
+      "after": "Камуротё"
+    },
+    "same_renderer_baseline_verified": true,
+    "same_dds_header": true,
+    "old_bbox": [
+      1,
+      17,
+      468,
+      49
+    ],
+    "new_bbox": [
+      2,
+      34,
+      936,
+      98
+    ],
+    "all_other_bytes_unchanged": true,
+    "lyric_rows_checked": 129,
+    "other_languages_unchanged": true
+  }
+}

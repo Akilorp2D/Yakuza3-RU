@@ -1,0 +1,984 @@
+{
+  "default": [
+    {
+      "from": "Ёги",
+      "to": "Йоги",
+      "reading": "Yogi",
+      "count": 1
+    },
+    {
+      "from": "Ёдза",
+      "to": "Йоза",
+      "reading": "Yoza",
+      "count": 1
+    },
+    {
+      "from": "Ёко",
+      "to": "Йоко",
+      "reading": "Yoko",
+      "count": 1
+    },
+    {
+      "from": "Ёкои",
+      "to": "Йокои",
+      "reading": "Yokoi",
+      "count": 2
+    },
+    {
+      "from": "Ёкота",
+      "to": "Йокота",
+      "reading": "Yokota",
+      "count": 2
+    },
+    {
+      "from": "Ёкояма",
+      "to": "Йокояма",
+      "reading": "Yokoyama",
+      "count": 1
+    },
+    {
+      "from": "Ёнаминэ",
+      "to": "Йонаминэ",
+      "reading": "Yonamine",
+      "count": 1
+    },
+    {
+      "from": "Ёнаха",
+      "to": "Йонаха",
+      "reading": "Yonaha",
+      "count": 1
+    },
+    {
+      "from": "Ёнэда",
+      "to": "Йонэда",
+      "reading": "Yoneda",
+      "count": 1
+    },
+    {
+      "from": "Ёсии",
+      "to": "Йошии",
+      "reading": "Yoshii",
+      "count": 1
+    },
+    {
+      "from": "Ёсикава",
+      "to": "Йошикава",
+      "reading": "Yoshikawa",
+      "count": 1
+    },
+    {
+      "from": "Ёсимото",
+      "to": "Йошимото",
+      "reading": "Yoshimoto",
+      "count": 1
+    },
+    {
+      "from": "Ёсимура",
+      "to": "Йошимура",
+      "reading": "Yoshimura",
+      "count": 1
+    },
+    {
+      "from": "Ёсино",
+      "to": "Йошино",
+      "reading": "Yoshino",
+      "count": 1
+    },
+    {
+      "from": "Ёсихама",
+      "to": "Йошихама",
+      "reading": "Yoshihama",
+      "count": 1
+    },
+    {
+      "from": "Ёсихара",
+      "to": "Йошихара",
+      "reading": "Yoshihara",
+      "count": 1
+    },
+    {
+      "from": "Ёхэна",
+      "to": "Йохэна",
+      "reading": "Yohena",
+      "count": 1
+    },
+    {
+      "from": "Адати",
+      "to": "Адачи",
+      "reading": "Adachi",
+      "count": 2
+    },
+    {
+      "from": "Адзама",
+      "to": "Азама",
+      "reading": "Azama",
+      "count": 1
+    },
+    {
+      "from": "Асиминэ",
+      "to": "Ашиминэ",
+      "reading": "Ashimine",
+      "count": 1
+    },
+    {
+      "from": "Аситоми",
+      "to": "Ашитоми",
+      "reading": "Ashitomi",
+      "count": 1
+    },
+    {
+      "from": "Вакабаяси",
+      "to": "Вакабаяши",
+      "reading": "Wakabayashi",
+      "count": 1
+    },
+    {
+      "from": "Гадзя",
+      "to": "Гаджа",
+      "reading": "Gaja",
+      "count": 1
+    },
+    {
+      "from": "Гинодза",
+      "to": "Гиноза",
+      "reading": "Ginoza",
+      "count": 1
+    },
+    {
+      "from": "Гуси",
+      "to": "Гуши",
+      "reading": "Gushi",
+      "count": 1
+    },
+    {
+      "from": "Гусикэн",
+      "to": "Гушикэн",
+      "reading": "Gushiken",
+      "count": 1
+    },
+    {
+      "from": "Дзамами",
+      "to": "Замами",
+      "reading": "Zamami",
+      "count": 1
+    },
+    {
+      "from": "Дзаясу",
+      "to": "Заясу",
+      "reading": "Zayasu",
+      "count": 1
+    },
+    {
+      "from": "Дзукэран",
+      "to": "Зукэран",
+      "reading": "Zukeran",
+      "count": 1
+    },
+    {
+      "from": "Дзукэяма",
+      "to": "Зукэяма",
+      "reading": "Zukeyama",
+      "count": 1
+    },
+    {
+      "from": "Дзэн",
+      "to": "Зэн",
+      "reading": "Zen",
+      "count": 3
+    },
+    {
+      "from": "Дзяхана",
+      "to": "Джахана",
+      "reading": "Jahana",
+      "count": 1
+    },
+    {
+      "from": "Дзёгасаки",
+      "to": "Джогасаки",
+      "reading": "Jogasaki",
+      "count": 1
+    },
+    {
+      "from": "Дэгути",
+      "to": "Дэгучи",
+      "reading": "Deguchi",
+      "count": 1
+    },
+    {
+      "from": "Игути",
+      "to": "Игучи",
+      "reading": "Iguchi",
+      "count": 1
+    },
+    {
+      "from": "Идзю",
+      "to": "Иджу",
+      "reading": "Iju",
+      "count": 1
+    },
+    {
+      "from": "Исибаси",
+      "to": "Ишибаши",
+      "reading": "Ishibashi",
+      "count": 1
+    },
+    {
+      "from": "Исигаки",
+      "to": "Ишигаки",
+      "reading": "Ishigaki",
+      "count": 1
+    },
+    {
+      "from": "Исии",
+      "to": "Ишии",
+      "reading": "Ishii",
+      "count": 1
+    },
+    {
+      "from": "Исикава",
+      "to": "Ишикава",
+      "reading": "Ishikawa",
+      "count": 1
+    },
+    {
+      "from": "Исики",
+      "to": "Ишики",
+      "reading": "Ishiki",
+      "count": 1
+    },
+    {
+      "from": "Исиминэ",
+      "to": "Ишиминэ",
+      "reading": "Ishimine",
+      "count": 2
+    },
+    {
+      "from": "Исихара",
+      "to": "Ишихара",
+      "reading": "Ishihara",
+      "count": 1
+    },
+    {
+      "from": "Исияма",
+      "to": "Ишияма",
+      "reading": "Ishiyama",
+      "count": 1
+    },
+    {
+      "from": "Итикава",
+      "to": "Ичикава",
+      "reading": "Ichikawa",
+      "count": 1
+    },
+    {
+      "from": "Итокадзу",
+      "to": "Итоказу",
+      "reading": "Itokazu",
+      "count": 1
+    },
+    {
+      "from": "Кавагути",
+      "to": "Кавагучи",
+      "reading": "Kawaguchi",
+      "count": 1
+    },
+    {
+      "from": "Кавасима",
+      "to": "Кавашима",
+      "reading": "Kawashima",
+      "count": 1
+    },
+    {
+      "from": "Какадзу",
+      "to": "Каказу",
+      "reading": "Kakazu",
+      "count": 1
+    },
+    {
+      "from": "Канэсима",
+      "to": "Канэшима",
+      "reading": "Kaneshima",
+      "count": 1
+    },
+    {
+      "from": "Кикути",
+      "to": "Кикучи",
+      "reading": "Kikuchi",
+      "count": 2
+    },
+    {
+      "from": "Киси",
+      "to": "Киши",
+      "reading": "Kishi",
+      "count": 1
+    },
+    {
+      "from": "Кисяба",
+      "to": "Кишаба",
+      "reading": "Kishaba",
+      "count": 1
+    },
+    {
+      "from": "Кихати",
+      "to": "Кихачи",
+      "reading": "Kihachi",
+      "count": 1
+    },
+    {
+      "from": "Кобасигава",
+      "to": "Кобашигава",
+      "reading": "Kobashigawa",
+      "count": 1
+    },
+    {
+      "from": "Кобаяси",
+      "to": "Кобаяши",
+      "reading": "Kobayashi",
+      "count": 1
+    },
+    {
+      "from": "Кодзя",
+      "to": "Коджа",
+      "reading": "Koja",
+      "count": 1
+    },
+    {
+      "from": "Кониси",
+      "to": "Кониши",
+      "reading": "Konishi",
+      "count": 1
+    },
+    {
+      "from": "Коти",
+      "to": "Кочи",
+      "reading": "Kochi",
+      "count": 1
+    },
+    {
+      "from": "Куниёси",
+      "to": "Куниёши",
+      "reading": "Kuniyoshi",
+      "count": 1
+    },
+    {
+      "from": "Куросима",
+      "to": "Курошима",
+      "reading": "Kuroshima",
+      "count": 1
+    },
+    {
+      "from": "Макиси",
+      "to": "Макиши",
+      "reading": "Makishi",
+      "count": 1
+    },
+    {
+      "from": "Матаёси",
+      "to": "Матаёши",
+      "reading": "Matayoshi",
+      "count": 1
+    },
+    {
+      "from": "Матида",
+      "to": "Мачида",
+      "reading": "Machida",
+      "count": 1
+    },
+    {
+      "from": "Мацусита",
+      "to": "Мацушита",
+      "reading": "Matsushita",
+      "count": 1
+    },
+    {
+      "from": "Маэсиро",
+      "to": "Маэширо",
+      "reading": "Maeshiro",
+      "count": 1
+    },
+    {
+      "from": "Митио",
+      "to": "Мичио",
+      "reading": "Michio",
+      "count": 1
+    },
+    {
+      "from": "Мицукоси",
+      "to": "Мицукоши",
+      "reading": "Mitsukoshi",
+      "count": 2
+    },
+    {
+      "from": "Миядзато",
+      "to": "Миязато",
+      "reading": "Miyazato",
+      "count": 1
+    },
+    {
+      "from": "Миясита",
+      "to": "Мияшита",
+      "reading": "Miyashita",
+      "count": 1
+    },
+    {
+      "from": "Миёси",
+      "to": "Миёши",
+      "reading": "Miyoshi",
+      "count": 1
+    },
+    {
+      "from": "Морисита",
+      "to": "Моришита",
+      "reading": "Morishita",
+      "count": 1
+    },
+    {
+      "from": "Моромидзато",
+      "to": "Моромизато",
+      "reading": "Moromizato",
+      "count": 1
+    },
+    {
+      "from": "Мураёси",
+      "to": "Мураёши",
+      "reading": "Murayoshi",
+      "count": 1
+    },
+    {
+      "from": "Нагасима",
+      "to": "Нагашима",
+      "reading": "Nagashima",
+      "count": 1
+    },
+    {
+      "from": "Накадза",
+      "to": "Наказа",
+      "reading": "Nakaza",
+      "count": 1
+    },
+    {
+      "from": "Наканиси",
+      "to": "Наканиши",
+      "reading": "Nakanishi",
+      "count": 2
+    },
+    {
+      "from": "Накати",
+      "to": "Накачи",
+      "reading": "Nakachi",
+      "count": 1
+    },
+    {
+      "from": "Насиро",
+      "to": "Наширо",
+      "reading": "Nashiro",
+      "count": 1
+    },
+    {
+      "from": "Ниси",
+      "to": "Ниши",
+      "reading": "Nishi",
+      "count": 1
+    },
+    {
+      "from": "Нисидзато",
+      "to": "Нишизато",
+      "reading": "Nishizato",
+      "count": 1
+    },
+    {
+      "from": "Нисимото",
+      "to": "Нишимото",
+      "reading": "Nishimoto",
+      "count": 1
+    },
+    {
+      "from": "Нисимура",
+      "to": "Нишимура",
+      "reading": "Nishimura",
+      "count": 1
+    },
+    {
+      "from": "Нисимэ",
+      "to": "Нишимэ",
+      "reading": "Nishime",
+      "count": 1
+    },
+    {
+      "from": "Нисио",
+      "to": "Нишио",
+      "reading": "Nishio",
+      "count": 1
+    },
+    {
+      "from": "Нисиока",
+      "to": "Нишиока",
+      "reading": "Nishioka",
+      "count": 1
+    },
+    {
+      "from": "Нисихара",
+      "to": "Нишихара",
+      "reading": "Nishihara",
+      "count": 1
+    },
+    {
+      "from": "Нисихира",
+      "to": "Нишихира",
+      "reading": "Nishihira",
+      "count": 1
+    },
+    {
+      "from": "Нисияма",
+      "to": "Нишияма",
+      "reading": "Nishiyama",
+      "count": 1
+    },
+    {
+      "from": "Ногути",
+      "to": "Ногучи",
+      "reading": "Noguchi",
+      "count": 1
+    },
+    {
+      "from": "Нэгиси",
+      "to": "Нэгиши",
+      "reading": "Negishi",
+      "count": 1
+    },
+    {
+      "from": "Оиси",
+      "to": "Оиши",
+      "reading": "Oishi",
+      "count": 1
+    },
+    {
+      "from": "Ониси",
+      "to": "Ониши",
+      "reading": "Onishi",
+      "count": 1
+    },
+    {
+      "from": "Осима",
+      "to": "Ошима",
+      "reading": "Oshima",
+      "count": 1
+    },
+    {
+      "from": "Оти",
+      "to": "Очи",
+      "reading": "Ochi",
+      "count": 1
+    },
+    {
+      "from": "Отиаи",
+      "to": "Очиаи",
+      "reading": "Ochiai",
+      "count": 1
+    },
+    {
+      "from": "Оути",
+      "to": "Оучи",
+      "reading": "Ouchi",
+      "count": 1
+    },
+    {
+      "from": "Охаси",
+      "to": "Охаши",
+      "reading": "Ohashi",
+      "count": 1
+    },
+    {
+      "from": "Саваясики",
+      "to": "Саваяшики",
+      "reading": "Sawayashiki",
+      "count": 1
+    },
+    {
+      "from": "Сакагути",
+      "to": "Сакагучи",
+      "reading": "Sakaguchi",
+      "count": 1
+    },
+    {
+      "from": "Сибата",
+      "to": "Шибата",
+      "reading": "Shibata",
+      "count": 1
+    },
+    {
+      "from": "Сибуя",
+      "to": "Шибуя",
+      "reading": "Shibuya",
+      "count": 1
+    },
+    {
+      "from": "Сиката",
+      "to": "Шиката",
+      "reading": "Shikata",
+      "count": 1
+    },
+    {
+      "from": "Симада",
+      "to": "Шимада",
+      "reading": "Shimada",
+      "count": 1
+    },
+    {
+      "from": "Симадзири",
+      "to": "Шимаджири",
+      "reading": "Shimajiri",
+      "count": 1
+    },
+    {
+      "from": "Симантю",
+      "to": "Шиманчу",
+      "reading": "Shimanchu",
+      "count": 1
+    },
+    {
+      "from": "Симода",
+      "to": "Шимода",
+      "reading": "Shimoda",
+      "count": 1
+    },
+    {
+      "from": "Симодзи",
+      "to": "Шимоджи",
+      "reading": "Shimoji",
+      "count": 1
+    },
+    {
+      "from": "Симомура",
+      "to": "Шимомура",
+      "reading": "Shimomura",
+      "count": 1
+    },
+    {
+      "from": "Симосато",
+      "to": "Шимосато",
+      "reading": "Shimosato",
+      "count": 1
+    },
+    {
+      "from": "Симура",
+      "to": "Шимура",
+      "reading": "Shimura",
+      "count": 1
+    },
+    {
+      "from": "Синдзато",
+      "to": "Шинзато",
+      "reading": "Shinzato",
+      "count": 1
+    },
+    {
+      "from": "Синдзё",
+      "to": "Шинджо",
+      "reading": "Shinjo",
+      "count": 1
+    },
+    {
+      "from": "Синкава",
+      "to": "Шинкава",
+      "reading": "Shinkawa",
+      "count": 1
+    },
+    {
+      "from": "Синода",
+      "to": "Шинода",
+      "reading": "Shinoda",
+      "count": 1
+    },
+    {
+      "from": "Синохара",
+      "to": "Шинохара",
+      "reading": "Shinohara",
+      "count": 1
+    },
+    {
+      "from": "Синтани",
+      "to": "Шинтани",
+      "reading": "Shintani",
+      "count": 1
+    },
+    {
+      "from": "Сираи",
+      "to": "Шираи",
+      "reading": "Shirai",
+      "count": 1
+    },
+    {
+      "from": "Сиракава",
+      "to": "Ширакава",
+      "reading": "Shirakawa",
+      "count": 1
+    },
+    {
+      "from": "Сирома",
+      "to": "Широма",
+      "reading": "Shiroma",
+      "count": 1
+    },
+    {
+      "from": "Суэёси",
+      "to": "Суэёши",
+      "reading": "Sueyoshi",
+      "count": 1
+    },
+    {
+      "from": "Сэкигути",
+      "to": "Сэкигучи",
+      "reading": "Sekiguchi",
+      "count": 1
+    },
+    {
+      "from": "Сю",
+      "to": "Шу",
+      "reading": "Shu",
+      "count": 3
+    },
+    {
+      "from": "Сёё",
+      "to": "Шоё",
+      "reading": "Shoyo",
+      "count": 1
+    },
+    {
+      "from": "Тагути",
+      "to": "Тагучи",
+      "reading": "Taguchi",
+      "count": 1
+    },
+    {
+      "from": "Такуси",
+      "to": "Такуши",
+      "reading": "Takushi",
+      "count": 1
+    },
+    {
+      "from": "Такэути",
+      "to": "Такэучи",
+      "reading": "Takeuchi",
+      "count": 1
+    },
+    {
+      "from": "Тасиро",
+      "to": "Таширо",
+      "reading": "Tashiro",
+      "count": 1
+    },
+    {
+      "from": "Тиба",
+      "to": "Чиба",
+      "reading": "Chiba",
+      "count": 1
+    },
+    {
+      "from": "Тибана",
+      "to": "Чибана",
+      "reading": "Chibana",
+      "count": 1
+    },
+    {
+      "from": "Тимэи",
+      "to": "Чимэи",
+      "reading": "Chimei",
+      "count": 1
+    },
+    {
+      "from": "Тинэн",
+      "to": "Чинэн",
+      "reading": "Chinen",
+      "count": 1
+    },
+    {
+      "from": "Тогути",
+      "to": "Тогучи",
+      "reading": "Toguchi",
+      "count": 4
+    },
+    {
+      "from": "Токасики",
+      "to": "Токашики",
+      "reading": "Tokashiki",
+      "count": 1
+    },
+    {
+      "from": "Токэидзи",
+      "to": "Токэиджи",
+      "reading": "Tokeiji",
+      "count": 1
+    },
+    {
+      "from": "Утида",
+      "to": "Учида",
+      "reading": "Uchida",
+      "count": 1
+    },
+    {
+      "from": "Утима",
+      "to": "Учима",
+      "reading": "Uchima",
+      "count": 1
+    },
+    {
+      "from": "Утияма",
+      "to": "Учияма",
+      "reading": "Uchiyama",
+      "count": 1
+    },
+    {
+      "from": "Уэдзу",
+      "to": "Уэзу",
+      "reading": "Uezu",
+      "count": 1
+    },
+    {
+      "from": "Фукудзато",
+      "to": "Фукузато",
+      "reading": "Fukuzato",
+      "count": 1
+    },
+    {
+      "from": "Фукусима",
+      "to": "Фукушима",
+      "reading": "Fukushima",
+      "count": 1
+    },
+    {
+      "from": "Фукути",
+      "to": "Фукучи",
+      "reading": "Fukuchi",
+      "count": 1
+    },
+    {
+      "from": "Хамагути",
+      "to": "Хамагучи",
+      "reading": "Hamaguchi",
+      "count": 1
+    },
+    {
+      "from": "Ханасиро",
+      "to": "Ханаширо",
+      "reading": "Hanashiro",
+      "count": 1
+    },
+    {
+      "from": "Ханэдзи",
+      "to": "Ханэджи",
+      "reading": "Haneji",
+      "count": 1
+    },
+    {
+      "from": "Харагути",
+      "to": "Харагучи",
+      "reading": "Haraguchi",
+      "count": 1
+    },
+    {
+      "from": "Хигасионна",
+      "to": "Хигашионна",
+      "reading": "Higashionna",
+      "count": 1
+    },
+    {
+      "from": "Хигасияма",
+      "to": "Хигашияма",
+      "reading": "Higashiyama",
+      "count": 1
+    },
+    {
+      "from": "Хориути",
+      "to": "Хориучи",
+      "reading": "Horiuchi",
+      "count": 1
+    },
+    {
+      "from": "Хоси",
+      "to": "Хоши",
+      "reading": "Hoshi",
+      "count": 1
+    },
+    {
+      "from": "Хосино",
+      "to": "Хошино",
+      "reading": "Hoshino",
+      "count": 1
+    },
+    {
+      "from": "Хэиандзан",
+      "to": "Хэианзан",
+      "reading": "Heianzan",
+      "count": 1
+    },
+    {
+      "from": "Хэсики",
+      "to": "Хэшики",
+      "reading": "Heshiki",
+      "count": 1
+    },
+    {
+      "from": "Цутида",
+      "to": "Цучида",
+      "reading": "Tsuchida",
+      "count": 1
+    },
+    {
+      "from": "Эгути",
+      "to": "Эгучи",
+      "reading": "Eguchi",
+      "count": 1
+    },
+    {
+      "from": "Якудза",
+      "to": "Якуза",
+      "reading": "Yakuza",
+      "count": 5
+    },
+    {
+      "from": "Ямагиси",
+      "to": "Ямагиши",
+      "reading": "Yamagishi",
+      "count": 1
+    },
+    {
+      "from": "Ямагути",
+      "to": "Ямагучи",
+      "reading": "Yamaguchi",
+      "count": 1
+    },
+    {
+      "from": "Ямадзато",
+      "to": "Ямазато",
+      "reading": "Yamazato",
+      "count": 1
+    },
+    {
+      "from": "Ямасита",
+      "to": "Ямашита",
+      "reading": "Yamashita",
+      "count": 1
+    },
+    {
+      "from": "Ямаути",
+      "to": "Ямаучи",
+      "reading": "Yamauchi",
+      "count": 1
+    }
+  ],
+  "polivanov": [
+    {
+      "from": "Джон",
+      "to": "Дзён",
+      "reading": "Jon",
+      "count": 1
+    },
+    {
+      "from": "Инзэн",
+      "to": "Индзэн",
+      "reading": "Inzen",
+      "count": 1
+    }
+  ]
+}

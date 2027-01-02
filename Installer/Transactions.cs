@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -228,7 +228,7 @@ public static partial class Setup {
     static bool KnownResource(string b,Target t,string hash){
         if(hash==null||Eq(hash,t.stock)||Eq(hash,t.translated))return true;
         var old=InstalledManifest(b).targets.SingleOrDefault(x=>Eq(x.path,t.path));
-        if(old!=null&&(Eq(hash,old.stock)||Eq(hash,old.translated)))return true; var previous=Manifest12Original().targets.SingleOrDefault(x=>Eq(x.path,t.path)); return previous!=null&&(Eq(hash,previous.stock)||Eq(hash,previous.translated));
+        if(old!=null&&(Eq(hash,old.stock)||Eq(hash,old.translated)))return true; return new[]{RecommendedManifest,PolivanovManifest,Manifest13R3Recommended(),Manifest13R3Polivanov(),Manifest13R4Recommended(),Manifest13R4Polivanov(),Manifest13R21Recommended(),Manifest13R21Polivanov(),Manifest13R22Recommended(),Manifest13R22Polivanov(),Manifest12NoLog(),Manifest12Original(),Manifest11()}.SelectMany(m=>m.targets).Any(x=>Eq(x.path,t.path)&&(Eq(hash,x.stock)||Eq(hash,x.translated)));
     }
     static readonly string[] SupplementalNames=new[]{"YuiRuntime.ini","YuiRuntime.log","Yakuza3RU.log"};
     static bool Supplemental(string path){return SupplementalNames.Any(x=>Eq(x,path));}
@@ -252,7 +252,7 @@ public static partial class Setup {
         var actual=j.files.Where(c=>c.location=="game"&&M.targets.Any(t=>Eq(t.path,c.path))).Select(c=>c.path).ToArray();
         Func<Manifest,bool> same=m=>actual.Length==m.targets.Length&&m.targets.All(t=>actual.Count(x=>Eq(x,t.path))==1);
         if(j.format==4){
-            var executor=Eq(j.executorManifestHash,Digest(ManifestBytes))?M:Eq(j.executorManifestHash,Manifest12OriginalHash)?Manifest12Original():null;
+            var executor=Eq(j.executorManifestHash,Digest(RecommendedManifestBytes))?RecommendedManifest:Eq(j.executorManifestHash,Digest(PolivanovManifestBytes))?PolivanovManifest:Eq(j.executorManifestHash,Manifest13R3RecHash)?Manifest13R3Recommended():Eq(j.executorManifestHash,Manifest13R3PolHash)?Manifest13R3Polivanov():Eq(j.executorManifestHash,Manifest13R4RecHash)?Manifest13R4Recommended():Eq(j.executorManifestHash,Manifest13R4PolHash)?Manifest13R4Polivanov():Eq(j.executorManifestHash,Manifest13R21RecHash)?Manifest13R21Recommended():Eq(j.executorManifestHash,Manifest13R21PolHash)?Manifest13R21Polivanov():Eq(j.executorManifestHash,Manifest13R22RecHash)?Manifest13R22Recommended():Eq(j.executorManifestHash,Manifest13R22PolHash)?Manifest13R22Polivanov():Eq(j.executorManifestHash,Manifest12NoLogHash)?Manifest12NoLog():Eq(j.executorManifestHash,Manifest12OriginalHash)?Manifest12Original():null;
             Require(executor!=null&&same(executor),"Неподдерживаемый или неполный план версии 1.2. Используйте тот же установщик, которым начата операция; резерв сохранён.");
             return executor;
         }
@@ -263,7 +263,8 @@ public static partial class Setup {
         return matches[0];
     }
     static bool Changed(FileChange c){return !Eq(c.before,c.after);}
-    static bool ResourceStageNeeded(OperationJournal j){return !j.remove&&j.files.Any(c=>c.location=="game"&&Changed(c)&&M.targets.Any(t=>Eq(t.path,c.path))&&c.after!=null);}
+    static bool NeedsResourceStage(OperationJournal j,FileChange c){return !j.remove&&c.location=="game"&&Changed(c)&&M.targets.Any(t=>Eq(t.path,c.path))&&c.after!=null;}
+    static bool ResourceStageNeeded(OperationJournal j){return j.files.Any(c=>NeedsResourceStage(j,c));}
     static bool ServiceStageNeeded(OperationJournal j){return !j.remove&&j.files.Any(c=>Changed(c)&&(c.location=="backup"||Eq(c.path,RootUninstallerName)));}
     static long PeakTransient(long[] before,long[] after){
         Require(before.Length==after.Length,"Некорректный расчёт места.");
@@ -280,7 +281,7 @@ public static partial class Setup {
     }
     static long PlanSpace(OperationJournal j,long uninstallerLength){
         long backups=j.files.Where(c=>c.before!=null&&(c.stockSnapshot||Changed(c))).Sum(c=>c.beforeLength);
-        long stage=(ResourceStageNeeded(j)?M.targets.Sum(t=>t.size):0)+(ServiceStageNeeded(j)?uninstallerLength:0);
+        long stage=j.files.Where(c=>NeedsResourceStage(j,c)).Sum(c=>c.afterLength)+(ServiceStageNeeded(j)?uninstallerLength:0);
         var changed=j.files.Where(Changed).ToArray();
         return RequiredSpace(backups,stage,PeakTransient(changed.Select(x=>x.beforeLength).ToArray(),changed.Select(x=>x.afterLength).ToArray()));
     }
@@ -479,7 +480,7 @@ public static partial class Setup {
         Marker(tx,"PREPARING");
         try{
             SaveSnapshots(g,b,tx,j);
-            if(ResourceStageNeeded(j))StagePayload(tx,b);
+            if(ResourceStageNeeded(j))StageSelectedPayload(tx,b,new HashSet<string>(j.files.Where(c=>NeedsResourceStage(j,c)).Select(c=>c.path),StringComparer.OrdinalIgnoreCase));
             if(ServiceStageNeeded(j))File.WriteAllBytes(In(tx,"uninstaller-stage.exe"),uninstaller);
             string sealedDigest=SealJournal(tx,j);
             // Use the verified on-disk plan, not an unchecked deserialization.
