@@ -128,7 +128,7 @@
 | :---: | :---: |
 | [![Инвентарь и описания предметов](screenshots/inventory.png)](screenshots/inventory.png) | [![Настройки](screenshots/settings.png)](screenshots/settings.png) |
 
-### Сравнение двух редакций (глава 5)
+### Сравнение двух редакций
 
 | Без системы Поливанова | По системе Поливанова |
 | :---: | :---: |
